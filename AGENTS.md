@@ -6,6 +6,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> build/schooldays_en.iso (from phase 3 on; must call `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/schooldays_en.iso`  (no argument: the original disc)
+- Debug:    `python -X utf8 tools/debug/regen.py [ISO]`  (every scene, edited saves, string viewer; warps, script finder, viewer, save editor: `docs/re/debug.md`). Never ask the user for a save or to play somewhere.
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (from phase 9 on; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -16,4 +16,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `script.md` | script bytecode, text opcodes, relocation | verified by full parse |
 | `font.md` | GAKU_M.FNT glyph format and order | verified by rendering |
 | `elf.md` | ELF layout, text ranges, free space, Ghidra scripts | verified unless marked |
+| `debug.md` | debug tool, main modes, script VM state, text drawing, save data, leftovers | verified in the emulator unless marked |
 | `graphics.md` | survey of Japanese drawn as graphics and in movies | SYS, SV.BIN, movies viewed; BG by OCR |

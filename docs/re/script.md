@@ -1,7 +1,7 @@
 # Script bytecode (SN.AFS, SN2.AFS)
 
 Verified = `python -X utf8 tools/scn.py check work/disc/SN work/disc/SN2`: all 1,758 files parse to their last
-byte (298,814 instructions) and every jump target lands on an instruction boundary (`tools/disc.py x work/disc SN SN2`
+byte (298,813 instructions) and every jump target lands on an instruction boundary (`tools/disc.py x work/disc SN SN2`
 first). VM: dispatcher `0014c120`, handler table `0x206ec8` (one pointer per opcode byte).
 
 ## File
@@ -13,7 +13,7 @@ operand kinds; `0.zpk` also keeps data and stubs between its table and entry poi
 `w` 2 bytes (high byte 0x80 = variable reference), `j` u32 offset, `s` NUL-terminated Shift-JIS, `b` 1 byte.
 Signatures per opcode: the tables in `tools/scn.py`. Opcodes >= 0x80 mostly alias `op & 0x7f`.
 
-## Text carriers (verified by parsing; screen behaviour is a guess until the marker build)
+## Text carriers (verified by parsing; how each is drawn: `debug.md` §Text drawing)
 | Opcode | Content |
 |---|---|
 | `7d` `}` | subtitle block: entries until a 00 byte. Type 1: start, end, speaker, part, whole. 2: start, end, part. 3: start, end, speaker, part1, part2, whole. 4: start, end, part1, part2. 5: time, speaker, text. Speaker empty = narration. |

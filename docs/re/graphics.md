@@ -16,8 +16,12 @@ or 640x448). D5: translate all of it.
 | `shortcut.001` | episode menu (「崩壊」から ... 10 titles) |
 | `sndmenu.000`, `.001` | volume/voice settings labels, character names, icon/name options |
 | `stymenu.000`-`.046` | options menu: two page plates, headings, values, buttons |
+| `title.000` | copyright line in the background: `© STACK・School Days 製作委員会 2007` |
 | `title.001` | logo: School Days L×H, small katakana スクールデイズ. The logo is English already: keep (D5). |
-| `name.*`, `stymenu.035`-`.046` voice names | leftovers of another game on the engine (Saint Beast): check in-game they never show |
+| `name.*` | name entry of another game on the engine (Saint Beast) |
+
+**Never shown** (phase 2, `debug.md` §Leftovers): `album`, `chart`, `cl`, `help`, `name`, `shortcut`, `sndmenu`,
+`stymenu`. No redraw needed; left to do in SYS: `logo.005` and `title.000`.
 
 `title.005` (START, LOAD, ...), `title.003`/`.004` and the `logo.000`-`.004` company logos are English already.
 
@@ -33,7 +37,7 @@ or 640x448). D5: translate all of it.
 | `sdop.sfd` (opening, also `sdop2`) | character cards (name, voice actor, profile notes), theme song and staff credits |
 | `MV_END`, `END_PT`, `MV_N_END.sfd` | staff roll (full credits) |
 | `staffroll_01` | caption スタッフロール |
-| `koujimv.sfd` | "under construction" doodle with handwriting (placeholder movie: check it is reachable) |
+| `koujimv.sfd` | "under construction" doodle with handwriting (placeholder movie). Never shown: only `opening6.zpk` plays it, which nothing calls |
 
 ## BG stills (BG.AFS, BG2.AFS; OCR sweep `work/gfx/bg_ocr.tsv`, 538 hits, 173 with Japanese)
 | Group | Examples | Japanese |
