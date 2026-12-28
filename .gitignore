@@ -9,6 +9,7 @@ tools/*/
 !tools/routes/
 !tools/debug/
 !tools/lua/
+!tools/ghidra/
 !tools/hooks/
 *.sfc
 *.smc
