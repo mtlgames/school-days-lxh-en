@@ -6,6 +6,7 @@
 A file is: u32 offsets (the label table; the first one is where code starts), then instructions.
 Operand kinds: w = 2 bytes (value, or a variable reference when the high byte is 0x80), j = u32 jump target
 (offset in this file), s = NUL-terminated Shift-JIS, b = 1 byte. Opcode handlers: ELF table at 0x206ec8."""
+import bisect
 import collections
 import struct
 import sys
@@ -118,6 +119,33 @@ def parse(x):
 
 def targets(x, ins, labels):
     return labels + [struct.unpack_from("<I", x, a)[0] for _, _, args in ins for k, a in args if k == "j"]
+
+
+def assemble(x, edits):
+    """The file with edits [(start, end, bytes)] in place of x[start:end], labels and jump operands moved along.
+    Edits lie inside instructions; a target that is no instruction start (0.zpk's table, docs/re/script.md) stays."""
+    ins, labels = parse(x)
+    edits = sorted(edits)
+    ends, shift = [0], [0]
+    for start, end, new in edits:
+        assert ends[-1] <= start <= end and labels[0] < end, f"edit {start:x}-{end:x} overlaps or is outside the code"
+        ends.append(end)
+        shift.append(shift[-1] + len(new) - (end - start))
+
+    def moved(p):
+        return p + shift[bisect.bisect_right(ends, p) - 1]
+
+    starts = {p for p, _, _ in ins} | {len(x)}
+    out, at = bytearray(), 0
+    for start, end, new in edits:
+        out += x[at:start] + new
+        at = end
+    out += x[at:]
+    for a in [i * 4 for i in range(len(labels))] + [a for _, _, args in ins for k, a in args if k == "j"]:
+        target, = struct.unpack_from("<I", x, a)
+        if target in starts:
+            struct.pack_into("<I", out, moved(a), moved(target))
+    return bytes(out)
 
 
 def main(argv):

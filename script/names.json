@@ -1,0 +1,400 @@
+{
+ "entries": [
+  {
+   "id": "name_01",
+   "box": "name",
+   "jp": "アナウンス",
+   "en": ""
+  },
+  {
+   "id": "name_02",
+   "box": "name",
+   "jp": "泰介",
+   "en": ""
+  },
+  {
+   "id": "name_03",
+   "box": "name",
+   "jp": "誠",
+   "en": ""
+  },
+  {
+   "id": "name_04",
+   "box": "name",
+   "jp": "女の子",
+   "en": ""
+  },
+  {
+   "id": "name_05",
+   "box": "name",
+   "jp": "世界",
+   "en": ""
+  },
+  {
+   "id": "name_06",
+   "box": "name",
+   "jp": "浜口",
+   "en": ""
+  },
+  {
+   "id": "name_07",
+   "box": "name",
+   "jp": "光",
+   "en": ""
+  },
+  {
+   "id": "name_08",
+   "box": "name",
+   "jp": "言葉",
+   "en": ""
+  },
+  {
+   "id": "name_09",
+   "box": "name",
+   "jp": "刹那",
+   "en": ""
+  },
+  {
+   "id": "name_10",
+   "box": "name",
+   "jp": "スクリーンの中の女性",
+   "en": ""
+  },
+  {
+   "id": "name_11",
+   "box": "name",
+   "jp": "アメリア",
+   "en": ""
+  },
+  {
+   "id": "name_12",
+   "box": "name",
+   "jp": "クリス",
+   "en": ""
+  },
+  {
+   "id": "name_13",
+   "box": "name",
+   "jp": "妖精Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_14",
+   "box": "name",
+   "jp": "妖精Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_15",
+   "box": "name",
+   "jp": "山県",
+   "en": ""
+  },
+  {
+   "id": "name_16",
+   "box": "name",
+   "jp": "七海",
+   "en": ""
+  },
+  {
+   "id": "name_17",
+   "box": "name",
+   "jp": "乙女",
+   "en": ""
+  },
+  {
+   "id": "name_18",
+   "box": "name",
+   "jp": "言葉の母",
+   "en": ""
+  },
+  {
+   "id": "name_19",
+   "box": "name",
+   "jp": "心",
+   "en": ""
+  },
+  {
+   "id": "name_20",
+   "box": "name",
+   "jp": "アルダリス",
+   "en": ""
+  },
+  {
+   "id": "name_21",
+   "box": "name",
+   "jp": "ケリガン",
+   "en": ""
+  },
+  {
+   "id": "name_22",
+   "box": "name",
+   "jp": "山本",
+   "en": ""
+  },
+  {
+   "id": "name_23",
+   "box": "name",
+   "jp": "世界の母",
+   "en": ""
+  },
+  {
+   "id": "name_24",
+   "box": "name",
+   "jp": "現国教師",
+   "en": ""
+  },
+  {
+   "id": "name_25",
+   "box": "name",
+   "jp": "委員長",
+   "en": ""
+  },
+  {
+   "id": "name_26",
+   "box": "name",
+   "jp": "みなみ",
+   "en": ""
+  },
+  {
+   "id": "name_27",
+   "box": "name",
+   "jp": "来実",
+   "en": ""
+  },
+  {
+   "id": "name_28",
+   "box": "name",
+   "jp": "夏美",
+   "en": ""
+  },
+  {
+   "id": "name_29",
+   "box": "name",
+   "jp": "男子Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_30",
+   "box": "name",
+   "jp": "男子Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_31",
+   "box": "name",
+   "jp": "校内放送",
+   "en": ""
+  },
+  {
+   "id": "name_32",
+   "box": "name",
+   "jp": "留守電",
+   "en": ""
+  },
+  {
+   "id": "name_33",
+   "box": "name",
+   "jp": "言葉の父",
+   "en": ""
+  },
+  {
+   "id": "name_34",
+   "box": "name",
+   "jp": "生徒会役員",
+   "en": ""
+  },
+  {
+   "id": "name_35",
+   "box": "name",
+   "jp": "誠の母",
+   "en": ""
+  },
+  {
+   "id": "name_36",
+   "box": "name",
+   "jp": "七身",
+   "en": ""
+  },
+  {
+   "id": "name_37",
+   "box": "name",
+   "jp": "女Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_38",
+   "box": "name",
+   "jp": "女Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_39",
+   "box": "name",
+   "jp": "男Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_40",
+   "box": "name",
+   "jp": "女子Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_41",
+   "box": "name",
+   "jp": "女子Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_42",
+   "box": "name",
+   "jp": "女子Ｃ",
+   "en": ""
+  },
+  {
+   "id": "name_43",
+   "box": "name",
+   "jp": "女子Ｄ",
+   "en": ""
+  },
+  {
+   "id": "name_44",
+   "box": "name",
+   "jp": "電話案内",
+   "en": ""
+  },
+  {
+   "id": "name_45",
+   "box": "name",
+   "jp": "見知らぬ男",
+   "en": ""
+  },
+  {
+   "id": "name_46",
+   "box": "name",
+   "jp": "部員Ａ",
+   "en": ""
+  },
+  {
+   "id": "name_47",
+   "box": "name",
+   "jp": "部員Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_48",
+   "box": "name",
+   "jp": "部員Ｃ",
+   "en": ""
+  },
+  {
+   "id": "name_49",
+   "box": "name",
+   "jp": "部員Ｄ",
+   "en": ""
+  },
+  {
+   "id": "name_50",
+   "box": "name",
+   "jp": "誠・世界",
+   "en": ""
+  },
+  {
+   "id": "name_51",
+   "box": "name",
+   "jp": "足利",
+   "en": ""
+  },
+  {
+   "id": "name_52",
+   "box": "name",
+   "jp": "ちっちゃい子",
+   "en": ""
+  },
+  {
+   "id": "name_53",
+   "box": "name",
+   "jp": "母親",
+   "en": ""
+  },
+  {
+   "id": "name_54",
+   "box": "name",
+   "jp": "男Ｃ",
+   "en": ""
+  },
+  {
+   "id": "name_55",
+   "box": "name",
+   "jp": "男Ｂ",
+   "en": ""
+  },
+  {
+   "id": "name_56",
+   "box": "name",
+   "jp": "止",
+   "en": ""
+  },
+  {
+   "id": "name_57",
+   "box": "name",
+   "jp": "店員",
+   "en": ""
+  },
+  {
+   "id": "name_58",
+   "box": "name",
+   "jp": "刹那・七海・光",
+   "en": ""
+  },
+  {
+   "id": "name_59",
+   "box": "name",
+   "jp": "テレビの音",
+   "en": ""
+  },
+  {
+   "id": "name_60",
+   "box": "name",
+   "jp": "子供",
+   "en": ""
+  },
+  {
+   "id": "name_61",
+   "box": "name",
+   "jp": "体育教師",
+   "en": ""
+  },
+  {
+   "id": "name_62",
+   "box": "name",
+   "jp": "古文教師",
+   "en": ""
+  },
+  {
+   "id": "name_63",
+   "box": "name",
+   "jp": "情報教師",
+   "en": ""
+  },
+  {
+   "id": "name_64",
+   "box": "name",
+   "jp": "一葉",
+   "en": ""
+  },
+  {
+   "id": "name_65",
+   "box": "name",
+   "jp": "双葉",
+   "en": ""
+  },
+  {
+   "id": "name_66",
+   "box": "name",
+   "jp": "一葉・双葉",
+   "en": ""
+  }
+ ]
+}

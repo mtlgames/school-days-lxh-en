@@ -1,5 +1,6 @@
 """Build the disc from the dump: every archive is written again from its entries, everything else is copied.
 
+  python -X utf8 tools/build.py              build/schooldays_en.iso, with the English of script/ (docs: script_text.py)
   python -X utf8 tools/build.py --identity   no edits, all scripts unpacked and repacked: must come out byte-identical
 
 A file that grows past its place moves to the zeroed tail of its volume (docs/re/disc.md); the others never move."""
@@ -13,6 +14,7 @@ sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import disc  # noqa: E402
 import lzss  # noqa: E402
+import script_text  # noqa: E402
 
 END = 3347343  # the image's last sector, a UDF anchor
 
@@ -96,12 +98,40 @@ def repacked_scripts():
     return edits
 
 
+def translate(prefix, raw, text, names):
+    x = disc.unlzss(raw)
+    new = script_text.apply(prefix, x, text, names)
+    return lzss.pack(new) if new != x else None
+
+
+def english():
+    """Edits with the English of script/: only the scripts it changes, and the ELF."""
+    text, names = script_text.english(script_text.load())
+    edits, jobs = {path: {} for path in script_text.LAYERS.values()}, []
+    mine = {}
+    for ident, t in text.items():
+        mine.setdefault("_".join(ident.split("_")[:2]), {})[ident] = t
+    scripts = script_text.originals()
+    for layer, index, _, raw in scripts:
+        prefix = f"s{layer}_{index - 1}"
+        jobs.append((prefix, raw, mine.get(prefix, {}), names))
+    with Pool() as pool:
+        for (layer, index, _, _), new in zip(scripts, pool.starmap(translate, jobs, 16)):
+            if new:
+                edits[script_text.LAYERS[layer]][index] = new
+    print(", ".join(f"{path}: {len(e)} scripts changed" for path, e in edits.items()))
+    return edits | {script_text.ELF: script_text.apply_elf(script_text.original_elf(), text)}
+
+
 def main(argv):
-    if argv != ["--identity"]:
+    if argv not in ([], ["--identity"]):
         sys.exit(__doc__)
     check_rom.check()
-    out = ROOT / "build/identity.iso"
+    out = ROOT / ("build/identity.iso" if argv else "build/schooldays_en.iso")
     out.parent.mkdir(exist_ok=True)
+    if not argv:
+        print(f"{out.name}: SHA-1 {build(out, english())}")
+        return 0
     got = build(out, repacked_scripts())
     same = got in (ROOT / "rom.sha1").read_text(encoding="utf-8").lower().split()
     print(f"{out.name}: SHA-1 {got}, " + ("identical to the dump" if same else "NOT the dump's (rom.sha1); image kept"))

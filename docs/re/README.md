@@ -13,7 +13,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | `disc.md` | two-volume disc, AFS, LZSS | mostly verified; guesses marked |
-| `script.md` | script bytecode, text opcodes, relocation | verified by full parse |
+| `script.md` | script bytecode, text opcodes, relocation, `script/` and the way back | verified by full parse and roundtrip |
 | `font.md` | GAKU_M.FNT glyph format and order | verified by rendering |
 | `elf.md` | ELF layout, text ranges, free space, Ghidra scripts | verified unless marked |
 | `debug.md` | debug tool, main modes, script VM state, text drawing, save data, leftovers | verified in the emulator unless marked |

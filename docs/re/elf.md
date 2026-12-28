@@ -4,15 +4,24 @@ MIPS R5900 ELF: code `0x100000-0x2003b8` (file 0x1000), data `0x200400-0x24e83e`
 Ghidra: `tools/ghidra/DumpC.java` (all functions) and `DumpVM.java` (opcode handlers), headless,
 `-processor MIPS:LE:64:64-32addr`; outputs go to `work/ghidra/`. `rea` cannot open it on Windows.
 
-## Text in the ELF (verified by decoding; which screens use each is a guess until the marker build)
-| Range | Content |
+## Text in the ELF
+The ranges are in `tools/elf.py`: `TEXT` (what the game can show, in `script/elf.json`) and `UNUSED` (Japanese from
+another game on this engine or from screens that never open, each with its reason). `python -X utf8 tools/elf.py` lists
+every string with what refers to it. Verified: every string of `TEXT` has a reference, none is entered in the middle, and
+`tests/test_script.py` finds no Japanese outside the two lists. Live or leftover was decided by the function that refers
+to a string and the dead screens of `debug.md`.
+
+| `TEXT` box | Referred to by |
 |---|---|
-| `23aef8-23af10` | two names from another game on this engine (leftover) |
-| `23ba40-23c038` | memory card, save/load messages |
-| `23c1f0-23c6d0` | TV output, progressive mode, episode jump prompts, name codes (`%N...`) |
-| `23c9d0-23ea10` | name-entry kana and kanji tables (not to translate) |
-| `23ee60-23fc68` | ending list: ending names and titles |
-| `24e370-24e6d0` | yes/no, character names |
+| msg | pointer tables `2069d8`-`206a48` (memory card), `206b00` (TV output) and code (`0012bb14`, `0012e59c`, `0012f9fc`, `00143d14`) |
+| ending | table `208528`, 36 names (`0015bb44`), some of them "from" a song |
+| song | table `208800`, 28 titles (`00161464`). ASCII titles are in it, so that list can draw one-byte text |
+| speaker | `24e538` + 8n, compared with the script's speaker names (`00142074`); 8 bytes each, and "Kotonoha" needs 9 |
+| ui | yes / no / slash, brackets round a backlog speaker, ending percentage |
+| icon | the save's name in the console's browser |
+
+`apply_elf` writes in place: `room` is what a string has now. Longer English needs its string moved and the reference
+changed: a pointer word for tables, a `lui`/`addiu` pair in code (`elf.references` gives the second instruction).
 
 ## Disc
 Files are found by name (`\sn.afs`, `\sn2.afs`, ...): no LBA literals. AFS entries are 2048-aligned, in order.

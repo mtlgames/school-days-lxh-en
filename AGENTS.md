@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md and `references/platform-ps2.md` before ROM, text or QA work. `python -X utf8 tools/skill.py <script> ARGS` runs one of its scripts from any shell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/schooldays_en.iso (from phase 3 on; must call `tools/check_rom.py` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/schooldays_en.iso (the dump with the English of `script/`; `--identity`: no edits, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/schooldays_en.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py [ISO]`  (every scene, edited saves, string viewer; warps, script finder, viewer, save editor: `docs/re/debug.md`). Never ask the user for a save or to play somewhere.
@@ -15,7 +15,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-2 (all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; make it portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
 - Tools, same way: `tools/mkps2iso/` v1.1.1, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
+- Text: `script/` (JSON; fields and `[n]`, `[next]`: header of `tools/script_text.py`, which dumps and checks it; ELF ranges: `tools/elf.py`). Encoding is plain Shift-JIS, no table. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

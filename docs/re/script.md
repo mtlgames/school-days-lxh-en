@@ -22,13 +22,25 @@ Signatures per opcode: the tables in `tools/scn.py`. Opcodes >= 0x80 mostly alia
 | `55` | chapter title, e.g. `2話｢二人の距離｣` (134). |
 | `7b` `{`, `7c` `\|` | time codes, not text. |
 
-Entry types (1/2/3/4/5 = 20215/820/2394/348/2309). "part" strings are the line shown so far; "whole" is the full
-line (guess: the backlog's). The part must stay a prefix of the whole in English.
+Entry types (1/2/3/4/5 = 20215/820/2394/348/2309). Types 1 and 3 are a page of one or two lines, 2 and 4 the next page
+of the same line, timed by the voice; "whole" is the backlog's text (`debug.md`). It is the pages joined, often with a
+「、」 or a space added; in 163 lines it says more (sighs, laughs), in two it is empty (their backlog line is blank).
+A type 5 can be followed by pages too (two scripts). The type follows the number of lines, so English may use one line
+or two whatever the Japanese has.
 
-Size: about 650k characters in the strings including the repeats, 21,012 unique strings, 67 speaker names.
+## script/ and the way back (`tools/script_text.py`, format in its header)
+1,619 JSON files, 25,824 entries, 21,690 to translate: the others stand beside the same line as an earlier one and point
+to it (`same`). `check` writes all 1,758 scripts and the ELF again from the entries: byte-identical (verified).
+`scn.assemble` relocates: a label or jump operand that is the start of an instruction moves with it, every other value
+stays (`0.zpk`'s stub table; 77 `01`/`03` jumps to 0 in the padding after the last `05`, never reached: guess).
+Verified on one script with every string changed in length: all targets land on the same instructions. Not yet run in the
+emulator with other lengths. Coverage (`tests/test_script.py`): no kana outside the string operands.
+The four options of `0.zpk`'s choice are a debug menu behind an unconditional `02`: never shown.
+
+Size: about 269k characters to translate, 66 speaker names.
 `SN` holds the common route and chapter 2, `SN2` the rest; only `0.zpk`, `chap4.zpk`, `mesnum.spc` share names
 (contents differ).
 
 ## Message codes
-`%N`, `%C`, `%X`... handled by `0012a0b0` (strips codes, cuts at 64 bytes): used for names in ELF text. No `%`
-codes found in the script strings.
+`%N`, `%C`, `%X`... handled by `0012a0b0` (strips codes, cuts at 64 bytes), which nothing calls: leftover. No `%` codes
+in the script strings.
