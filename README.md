@@ -1,6 +1,6 @@
-# <Game title> English translation
+# School Days L×H English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **School Days L×H** (PlayStation 2, SLPM-67015, <publisher>, <year>): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
