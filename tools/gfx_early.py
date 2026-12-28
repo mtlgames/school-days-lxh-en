@@ -194,14 +194,14 @@ def render():
         im.paste("white",(0,0,*im.size),Image.fromarray(np.where(dark,np.asarray(mask),0).astype("uint8")).filter(ImageFilter.MaxFilter(3)))
         write(im,210,320,268,"She's tiny and cute, though!",18,-6)
     note("002D 002E",upper,"Lucky you! I'm an only child.|I'd love a little sister!")
-    note("002E",lower,"She came over two weeks ago.|This week my parents are both|away on business.",-7,22)
+    note("002E",lower,"She came over two weeks ago.|Mom's away for work|all this week.",-7,22)
     note("004B 004C",upper,"You lied?")
     note("004C 004D",lower,"I didn't know how|to turn her down.",-14,24)
     note("004D 004E",upper,"If you run into Katsura-san|this weekend, she'll find out.")
     note("004E 004F",lower,"I'll be good and stay home.",-14,24)
     note("004F 004G",upper,"Can I come over?")
     note("004H",upper,"If you're stuck at home because|of me, I'll keep you company.")
-    note("006",(37,40,382,233),"My parents are out today.|Come on over.",-14,25)
+    note("006",(37,40,382,233),"Mom's out today.|Come on over.",-14,25)
 
     # Flip phones. Leave time, sender icons and navigation arrows alone.
     im = get("1_D_011B.0")
@@ -374,14 +374,14 @@ def render():
             panel(im,608,122,26,10,16,"4c628d","ebf0f8",9,"Nemo")
 
     # Cinema vouchers, rotated to follow the paper and the original checker bands.
+    terms = ("Show at the box office.|Adults and students save ¥200.|Children save ¥100.|"
+             "Valid for up to five people.|No other discounts apply.")
     im = get("2_01k_A_005.0")
     panel(im,535,179,317,43,-117,"f3f5ff","ff8caf",30,"Special Discount Coupon")
-    panel(im,403,153,428,100,-117,"f3f5ff","4c5575",16,
-          "Show at the box office.|Save ¥200 per adult or student.|Valid for up to five people.|No other discounts apply.")
+    panel(im,403,153,428,100,-117,"f3f5ff","4c5575",16,terms)
     im = get("2_01k_B_003A.0")
     panel(im,367,205,187,27,-64,"f3f5ff","ff657e",16,"Special Discount Coupon")
-    panel(im,299,237,249,59,-64,"f3f5ff","4d4950",12,
-          "Show at the box office to save|¥200 per adult or student.|Valid for up to five people.|No other discounts apply.")
+    panel(im,299,237,249,65,-64,"f3f5ff","4d4950",12,terms)
     for name,angle,x,y in [("3_02k_B_005",39,356,182),("3_02s_A00_003",25,319,220)]:
         im = get(name)
         panel(im,x,y,99,43,angle,"fff6f7","826c74",9,"Present at the theater|box office.|Keep your ticket stub.")

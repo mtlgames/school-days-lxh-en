@@ -40,6 +40,26 @@ def test_speaker_labels():
         "s2_590_305": "Kokoro", "s2_813_77e": "Setsuna", "s2_813_7de": "Makoto"}
 
 
+def test_school_terms():
+    terms = b.glossary()
+    for jp, good, bad in [
+        ("メール", "She texted me.", "She emailed me."),
+        ("メール", "A message.", "A letter."),
+        ("フォークダンス", "Folk dancing", "Square dancing"),
+        ("ホームルーム", "Homeroom", "Assembly"),
+        ("委員長", "Class Rep", "Chair"),
+        ("休憩所設営", "Setting up the rest area", "Setting up the lounge"),
+    ]:
+        entry = dict(id="a", box="sub", jp=jp)
+        assert not b.problems(entry, good, terms)
+        assert any(p.startswith("glossary:") for p in b.problems(entry, bad, terms))
+    entries = b.index()
+    for key in ("s2_806_4c0", "s2_57_17c9"):  # Airmail and Nanami's elliptical reply.
+        assert not b.problems(entries[key], entries[key]["en"], terms)
+    e = entries["s1_597_cab"]
+    assert "glossary: 休憩所 -> rest area" in b.problems(e, e["en"].replace("rest area", "lounge"), terms)
+
+
 def test_ui():
     e = dict(id="23f918", box="ui", jp="エンディング達成率　%3d％")
     assert not b.problems(e, "Endings unlocked: %3d%%", [])

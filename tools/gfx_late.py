@@ -235,8 +235,8 @@ def phones(get):
     a = get('5_04sc_A_002')
     panel(a, [(124, 82), (427, 1), (478, 193), (176, 274)], white)
     for i, line in enumerate(['Makoto-kun, are you up?', "It's so cold today. My little",
-                              'sister gets cold so easily', "that she's already set up",
-                              'the kotatsu. Does the cold', 'bother you, Makoto-kun? I']):
+                              'sister gets cold so easily', "she's already brought out",
+                              'the heater. Does the cold', 'bother you, Makoto-kun? I']):
         a.word(281+8*i, 58+30*i, 295, 22, line, '61565b', 15)
     panel(a, [(287, 11), (329, 0), (418, 0), (291, 32)], 'e7156c')
     a.word(347, 6, 115, 16, 'New message', white, 15)

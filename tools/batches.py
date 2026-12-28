@@ -227,6 +227,8 @@ def has_term(jp, term):
     jp = jp.replace(" / ", "")
     if term not in jp:  # past 512 terms re's cache overflows and every call compiles: lint took minutes
         return False
+    if term == "休憩所":  # Also 休憩所設営 and spoken 休憩所使う / 休憩所寄る with particles dropped.
+        return True
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):

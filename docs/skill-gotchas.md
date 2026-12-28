@@ -14,3 +14,4 @@ One line each: the reference file it belongs in, then the fact. The PS2 siblings
 - `references/pipeline.md` §Identity: greedy LZSS missing the original bytes: try Okumura's `lzss.c` tree search as is (`tools/lzss.py` here); its choice among equal matches is what differs.
 - `references/translation.md` §Review: one glossary name can also be an ordinary noun (乙女 means a young lady in Sekai's joke). Check both the setup and the retort. Speaker labels in the original can be wrong even when the extraction round-trips.
 - `references/graphics.md` §Survey: in PS2 AFS archives the same filename can hold several staff rolls with different theme credits. Sample by archive index before drawing.
+- `references/platform-ps2.md` §Video: the opening SFD reports 47.95 tbr but displays about 23.98 pictures per second. Use decoded presentation times for the lettering.

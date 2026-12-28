@@ -1,6 +1,22 @@
 """Time-coded English lettering for sdop and staffroll_01. Output is transparent layers for the video pass."""
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 import gfx
+
+
+def poster(w, h, ink, heading):
+    """Match the yellow headline and rising baseline of the overhead train ad."""
+    rise = 25
+    band = Image.new("RGBA", (w, h-rise), "#56778f")
+    draw = ImageDraw.Draw(band)
+    draw.polygon([(0, 0), (w//3, 0), (w//5, band.height), (0, band.height)], "#8fa7bb")
+    draw.polygon([(w, 0), (w, band.height), (w*2//3, band.height)], "#3f5b72")
+    letters = Image.new("RGBA", band.size)
+    gfx.label(letters, (3, 0, w-6, band.height), "-", ink, 18, heading)
+    outline = letters.getchannel("A").filter(ImageFilter.MaxFilter(5))
+    band.paste("#292832", (0, 0, *band.size), outline)
+    band.alpha_composite(letters)
+    return band.transform((w, h), Image.Transform.AFFINE, (1, 0, 0, rise/w, 1, -rise),
+                          Image.Resampling.BICUBIC)
 
 
 def plate(w, h, accent, heading, body):
@@ -32,7 +48,8 @@ def render():
         x, y, w, h = map(int, (x, y, w, h))
         assert 0 <= x < x+w <= 640 and 0 <= y < y+h <= 448
         layer = Image.new("RGBA", (640, 448))
-        layer.alpha_composite(plate(w, h, accent, heading, body), (x, y))
+        art = poster(w, h, accent, heading) if body == "@poster" else plate(w, h, accent, heading, body)
+        layer.alpha_composite(art, (x, y))
         layer.save(dest / f"op{i:02d}.png")
     # The moving staffroll_01 heading has a white fill and a black outline.
     # Composite over the Japanese line at x=220, y=436-43*t, clipping at the frame boundaries.

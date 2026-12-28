@@ -34,7 +34,7 @@ or 640x448). D5: translate all of it.
 ## Movies (MV/MV2.AFS)
 | File | Japanese |
 |---|---|
-| `sdop.sfd` (opening, also `sdop2`) | character cards (name, voice actor, profile notes), theme song and staff credits |
+| `sdop.sfd` (MV and MV2, entry 0) | train ad at 00:26.50 (middle poster, 妹に乾杯!!), phone prompts, notes, character cards (name, voice actor, profile notes), theme song and staff credits |
 | `MV_END`, `END_PT`, `MV_N_END.sfd` | staff roll (full credits) |
 | `staffroll_01` | caption スタッフロール |
 | `koujimv.sfd` | "under construction" doodle with handwriting (placeholder movie). Never shown: only `opening6.zpk` plays it, which nothing calls |
@@ -86,8 +86,16 @@ the full decoded frame rate in phase 7. Keep existing audio and synchronize to t
   the sixth version omits the insert song. Source is the actual staff roll, with readings cross-checked against
   [the PS2 cast and staff](https://www.mobygames.com/game/217465/school-days-lxh/credits/ps2/).
   Check the less certain staff readings Yoshiko Mori, Hitoshi Ebisu and Tamotsu Yokokawa.
-- `gfx_opening.render()` draws 21 English plates for both `sdop.sfd` copies and one moving heading for
+- `gfx_opening.render()` draws 22 English plates for both `sdop.sfd` copies and one moving heading for
   `staffroll_01`. `gfx/opening.tsv` gives approximate seconds and positions. Check the phone prompts, transitions,
   notebook profiles and romanized comic bubbles frame by frame at insertion. The cards condense small or partly
   obscured notes. For the opening staff see [the original credits](https://www.mobygames.com/game/33889/school-days/).
   Preserve the English logo and the existing niceboat joke.
+
+Both opening entries match `work/gfx/mv/sdop.sfd` byte for byte. Use the same layers for each, numbered
+from `op00.png` in TSV order. The first row uses `@poster` for the slanted yellow “Cheers to Sis!!”
+headline. The sign is visible from 26.110533 through 26.861033 seconds in the 640×448 video. Use decoded
+presentation times, since the reported frame rate is twice the rate of the actual pictures. The phase 6 gate
+checks the timing and opaque coverage of the lettering. The offline preview through both dissolves passed
+independent review (`work/review/phase6-ad.md`). Check how the overlay enters and leaves with the
+picture at insertion.

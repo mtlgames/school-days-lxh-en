@@ -56,9 +56,11 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-
 | 学祭 / 学園祭 | festival | | school festival | |
 | 後夜祭 | after-party / dance | | festival closing dance | |
 | おまじない | charm | | phone wallpaper | |
-
-Use "text" or "message" for メール between phones, "folk dance" for フォークダンス, "homeroom" for ホームルーム and "class rep" for 委員長. The festival 休憩所 is the "rest area" even when used as a euphemism.
+| メール | text / message | | Between phones, including verbs. エアメール is airmail. | email / e-mail |
+| フォークダンス | folk dance / folk dancing | | | |
+| ホームルーム | homeroom | | | |
+| 委員長 | class rep | | Class Rep as a speaker label | |
+| 休憩所 | rest area / the one in Class 4 | | Even as a euphemism. The second form answers the question at s2_57_178b. | lounge |
