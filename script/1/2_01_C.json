@@ -4,14 +4,14 @@
    "id": "s1_33_16d.0",
    "box": "choice",
    "jp": "やっぱり世界は…",
-   "en": "",
+   "en": "I guess Sekai...",
    "dup": "s1_33_16d"
   },
   {
    "id": "s1_33_16d.1",
    "box": "choice",
    "jp": "やっぱり俺は…",
-   "en": "",
+   "en": "I guess I...",
    "dup": "s1_33_16d"
   }
  ]

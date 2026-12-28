@@ -5,126 +5,126 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_170_24",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……桂さん？",
-   "en": ""
+   "en": "Oh... Katsura-san?"
   },
   {
    "id": "s2_170_5a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s2_170_80",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_170_a6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "３組の澤永。　…覚えてる？",
-   "en": ""
+   "en": "Sawanaga from Class 3. ...Remember me?"
   },
   {
    "id": "s2_170_f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_170_116",
    "speaker": "泰介",
    "box": "sub",
    "jp": "…一緒していい？",
-   "en": ""
+   "en": "...Mind if I join you?"
   },
   {
    "id": "s2_170_150",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　どうぞ",
-   "en": ""
+   "en": "No, go ahead."
   },
   {
    "id": "s2_170_186",
    "speaker": "泰介",
    "box": "sub",
    "jp": "久しぶりに見かけたんで、ちょっと懐かしくなっちゃって",
-   "en": ""
+   "en": "It's been a while since I've seen you. Kinda takes me back."
   },
   {
    "id": "s2_170_208",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It has been a while."
   },
   {
    "id": "s2_170_236",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さんって、いつも学食？",
-   "en": ""
+   "en": "Do you always eat in the cafeteria, Katsura-san?"
   },
   {
    "id": "s2_170_280",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？　ええ",
-   "en": ""
+   "en": "Huh? Yes."
   },
   {
    "id": "s2_170_2ae",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺も学食なんだけど、滅多に見かけないから",
-   "en": ""
+   "en": "I eat here too, but I hardly ever see you."
   },
   {
    "id": "s2_170_318",
    "speaker": "言葉",
    "box": "sub",
    "jp": "パンのときもあるんですよ",
-   "en": ""
+   "en": "Sometimes I have bread for lunch."
   },
   {
    "id": "s2_170_362",
    "speaker": "泰介",
    "box": "sub",
    "jp": "購買のパン競争は熾烈だね",
-   "en": ""
+   "en": "It's a real battle getting bread at the school store, huh?"
   },
   {
    "id": "s2_170_3ac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　私は、うちの近所のお店で[n]朝買ってから来ますので…",
-   "en": ""
+   "en": "Oh, no. I buy mine at a shop near my[n]house in the morning before school, so..."
   },
   {
    "id": "s2_170_437",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……そう",
-   "en": ""
+   "en": "Oh... I see."
   },
   {
    "id": "s2_170_465",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_170_479",
@@ -147,28 +147,28 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、あのさっ",
-   "en": ""
+   "en": "H-Hey, listen!"
   },
   {
    "id": "s2_170_4d3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_170_4f9",
    "speaker": "泰介",
    "box": "sub",
    "jp": "今週末、暇かな？",
-   "en": ""
+   "en": "Are you free this weekend?"
   },
   {
    "id": "s2_170_533",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_170_561",
@@ -176,14 +176,14 @@
    "box": "sub",
    "jp": "実は、プールのチケットが余ってて[n]一緒にどうかなー……って",
    "whole": "実は、プールのチケットが余ってて、一緒にどうかなー……って",
-   "en": ""
+   "en": "See, I've got an extra ticket to the pool,[n]and I was wondering if... you'd wanna come."
   },
   {
    "id": "s2_170_5ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "プールですか？　いえ、私は……",
-   "en": ""
+   "en": "The pool? Oh, no, I..."
   },
   {
    "id": "s2_170_644",
@@ -191,14 +191,14 @@
    "box": "sub",
    "jp": "榊野ヒルズに、アクアスクエアって[n]総合プール施設があるんだよね。[next]そこのチケットあるから、一緒に行かない？",
    "whole": "榊野ヒルズに、アクアスクエアって、総合プール施設があるんだよね。　そこのチケットあるから、一緒に行かない？",
-   "en": ""
+   "en": "There's this water park called[n]Aqua Square over in Sakakino Hills.[next]I've got tickets, so wanna go with me?"
   },
   {
    "id": "s2_170_743",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_170_757",
@@ -206,28 +206,28 @@
    "box": "sub",
    "jp": "も、もちろん二人きりとか、そういう下心が[n]あるわけじゃなくて、友達も一緒なんだよ。[next]ほら、桂さん誠や西園寺と知り合いって言ってたよね",
    "whole": "も、もちろん二人きりとか、そういう下心があるわけじゃなくて、友達も一緒なんだよ。　ほら、桂さん誠や西園寺と知り合いって言ってたよね",
-   "en": ""
+   "en": "O-Of course, I'm not trying to get you alone[n]or anything. My friends are coming too.[next]You said you knew Makoto and Saionji, right, Katsura-san?"
   },
   {
    "id": "s2_170_888",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_170_8aa",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あいつらも、一緒。　どう？",
-   "en": ""
+   "en": "They're coming too. What do you say?"
   },
   {
    "id": "s2_170_8f8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんも……？",
-   "en": ""
+   "en": "Makoto-kun's coming too...?"
   },
   {
    "id": "s2_170_92e",
@@ -235,56 +235,56 @@
    "box": "sub",
    "jp": "ああ。　知り合いばっかりなら[n]気心が知れて安心だよね",
    "whole": "ああ。　知り合いばっかりなら、気心が知れて安心だよね",
-   "en": ""
+   "en": "Yeah. You'll feel more at ease if[n]it's all people you know, right?"
   },
   {
    "id": "s2_170_9af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "Yes, I think so."
   },
   {
    "id": "s2_170_9dd",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃあ、いい？",
-   "en": ""
+   "en": "So you'll come?"
   },
   {
    "id": "s2_170_a13",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_170_a35",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よしっ！",
-   "en": ""
+   "en": "All right!"
   },
   {
    "id": "s2_170_a5f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_170_a8d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、今週末だから、よろしくね",
-   "en": ""
+   "en": "Okay, see you this weekend, then!"
   },
   {
    "id": "s2_170_ae3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   }
  ]
 }

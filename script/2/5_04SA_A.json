@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行ったな……",
-   "en": ""
+   "en": "There she goes..."
   },
   {
    "id": "s2_142_40",
    "speaker": "光",
    "box": "sub",
    "jp": "そうね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_142_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "パリか……おみやげは何がいいだろう",
-   "en": ""
+   "en": "Paris, huh... What should I ask her to bring me back?"
   },
   {
    "id": "s2_142_c0",
    "speaker": "光",
    "box": "sub",
    "jp": "おみやげねえ……香水なんかがいいかな",
-   "en": ""
+   "en": "A souvenir, huh... Maybe some perfume for me."
   },
   {
    "id": "s2_142_120",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、俺はルクレークあたりがいいな",
-   "en": ""
+   "en": "Then I think I'd like a Leclerc."
   },
   {
    "id": "s2_142_17c",
    "speaker": "光",
    "box": "sub",
    "jp": "ルクレークって？",
-   "en": ""
+   "en": "What's a Leclerc?"
   },
   {
    "id": "s2_142_1b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "フランスの戦車",
-   "en": ""
+   "en": "A French tank."
   },
   {
    "id": "s2_142_1e8",
    "speaker": "光",
    "box": "sub",
    "jp": "って、そんなん買えるかー！！",
-   "en": ""
+   "en": "How's she supposed to buy you that?!"
   },
   {
    "id": "s2_142_1e8_log",
    "speaker": "光",
    "box": "log",
    "jp": "って、そんなもん買えるかー！！",
-   "en": ""
+   "en": "How's she supposed to buy you something like that?!"
   },
   {
    "id": "s2_142_23a",
    "speaker": "誠",
    "box": "sub",
    "jp": "無理か",
-   "en": ""
+   "en": "Too much to ask, huh?"
   },
   {
    "id": "s2_142_25e",
@@ -76,7 +76,7 @@
    "box": "sub",
    "jp": "ていうかねえ！[next]おみやげも何も、刹那はお母さんについていって[n]向こうの学校に通うんだから、戻ってこないの！",
    "whole": "ていうかねえ！　おみやげも何も、刹那はお母さんについていって向こうの学校に通うんだから、戻ってこないの！",
-   "en": ""
+   "en": "Besides![next]Forget souvenirs! Setsuna's going with her mom[n]to go to school there. She's not coming back!"
   },
   {
    "id": "s2_142_359",
@@ -84,28 +84,28 @@
    "box": "sub",
    "jp": "知ってるよ。　ただ、何かあれば、ちょくちょく[n]戻ってきて欲しいなんて願ってみるのはいけないか？[next]ついでにおみやげ持って",
    "whole": "知ってるよ。　ただ、何かあれば、ちょくちょく戻ってきて欲しいなんて願ってみるのはいけないか？　ついでにおみやげ持って",
-   "en": ""
+   "en": "I know. Can't I hope she'll find an excuse to[n]come back and visit every now and then?[next]And bring me a souvenir while she's at it."
   },
   {
    "id": "s2_142_46c",
    "speaker": "光",
    "box": "sub",
    "jp": "それは……[n]私だって、そういうのはいいなって思うけど",
-   "en": ""
+   "en": "Well... I'd like that, too, but..."
   },
   {
    "id": "s2_142_4e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ？",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "s2_142_50d",
    "speaker": "光",
    "box": "sub",
    "jp": "って、なんで、アンタなんかと[n]二人で刹那のお見送りしてんのよ。　私はっ！",
-   "en": ""
+   "en": "Wait, how'd I end up seeing Setsuna[n]off with just you of all people?!"
   },
   {
    "id": "s2_142_5b2",
@@ -113,7 +113,7 @@
    "box": "sub",
    "jp": "世界は引きこもってるし、甘露寺は部活。[n]泰介は、寝坊して来てない",
    "whole": "世界は引きこもってるし、甘露寺は部活。　泰介は、寝坊して来てない",
-   "en": ""
+   "en": "Sekai won't leave the house, Kanroji's at[n]practice, and Taisuke overslept and didn't show."
   },
   {
    "id": "s2_142_649",
@@ -121,98 +121,98 @@
    "box": "sub",
    "jp": "そーいうこと言ってんじゃないわよぅっ！[n]私はねえっ！",
    "whole": "そーいうこと言ってんじゃないわよぅっ！　私はねえっ！",
-   "en": ""
+   "en": "That's not what I meant! I mean, I—"
   },
   {
    "id": "s2_142_6c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺のこと嫌ってんだろ",
-   "en": ""
+   "en": "You hate me, right?"
   },
   {
    "id": "s2_142_708",
    "speaker": "光",
    "box": "sub",
    "jp": "そ、そうよ。　アンタがいるから、世界は……",
-   "en": ""
+   "en": "Y-Yeah. It's your fault Sekai's been..."
   },
   {
    "id": "s2_142_774",
    "speaker": "誠",
    "box": "sub",
    "jp": "元気なくなってる？",
-   "en": ""
+   "en": "Feeling down?"
   },
   {
    "id": "s2_142_7b0",
    "speaker": "光",
    "box": "sub",
    "jp": "そうよ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_142_7d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかもしれないんだよな……",
-   "en": ""
+   "en": "You might be right about that..."
   },
   {
    "id": "s2_142_824",
    "speaker": "光",
    "box": "sub",
    "jp": "自覚あるのね",
-   "en": ""
+   "en": "So you do realize it."
   },
   {
    "id": "s2_142_854",
    "speaker": "誠",
    "box": "sub",
    "jp": "刹那に聞いた",
-   "en": ""
+   "en": "Setsuna told me."
   },
   {
    "id": "s2_142_884",
    "speaker": "光",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_142_8ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "もうひとつ",
-   "en": ""
+   "en": "One more thing."
   },
   {
    "id": "s2_142_8d8",
    "speaker": "光",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_142_8f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田って、泰介と中学同じだったんだって？",
-   "en": ""
+   "en": "Kuroda, I hear you went to the same middle school as Taisuke?"
   },
   {
    "id": "s2_142_960",
    "speaker": "光",
    "box": "sub",
    "jp": "……それが何？",
-   "en": ""
+   "en": "...So what?"
   },
   {
    "id": "s2_142_994",
    "speaker": "誠",
    "box": "sub",
    "jp": "ずっと片思いなんだってな",
-   "en": ""
+   "en": "I hear you've been pining for him all this time."
   },
   {
    "id": "s2_142_9dc",
@@ -220,42 +220,42 @@
    "box": "sub",
    "jp": "ぎゃっ！　あ、アンタ……っ。[n]誰が……あっ、刹那！？",
    "whole": "ぎゃっ！　あ、アンタ……っ。　誰が……あっ、刹那！？",
-   "en": ""
+   "en": "Ack! Y-You...! Who told you... Oh, Setsuna?!"
   },
   {
    "id": "s2_142_a5b",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな",
-   "en": ""
+   "en": "Pretty much."
   },
   {
    "id": "s2_142_a7f",
    "speaker": "光",
    "box": "sub",
    "jp": "何よ……強請ろうっての？",
-   "en": ""
+   "en": "What... Are you gonna blackmail me?"
   },
   {
    "id": "s2_142_ac7",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_142_ae7",
    "speaker": "光",
    "box": "sub",
    "jp": "どういうつもり……？",
-   "en": ""
+   "en": "What are you up to...?"
   },
   {
    "id": "s2_142_b27",
    "speaker": "誠",
    "box": "sub",
    "jp": "協力して欲しいことがあるんだ",
-   "en": ""
+   "en": "There's something I want your help with."
   }
  ]
 }

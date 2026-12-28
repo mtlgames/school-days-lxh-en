@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_520_22",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_520_36",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_520_48",
    "speaker": "刹那",
    "box": "sub",
    "jp": "わからないんだ",
-   "en": ""
+   "en": "You don't know, huh?"
   },
   {
    "id": "s1_520_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

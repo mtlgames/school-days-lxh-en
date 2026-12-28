@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あちー…",
-   "en": ""
+   "en": "It's so hot..."
   },
   {
    "id": "s2_834_38",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱ夏はこれだーねぇ",
-   "en": ""
+   "en": "Nothing beats this in the summer."
   },
   {
    "id": "s2_834_7c",
    "speaker": "誠",
    "box": "sub",
    "jp": "この種が、またなんとも……",
-   "en": ""
+   "en": "And there's just something about these seeds..."
   },
   {
    "id": "s2_834_c8",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "誠、そろそろ時間じゃないの？",
-   "en": ""
+   "en": "Makoto, isn't it about time?"
   },
   {
    "id": "s2_834_11c",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるー",
-   "en": ""
+   "en": "I know!"
   },
   {
    "id": "s2_834_14c",
@@ -41,56 +41,56 @@
    "box": "sub",
    "jp": "彼女待たせちゃいけないっていつも言ってるでしょ[n]もう来るわよ",
    "whole": "彼女待たせちゃいけないっていつも言ってるでしょ。　もう来るわよ",
-   "en": ""
+   "en": "How many times have I told you not to keep your[n]girlfriend waiting? She'll be here any minute."
   },
   {
    "id": "s2_834_1e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい。　じゃ、行くか……[next]ん？",
-   "en": ""
+   "en": "Yeah, yeah. Well, better get going...[next]Hm?"
   },
   {
    "id": "s2_834_24d",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "What's the matter?"
   },
   {
    "id": "s2_834_281",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、エアメールだ",
-   "en": ""
+   "en": "Oh, it's an airmail letter."
   },
   {
    "id": "s2_834_2bd",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "ああ。　今朝来たのよ。　めずらしいわよね",
-   "en": ""
+   "en": "Oh, that came this morning. We[n]don't get those very often, do we?"
   },
   {
    "id": "s2_834_329",
    "speaker": "誠",
    "box": "sub",
    "jp": "へー……母さん、英語読めたよね？",
-   "en": ""
+   "en": "Huh... Mom, you can read English, right?"
   },
   {
    "id": "s2_834_381",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "それ、英語じゃないのよ",
-   "en": ""
+   "en": "That's not English."
   },
   {
    "id": "s2_834_3c9",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_834_3e9",
@@ -98,28 +98,28 @@
    "box": "sub",
    "jp": "フランス語[n]でも、受取人は誠になってるし、開けてみれば？",
    "whole": "フランス語。　でも、受取人は誠になってるし、開けてみれば？",
-   "en": ""
+   "en": "It's French. But it's addressed to[n]you, Makoto. Why don't you open it?"
   },
   {
    "id": "s2_834_476",
    "speaker": "誠",
    "box": "sub",
    "jp": "……誰からだろ",
-   "en": ""
+   "en": "...Wonder who it's from."
   },
   {
    "id": "s2_834_4aa",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_834_4bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぶーーーーーーーっ！？",
-   "en": ""
+   "en": "Pffffffffffft!?"
   },
   {
    "id": "s2_834_500",
@@ -127,28 +127,28 @@
    "box": "sub",
    "jp": "ん？　テーブルびしょぬれじゃないの[n]手紙、誰からだった？",
    "whole": "ん？　テーブルびしょぬれじゃないの。　手紙、誰からだった？",
-   "en": ""
+   "en": "Hm? The table's soaking wet! Who was the letter from?"
   },
   {
    "id": "s2_834_58d",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、な、なんでもないっ！",
-   "en": ""
+   "en": "I-I-It's nothing!"
   },
   {
    "id": "s2_834_5d5",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "ほら、来ちゃった。　また、むくれられるわよ？",
-   "en": ""
+   "en": "See? She's here already. She's gonna[n]get all pouty again, you know."
   },
   {
    "id": "s2_834_649",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "はーい",
-   "en": ""
+   "en": "Coming!"
   }
  ]
 }

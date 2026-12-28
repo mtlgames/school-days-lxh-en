@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "面白かったね。　映画",
-   "en": ""
+   "en": "That was a good movie, huh?"
   },
   {
    "id": "s1_202_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "面白かったですね。　普通の恋愛映画だと思ったら…",
-   "en": ""
+   "en": "It really was. I thought it was going to be a regular romance..."
   },
   {
    "id": "s1_202_ca",
@@ -20,7 +20,7 @@
    "box": "sub",
    "jp": "そうそう[next]スパイ映画っぽくなったり、ホラーっぽかったり……",
    "whole": "そうそう。　スパイ映画っぽくなったり、ホラーっぽかったり……",
-   "en": ""
+   "en": "I know![next]Then it was like a spy movie, and at[n]times it was almost a horror movie..."
   },
   {
    "id": "s1_202_16a",
@@ -28,49 +28,49 @@
    "box": "sub",
    "jp": "昔の映画のリメイクって話ですけど[next]アレ、絶対原形止めてないですよね",
    "whole": "昔の映画のリメイクって話ですけど、アレ、絶対原形止めてないですよね",
-   "en": ""
+   "en": "I hear it's a remake of an old movie,[next]but there's no way it's anything like the original, is there?"
   },
   {
    "id": "s1_202_21a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかも。　今度、元の映画借りてみようかな",
-   "en": ""
+   "en": "Maybe you're right. I think I'll rent the original sometime."
   },
   {
    "id": "s1_202_286",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　それなら、一緒に観ませんか？",
-   "en": ""
+   "en": "Oh. In that case, would you like to watch it together?"
   },
   {
    "id": "s1_202_2e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいね",
-   "en": ""
+   "en": "Sounds good."
   },
   {
    "id": "s1_202_308",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、今度用意しますから、うちで",
-   "en": ""
+   "en": "Then I'll get a copy for next time,[n]and we can watch it at my place."
   },
   {
    "id": "s1_202_362",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉の家で観る？",
-   "en": ""
+   "en": "At your place, Kotonoha?"
   },
   {
    "id": "s1_202_39a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌ですか？",
-   "en": ""
+   "en": "Would you rather not?"
   },
   {
    "id": "s1_202_3c8",
@@ -78,28 +78,28 @@
    "box": "sub",
    "jp": "まさか[next]ただ、女の子の家って緊張するなって思っただけ",
    "whole": "まさか。　ただ、女の子の家って緊張するなって思っただけ",
-   "en": ""
+   "en": "Of course not.[next]I was just thinking how nervous I get going to a girl's house."
   },
   {
    "id": "s1_202_45c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_202_48e",
    "speaker": "誠",
    "box": "sub",
    "jp": "楽しみでもあるけどね",
-   "en": ""
+   "en": "I'm looking forward to it, too, though."
   },
   {
    "id": "s1_202_4ce",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   }
  ]
 }

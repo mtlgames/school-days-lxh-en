@@ -22,7 +22,7 @@
    "box": "sub",
    "jp": "この学校の伝統で……学祭のときに[n]女の子が好きな男の子を誘う秘密のサインがあるんですよ",
    "whole": "この学校の伝統で……学祭のときに、女の子が好きな男の子を誘う秘密のサインがあるんですよ",
-   "en": ""
+   "en": "It's a school tradition... Girls use a secret[n]signal to ask a boy they like out at the festival."
   },
   {
    "id": "s1_720_14b",
@@ -157,14 +157,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s1_720_666",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お願いします……っ",
-   "en": ""
+   "en": "Please...!"
   }
  ]
 }

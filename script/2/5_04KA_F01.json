@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行かない",
-   "en": ""
+   "en": "I'm not going."
   },
   {
    "id": "s2_27_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え？　何で？",
-   "en": ""
+   "en": "Huh? Why?"
   },
   {
    "id": "s2_27_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "寝不足。　マジ眠い",
-   "en": ""
+   "en": "Didn't get enough sleep. I'm seriously beat."
   },
   {
    "id": "s2_27_a6",
@@ -27,28 +27,28 @@
    "box": "sub",
    "jp": "そうか……ま、無理強いはしないけど。[n]また女子の比率あがるしな",
    "whole": "そうか……ま、無理強いはしないけど。　また女子の比率あがるしな",
-   "en": ""
+   "en": "Oh... Well, I won't twist your arm.[n]More girls per guy that way, too."
   },
   {
    "id": "s2_27_13b",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい。　頑張れ",
-   "en": ""
+   "en": "Yeah, yeah. Good luck."
   },
   {
    "id": "s2_27_177",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おう。　じゃあな",
-   "en": ""
+   "en": "You bet. See ya."
   },
   {
    "id": "s2_27_1b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

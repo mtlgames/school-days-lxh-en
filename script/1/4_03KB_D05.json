@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなことないって！",
-   "en": ""
+   "en": "I'm telling you, it's not true!"
   },
   {
    "id": "s1_581_50",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_581_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_581_8c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_581_ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_581_1cd.0",
    "box": "choice",
    "jp": "もう別れたから",
-   "en": "",
+   "en": "We already broke up.",
    "dup": "s1_581_1cd"
   },
   {
    "id": "s1_581_1cd.1",
    "box": "choice",
    "jp": "世界が好きなんだ",
-   "en": "",
+   "en": "I like Sekai.",
    "dup": "s1_581_1cd"
   }
  ]

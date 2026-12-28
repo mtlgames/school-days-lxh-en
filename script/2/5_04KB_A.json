@@ -5,14 +5,14 @@
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "久しぶりだな……こうやって家族が全員集まるのは",
-   "en": ""
+   "en": "It's been a while... since we had the[n]whole family together like this."
   },
   {
    "id": "s2_60_8a",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "あなたが帰ってこなさすぎなんです",
-   "en": ""
+   "en": "That's because you hardly ever come home."
   },
   {
    "id": "s2_60_e8",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "なっ……俺は、しょうがないだろう。[next]不動産開発っていうのは[n]いつも地方を行ったり来たりでな……",
    "whole": "なっ……俺は、しょうがないだろう。　不動産開発っていうのは、いつも地方を行ったり来たりでな……",
-   "en": ""
+   "en": "Wha... I can't help it.[next]When you're in real estate development,[n]you're always traveling all over the country..."
   },
   {
    "id": "s2_60_1d3",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "はいはい。　私だって、海外出張ばっかりなんだから、[n]しょうがないでしょ",
-   "en": ""
+   "en": "Yes, yes. I'm always flying overseas on[n]business myself. I can't help that, either."
   },
   {
    "id": "s2_60_27a",
@@ -35,133 +35,133 @@
    "box": "sub",
    "jp": "う、うむ……まあ、なんだ。[n]仕事ばっかりで家を空けてる俺たちに、[next]子供たちは何の文句も言わないでくれているのがな",
    "whole": "う、うむ……まあ、なんだ。　仕事ばっかりで家を空けてる俺たちに、子供たちは何の文句も言わないでくれているのがな",
-   "en": ""
+   "en": "Y-Yes... Well, what I mean is, we're both[n]away from home all the time for work,[next]and the girls never say a word of complaint."
   },
   {
    "id": "s2_60_387",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そうですね。　二人とも、[n]私たちなんかいなくても立派に育ちそうですよ",
-   "en": ""
+   "en": "That's true. I think they'll both[n]grow up just fine without us around."
   },
   {
    "id": "s2_60_42a",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "いや、それはそれで寂しいんだが……",
-   "en": ""
+   "en": "Well, that's a little sad in its own way..."
   },
   {
    "id": "s2_60_48c",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "言葉なんて、私たちより彼氏とつき合うほうが[n]楽しい頃ですからね",
-   "en": ""
+   "en": "Kotonoha's at that age when she'd much rather[n]spend time with her boyfriend than with us."
   },
   {
    "id": "s2_60_523",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "……あいつか",
-   "en": ""
+   "en": "...That guy, huh?"
   },
   {
    "id": "s2_60_523_log",
    "speaker": "言葉の父",
    "box": "log",
    "jp": "む……あいつか",
-   "en": ""
+   "en": "Hmph... That guy, huh?"
   },
   {
    "id": "s2_60_55b",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "アイツなんて言ってたら、言葉に嫌われますよ",
-   "en": ""
+   "en": "Kotonoha won't like you much if[n]you keep calling him \"that guy.\""
   },
   {
    "id": "s2_60_5cd",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "ぐ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_60_5f7",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "心だって、すぐにそういう男の子を見つけてきます",
-   "en": ""
+   "en": "It won't be long before Kokoro[n]finds herself a boy like that, too."
   },
   {
    "id": "s2_60_671",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "こっ、心には早すぎるっ！　言葉だって、まだ……",
-   "en": ""
+   "en": "K-Kokoro's way too young! Even Kotonoha's still..."
   },
   {
    "id": "s2_60_6eb",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yes, yes."
   },
   {
    "id": "s2_60_719",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "…それでだな、母さん",
-   "en": ""
+   "en": "...Well, Mom, I was thinking."
   },
   {
    "id": "s2_60_75f",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "なんですか。　改まって",
-   "en": ""
+   "en": "What is it? You sound so formal all of a sudden."
   },
   {
    "id": "s2_60_7a9",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "やはり、一家の団らんというのは、大事なものだ",
-   "en": ""
+   "en": "Spending time together as a family really is important."
   },
   {
    "id": "s2_60_81f",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It is."
   },
   {
    "id": "s2_60_851",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "会社の関連で、榊野ヒルズにあるアクアスクエアの[n]チケットを貰ったんだが……これを、今度家族で",
-   "en": ""
+   "en": "I got tickets to Aqua Square in Sakakino Hills[n]through work... We could all go together—"
   },
   {
    "id": "s2_60_924",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "行きません",
-   "en": ""
+   "en": "We're not going."
   },
   {
    "id": "s2_60_956",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "ぐあっ。　ど、どうして…",
-   "en": ""
+   "en": "Gah! Wh-Why not...?"
   },
   {
    "id": "s2_60_9a4",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "今度の休暇は、シドニーって約束しましたよ",
-   "en": ""
+   "en": "You promised we'd go to Sydney on our next vacation."
   },
   {
    "id": "s2_60_a12",
@@ -169,91 +169,91 @@
    "box": "sub",
    "jp": "い、いや……プールもいいんじゃないか？[n]一家で榊野町。　近くて楽しい一家団らん",
    "whole": "い、いや……プールもいいんじゃないか？　一家で榊野町。　近くて楽しい一家団らん",
-   "en": ""
+   "en": "W-Well... wouldn't the pool be nice, too? A[n]family trip to Sakakino. Close to home and fun!"
   },
   {
    "id": "s2_60_acb",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "だめです。　そのチケットは、[n]もっと有効な使い方がありますよ",
-   "en": ""
+   "en": "No. I know a much better use for those tickets."
   },
   {
    "id": "s2_60_b5e",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "…有効な使い方？",
-   "en": ""
+   "en": "...A better use?"
   },
   {
    "id": "s2_60_b9c",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "娘がお父さんに感謝して大好きになる[n]有意義な使い方です",
-   "en": ""
+   "en": "One that'll make your daughter so grateful[n]to her dad, she'll absolutely adore him."
   },
   {
    "id": "s2_60_c23",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "そ、そんな方法が……？",
-   "en": ""
+   "en": "Y-You can do that...?"
   },
   {
    "id": "s2_60_c6d",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "言葉ー",
-   "en": ""
+   "en": "Kotonoha!"
   },
   {
    "id": "s2_60_c97",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何？　お母さん",
-   "en": ""
+   "en": "What is it, Mom?"
   },
   {
    "id": "s2_60_ccd",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "お父さんが、言葉にプレゼントがあるの",
-   "en": ""
+   "en": "Your dad has a present for you, Kotonoha."
   },
   {
    "id": "s2_60_d33",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　何かな",
-   "en": ""
+   "en": "Oh! What could it be?"
   },
   {
    "id": "s2_60_d69",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "あっ。　まさか",
-   "en": ""
+   "en": "Ah! You don't mean—"
   },
   {
    "id": "s2_60_da3",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "これで誘えば、誠くんも好感度アップ間違いなし",
-   "en": ""
+   "en": "Invite Makoto-kun along with these[n]and he's sure to like you even more."
   },
   {
    "id": "s2_60_e19",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？　えっ？　何だろう",
-   "en": ""
+   "en": "Huh? Huh? What could it be?"
   },
   {
    "id": "s2_60_e63",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "ほら、お父さん",
-   "en": ""
+   "en": "Go on, Dad."
   },
   {
    "id": "s2_60_e9d",
@@ -261,7 +261,7 @@
    "box": "sub",
    "jp": "ぐぐ……あ、あのな。　言葉。[n]これを友達みんなで……",
    "whole": "ぐぐ……あ、あのな。　言葉。　これを友達みんなで……",
-   "en": ""
+   "en": "Ugh... W-Well, Kotonoha. Take[n]these and go with all your friends..."
   }
  ]
 }

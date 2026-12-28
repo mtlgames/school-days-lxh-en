@@ -5,20 +5,20 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……電話？",
-   "en": ""
+   "en": "Hm... My phone?"
   },
   {
    "id": "s1_604_40",
    "speaker": "誠",
    "box": "sub",
    "jp": "んん……",
-   "en": ""
+   "en": "Mmm..."
   },
   {
    "id": "s1_604_1fd.0",
    "box": "choice",
    "jp": "出る",
-   "en": ""
+   "en": "Answer it"
   }
  ]
 }

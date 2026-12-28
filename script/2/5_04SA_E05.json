@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "食べない",
-   "en": ""
+   "en": "No, I'm not."
   },
   {
    "id": "s2_154_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_154_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前、ずっと学校休んでたからな……ブランクありすぎ",
-   "en": ""
+   "en": "You've been out of school so long,[n]you're... way out of the loop."
   },
   {
    "id": "s2_154_d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_154_f8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_154_10a",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうかしたの？",
-   "en": ""
+   "en": "Did something happen?"
   },
   {
    "id": "s2_154_140",
@@ -48,70 +48,70 @@
    "box": "sub",
    "jp": "ちょっとあってさ[n]今は一緒に飯とかは……してない",
    "whole": "ちょっとあってさ、今は一緒に飯とかは……してない",
-   "en": ""
+   "en": "Something came up, and... we don't really[n]have lunch together or anything anymore."
   },
   {
    "id": "s2_154_1b7",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s2_154_1ed",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の忠告を無視しちゃったからな……自業自得",
-   "en": ""
+   "en": "I didn't listen to you, Sekai... I've[n]got no one to blame but myself."
   },
   {
    "id": "s2_154_25d",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_154_27f",
    "speaker": "誠",
    "box": "sub",
    "jp": "前に言っただろ。　エロいことすんなよって",
-   "en": ""
+   "en": "Remember what you told me? \"Don't try anything dirty.\""
   },
   {
    "id": "s2_154_2e7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_154_309",
    "speaker": "誠",
    "box": "sub",
    "jp": "……まあ、そういうことだ",
-   "en": ""
+   "en": "...Well, there you go."
   },
   {
    "id": "s2_154_351",
    "speaker": "世界",
    "box": "sub",
    "jp": "うわ…",
-   "en": ""
+   "en": "Whoa..."
   },
   {
    "id": "s2_154_377",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、今世界が想像してるような[n]ハードなものじゃないと思う",
-   "en": ""
+   "en": "No, I don't think it was quite as hardcore[n]as what you're picturing right now, Sekai."
   },
   {
    "id": "s2_154_400",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなの？",
-   "en": ""
+   "en": "It wasn't?"
   },
   {
    "id": "s2_154_42e",
@@ -119,14 +119,14 @@
    "box": "sub",
    "jp": "まあ、言い訳してもしょうがないから[n]何も言わない",
    "whole": "まあ、言い訳してもしょうがないから、何も言わない",
-   "en": ""
+   "en": "Well, there's no point making excuses,[n]so I'll just keep my mouth shut."
   },
   {
    "id": "s2_154_4a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

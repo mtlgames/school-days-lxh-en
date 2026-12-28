@@ -5,84 +5,84 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、これ塗って",
-   "en": ""
+   "en": "Okay, paint this."
   },
   {
    "id": "s1_513_4a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_513_6a",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_513_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　清浦もやれって",
-   "en": ""
+   "en": "What? You do some work too, Kiyoura."
   },
   {
    "id": "s1_513_c6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "やってる。　ほら、プリント見てる",
-   "en": ""
+   "en": "I am. See? I'm reading the handout."
   },
   {
    "id": "s1_513_120",
    "speaker": "誠",
    "box": "log",
    "jp": "ふーん",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s1_513_134",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤",
-   "en": ""
+   "en": "...Itou."
   },
   {
    "id": "s1_513_15e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_513_17e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何かあった？",
-   "en": ""
+   "en": "Did something happen?"
   },
   {
    "id": "s1_513_1b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に",
-   "en": ""
+   "en": "Nothing."
   },
   {
    "id": "s1_513_1d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s1_513_1fa",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_513_20c",
@@ -90,105 +90,105 @@
    "box": "sub",
    "jp": "すみません[next]部活棟からの搬出に人手が足りないそうなので[n]２、３人手伝い欲しいそうです！",
    "whole": "すみません。　部活棟からの搬出に人手が足りないそうなので、２、３人手伝い欲しいそうです！",
-   "en": ""
+   "en": "Excuse me![next]They need two or three more people to[n]help carry things out of the club building!"
   },
   {
    "id": "s1_513_2e5",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_513_2f7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤。　行かないの？",
-   "en": ""
+   "en": "Itou. Aren't you going?"
   },
   {
    "id": "s1_513_339",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_513_34b",
    "speaker": "男子Ａ",
    "box": "sub",
    "jp": "あー……しょうがないな。　俺行くわ",
-   "en": ""
+   "en": "Ah... All right, I guess I'll go."
   },
   {
    "id": "s1_513_3ab",
    "speaker": "男子Ｂ",
    "box": "sub",
    "jp": "じゃ、俺も",
-   "en": ""
+   "en": "I'll go, too, then."
   },
   {
    "id": "s1_513_3db",
    "speaker": "男子Ａ",
    "box": "sub",
    "jp": "んで、どこに行くの？",
-   "en": ""
+   "en": "So, where do we go?"
   },
   {
    "id": "s1_513_41f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "東の部活棟横が搬出路になってるんですけど……[next]あ、こっちです",
-   "en": ""
+   "en": "They're taking everything out along[n]the side of the east club building...[next]Oh, this way."
   },
   {
    "id": "s1_513_4c1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行かなくて良かった？",
-   "en": ""
+   "en": "You sure you didn't want to go?"
   },
   {
    "id": "s1_513_503",
    "speaker": "誠",
    "box": "sub",
    "jp": "ポスター塗ってるだろ",
-   "en": ""
+   "en": "I'm painting the poster, aren't I?"
   },
   {
    "id": "s1_513_543",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_513_557",
    "speaker": "校内放送",
    "box": "log",
    "jp": "１年３組の清浦刹那さん。　職員室まで来て下さい……",
-   "en": ""
+   "en": "Setsuna Kiyoura-san of Class 1-3, please come to the faculty office..."
   },
   {
    "id": "s1_513_59d",
    "speaker": "刹那",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_513_5b3",
    "speaker": "誠",
    "box": "sub",
    "jp": "呼んでるぜ",
-   "en": ""
+   "en": "They're calling you."
   },
   {
    "id": "s1_513_5df",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

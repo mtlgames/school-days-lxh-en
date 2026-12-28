@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "つき合ってない",
-   "en": ""
+   "en": "We're not dating."
   },
   {
    "id": "s2_227_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘",
-   "en": ""
+   "en": "You're lying."
   },
   {
    "id": "s2_227_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘じゃないって",
-   "en": ""
+   "en": "I'm telling you, I'm not."
   },
   {
    "id": "s2_227_96",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_227_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "学祭前に気まずくなって……それきりだから",
-   "en": ""
+   "en": "Things got awkward before the festival... and that was it."
   },
   {
    "id": "s2_227_112",
    "speaker": "世界",
    "box": "sub",
    "jp": "……それは、知ってるけど",
-   "en": ""
+   "en": "...I know that, but..."
   },
   {
    "id": "s2_227_15c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから……気まずいんだって",
-   "en": ""
+   "en": "That's why... I'm telling you, it's awkward."
   },
   {
    "id": "s2_227_1a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_227_1d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界がいないと駄目なんだよ。　俺",
-   "en": ""
+   "en": "I can't do this without you, Sekai."
   }
  ]
 }

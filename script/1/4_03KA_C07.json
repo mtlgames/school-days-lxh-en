@@ -5,133 +5,133 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s1_420_26",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……ごちそうさま",
-   "en": ""
+   "en": "...Thanks for the meal."
   },
   {
    "id": "s1_420_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦、結構食うの遅いのな",
-   "en": ""
+   "en": "You're a pretty slow eater, Kiyoura."
   },
   {
    "id": "s1_420_a8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "普段はそんなでもない",
-   "en": ""
+   "en": "I'm usually not that slow."
   },
   {
    "id": "s1_420_ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？　今日は特別遅かったってことか",
-   "en": ""
+   "en": "Really? So you were just extra slow today?"
   },
   {
    "id": "s1_420_14e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_420_170",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして",
-   "en": ""
+   "en": "How come?"
   },
   {
    "id": "s1_420_198",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界を待ってたの",
-   "en": ""
+   "en": "I was waiting for Sekai."
   },
   {
    "id": "s1_420_1d2",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_420_1e6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "さっき、メールしたんだけど、来れないみたい",
-   "en": ""
+   "en": "I texted her earlier, but it looks like she can't make it."
   },
   {
    "id": "s1_420_254",
    "speaker": "誠",
    "box": "sub",
    "jp": "さっきのメール……世界にだったのか",
-   "en": ""
+   "en": "That text earlier... That was for Sekai?"
   },
   {
    "id": "s1_420_2b0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_420_2d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、清浦が謝らなくてもいいって",
-   "en": ""
+   "en": "Hey, you don't have to apologize, Kiyoura."
   },
   {
    "id": "s1_420_32e",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_420_342",
    "speaker": "誠",
    "box": "sub",
    "jp": "それに、俺……",
-   "en": ""
+   "en": "Besides, I..."
   },
   {
    "id": "s1_420_376",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……もう休み時間終わりか",
-   "en": ""
+   "en": "Oh... Lunch break's over already?"
   },
   {
    "id": "s1_420_3c2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_420_3e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "んじゃな。　解説さんきゅ",
-   "en": ""
+   "en": "See you, then. Thanks for walking me through it."
   },
   {
    "id": "s1_420_42c",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

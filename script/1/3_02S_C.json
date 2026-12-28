@@ -5,7 +5,7 @@
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_295_26",
@@ -28,34 +28,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱり、色々考えたんだけど",
-   "en": ""
+   "en": "I've been giving it a lot of thought, and..."
   },
   {
    "id": "s1_295_c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_295_e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺たちのこと。　言葉にさ……",
-   "en": ""
+   "en": "About us. As for Kotonoha..."
   },
   {
    "id": "s1_295_459.0",
    "box": "choice",
    "jp": "ちゃんと言うよ",
-   "en": "",
+   "en": "I'll tell her the truth.",
    "dup": "s1_295_459"
   },
   {
    "id": "s1_295_459.1",
    "box": "choice",
    "jp": "内緒にしようか",
-   "en": "",
+   "en": "Should we keep it a secret?",
    "dup": "s1_295_459"
   }
  ]

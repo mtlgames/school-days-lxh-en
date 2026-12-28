@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……結構回ったな",
-   "en": ""
+   "en": "Whew... We sure saw a lot."
   },
   {
    "id": "s1_547_50",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だね",
-   "en": ""
+   "en": "We did."
   },
   {
    "id": "s1_547_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "後は、どっか回るか？[next]　もう殆ど時間ないけど……",
-   "en": ""
+   "en": "Anywhere else you wanna go?[next]We're almost out of time, though..."
   },
   {
    "id": "s1_547_fa",
    "speaker": "乙女",
    "box": "sub",
    "jp": "日が落ちて……綺麗",
-   "en": ""
+   "en": "The sun's going down... It's beautiful."
   },
   {
    "id": "s1_547_138",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_547_158",
@@ -41,21 +41,21 @@
    "box": "sub",
    "jp": "普段、屋上は開放されてないから[next]すごく特別なところに来たような気がするよね",
    "whole": "普段、屋上は開放されてないから、すごく特別なところに来たような気がするよね",
-   "en": ""
+   "en": "They usually keep the roof locked,[next]so it feels like we've come someplace really special, doesn't it?"
   },
   {
    "id": "s1_547_218",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……あ、ああ",
-   "en": ""
+   "en": "Huh...? Oh, yeah."
   },
   {
    "id": "s1_547_250",
    "speaker": "乙女",
    "box": "sub",
    "jp": "こうして、伊藤と一緒にいるのって、いつぶりだろ",
-   "en": ""
+   "en": "How long's it been since we hung out like this, Itou?"
   },
   {
    "id": "s1_547_2c6",
@@ -63,21 +63,21 @@
    "box": "sub",
    "jp": "中学のとき以来か？[next]あのころは、みんなでつるんで、バカやったりしたよな",
    "whole": "中学のとき以来か？　あのころは、みんなでつるんで、バカやったりしたよな",
-   "en": ""
+   "en": "Since middle school, maybe?[next]We all used to hang out and goof[n]off together back then, huh?"
   },
   {
    "id": "s1_547_37c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "したねー",
-   "en": ""
+   "en": "We sure did."
   },
   {
    "id": "s1_547_3a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "今は、クラス別だし、[next]加藤は部活やってるから、あんまり接点ないしな",
-   "en": ""
+   "en": "Now we're in different classes,[next]and you've got your club, Katou,[n]so our paths hardly ever cross."
   },
   {
    "id": "s1_547_452",
@@ -85,14 +85,14 @@
    "box": "sub",
    "jp": "そんなことないよ[next]接点ある",
    "whole": "そんなことないよ、接点ある",
-   "en": ""
+   "en": "That's not true.[next]Our paths do cross."
   },
   {
    "id": "s1_547_4b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_547_4da",
@@ -100,14 +100,14 @@
    "box": "sub",
    "jp": "うん[next]クラスが離れてても……あるよ、私たち",
    "whole": "うん。クラスが離れてても……あるよ、私たち",
-   "en": ""
+   "en": "Yeah.[next]Even if we're in different classes...[n]our paths still cross, you and me."
   },
   {
    "id": "s1_547_55a",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、良いけど",
-   "en": ""
+   "en": "Well, okay."
   },
   {
    "id": "s1_547_58e",
@@ -115,14 +115,14 @@
    "box": "sub",
    "jp": "まだ、あとひとつぐらいは回れるか？[next]どこか行くか？",
    "whole": "まだ、あとひとつぐらいは回れるか？　どこか行くか？",
-   "en": ""
+   "en": "Think we've got time for one more stop?[next]Anywhere you wanna go?"
   },
   {
    "id": "s1_547_61c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_547_64a",
@@ -130,49 +130,49 @@
    "box": "sub",
    "jp": "あ。　疲れてんなら、無理しなくていい[next]俺も結構疲れてるし",
    "whole": "あ。　疲れてんなら、無理しなくていい。　俺も結構疲れてるし",
-   "en": ""
+   "en": "Oh, if you're tired, don't push yourself.[next]I'm pretty tired, too."
   },
   {
    "id": "s1_547_6e6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "疲れてるんだ……",
-   "en": ""
+   "en": "You're tired..."
   },
   {
    "id": "s1_547_720",
    "speaker": "誠",
    "box": "sub",
    "jp": "それほどでもないけどな",
-   "en": ""
+   "en": "Well, not that tired."
   },
   {
    "id": "s1_547_764",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_547_778",
    "speaker": "誠",
    "box": "sub",
    "jp": "回らずに、クラスに戻るか？",
-   "en": ""
+   "en": "Wanna just head back to class, then?"
   },
   {
    "id": "s1_547_7c4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ、あのね。　ちょっと休めるところあるんだけど",
-   "en": ""
+   "en": "U-Um, I know a place where we could rest for a bit."
   },
   {
    "id": "s1_547_83a",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_547_85e",
@@ -180,35 +180,35 @@
    "box": "sub",
    "jp": "うちのクラスのお化け屋敷[next]奥に休めるところがあるの",
    "whole": "うちのクラスのお化け屋敷、奥に休めるところがあるの",
-   "en": ""
+   "en": "Our class's haunted house.[next]There's a place in the back where we can rest."
   },
   {
    "id": "s1_547_8ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_547_91a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "もし、伊藤さえよければ……",
-   "en": ""
+   "en": "If that's okay with you, Itou..."
   },
   {
    "id": "s1_547_968",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、お前、お化け屋敷手伝わなくていいのか？",
-   "en": ""
+   "en": "Wait, don't you have to help out at the haunted house?"
   },
   {
    "id": "s1_547_9d8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_547_9fa",
@@ -216,35 +216,35 @@
    "box": "sub",
    "jp": "よく考えたら、午前が女バスで[next]午後から俺と遊んでるんだったら[next]お前クラス手伝ってないだろ",
    "whole": "よく考えたら、午前が女バスで、午後から俺と遊んでるんだったら、お前クラス手伝ってないだろ",
-   "en": ""
+   "en": "Come to think of it, if you were with[n]the girls' basketball team all morning...[next]and you're hanging out with me all afternoon...[next]you're not helping your class out at all, are you?"
   },
   {
    "id": "s1_547_ae6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "それは別にいいんだって",
-   "en": ""
+   "en": "I'm telling you, it's fine."
   },
   {
    "id": "s1_547_b2c",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいって？",
-   "en": ""
+   "en": "What do you mean, it's fine?"
   },
   {
    "id": "s1_547_b58",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うちは、クラス委員が全部やってくれるし",
-   "en": ""
+   "en": "Our class rep takes care of everything for us."
   },
   {
    "id": "s1_547_bbe",
    "speaker": "誠",
    "box": "sub",
    "jp": "クラス委員って……",
-   "en": ""
+   "en": "Your class rep..."
   },
   {
    "id": "s1_547_bfa",
@@ -252,7 +252,7 @@
    "box": "sub",
    "jp": "みんな遊びに行きたいから[n]受付は全部あの子に押しつけてて[next]他の子はみんな遊び回ってるんだ",
    "whole": "みんな遊びに行きたいから、受付は全部あの子に押しつけてて、他の子はみんな遊び回ってるんだ",
-   "en": ""
+   "en": "Everyone wanted to go have fun, so we[n]stuck her with the whole front desk shift.[next]Everyone else is out having a good time."
   },
   {
    "id": "s1_547_cd5",
@@ -260,63 +260,63 @@
    "box": "sub",
    "jp": "みんなって……クラス全員でやってんのか？[next]そういうこと",
    "whole": "みんなって……クラス全員でやってんのか？　そういうこと",
-   "en": ""
+   "en": "Everyone... Your whole class is in on it?[next]Doing that to her?"
   },
   {
    "id": "s1_547_d6b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そっ。　だから、全然気にしないで！",
-   "en": ""
+   "en": "Yep. So don't worry about it!"
   },
   {
    "id": "s1_547_dc9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_547_ddb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だから、その……私と……",
-   "en": ""
+   "en": "So, um... would you and I..."
   },
   {
    "id": "s1_547_e25",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い、加藤",
-   "en": ""
+   "en": "Sorry, Katou."
   },
   {
    "id": "s1_547_e51",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_547_e73",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ちょっ！？",
-   "en": ""
+   "en": "Hey, wait!"
   },
   {
    "id": "s1_547_ea1",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、またな",
-   "en": ""
+   "en": "See you around."
   },
   {
    "id": "s1_547_ed1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤……？",
-   "en": ""
+   "en": "Itou...?"
   }
  ]
 }

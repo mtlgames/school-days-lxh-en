@@ -5,55 +5,55 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "あっ。　伊藤",
-   "en": ""
+   "en": "Oh, Itou."
   },
   {
    "id": "s1_738_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_738_62",
    "speaker": "乙女",
    "box": "log",
    "jp": "あー……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_738_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_738_9e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "この後、誰かと約束してる？",
-   "en": ""
+   "en": "Do you have plans with anyone after this?"
   },
   {
    "id": "s1_738_ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_738_309.0",
    "box": "choice",
    "jp": "してる",
-   "en": "",
+   "en": "Yeah, I do.",
    "dup": "s1_738_309"
   },
   {
    "id": "s1_738_309.1",
    "box": "choice",
    "jp": "してない",
-   "en": "",
+   "en": "No, I don't.",
    "dup": "s1_738_309"
   }
  ]

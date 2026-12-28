@@ -5,70 +5,70 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前、明日は空いてるよな？",
-   "en": ""
+   "en": "You're free tomorrow, right?"
   },
   {
    "id": "s1_694_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_694_7e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "空いてるだろ。　いや、空いて無くても空けろ",
-   "en": ""
+   "en": "You're free, right? Actually, even[n]if you're not, clear your schedule."
   },
   {
    "id": "s1_694_ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ、いったい",
-   "en": ""
+   "en": "What's this all about?"
   },
   {
    "id": "s1_694_128",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_694_13c",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　黙ってたら、わかんないだろ",
-   "en": ""
+   "en": "What is it? How am I supposed to know if you don't tell me?"
   },
   {
    "id": "s1_694_19c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……そうだな",
-   "en": ""
+   "en": "...Good point."
   },
   {
    "id": "s1_694_1ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "怒らないから、本当のこと言ってごらん",
-   "en": ""
+   "en": "I won't get mad. Go on, tell me the truth."
   },
   {
    "id": "s1_694_22e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "って、罪の告白じゃない！",
-   "en": ""
+   "en": "Hey, I'm not confessing to a crime here!"
   },
   {
    "id": "s1_694_278",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_694_29c",
@@ -658,28 +658,28 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "んじゃ、頼んだからな",
-   "en": ""
+   "en": "Okay, I'm counting on you."
   },
   {
    "id": "s1_694_1d1a",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかったって言ってるだろ",
-   "en": ""
+   "en": "I said I got it, didn't I?"
   },
   {
    "id": "s1_694_1d62",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_694_1d86",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダブルデートって……",
-   "en": ""
+   "en": "A double date...?"
   }
  ]
 }

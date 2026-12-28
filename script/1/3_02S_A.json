@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さん。　水筒、どこにしまったの？",
-   "en": ""
+   "en": "Mom, where did you put the thermos?"
   },
   {
    "id": "s1_290_72",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "何、いきなり",
-   "en": ""
+   "en": "What's this all of a sudden?"
   },
   {
    "id": "s1_290_a8",
@@ -77,28 +77,28 @@
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "言葉。　何容れていくつもり？",
-   "en": ""
+   "en": "Kotonoha, what are you planning to put in it?"
   },
   {
    "id": "s1_290_3c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わかんないけど……紅茶とかがいいのかな？",
-   "en": ""
+   "en": "I'm not sure... Maybe some black tea?"
   },
   {
    "id": "s1_290_42c",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "甘いのが好きな子？",
-   "en": ""
+   "en": "Does he like sweet things?"
   },
   {
    "id": "s1_290_46e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうかな……[next]えっ？",
-   "en": ""
+   "en": "I'm not sure...[next]Huh?"
   },
   {
    "id": "s1_290_4c0",
@@ -106,21 +106,21 @@
    "box": "sub",
    "jp": "ふふ。　まかせなさい[n]お母さん直伝のレモネードの作り方を教えてあげる[next]これなら、彼もきっと喜ぶわよ",
    "whole": "ふふ。　まかせなさい。　お母さん直伝のレモネードの作り方を教えてあげる。　これなら、彼もきっと喜ぶわよ",
-   "en": ""
+   "en": "Hehe. Leave it to me. I'll teach you[n]Mom's very own lemonade recipe.[next]I'm sure your boyfriend will love it."
   },
   {
    "id": "s1_290_5b7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "か、彼って……ち、違うの。　私はただ……",
-   "en": ""
+   "en": "B-Boyfriend...? N-No, you've got it wrong. I just..."
   },
   {
    "id": "s1_290_621",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "いいからいいから",
-   "en": ""
+   "en": "All right, all right."
   }
  ]
 }

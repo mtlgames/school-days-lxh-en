@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_405_22",
@@ -13,42 +13,42 @@
    "box": "sub",
    "jp": "何？　ノロケる？　それとも愚痴？[n]どっちでも聞くけど",
    "whole": "何？　ノロケる？　それとも愚痴？　どっちでも聞くけど",
-   "en": ""
+   "en": "What? Wanna brag about her? Or[n]complain? I'll listen either way."
   },
   {
    "id": "s2_405_a5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ち、違うって！",
-   "en": ""
+   "en": "N-no, it's nothing like that!"
   },
   {
    "id": "s2_405_d9",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "じゃあ？",
-   "en": ""
+   "en": "Then what?"
   },
   {
    "id": "s2_405_105",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_405_117",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "母さんに言えないことでもあるのね……[next]ま。　抱え込んで、しっかり悩んで、しっかりぶつかって[n]……しっかり結論を出しなさい",
-   "en": ""
+   "en": "I guess there are some things you can't tell your mom...[next]Well, carry that weight, think it through,[n]face it head-on... and make up your mind."
   },
   {
    "id": "s2_405_230",
    "speaker": "誠",
    "box": "sub",
    "jp": "判ってる",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_405_258",
@@ -56,28 +56,28 @@
    "box": "sub",
    "jp": "あっ。　お産のときは、うちの病院は駄目だからね。[n]お勧めしない。[next]大波良中央病院か、聖プレグナン病院がお勧め",
    "whole": "あっ。　お産のときは、うちの病院は駄目だからね。　お勧めしない。　大波良中央病院か、聖プレグナン病院がお勧め",
-   "en": ""
+   "en": "Oh! When it's time for the baby, don't come[n]to my hospital. I wouldn't recommend it.[next]I'd recommend Ohara Central[n]Hospital or Saint Pregnan Hospital."
   },
   {
    "id": "s2_405_35d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっ、そういうこと悩んでるんじゃないっ！",
-   "en": ""
+   "en": "Th-that's not what I'm worried about!"
   },
   {
    "id": "s2_405_3c5",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "そう……でも、避妊しなきゃ駄目よ？",
-   "en": ""
+   "en": "Oh... Well, make sure you use protection, okay?"
   },
   {
    "id": "s2_405_425",
    "speaker": "誠",
    "box": "sub",
    "jp": "か、母さん、いいかげんにしてくれよっ！",
-   "en": ""
+   "en": "M-Mom, will you give it a rest already?!"
   },
   {
    "id": "s2_405_489",
@@ -85,7 +85,7 @@
    "box": "sub",
    "jp": "あはは、ゴメンゴメン。[n]あんたのこと、信じてるってば",
    "whole": "あはは、ゴメンゴメン。　あんたのこと、信じてるってば",
-   "en": ""
+   "en": "Ahaha! Sorry, sorry. I trust you, I really do."
   }
  ]
 }

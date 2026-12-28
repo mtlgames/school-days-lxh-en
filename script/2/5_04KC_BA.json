@@ -29,7 +29,7 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "ホントだ……流水プールにウォータースライダーに……[n]よーし、じゃあまずはお子ちゃまプールからでちゅっ！",
-   "en": ""
+   "en": "You're right... A lazy river, water slides...[n]All right, wet's start with the kiddie pool!"
   },
   {
    "id": "s2_108_1a5",
@@ -204,28 +204,28 @@
    "speaker": "",
    "box": "sub",
    "jp": "転校することを、俺が知ったのは学祭が終わってからで…",
-   "en": ""
+   "en": "I didn't find out she was transferring[n]until after the festival..."
   },
   {
    "id": "s2_108_84f",
    "speaker": "",
    "box": "sub",
    "jp": "折角仲良くなれたのに寂しい、[n]というと、くすりと笑って……",
-   "en": ""
+   "en": "When I told her I'd miss her now that we'd[n]finally gotten close, she gave a little laugh..."
   },
   {
    "id": "s2_108_8d6",
    "speaker": "",
    "box": "sub",
    "jp": "私がいなくなったら、世界が落ち込むから、[n]支えてあげて",
-   "en": ""
+   "en": "Sekai's gonna be down when I'm[n]gone, so be there for her, okay?"
   },
   {
    "id": "s2_108_955",
    "speaker": "",
    "box": "sub",
    "jp": "と言われた",
-   "en": ""
+   "en": "That's what she told me."
   },
   {
    "id": "s2_108_97f",
@@ -233,7 +233,7 @@
    "box": "sub",
    "jp": "思えば、清浦の転校を知ってからの世界は[n]目に見えて元気がなくなったようで……",
    "whole": "思えば、清浦の転校を知ってからの世界は、目に見えて元気がなくなったようで……",
-   "en": ""
+   "en": "Come to think of it, Sekai did seem a lot less[n]cheerful once she heard Kiyoura was transferring..."
   },
   {
    "id": "s2_108_a2c",
@@ -280,7 +280,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦と刹那って、幼なじみなんだったな",
-   "en": ""
+   "en": "You grew up with Setsuna Kiyoura, right?"
   },
   {
    "id": "s2_108_c9b",
@@ -303,7 +303,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "覚悟はしてたつもりだったけど……いざとなったら、[n]私、どうしたらいいのかわかんなくなっちゃって……",
-   "en": ""
+   "en": "I thought I was ready for it... but once[n]she was gone, I didn't know what to do..."
   },
   {
    "id": "s2_108_e5d",
@@ -317,14 +317,14 @@
    "id": "s2_108_1681.0",
    "box": "choice",
    "jp": "俺がいるよ",
-   "en": "",
+   "en": "You've got me.",
    "dup": "s2_108_1681"
   },
   {
    "id": "s2_108_1681.1",
    "box": "choice",
    "jp": "頑張れ",
-   "en": "",
+   "en": "Hang in there.",
    "dup": "s2_108_1681"
   }
  ]

@@ -5,76 +5,76 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "割引き効かなくても、他の映画かな",
-   "en": ""
+   "en": "Maybe another movie, even if I can't get the discount."
   },
   {
    "id": "s1_148_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "他に、何やってるんだろ",
-   "en": ""
+   "en": "What else is playing?"
   },
   {
    "id": "s1_148_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと、雑音墓地～携帯ゾンビの逆襲～……[next]って、ホラー映画かよ",
-   "en": ""
+   "en": "Let's see... Static Cemetery:[n]Revenge of the Cell Phone Zombies...[next]Oh, come on. A horror movie?"
   },
   {
    "id": "s1_148_14a",
    "speaker": "誠",
    "box": "sub",
    "jp": "他には……あ、大人向け映画もやってる",
-   "en": ""
+   "en": "What else... Oh, they're showing an adult movie, too."
   },
   {
    "id": "s1_148_1a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "大人向けの映画か……",
-   "en": ""
+   "en": "An adult movie, huh..."
   },
   {
    "id": "s1_148_1e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "う～ん……",
-   "en": ""
+   "en": "Hmmm..."
   },
   {
    "id": "s1_148_210",
    "speaker": "誠",
    "box": "sub",
    "jp": "ち、ちょっと興味あるかな……",
-   "en": ""
+   "en": "I-I'm kind of curious..."
   },
   {
    "id": "s1_148_25e",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃなくて、えーとっ",
-   "en": ""
+   "en": "Wait, no, uh..."
   },
   {
    "id": "s1_148_29c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉と観る映画はどうしようかな",
-   "en": ""
+   "en": "What movie should I see with Kotonoha?"
   },
   {
    "id": "s1_148_5ec.0",
    "box": "choice",
    "jp": "ホラー映画",
-   "en": "",
+   "en": "The horror movie",
    "dup": "s1_148_5ec"
   },
   {
    "id": "s1_148_5ec.1",
    "box": "choice",
    "jp": "大人向け映画",
-   "en": "",
+   "en": "The adult movie",
    "dup": "s1_148_5ec"
   }
  ]

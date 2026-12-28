@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_831_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……誠くん？",
-   "en": ""
+   "en": "U-Um... Makoto-kun?"
   },
   {
    "id": "s1_831_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　ごめん。　なんだっけ？",
-   "en": ""
+   "en": "Oh, uh, yeah. Sorry. What was that again?"
   },
   {
    "id": "s1_831_c0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学祭、一緒に回りませんか？",
-   "en": ""
+   "en": "Would you like to look around the festival with me?"
   },
   {
    "id": "s1_831_10e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　学祭ね。　そうだな……",
-   "en": ""
+   "en": "Oh, right. The festival. Let's see..."
   },
   {
    "id": "s1_831_2d9.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure",
    "dup": "s1_831_2d9"
   },
   {
    "id": "s1_831_2d9.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "No",
    "dup": "s1_831_2d9"
   }
  ]

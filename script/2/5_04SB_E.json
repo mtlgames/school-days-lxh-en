@@ -5,14 +5,14 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "何？　突然呼び出して",
-   "en": ""
+   "en": "What's up? Why'd you call me out here all of a sudden?"
   },
   {
    "id": "s2_262_52",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……七海。　機嫌悪い",
-   "en": ""
+   "en": "Oh... Nanami's in a bad mood."
   },
   {
    "id": "s2_262_98",
@@ -20,42 +20,42 @@
    "box": "sub",
    "jp": "そりゃねー。　せっかくの部活休みの日だもん[n]彼とデートぐらいしたいですよー",
    "whole": "そりゃねー。　せっかくの部活休みの日だもん。　彼とデートぐらいしたいですよー",
-   "en": ""
+   "en": "Well, yeah. I finally get a day off from practice.[n]I'd like to go on a date with my boyfriend."
   },
   {
    "id": "s2_262_147",
    "speaker": "光",
    "box": "sub",
    "jp": "行けばいいのに",
-   "en": ""
+   "en": "So go."
   },
   {
    "id": "s2_262_17b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "さっき、電話してたけど、モメてたっぽい",
-   "en": ""
+   "en": "She was on the phone a minute ago.[n]Sounded like they were arguing."
   },
   {
    "id": "s2_262_1e1",
    "speaker": "七海",
    "box": "sub",
    "jp": "刹那は、うるさい！",
-   "en": ""
+   "en": "Shut up, Setsuna!"
   },
   {
    "id": "s2_262_21f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "図星",
-   "en": ""
+   "en": "Called it."
   },
   {
    "id": "s2_262_241",
    "speaker": "光",
    "box": "sub",
    "jp": "なーんだ。　彼氏とケンカか",
-   "en": ""
+   "en": "Oh, so you had a fight with your boyfriend."
   },
   {
    "id": "s2_262_28d",
@@ -63,14 +63,14 @@
    "box": "sub",
    "jp": "それがさ、聞いてよ[n]先輩、今日はゲームの発売日だから駄目っていうんだよ",
    "whole": "それがさ、聞いてよ。　先輩、今日はゲームの発売日だから駄目っていうんだよ",
-   "en": ""
+   "en": "Get this. Senpai says he can't go out[n]today because some game's coming out."
   },
   {
    "id": "s2_262_334",
    "speaker": "光",
    "box": "sub",
    "jp": "ゲームの発売日ぃ？",
-   "en": ""
+   "en": "Some game's coming out?"
   },
   {
    "id": "s2_262_370",
@@ -78,14 +78,14 @@
    "box": "sub",
    "jp": "正式には明日らしいんだけど[n]何て言ったかな、フライングがどうとか……[next]今日入るツテがあるから[n]今日買いに行くとか言ってた",
    "whole": "正式には明日らしいんだけど、何て言ったかな、フライングがどうとか……今日入るツテがあるから、今日買いに行くとか言ってた",
-   "en": ""
+   "en": "Apparently it officially comes out tomorrow, but...[n]What'd he call it? An early release or something...[next]He said he knows someone who's getting[n]it in today, so he's going to buy it today."
   },
   {
    "id": "s2_262_488",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どんなゲーム？",
-   "en": ""
+   "en": "What kind of game?"
   },
   {
    "id": "s2_262_4be",
@@ -93,14 +93,14 @@
    "box": "sub",
    "jp": "パソコンでやる……なんてったかな？[n]なんか、やらしいやつ！",
    "whole": "パソコンでやる……なんてったかな？　なんか、やらしいやつ！",
-   "en": ""
+   "en": "You play it on the computer... What[n]was it called again? Some dirty game!"
   },
   {
    "id": "s2_262_54b",
    "speaker": "光",
    "box": "sub",
    "jp": "何それ？　面白そう",
-   "en": ""
+   "en": "What's that all about? Sounds like fun."
   },
   {
    "id": "s2_262_587",
@@ -108,14 +108,14 @@
    "box": "sub",
    "jp": "面白くない～っ！[n]この間も、私が部屋まで遊びにいったらさあ",
    "whole": "面白くない～っ！　この間も、私が部屋まで遊びにいったらさあ",
-   "en": ""
+   "en": "It's no fun at all! The other day, I went[n]over to hang out in his room, and..."
   },
   {
    "id": "s2_262_614",
    "speaker": "光",
    "box": "sub",
    "jp": "うわ。　彼氏の部屋に行ってるんだ",
-   "en": ""
+   "en": "Whoa. You've been to your boyfriend's room?"
   },
   {
    "id": "s2_262_66c",
@@ -123,28 +123,28 @@
    "box": "sub",
    "jp": "うん。　そしたら、私がベッドに寝そべって[next]先輩どこか遊びに行きます？　それとも[n]お部屋で遊びますか？　なーんて聞いたのっ！",
    "whole": "うん。　そしたら、私がベッドに寝そべって、先輩どこか遊びに行きます？　それともお部屋で遊びますか？　なーんて聞いたのっ！",
-   "en": ""
+   "en": "Yeah. So I stretched out on his bed and asked him...[next]\"Senpai, wanna go out somewhere and have[n]some fun? Or should we have some fun in here?\""
   },
   {
    "id": "s2_262_789",
    "speaker": "光",
    "box": "sub",
    "jp": "大胆……",
-   "en": ""
+   "en": "Pretty bold..."
   },
   {
    "id": "s2_262_7b1",
    "speaker": "七海",
    "box": "sub",
    "jp": "でしょ。　そりゃもう勇気振り絞って言ったんだよねっ",
-   "en": ""
+   "en": "Right? It took every ounce of courage I had to say that!"
   },
   {
    "id": "s2_262_82f",
    "speaker": "光",
    "box": "sub",
    "jp": "うんうんっ。　それで？",
-   "en": ""
+   "en": "Uh-huh, uh-huh! And then?"
   },
   {
    "id": "s2_262_873",
@@ -152,14 +152,14 @@
    "box": "sub",
    "jp": "そうしたら……先輩、私の話全然聞いてなくて[n]パソコンの画面に見入ってたのっ！",
    "whole": "そうしたら……先輩、私の話全然聞いてなくて、パソコンの画面に見入ってたのっ！",
-   "en": ""
+   "en": "And then... Senpai hadn't heard a word I'd[n]said! He was glued to his computer screen!"
   },
   {
    "id": "s2_262_924",
    "speaker": "光",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   },
   {
    "id": "s2_262_948",
@@ -167,77 +167,77 @@
    "box": "sub",
    "jp": "しかも、そこになーんか赤とかピンクの[n]髪の女の子が出ててぇ！[next]しかもっ、花山院さん好きっ！[n]とか言いやがるんだよぉっ！？",
    "whole": "しかも、そこになーんか赤とかピンクの髪の女の子が出ててぇ！　しかもっ、花山院さん好きっ！　とか言いやがるんだよぉっ！？",
-   "en": ""
+   "en": "And there's this girl on the screen with, like, red or pink hair![next]And get this! She's got the nerve[n]to go, \"I love you, Kasanoin-san!\""
   },
   {
    "id": "s2_262_a60",
    "speaker": "光",
    "box": "sub",
    "jp": "花山院？",
-   "en": ""
+   "en": "Kasanoin?"
   },
   {
    "id": "s2_262_a88",
    "speaker": "刹那",
    "box": "sub",
    "jp": "彼氏の名前。　花山院恭一。　２年１組",
-   "en": ""
+   "en": "Her boyfriend's name. Kyoichi Kasanoin. Class 2-1."
   },
   {
    "id": "s2_262_aea",
    "speaker": "光",
    "box": "sub",
    "jp": "なるほど…",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s2_262_b16",
    "speaker": "七海",
    "box": "sub",
    "jp": "それで……",
-   "en": ""
+   "en": "And then..."
   },
   {
    "id": "s2_262_b44",
    "speaker": "七海",
    "box": "sub",
    "jp": "ナントカタン、ハァハァ",
-   "en": ""
+   "en": "What's-her-name-tan... Hah, hah..."
   },
   {
    "id": "s2_262_b8a",
    "speaker": "七海",
    "box": "sub",
    "jp": "なーんて、言ってんのっ！",
-   "en": ""
+   "en": "That's what he's saying!"
   },
   {
    "id": "s2_262_bd4",
    "speaker": "光",
    "box": "sub",
    "jp": "うわぁ……",
-   "en": ""
+   "en": "Whoa..."
   },
   {
    "id": "s2_262_c00",
    "speaker": "刹那",
    "box": "sub",
    "jp": "オタクだ",
-   "en": ""
+   "en": "He's an otaku."
   },
   {
    "id": "s2_262_c2a",
    "speaker": "七海",
    "box": "sub",
    "jp": "オタクなのはいいのっ！　判ってて好きなのっ！",
-   "en": ""
+   "en": "I'm fine with him being an otaku![n]I knew that when I fell for him!"
   },
   {
    "id": "s2_262_c9c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "開き直った",
-   "en": ""
+   "en": "Now she's proud of it."
   },
   {
    "id": "s2_262_cca",
@@ -245,98 +245,98 @@
    "box": "sub",
    "jp": "だけど、目の前で彼女がベッドに寝そべってんのに、[n]パソコンの中の女の子に夢中かぁー？[next]ありえないでしょー、それはっ！",
    "whole": "だけど、目の前で彼女がベッドに寝そべってんのに、パソコンの中の女の子に夢中かぁー？　ありえないでしょー、それはっ！",
-   "en": ""
+   "en": "But his girlfriend's lying on the bed right there,[n]and he's all into some girl on his computer?[next]That's ridiculous, right?!"
   },
   {
    "id": "s2_262_ddb",
    "speaker": "光",
    "box": "sub",
    "jp": "はは……そうだね",
-   "en": ""
+   "en": "Ha ha... Yeah."
   },
   {
    "id": "s2_262_e13",
    "speaker": "七海",
    "box": "sub",
    "jp": "それで、怒ってそこらにある[n]ゲームの箱を取り上げたんだけどっ",
-   "en": ""
+   "en": "So I got mad and grabbed all the[n]game boxes he had lying around."
   },
   {
    "id": "s2_262_ea2",
    "speaker": "光",
    "box": "sub",
    "jp": "おお。　捨てちゃえ捨てちゃえ",
-   "en": ""
+   "en": "Ooh. Toss 'em! Toss 'em!"
   },
   {
    "id": "s2_262_ef2",
    "speaker": "七海",
    "box": "sub",
    "jp": "そしたら、気に入ったのなら[n]あげるから、持って行きなって……",
-   "en": ""
+   "en": "And then he goes, \"If you like 'em,[n]you can have 'em. Take 'em home.\""
   },
   {
    "id": "s2_262_f81",
    "speaker": "光",
    "box": "sub",
    "jp": "あーあ",
-   "en": ""
+   "en": "Oh, boy."
   },
   {
    "id": "s2_262_fa5",
    "speaker": "刹那",
    "box": "sub",
    "jp": "持って帰った？",
-   "en": ""
+   "en": "Did you take them home?"
   },
   {
    "id": "s2_262_fdb",
    "speaker": "光",
    "box": "sub",
    "jp": "あのね。　そんなの持って帰ってどうするの",
-   "en": ""
+   "en": "Oh, come on. What would she do with those things?"
   },
   {
    "id": "s2_262_1043",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_262_1057",
    "speaker": "光",
    "box": "sub",
    "jp": "え？　七海、まさか……",
-   "en": ""
+   "en": "Huh? Nanami, don't tell me..."
   },
   {
    "id": "s2_262_109b",
    "speaker": "七海",
    "box": "sub",
    "jp": "持って帰ったわよ！　だって……[n]先輩が何かくれるの初めてなんだもんっ！",
-   "en": ""
+   "en": "I took them home! I mean... That's the[n]first time Senpai's ever given me anything!"
   },
   {
    "id": "s2_262_113e",
    "speaker": "七海",
    "box": "sub",
    "jp": "それに、憎っくき恋敵を先輩のトコに[n]置いとくワケにもいかないし……",
-   "en": ""
+   "en": "Besides, I couldn't very well leave my[n]hated rivals over at Senpai's place..."
   },
   {
    "id": "s2_262_11d9",
    "speaker": "光",
    "box": "sub",
    "jp": "初めてのプレゼントが恋愛ゲームって……",
-   "en": ""
+   "en": "A dating sim for your first present..."
   },
   {
    "id": "s2_262_123d",
    "speaker": "光",
    "box": "sub",
    "jp": "それに、ゲームが恋敵ってのも……",
-   "en": ""
+   "en": "And calling a game your rival..."
   },
   {
    "id": "s2_262_1295",
@@ -344,259 +344,259 @@
    "box": "sub",
    "jp": "あんだけ取り上げたのに[n]今日も買いに行くっていうしぃ……[next]私、すっごく悔しくてっ！　みんな、そう思うよねっ！？",
    "whole": "あんだけ取り上げたのに、今日も買いに行くっていうしぃ……私、すっごく悔しくてっ！　みんな、そう思うよねっ！？",
-   "en": ""
+   "en": "I took all those games away, and he[n]says he's going out to buy more today...[next]I'm so frustrated! You guys would be too, right?!"
   },
   {
    "id": "s2_262_139a",
    "speaker": "光",
    "box": "sub",
    "jp": "まぁねえ……",
-   "en": ""
+   "en": "Well, yeah..."
   },
   {
    "id": "s2_262_13ca",
    "speaker": "刹那",
    "box": "sub",
    "jp": "でも",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_262_13ec",
    "speaker": "光",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_262_140c",
    "speaker": "七海",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_262_142e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私たち、彼氏いないし",
-   "en": ""
+   "en": "We don't have boyfriends."
   },
   {
    "id": "s2_262_1470",
    "speaker": "光",
    "box": "sub",
    "jp": "そういう贅沢な悩みはわかりませーん",
-   "en": ""
+   "en": "We wouldn't know what it's like to[n]have the luxury of a problem like that."
   },
   {
    "id": "s2_262_14cc",
    "speaker": "七海",
    "box": "sub",
    "jp": "くぅ……薄情者っ！",
-   "en": ""
+   "en": "Grr... You heartless jerks!"
   },
   {
    "id": "s2_262_150a",
    "speaker": "光",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   },
   {
    "id": "s2_262_152e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ……盛り上がってるとこ、悪いんだけど",
-   "en": ""
+   "en": "Hey... Sorry to interrupt when[n]you're all having so much fun, but..."
   },
   {
    "id": "s2_262_159c",
    "speaker": "光",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_262_15bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "本題、入っていい？",
-   "en": ""
+   "en": "Can we get to the point?"
   },
   {
    "id": "s2_262_15fa",
    "speaker": "光",
    "box": "sub",
    "jp": "あっ。　ごめん",
-   "en": ""
+   "en": "Oh! Sorry."
   },
   {
    "id": "s2_262_162e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Go ahead."
   },
   {
    "id": "s2_262_1654",
    "speaker": "世界",
    "box": "sub",
    "jp": "その……みんな、あんまり驚かないで欲しいんだけど",
-   "en": ""
+   "en": "Um... I don't want you guys to get too freaked out, okay?"
   },
   {
    "id": "s2_262_16ce",
    "speaker": "七海",
    "box": "sub",
    "jp": "何？　もったいぶるじゃない",
-   "en": ""
+   "en": "What is it? You're really keeping us in suspense."
   },
   {
    "id": "s2_262_171c",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_262_174a",
    "speaker": "光",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_262_176a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "言って",
-   "en": ""
+   "en": "Go on."
   },
   {
    "id": "s2_262_1790",
    "speaker": "世界",
    "box": "sub",
    "jp": "……澤永に、彼女ができた",
-   "en": ""
+   "en": "...Sawanaga's got a girlfriend."
   },
   {
    "id": "s2_262_17da",
    "speaker": "刹那・七海・光",
    "box": "sub",
    "jp": "何ーーーーっ！？",
-   "en": ""
+   "en": "Whaaaaat?!"
   },
   {
    "id": "s2_262_181e",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱり驚いた",
-   "en": ""
+   "en": "I knew you'd be surprised."
   },
   {
    "id": "s2_262_1854",
    "speaker": "七海",
    "box": "sub",
    "jp": "そりゃ、驚くって！",
-   "en": ""
+   "en": "Of course we're surprised!"
   },
   {
    "id": "s2_262_1892",
    "speaker": "刹那",
    "box": "sub",
    "jp": "相手は、誰？",
-   "en": ""
+   "en": "Who's the girl?"
   },
   {
    "id": "s2_262_18c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "それが……私の知り合いの子なんだけど",
-   "en": ""
+   "en": "Well... She's someone I know."
   },
   {
    "id": "s2_262_1926",
    "speaker": "七海",
    "box": "sub",
    "jp": "中学の頃の？",
-   "en": ""
+   "en": "From middle school?"
   },
   {
    "id": "s2_262_1958",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃなくて……４組の子",
-   "en": ""
+   "en": "No... She's in Class 4."
   },
   {
    "id": "s2_262_199e",
    "speaker": "光",
    "box": "sub",
    "jp": "誰？",
-   "en": ""
+   "en": "Who?"
   },
   {
    "id": "s2_262_19be",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんて子なんだけど……",
-   "en": ""
+   "en": "Her name's Katsura-san..."
   },
   {
    "id": "s2_262_1a08",
    "speaker": "七海",
    "box": "sub",
    "jp": "桂って……あの？",
-   "en": ""
+   "en": "Katsura... You mean that Katsura?"
   },
   {
    "id": "s2_262_1a42",
    "speaker": "世界",
    "box": "sub",
    "jp": "知ってる？",
-   "en": ""
+   "en": "You know her?"
   },
   {
    "id": "s2_262_1a70",
    "speaker": "七海",
    "box": "sub",
    "jp": "４組の桂なら。　原巳中のとき、一緒だった",
-   "en": ""
+   "en": "If it's Katsura from Class 4, yeah. We[n]went to Harami Middle School together."
   },
   {
    "id": "s2_262_1ada",
    "speaker": "刹那",
    "box": "sub",
    "jp": "同じ中学出身なんだ",
-   "en": ""
+   "en": "Oh, you went to the same middle school."
   },
   {
    "id": "s2_262_1b18",
    "speaker": "七海",
    "box": "sub",
    "jp": "同じ中学ってだけで、[n]全くつき合いなかったけどね……[next]アイツ、妙に浮いてたし、[n]私部活やってたから、接点ない",
-   "en": ""
+   "en": "That's all, though. We never hung out or anything...[next]She never quite fit in, and I was busy[n]with my club, so we never crossed paths."
   },
   {
    "id": "s2_262_1c14",
    "speaker": "世界",
    "box": "sub",
    "jp": "浮いてたって？",
-   "en": ""
+   "en": "What do you mean, she didn't fit in?"
   },
   {
    "id": "s2_262_1c4a",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界は知り合いなら見てるでしょ。　あの胸",
-   "en": ""
+   "en": "If you know her, Sekai, you've seen 'em, right? Those boobs."
   },
   {
    "id": "s2_262_1cb4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ああ…うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s2_262_1ce2",
@@ -604,42 +604,42 @@
    "box": "sub",
    "jp": "ルックスも悪くないし、[n]あの胸だから、男にやたらウケて……[next]だけど、要領悪くて空気読めない子じゃん？[n]女子みんなから煙たがられてたよ",
    "whole": "ルックスも悪くないし、あの胸だから、男にやたらウケて……だけど、要領悪くて空気読めない子じゃん？　女子みんなから煙たがられてたよ",
-   "en": ""
+   "en": "She's pretty good-looking, and with those[n]boobs, she was a huge hit with the guys...[next]But she's awkward and can't read the room,[n]you know? All the girls found her annoying."
   },
   {
    "id": "s2_262_1e10",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ…",
-   "en": ""
+   "en": "Oh, really..."
   },
   {
    "id": "s2_262_1e42",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、免疫のない澤永じゃ、一発だね",
-   "en": ""
+   "en": "Then a guy like Sawanaga with no[n]experience wouldn't stand a chance."
   },
   {
    "id": "s2_262_1ea0",
    "speaker": "七海",
    "box": "sub",
    "jp": "身も蓋もないこと言うね。　刹那は",
-   "en": ""
+   "en": "You sure don't mince words, Setsuna."
   },
   {
    "id": "s2_262_1efa",
    "speaker": "七海",
    "box": "sub",
    "jp": "多分、原巳中の校区内だから……[n]今の光の家からも近いんじゃない？",
-   "en": ""
+   "en": "She probably lives in the Harami Middle School[n]district... Pretty close to your new place, Hikari."
   },
   {
    "id": "s2_262_1f91",
    "speaker": "世界",
    "box": "sub",
    "jp": "あれ？　光って澤永と同じ中学だったよね？",
-   "en": ""
+   "en": "Huh? Hikari, didn't you go to the[n]same middle school as Sawanaga?"
   },
   {
    "id": "s2_262_1ffb",
@@ -647,161 +647,161 @@
    "box": "sub",
    "jp": "高校進学を待って[n]晴れて新築マイホームへ引っ越したんだよ[next]前にみんなで行ったでしょ",
    "whole": "高校進学を待って、晴れて新築マイホームへ引っ越したんだよ。　前にみんなで行ったでしょ",
-   "en": ""
+   "en": "Her family waited till she started high school[n]to finally move into their brand-new house.[next]Remember? We all went over there."
   },
   {
    "id": "s2_262_20cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか。　光の家、新築だもんね",
-   "en": ""
+   "en": "Oh, right. Your house is brand-new, Hikari."
   },
   {
    "id": "s2_262_2122",
    "speaker": "刹那",
    "box": "sub",
    "jp": "新築の……木の香りが素敵だった",
-   "en": ""
+   "en": "That new house smell... I loved the smell of the wood."
   },
   {
    "id": "s2_262_2178",
    "speaker": "光",
    "box": "sub",
    "jp": "ねえ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s2_262_2198",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_262_21be",
    "speaker": "光",
    "box": "sub",
    "jp": "……桂って、どんな子だろ？　写真とかある？",
-   "en": ""
+   "en": "...What's Katsura like? Do you have a picture or anything?"
   },
   {
    "id": "s2_262_222a",
    "speaker": "世界",
    "box": "sub",
    "jp": "携帯で、前に撮ったのとかはあるけど……",
-   "en": ""
+   "en": "I've got one I took on my phone a while back..."
   },
   {
    "id": "s2_262_2290",
    "speaker": "光",
    "box": "sub",
    "jp": "見せて",
-   "en": ""
+   "en": "Let me see."
   },
   {
    "id": "s2_262_22b4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私も",
-   "en": ""
+   "en": "Me too."
   },
   {
    "id": "s2_262_22d6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Mm-hmm."
   },
   {
    "id": "s2_262_22f8",
    "speaker": "光",
    "box": "sub",
    "jp": "何これ……",
-   "en": ""
+   "en": "What the heck..."
   },
   {
    "id": "s2_262_2324",
    "speaker": "刹那",
    "box": "sub",
    "jp": "可愛い",
-   "en": ""
+   "en": "She's cute."
   },
   {
    "id": "s2_262_234a",
    "speaker": "光",
    "box": "sub",
    "jp": "可愛くない",
-   "en": ""
+   "en": "She's not cute."
   },
   {
    "id": "s2_262_2376",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_262_239c",
    "speaker": "光",
    "box": "sub",
    "jp": "可愛くないよ。　こんなやつっ！",
-   "en": ""
+   "en": "She's not cute! Not her!"
   },
   {
    "id": "s2_262_23f0",
    "speaker": "七海",
    "box": "sub",
    "jp": "ま、まあ。　落ち着きなよ",
-   "en": ""
+   "en": "H-Hey, calm down."
   },
   {
    "id": "s2_262_243a",
    "speaker": "光",
    "box": "sub",
    "jp": "胸は……ちょっと、大きいかもしれないけど",
-   "en": ""
+   "en": "Her boobs... might be a little on the big side, though."
   },
   {
    "id": "s2_262_24a2",
    "speaker": "七海",
    "box": "sub",
    "jp": "中学のときより、もっとでかくなってるよなー……[n]あの身長なのに、私よりあるよね。　これ",
-   "en": ""
+   "en": "They're even bigger than in middle school...[n]She's that short, and they're bigger than mine!"
   },
   {
    "id": "s2_262_2565",
    "speaker": "光",
    "box": "sub",
    "jp": "……澤永のドスケベめぇ",
-   "en": ""
+   "en": "...Sawanaga, you filthy pervert."
   },
   {
    "id": "s2_262_25a9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そっちに当たってもしょうがない",
-   "en": ""
+   "en": "No point taking it out on him."
   },
   {
    "id": "s2_262_25ff",
    "speaker": "光",
    "box": "sub",
    "jp": "わかってる！",
-   "en": ""
+   "en": "I know!"
   },
   {
    "id": "s2_262_262f",
    "speaker": "世界",
    "box": "sub",
    "jp": "光……",
-   "en": ""
+   "en": "Hikari..."
   },
   {
    "id": "s2_262_2655",
    "speaker": "光",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_262_2667",
@@ -809,35 +809,35 @@
    "box": "sub",
    "jp": "しかし、桂も相当もの好きだね……[next]澤永みたいな奴好きになるのなんて[n]光ぐらいだと思ってた",
    "whole": "しかし、桂も相当もの好きだね……澤永みたいな奴好きになるのなんて、光ぐらいだと思ってた",
-   "en": ""
+   "en": "Still, Katsura's got pretty weird taste, too...[next]I thought you were the only one who'd[n]fall for a guy like Sawanaga, Hikari."
   },
   {
    "id": "s2_262_2740",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私も",
-   "en": ""
+   "en": "Me too."
   },
   {
    "id": "s2_262_2762",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだけど……[n]なんか、学祭で仲良くなったらしくて",
-   "en": ""
+   "en": "Yeah, I thought so too... But I guess[n]they got close at the festival."
   },
   {
    "id": "s2_262_27e5",
    "speaker": "七海",
    "box": "sub",
    "jp": "学祭でぇ？",
-   "en": ""
+   "en": "At the festival?"
   },
   {
    "id": "s2_262_2813",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_262_2835",
@@ -845,49 +845,49 @@
    "box": "sub",
    "jp": "それで、みんなで後夜祭誘いに行ったとき[n]澤永が見つからなかったのか……",
    "whole": "それで、みんなで後夜祭誘いに行ったとき、澤永が見つからなかったのか……",
-   "en": ""
+   "en": "So that's why we couldn't find Sawanaga[n]when we all went to invite him to the dance..."
   },
   {
    "id": "s2_262_28da",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのとき、光がっかりしてたね",
-   "en": ""
+   "en": "You were pretty disappointed that night, Hikari."
   },
   {
    "id": "s2_262_292c",
    "speaker": "七海",
    "box": "sub",
    "jp": "今ほどじゃないけど",
-   "en": ""
+   "en": "Not as much as she is now, though."
   },
   {
    "id": "s2_262_296a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_262_298c",
    "speaker": "世界",
    "box": "sub",
    "jp": "って、二人とも光の傷に[n]塩なすりつけるようなことしないでよっ！",
-   "en": ""
+   "en": "Hey, you two! Quit rubbing salt in Hikari's wounds!"
   },
   {
    "id": "s2_262_2a1f",
    "speaker": "七海",
    "box": "sub",
    "jp": "はは…ごめん",
-   "en": ""
+   "en": "Ha ha... Sorry."
   },
   {
    "id": "s2_262_2a51",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s2_262_2a77",
@@ -895,28 +895,28 @@
    "box": "sub",
    "jp": "一応、つきあい始めたってだけで……[n]まだどうなるかわからないんだけど[next]光には伝えなくちゃって思って",
    "whole": "一応、つきあい始めたってだけで……まだどうなるかわからないんだけど、光には伝えなくちゃって思って",
-   "en": ""
+   "en": "They've only just started dating...[n]Who knows how it'll turn out?[next]But I thought I had to tell you, Hikari."
   },
   {
    "id": "s2_262_2b64",
    "speaker": "光",
    "box": "sub",
    "jp": "うん……ありがとう。　世界",
-   "en": ""
+   "en": "Yeah... Thanks, Sekai."
   },
   {
    "id": "s2_262_2bb0",
    "speaker": "世界",
    "box": "sub",
    "jp": "……げ、元気だそうね。　光",
-   "en": ""
+   "en": "...Ch-Cheer up, okay, Hikari?"
   },
   {
    "id": "s2_262_2bfe",
    "speaker": "光",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

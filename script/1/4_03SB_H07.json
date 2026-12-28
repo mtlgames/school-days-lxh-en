@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "どこ回ろうか",
-   "en": ""
+   "en": "Where should we go?"
   },
   {
    "id": "s1_855_40",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "Let's see."
   },
   {
    "id": "s1_855_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は、どこか回りたいところある？",
-   "en": ""
+   "en": "Anywhere you wanna check out, Kotonoha?"
   },
   {
    "id": "s1_855_ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私ですか？",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "s1_855_f8",
@@ -34,42 +34,42 @@
    "box": "sub",
    "jp": "ああ。　俺が行きたいところってことで、３組の模擬店。[n]じゃ、次は言葉の行きたいところでしょ",
    "whole": "ああ。　俺が行きたいところってことで、３組の模擬店。　じゃ、次は言葉の行きたいところでしょ",
-   "en": ""
+   "en": "Yeah. I picked Class 3's cafe 'cause I wanted[n]to go there. Your pick next, right, Kotonoha?"
   },
   {
    "id": "s1_855_1c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Well, then..."
   },
   {
    "id": "s1_855_1f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこかあるの？",
-   "en": ""
+   "en": "Got somewhere in mind?"
   },
   {
    "id": "s1_855_225",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの、向こうに見える教室の……",
-   "en": ""
+   "en": "Um, you see that classroom over there...?"
   },
   {
    "id": "s1_855_27b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　占い？",
-   "en": ""
+   "en": "Oh. Fortune-telling?"
   },
   {
    "id": "s1_855_2af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_855_2d1",
@@ -77,28 +77,28 @@
    "box": "sub",
    "jp": "言葉も、女の子だもんな。[n]占いなんて、何だか可愛らしい感じがする",
    "whole": "言葉も、女の子だもんな。　占いなんて、何だか可愛らしい感じがする",
-   "en": ""
+   "en": "You're a girl too, Kotonoha. It's kinda[n]cute that you're into fortune-telling."
   },
   {
    "id": "s1_855_368",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　そうですか？　実は、結構占い好きなんです",
-   "en": ""
+   "en": "Hehe. You think so? I actually like fortune-telling quite a bit."
   },
   {
    "id": "s1_855_3e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "よし。　じゃ、行こうか",
-   "en": ""
+   "en": "All right. Wanna go, then?"
   },
   {
    "id": "s1_855_42a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   }
  ]
 }

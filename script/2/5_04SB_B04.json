@@ -5,168 +5,168 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おそーいっ！",
-   "en": ""
+   "en": "You're late!"
   },
   {
    "id": "s2_247_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_247_6e",
    "speaker": "世界",
    "box": "sub",
    "jp": "待ってたのに",
-   "en": ""
+   "en": "I've been waiting for you."
   },
   {
    "id": "s2_247_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "何で……？",
-   "en": ""
+   "en": "Why...?"
   },
   {
    "id": "s2_247_cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "お昼、一緒に食べようと思って",
-   "en": ""
+   "en": "I thought we could have lunch together."
   },
   {
    "id": "s2_247_11e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……そうなんだ。　じゃ、すぐ購買で買ってくる",
-   "en": ""
+   "en": "Oh... Okay. I'll go grab something[n]at the school store real quick."
   },
   {
    "id": "s2_247_192",
    "speaker": "世界",
    "box": "sub",
    "jp": "のののののん。　行かずともよい",
-   "en": ""
+   "en": "No, no, no, no, no! You needn't go anywhere."
   },
   {
    "id": "s2_247_1e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "は……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_247_210",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃーん！",
-   "en": ""
+   "en": "Ta-da!"
   },
   {
    "id": "s2_247_23e",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　すごいな",
-   "en": ""
+   "en": "Whoa. That's amazing."
   },
   {
    "id": "s2_247_276",
    "speaker": "世界",
    "box": "sub",
    "jp": "食べて",
-   "en": ""
+   "en": "Have some."
   },
   {
    "id": "s2_247_29c",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいの？",
-   "en": ""
+   "en": "Can I?"
   },
   {
    "id": "s2_247_2c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "もちろん。　昨日のリベンジなんだから",
-   "en": ""
+   "en": "Of course. This is my rematch after yesterday."
   },
   {
    "id": "s2_247_326",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日のリベンジ？",
-   "en": ""
+   "en": "Your rematch?"
   },
   {
    "id": "s2_247_35e",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ。　あれに勝つために、特訓したのよぅ！",
-   "en": ""
+   "en": "Yep. I trained hard to beat that lunch!"
   },
   {
    "id": "s2_247_3cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "へぇ……そんなたいした弁当じゃなかったのに",
-   "en": ""
+   "en": "Huh... That lunch wasn't anything special, though."
   },
   {
    "id": "s2_247_438",
    "speaker": "世界",
    "box": "sub",
    "jp": "いやっ！　悔しかったの！　私は",
-   "en": ""
+   "en": "Well, it bugged me! It really did!"
   },
   {
    "id": "s2_247_48e",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい。　頂きます",
-   "en": ""
+   "en": "Okay, okay. Thanks for the food."
   },
   {
    "id": "s2_247_4ce",
    "speaker": "世界",
    "box": "sub",
    "jp": "うむ。　いただきたまえ",
-   "en": ""
+   "en": "Very well. You may dig in."
   },
   {
    "id": "s2_247_514",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほー",
-   "en": ""
+   "en": "Ohh."
   },
   {
    "id": "s2_247_534",
    "speaker": "世界",
    "box": "sub",
    "jp": "どう？",
-   "en": ""
+   "en": "Well?"
   },
   {
    "id": "s2_247_55a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うまい",
-   "en": ""
+   "en": "It's good."
   },
   {
    "id": "s2_247_57e",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー。　誠は、何食べてもうまいなんだもん",
-   "en": ""
+   "en": "Oh, come on. You say that about everything you eat, Makoto."
   },
   {
    "id": "s2_247_5e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……なんか、普通と違うのは判る",
-   "en": ""
+   "en": "No... I can tell there's something different about it."
   },
   {
    "id": "s2_247_644",
@@ -174,14 +174,14 @@
    "box": "sub",
    "jp": "でしょでしょ[next]実はねえ、こっそり[n]刹那のお母さんのところで修行してきたんだ",
    "whole": "でしょでしょ。　実はねえ、こっそり刹那のお母さんのところで修行してきたんだ",
-   "en": ""
+   "en": "Right? Right?[next]Actually, I snuck off to get some[n]cooking lessons from Setsuna's mom."
   },
   {
    "id": "s2_247_703",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦のお母さんって、何してる人？",
-   "en": ""
+   "en": "What does Kiyoura's mom do?"
   },
   {
    "id": "s2_247_75b",
@@ -189,56 +189,56 @@
    "box": "sub",
    "jp": "うちのお母さんと同じで、ラディッシュっていう[n]ファミレスの会社に勤めてる人なんだけど[next]刹那のお母さんは商品開発っていって[n]料理研究とかしてるの",
    "whole": "うちのお母さんと同じで、ラディッシュっていうファミレスの会社に勤めてる人なんだけど、刹那のお母さんは商品開発っていって、料理研究とかしてるの",
-   "en": ""
+   "en": "She works for the same family restaurant[n]chain as my mom. It's called Radish.[next]Setsuna's mom works in product development.[n]She comes up with new recipes and stuff."
   },
   {
    "id": "s2_247_89f",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s2_247_8bf",
    "speaker": "世界",
    "box": "sub",
    "jp": "そりゃもう、腕前はプロよ。　プロ",
-   "en": ""
+   "en": "She's a real pro in the kitchen. A pro!"
   },
   {
    "id": "s2_247_919",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界が、全部一人で作った？",
-   "en": ""
+   "en": "...Did you make all this yourself, Sekai?"
   },
   {
    "id": "s2_247_96d",
    "speaker": "世界",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_247_993",
    "speaker": "誠",
    "box": "sub",
    "jp": "手伝って貰ったんだ",
-   "en": ""
+   "en": "You had some help."
   },
   {
    "id": "s2_247_9cf",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょ……ちょっとだけね",
-   "en": ""
+   "en": "J-Just a little."
   },
   {
    "id": "s2_247_a15",
    "speaker": "誠",
    "box": "sub",
    "jp": "どのくらい？",
-   "en": ""
+   "en": "How much?"
   },
   {
    "id": "s2_247_a45",
@@ -246,98 +246,98 @@
    "box": "sub",
    "jp": "サンドイッチの仕込みと[n]サラダのドレッシングと盛りつけと……[next]あと、揚げ物は殆どかな",
    "whole": "サンドイッチの仕込みと、サラダのドレッシングと盛りつけと……あと、揚げ物は殆どかな",
-   "en": ""
+   "en": "The prep work for the sandwiches, the[n]salad dressing, arranging everything...[next]And I guess most of the frying."
   },
   {
    "id": "s2_247_b16",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほぼ全てって言うぞ。　それ",
-   "en": ""
+   "en": "That's pretty much everything."
   },
   {
    "id": "s2_247_b62",
    "speaker": "世界",
    "box": "sub",
    "jp": "うぅ……でも、おいしいでしょ",
-   "en": ""
+   "en": "Ugh... But it's good, right?"
   },
   {
    "id": "s2_247_bb4",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　うまい。　楽しみだなー、明日",
-   "en": ""
+   "en": "Yeah. It's good. Can't wait for tomorrow."
   },
   {
    "id": "s2_247_c14",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_247_c36",
    "speaker": "誠",
    "box": "sub",
    "jp": "明日は、その清浦のお母さんに[n]習った腕で、単独チャレンジだろ",
-   "en": ""
+   "en": "Tomorrow you'll try it on your own with[n]what you learned from Kiyoura's mom, right?"
   },
   {
    "id": "s2_247_cc3",
    "speaker": "世界",
    "box": "sub",
    "jp": "いやぁ……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_247_cf1",
    "speaker": "誠",
    "box": "sub",
    "jp": "いやぁじゃなく",
-   "en": ""
+   "en": "Don't give me that \"well.\""
   },
   {
    "id": "s2_247_d25",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s2_247_d4b",
    "speaker": "誠",
    "box": "sub",
    "jp": "笑ってごまかすな",
-   "en": ""
+   "en": "Don't try to laugh it off."
   },
   {
    "id": "s2_247_d83",
    "speaker": "世界",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_247_dad",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、まあ、それは冗談にしても……ホント、うまいよ",
-   "en": ""
+   "en": "Well, all kidding aside... This really is good."
   },
   {
    "id": "s2_247_e29",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_247_e4f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとな",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s2_247_e7b",
@@ -360,42 +360,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ホントはね",
-   "en": ""
+   "en": "The thing is..."
   },
   {
    "id": "s2_247_edd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_247_efd",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、昨日の帰りに元気ないみたいだったから……[n]一緒にいてあげられなくて悪かったなぁと思って",
-   "en": ""
+   "en": "You seemed down on the way home yesterday,[n]Makoto... I felt bad I couldn't stay with you."
   },
   {
    "id": "s2_247_fc8",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの気にするなよ",
-   "en": ""
+   "en": "Don't worry about that."
   },
   {
    "id": "s2_247_1008",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、今もちょっと元気ないし",
-   "en": ""
+   "en": "But you still seem a little down."
   },
   {
    "id": "s2_247_105a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_247_106c",
@@ -403,70 +403,70 @@
    "box": "sub",
    "jp": "何に悩んでるかわかんないけど[n]言いたくなったら、いつでも聞くから",
    "whole": "何に悩んでるかわかんないけど、言いたくなったら、いつでも聞くから",
-   "en": ""
+   "en": "I don't know what's bothering you, but[n]whenever you feel like talking, I'll listen."
   },
   {
    "id": "s2_247_1105",
    "speaker": "誠",
    "box": "sub",
    "jp": "……さんきゅ",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s2_247_1135",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_1157",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……帰るか",
-   "en": ""
+   "en": "*sigh*... Guess I'll head home."
   },
   {
    "id": "s2_247_118b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ。　誠っ",
-   "en": ""
+   "en": "Oh! Makoto!"
   },
   {
    "id": "s2_247_11bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s2_247_11dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、明日暇？",
-   "en": ""
+   "en": "Makoto, are you free tomorrow?"
   },
   {
    "id": "s2_247_120f",
    "speaker": "誠",
    "box": "sub",
    "jp": "明日って、土曜だよな",
-   "en": ""
+   "en": "Tomorrow's Saturday, right?"
   },
   {
    "id": "s2_247_124f",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ。　学校は休みだよ",
-   "en": ""
+   "en": "Yep. No school."
   },
   {
    "id": "s2_247_1295",
    "speaker": "誠",
    "box": "sub",
    "jp": "暇だけど……",
-   "en": ""
+   "en": "I'm free, but..."
   },
   {
    "id": "s2_247_12c5",
@@ -474,259 +474,259 @@
    "box": "sub",
    "jp": "さっき、メール貰ったんだけど[n]今日からうちのお母さんパリに出張なの",
    "whole": "さっき、メール貰ったんだけど、今日からうちのお母さんパリに出張なの",
-   "en": ""
+   "en": "I just got a text from my mom. She's[n]leaving for Paris on business today."
   },
   {
    "id": "s2_247_1362",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s2_247_1382",
    "speaker": "世界",
    "box": "sub",
    "jp": "日曜の夜には帰ってくるらしいんだけど……[n]良かったら、来ない？",
-   "en": ""
+   "en": "She says she'll be back Sunday night... Wanna come over?"
   },
   {
    "id": "s2_247_1415",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_247_1439",
    "speaker": "世界",
    "box": "sub",
    "jp": "うちに",
-   "en": ""
+   "en": "To my place."
   },
   {
    "id": "s2_247_145f",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって、泊まりってことか……？",
-   "en": ""
+   "en": "You mean... stay the night?"
   },
   {
    "id": "s2_247_14b7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_14d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "O-Okay."
   },
   {
    "id": "s2_247_1501",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　学祭前ぐらいから、ずっとバタバタして[n]誠とつき合えてないもんね",
-   "en": ""
+   "en": "Hehe. I've been so busy since right before[n]the festival, I've hardly seen you, Makoto."
   },
   {
    "id": "s2_247_15a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_15c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "それに",
-   "en": ""
+   "en": "Besides..."
   },
   {
    "id": "s2_247_15ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_247_160e",
    "speaker": "世界",
    "box": "sub",
    "jp": "これだけしばらく何もしてないと……[n]誠、浮気しちゃいそう",
-   "en": ""
+   "en": "We haven't done anything in so long...[n]You might just cheat on me, Makoto."
   },
   {
    "id": "s2_247_1695",
    "speaker": "誠",
    "box": "sub",
    "jp": "し、してないって",
-   "en": ""
+   "en": "I-I haven't!"
   },
   {
    "id": "s2_247_16cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "どーだか",
-   "en": ""
+   "en": "Oh, I wonder."
   },
   {
    "id": "s2_247_16f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほ、ホントに",
-   "en": ""
+   "en": "I-I swear!"
   },
   {
    "id": "s2_247_1727",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_247_174d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_176d",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　信じてあげる",
-   "en": ""
+   "en": "Hehe. I'll take your word for it."
   },
   {
    "id": "s2_247_17b3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほっ",
-   "en": ""
+   "en": "Phew."
   },
   {
    "id": "s2_247_17d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、明日来てね",
-   "en": ""
+   "en": "See you at my place tomorrow, then."
   },
   {
    "id": "s2_247_180d",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日から出張じゃないのか？",
-   "en": ""
+   "en": "Isn't your mom leaving today?"
   },
   {
    "id": "s2_247_1859",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日は、刹那が泊まりにくるから",
-   "en": ""
+   "en": "Setsuna's sleeping over tonight."
   },
   {
    "id": "s2_247_18af",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_247_18d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那と３人で泊まりでもいいよ",
-   "en": ""
+   "en": "You could sleep over with me and Setsuna if you want."
   },
   {
    "id": "s2_247_1925",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうのは、お預けくらってるみたいで、辛いからいい",
-   "en": ""
+   "en": "I'll pass. Being that close and having to[n]keep my hands off you would be torture."
   },
   {
    "id": "s2_247_19a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　じゃあね",
-   "en": ""
+   "en": "Ahaha. See you."
   },
   {
    "id": "s2_247_19e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　さよなら",
-   "en": ""
+   "en": "Yeah. Bye."
   },
   {
    "id": "s2_247_1a1b",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界、今日もピュアバーガー行こっ",
-   "en": ""
+   "en": "Sekai, let's go to Pure Burger again today!"
   },
   {
    "id": "s2_247_1a75",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……えっ。　うん",
-   "en": ""
+   "en": "Oh... Huh? Sure."
   },
   {
    "id": "s2_247_1ab3",
    "speaker": "七海",
    "box": "sub",
    "jp": "光と刹那も。　いいよね？",
-   "en": ""
+   "en": "You too, Hikari, Setsuna. Okay?"
   },
   {
    "id": "s2_247_1afd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいけど。　七海、部活は？",
-   "en": ""
+   "en": "Sure. What about practice, Nanami?"
   },
   {
    "id": "s2_247_1b4b",
    "speaker": "七海",
    "box": "sub",
    "jp": "今日は、自主練の日だから",
-   "en": ""
+   "en": "We're supposed to practice on our own today."
   },
   {
    "id": "s2_247_1b95",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そして、自主練をサボって、先輩ににらまれる…と",
-   "en": ""
+   "en": "And then you skip practice and get[n]dirty looks from the upperclassmen..."
   },
   {
    "id": "s2_247_1c0b",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいの。　今日は出たくない日なんだよ",
-   "en": ""
+   "en": "Let 'em. I just don't feel like going today."
   },
   {
    "id": "s2_247_1c6d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいけど",
-   "en": ""
+   "en": "Fine by me."
   },
   {
    "id": "s2_247_1c97",
    "speaker": "世界",
    "box": "sub",
    "jp": "光は？",
-   "en": ""
+   "en": "What about Hikari?"
   },
   {
    "id": "s2_247_1cbd",
@@ -734,133 +734,133 @@
    "box": "sub",
    "jp": "光は当然来なきゃ。[n]今日は光のための対策会議２日目なんだから",
    "whole": "光は当然来なきゃ。　今日は光のための対策会議２日目なんだから",
-   "en": ""
+   "en": "Of course Hikari has to come. It's day[n]two of our strategy meetings for Hikari."
   },
   {
    "id": "s2_247_1d4e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　それは重要だね",
-   "en": ""
+   "en": "Oh. That's important."
   },
   {
    "id": "s2_247_1d90",
    "speaker": "光",
    "box": "sub",
    "jp": "あ……私、今日はパス",
-   "en": ""
+   "en": "Oh... I'll pass today."
   },
   {
    "id": "s2_247_1dd0",
    "speaker": "七海",
    "box": "sub",
    "jp": "えーっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_247_1dfe",
    "speaker": "光",
    "box": "sub",
    "jp": "ちょっと用事あって……ごめん",
-   "en": ""
+   "en": "I've got something to do... Sorry."
   },
   {
    "id": "s2_247_1e4e",
    "speaker": "七海",
    "box": "sub",
    "jp": "しょうがないなぁ……",
-   "en": ""
+   "en": "Oh, well..."
   },
   {
    "id": "s2_247_1e90",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、どうする？",
-   "en": ""
+   "en": "So, what do we do?"
   },
   {
    "id": "s2_247_1ece",
    "speaker": "七海",
    "box": "sub",
    "jp": "光がいなくても行く。　３人で行こうよ",
-   "en": ""
+   "en": "We're going even without Hikari. Let's go, just the three of us."
   },
   {
    "id": "s2_247_1f30",
    "speaker": "世界",
    "box": "sub",
    "jp": "光の話は？",
-   "en": ""
+   "en": "What about Hikari's problem?"
   },
   {
    "id": "s2_247_1f5e",
    "speaker": "七海",
    "box": "sub",
    "jp": "私たちでも出来ることを探してみるのはどう？",
-   "en": ""
+   "en": "How about we see if there's anything we can do on our own?"
   },
   {
    "id": "s2_247_1fcc",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s2_247_1ffa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それより",
-   "en": ""
+   "en": "How about this instead?"
   },
   {
    "id": "s2_247_2024",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　刹那、何かいい考えがあるの？",
-   "en": ""
+   "en": "Oh. Got a better idea, Setsuna?"
   },
   {
    "id": "s2_247_2082",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_20a4",
    "speaker": "七海",
    "box": "sub",
    "jp": "どんな？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_247_20ce",
    "speaker": "刹那",
    "box": "sub",
    "jp": "みんなで、七海の彼氏に、ゲームを見せて貰おう",
-   "en": ""
+   "en": "Let's all go get Nanami's boyfriend to show us his game."
   },
   {
    "id": "s2_247_2140",
    "speaker": "七海",
    "box": "sub",
    "jp": "えぇーっ！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "s2_247_2172",
    "speaker": "世界",
    "box": "sub",
    "jp": "なんだっけ？　パソコンで遊ぶやつ？",
-   "en": ""
+   "en": "What was it again? That game he plays on his computer?"
   },
   {
    "id": "s2_247_21d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_21f2",
@@ -868,63 +868,63 @@
    "box": "sub",
    "jp": "だ、駄目だって！[n]先輩、今日は集中して遊びたいって言ってたもん",
    "whole": "だ、駄目だって！　先輩、今日は集中して遊びたいって言ってたもん",
-   "en": ""
+   "en": "N-No way! Senpai said he wanted to focus on his game today!"
   },
   {
    "id": "s2_247_2287",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ……花山院先輩ですか？",
-   "en": ""
+   "en": "Oh... Is this Kasanoin-senpai?"
   },
   {
    "id": "s2_247_22d1",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_247_22f3",
    "speaker": "刹那",
    "box": "sub",
    "jp": "はぁ…私、七海の友達の清浦といいます",
-   "en": ""
+   "en": "Yes... My name's Kiyoura. I'm a friend of Nanami's."
   },
   {
    "id": "s2_247_2355",
    "speaker": "七海",
    "box": "sub",
    "jp": "何で、刹那が先輩の電話番号知ってるの！？",
-   "en": ""
+   "en": "How come you have Senpai's number, Setsuna?!"
   },
   {
    "id": "s2_247_23bf",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ええ。　七海が先輩の遊んでる[n]ゲームがすごくいいって……[next]ええ。　喜んでました",
-   "en": ""
+   "en": "Yes. Nanami was telling us how great that game you play is...[next]Yes. She really liked it."
   },
   {
    "id": "s2_247_2482",
    "speaker": "七海",
    "box": "sub",
    "jp": "えぇー……",
-   "en": ""
+   "en": "Whaaat..."
   },
   {
    "id": "s2_247_24b0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "はぁ……ええ。　それで……[n]今、七海も一緒なんですけど、私たちも見てみたくて",
-   "en": ""
+   "en": "Uh-huh... Yes. Anyway... Nanami's here[n]with us now, and we'd like to see it too."
   },
   {
    "id": "s2_247_255f",
    "speaker": "七海",
    "box": "sub",
    "jp": "ちょっ……止めてよ！",
-   "en": ""
+   "en": "Hey... Cut it out!"
   },
   {
    "id": "s2_247_25a1",
@@ -932,49 +932,49 @@
    "box": "sub",
    "jp": "いいですか？　はい。　場所は……そうですね。[n]七海と一緒なので判ると思います[next]はい。　じゃ、これから",
    "whole": "いいですか？　はい。　場所は……そうですね。　七海と一緒なので判ると思います。　はい。　じゃ、これから",
-   "en": ""
+   "en": "You don't mind? Okay. Your place... Right.[n]I think we can find it with Nanami here.[next]Okay. We'll head over now."
   },
   {
    "id": "s2_247_2696",
    "speaker": "七海",
    "box": "sub",
    "jp": "刹那っ！",
-   "en": ""
+   "en": "Setsuna!"
   },
   {
    "id": "s2_247_26c0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "花山院先輩、意外といい人っぽい",
-   "en": ""
+   "en": "Kasanoin-senpai seems nicer than I expected."
   },
   {
    "id": "s2_247_2716",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタ、どうして先輩の電話番号知ってんのよっ！",
-   "en": ""
+   "en": "How the heck do you have Senpai's number?!"
   },
   {
    "id": "s2_247_278c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "この間、七海の携帯のアドレス帳コピーさせて貰ったから",
-   "en": ""
+   "en": "I took the liberty of copying the contacts[n]off your phone the other day, Nanami."
   },
   {
    "id": "s2_247_280e",
    "speaker": "七海",
    "box": "sub",
    "jp": "いつ！？",
-   "en": ""
+   "en": "When?!"
   },
   {
    "id": "s2_247_2838",
    "speaker": "刹那",
    "box": "sub",
    "jp": "学祭で、七海が当番サボって[n]先輩とデートしてたときに、携帯置き忘れていたから",
-   "en": ""
+   "en": "Nanami, you left your phone behind when you[n]skipped your festival shift to go out with Senpai."
   },
   {
    "id": "s2_247_28e7",
@@ -982,56 +982,56 @@
    "box": "sub",
    "jp": "…そういえば、あのとき刹那[n]七海に電話したら荷物から携帯の音がして、怒ってたね",
    "whole": "…そういえば、あのとき刹那、七海に電話したら荷物から携帯の音がして、怒ってたね",
-   "en": ""
+   "en": "...Oh, right. Setsuna, you got so mad when you[n]called Nanami and heard her phone in her bag."
   },
   {
    "id": "s2_247_299c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_247_29be",
    "speaker": "七海",
    "box": "sub",
    "jp": "ぐぐ……だからって、酷いよ",
-   "en": ""
+   "en": "Grr... That was still a rotten thing to do!"
   },
   {
    "id": "s2_247_2a0c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "こんなに早く役立てられて良かった",
-   "en": ""
+   "en": "I'm glad it came in handy so soon."
   },
   {
    "id": "s2_247_2a66",
    "speaker": "七海",
    "box": "sub",
    "jp": "うぅー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_247_2a94",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま、まあ……落ち込まないで、七海",
-   "en": ""
+   "en": "H-Hey... Cheer up, Nanami."
   },
   {
    "id": "s2_247_2aee",
    "speaker": "刹那",
    "box": "sub",
    "jp": "先輩の家へ、ＧＯ",
-   "en": ""
+   "en": "Off to Senpai's house we go."
   },
   {
    "id": "s2_247_2b28",
    "speaker": "七海",
    "box": "sub",
    "jp": "はいはい……",
-   "en": ""
+   "en": "Yeah, yeah..."
   }
  ]
 }

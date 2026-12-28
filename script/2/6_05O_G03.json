@@ -37,28 +37,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "放課後、空いてますか？",
-   "en": ""
+   "en": "Are you free after school?"
   },
   {
    "id": "s2_679_d4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_679_e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、誠くんの家に遊びに行きたいです",
-   "en": ""
+   "en": "I'd like to come over to your place today, Makoto-kun."
   },
   {
    "id": "s2_679_14c",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、でも……",
-   "en": ""
+   "en": "But I..."
   },
   {
    "id": "s2_679_17c",
@@ -66,14 +66,14 @@
    "box": "sub",
    "jp": "私、一度着替えてから行きますね[next]週末だし、良かったら土日も[n]ずっと誠くんと過ごしたいです",
    "whole": "私、一度着替えてから行きますね。　週末だし、良かったら土日もずっと誠くんと過ごしたいです",
-   "en": ""
+   "en": "I'll go home and change first, okay?[next]Since it's the weekend, if that's all right with you, I'd love[n]to spend all Saturday and Sunday with you too, Makoto-kun."
   },
   {
    "id": "s2_679_257",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

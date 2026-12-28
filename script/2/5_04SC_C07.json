@@ -5,77 +5,77 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……話って",
-   "en": ""
+   "en": "Um... what did you want to talk about?"
   },
   {
    "id": "s2_301_46",
    "speaker": "七海",
    "box": "sub",
    "jp": "桂って",
-   "en": ""
+   "en": "Hey, Katsura..."
   },
   {
    "id": "s2_301_6c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_301_8e",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤のこと好きなの？",
-   "en": ""
+   "en": "Do you like Itou?"
   },
   {
    "id": "s2_301_d0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_301_fa",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_10e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっ……あの……すっ……",
-   "en": ""
+   "en": "Oh... um... I l-like..."
   },
   {
    "id": "s2_301_158",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_16c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_301_18e",
    "speaker": "七海",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s2_301_1b0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それが何か……？",
-   "en": ""
+   "en": "Is there something wrong with that...?"
   },
   {
    "id": "s2_301_1ea",
@@ -83,126 +83,126 @@
    "box": "sub",
    "jp": "悪いんだけど、伊藤には彼女いるからさ[n]ちょっかい出さないでくれる？",
    "whole": "悪いんだけど、伊藤には彼女いるからさ。　ちょっかい出さないでくれる？",
-   "en": ""
+   "en": "Sorry, but Itou's got a girlfriend.[n]Could you quit making passes at him?"
   },
   {
    "id": "s2_301_289",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_301_2b3",
    "speaker": "七海",
    "box": "sub",
    "jp": "言ってる意味わかるよね",
-   "en": ""
+   "en": "You know what I mean, right?"
   },
   {
    "id": "s2_301_2f9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……いいえ",
-   "en": ""
+   "en": "...No."
   },
   {
    "id": "s2_301_327",
    "speaker": "七海",
    "box": "sub",
    "jp": "あぁ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s2_301_351",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの彼女は……私ですから",
-   "en": ""
+   "en": "Because Makoto-kun's girlfriend... is me."
   },
   {
    "id": "s2_301_3a3",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタの脳内彼氏の話してんじゃないんだよ！",
-   "en": ""
+   "en": "I'm not talking about the boyfriend you made up in your head!"
   },
   {
    "id": "s2_301_411",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんも、私が彼女だって……言ってくれます",
-   "en": ""
+   "en": "Makoto-kun will tell you himself... that I'm his girlfriend."
   },
   {
    "id": "s2_301_47f",
    "speaker": "七海",
    "box": "sub",
    "jp": "マジで言ってんの？",
-   "en": ""
+   "en": "Are you serious?"
   },
   {
    "id": "s2_301_4bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_301_4df",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_4f3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "他に用がなければ、失礼します",
-   "en": ""
+   "en": "If that's all, please excuse me."
   },
   {
    "id": "s2_301_545",
    "speaker": "七海",
    "box": "sub",
    "jp": "まだ話は終わってない",
-   "en": ""
+   "en": "I'm not done talking."
   },
   {
    "id": "s2_301_587",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_59b",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタ、いつ伊藤に取り入ったの？",
-   "en": ""
+   "en": "When did you worm your way into Itou's good graces?"
   },
   {
    "id": "s2_301_5f5",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_609",
    "speaker": "七海",
    "box": "sub",
    "jp": "私のみたところだと、学祭のちょっと前ぐらいからでしょ",
-   "en": ""
+   "en": "From what I've seen, it was a little before the festival, right?"
   },
   {
    "id": "s2_301_68b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "答えたくありません",
-   "en": ""
+   "en": "I'd rather not answer that."
   },
   {
    "id": "s2_301_6c9",
@@ -210,14 +210,14 @@
    "box": "sub",
    "jp": "まあ、いいけど……伊藤がつき合ってる子は[n]アンタじゃないってことだけは確かだから",
    "whole": "まあ、いいけど……伊藤がつき合ってる子は、アンタじゃないってことだけは確かだから",
-   "en": ""
+   "en": "Well, whatever... One thing I know for sure[n]is you're not the girl Itou's going out with."
   },
   {
    "id": "s2_301_782",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どういうことですか？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "s2_301_7c4",
@@ -225,14 +225,14 @@
    "box": "sub",
    "jp": "伊藤のこと、入学式のころからずっと好きで[n]アンタが知り合うより前からつき合ってる子がいるんだよ",
    "whole": "伊藤のこと、入学式のころからずっと好きで、アンタが知り合うより前からつき合ってる子がいるんだよ",
-   "en": ""
+   "en": "She's liked Itou since the entrance ceremony,[n]and they were dating before you even met him."
   },
   {
    "id": "s2_301_899",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘です",
-   "en": ""
+   "en": "That's a lie."
   },
   {
    "id": "s2_301_8bf",
@@ -240,14 +240,14 @@
    "box": "sub",
    "jp": "その子、普段は明るいクセに、引っ込み思案だから[n]いざとなると臆病になって……[next]だから、私が出てきてるんだけどさ",
    "whole": "その子、普段は明るいクセに、引っ込み思案だから、いざとなると臆病になって……だから、私が出てきてるんだけどさ",
-   "en": ""
+   "en": "She's usually pretty cheerful, but she's shy, so[n]when it comes down to it, she gets scared...[next]That's why I'm here talking to you."
   },
   {
    "id": "s2_301_9c4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その人に頼まれて来たんですか？",
-   "en": ""
+   "en": "Did she ask you to come talk to me?"
   },
   {
    "id": "s2_301_a1a",
@@ -255,21 +255,21 @@
    "box": "sub",
    "jp": "まさか。[next]そいつは、むしろアンタみたいな泥棒猫が来たら[n]しょうがないって譲っちゃうぐらいのお人好しだからね",
    "whole": "まさか。　そいつは、むしろアンタみたいな泥棒猫が来たら、しょうがないって譲っちゃうぐらいのお人好しだからね",
-   "en": ""
+   "en": "Of course not.[next]She's so nice she'd just say, \"Oh, well,\"[n]and let a man-stealer like you have him."
   },
   {
    "id": "s2_301_b19",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_b2d",
    "speaker": "七海",
    "box": "sub",
    "jp": "だけど、そんなことさせないからね",
-   "en": ""
+   "en": "But I'm not gonna let her do that."
   },
   {
    "id": "s2_301_b87",
@@ -277,7 +277,7 @@
    "box": "sub",
    "jp": "……誰なんですか[n]その、誠くんとつき合ってるつもりの子",
    "whole": "……誰なんですか。　その、誠くんとつき合ってるつもりの子",
-   "en": ""
+   "en": "...Who is she? This girl who thinks[n]she's going out with Makoto-kun?"
   },
   {
    "id": "s2_301_c0e",
@@ -285,35 +285,35 @@
    "box": "sub",
    "jp": "つもりじゃないって言ってんでしょ！[n]つき合ってるんだよ！",
    "whole": "つもりじゃないって言ってんでしょ！　つき合ってるんだよ！",
-   "en": ""
+   "en": "I'm telling you, she doesn't just[n]think she is! They ARE going out!"
   },
   {
    "id": "s2_301_c97",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_cab",
    "speaker": "七海",
    "box": "sub",
    "jp": "……聞いてどうするの",
-   "en": ""
+   "en": "...What are you gonna do if I tell you?"
   },
   {
    "id": "s2_301_ced",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その子に、諦めるように頼みます",
-   "en": ""
+   "en": "I'll ask her to give up on him."
   },
   {
    "id": "s2_301_d43",
    "speaker": "七海",
    "box": "sub",
    "jp": "ふざけんな！",
-   "en": ""
+   "en": "You've gotta be kidding me!"
   },
   {
    "id": "s2_301_d75",
@@ -321,7 +321,7 @@
    "box": "sub",
    "jp": "……少なくとも[n]誠くんがその子を誤解させたんだとしたら[next]私も謝るぐらいはしたいです",
    "whole": "……少なくとも、誠くんがその子を誤解させたんだとしたら、私も謝るぐらいはしたいです",
-   "en": ""
+   "en": "...At the very least, if Makoto-kun gave her the wrong idea...[next]I'd like to apologize to her, too."
   },
   {
    "id": "s2_301_e44",
@@ -329,7 +329,7 @@
    "box": "sub",
    "jp": "……アンタ、ホントに救いがたいバカなんだね[next]中学のときから、ムカついてたけど[n]ここまでとは思わなかった",
    "whole": "……アンタ、ホントに救いがたいバカなんだね。　中学のときから、ムカついてたけど、ここまでとは思わなかった",
-   "en": ""
+   "en": "...You really are a hopeless idiot, aren't you?[next]You've been getting on my nerves since middle[n]school, but I didn't think you were this bad."
   },
   {
    "id": "s2_301_f3d",
@@ -337,84 +337,84 @@
    "box": "sub",
    "jp": "私も、甘露寺さんが[n]いもしない彼女をでっちあげて[next]私と彼の邪魔をするなんて思いませんでした",
    "whole": "私も、甘露寺さんが、いもしない彼女をでっちあげて、私と彼の邪魔をするなんて思いませんでした",
-   "en": ""
+   "en": "And I never thought you'd make up a girlfriend[n]who doesn't even exist, Kanroji-san...[next]just to come between the two of us."
   },
   {
    "id": "s2_301_101c",
    "speaker": "七海",
    "box": "sub",
    "jp": "あぁ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s2_301_1046",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_105a",
    "speaker": "七海",
    "box": "sub",
    "jp": "はっ",
-   "en": ""
+   "en": "Hah."
   },
   {
    "id": "s2_301_107c",
    "speaker": "七海",
    "box": "sub",
    "jp": "そんなに知りたいなら、教えてあげる",
-   "en": ""
+   "en": "If you wanna know that badly, I'll tell you."
   },
   {
    "id": "s2_301_10da",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_301_10fc",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界。　西園寺世界だよ",
-   "en": ""
+   "en": "Sekai. Sekai Saionji."
   },
   {
    "id": "s2_301_1142",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s2_301_116c",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタも、昼に見てるでしょ。　伊藤の隣の席の",
-   "en": ""
+   "en": "You've seen her at lunch, right? She sits next to Itou."
   },
   {
    "id": "s2_301_11de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘ですよ……[n]だって、西園寺さんは、私に、誠くんとつき合えって……",
-   "en": ""
+   "en": "That can't be true... Saionji-san told[n]me I should go out with Makoto-kun..."
   },
   {
    "id": "s2_301_1279",
    "speaker": "七海",
    "box": "sub",
    "jp": "言うわけないだろ",
-   "en": ""
+   "en": "No way she'd say that."
   },
   {
    "id": "s2_301_12b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言ったんです……本当です……",
-   "en": ""
+   "en": "She did... She really did..."
   },
   {
    "id": "s2_301_1305",
@@ -422,14 +422,14 @@
    "box": "sub",
    "jp": "世界のことだから……アンタが伊藤を好きって言って[next]途端に弱気になって、譲らなきゃって[n]思ったのかもしれないけど……",
    "whole": "世界のことだから……アンタが伊藤を好きって言って、途端に弱気になって、譲らなきゃって思ったのかもしれないけど……",
-   "en": ""
+   "en": "Knowing Sekai... the minute you told her you liked Itou,[next]maybe she lost her nerve and figured she had to back off..."
   },
   {
    "id": "s2_301_1412",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘ですよ……西園寺さんがつき合ってたなんて……",
-   "en": ""
+   "en": "That can't be true... Saionji-san was going out with him...?"
   },
   {
    "id": "s2_301_1488",
@@ -437,14 +437,14 @@
    "box": "sub",
    "jp": "嘘じゃない。　私や世界の友達はみんな知ってるよ[n]あの子が伊藤を好きなこと",
    "whole": "嘘じゃない。　私や世界の友達はみんな知ってるよ。　あの子が伊藤を好きなこと",
-   "en": ""
+   "en": "It's true. I know Sekai likes Itou, and so do all her friends."
   },
   {
    "id": "s2_301_1533",
    "speaker": "言葉",
    "box": "sub",
    "jp": "違います……誤解ですよ……",
-   "en": ""
+   "en": "No... You've got it all wrong..."
   },
   {
    "id": "s2_301_1581",
@@ -452,84 +452,84 @@
    "box": "sub",
    "jp": "誤解じゃないって言ってんだろっ！　世界はね！[n]伊藤の家にしょっちゅう泊まりに行ってるぐらいだよっ！[next]男女二人で一晩過ごすって意味は、判る？",
    "whole": "誤解じゃないって言ってんだろっ！　世界はね！　伊藤の家にしょっちゅう泊まりに行ってるぐらいだよっ！　男女二人で一晩過ごすって意味は、判る？",
-   "en": ""
+   "en": "I told you, there's no misunderstanding! Sekai[n]spends the night at Itou's place all the time![next]You know what it means when a guy and[n]a girl spend the night alone together?"
   },
   {
    "id": "s2_301_16c0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "や……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_301_16e6",
    "speaker": "七海",
    "box": "sub",
    "jp": "もう半同棲してるような二人の[n]どこが誤解だって言うのよ",
-   "en": ""
+   "en": "They're practically living together.[n]What have I got wrong about that?"
   },
   {
    "id": "s2_301_1769",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって……誠くん、毎晩メールで、おやすみって……",
-   "en": ""
+   "en": "But... Makoto-kun texts me good night every night..."
   },
   {
    "id": "s2_301_17e3",
    "speaker": "七海",
    "box": "sub",
    "jp": "知らないよ。　そんなの",
-   "en": ""
+   "en": "How should I know about that?"
   },
   {
    "id": "s2_301_1829",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うそですよ……誠くんは……",
-   "en": ""
+   "en": "It can't be true... Makoto-kun..."
   },
   {
    "id": "s2_301_1877",
    "speaker": "七海",
    "box": "sub",
    "jp": "とにかく、そういうことだから",
-   "en": ""
+   "en": "Anyway, that's how it is."
   },
   {
    "id": "s2_301_18c9",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_18dd",
    "speaker": "七海",
    "box": "sub",
    "jp": "忠告はしたからね。　今度近づいたら、容赦しないから",
-   "en": ""
+   "en": "You've been warned. Go near him[n]again and I won't go easy on you."
   },
   {
    "id": "s2_301_195b",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_301_196f",
    "speaker": "七海",
    "box": "sub",
    "jp": "ふん",
-   "en": ""
+   "en": "Hmph."
   },
   {
    "id": "s2_301_1991",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと西園寺さんが……？",
-   "en": ""
+   "en": "Makoto-kun and Saionji-san...?"
   }
  ]
 }

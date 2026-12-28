@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s1_400_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんまで",
-   "en": ""
+   "en": "You too, Makoto-kun?"
   },
   {
    "id": "s1_400_62",
@@ -20,63 +20,63 @@
    "box": "sub",
    "jp": "妹さんが、こんなに遊びたがってるんだから[next]あんまり邪険にしてもかわいそうだって",
    "whole": "妹さんが、こんなに遊びたがってるんだから、あんまり邪険にしてもかわいそうだって",
-   "en": ""
+   "en": "Your little sister really wants to play with us.[next]I'd feel bad brushing her off like that."
   },
   {
    "id": "s1_400_128",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うぅ……誠くん甘いよ",
-   "en": ""
+   "en": "Ooh... You're too soft on her, Makoto-kun."
   },
   {
    "id": "s1_400_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな。　まぁ、俺、止にも甘いしなぁ……[next]そうかもしれない",
-   "en": ""
+   "en": "Am I? Well, I'm pretty soft on Itaru, too...[next]Maybe I am."
   },
   {
    "id": "s1_400_20a",
    "speaker": "心",
    "box": "sub",
    "jp": "止って誰？",
-   "en": ""
+   "en": "Who's Itaru?"
   },
   {
    "id": "s1_400_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ、俺の妹",
-   "en": ""
+   "en": "Oh, my little sister."
   },
   {
    "id": "s1_400_266",
    "speaker": "心",
    "box": "sub",
    "jp": "へぇ。　妹いるんだ！　ねっ、私と年近い？",
-   "en": ""
+   "en": "Wow, you have a little sister! Hey, is she about my age?"
   },
   {
    "id": "s1_400_2ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "心ちゃんよりは、全然ちっちゃいよ",
-   "en": ""
+   "en": "She's a lot younger than you, Kokoro-chan."
   },
   {
    "id": "s1_400_326",
    "speaker": "心",
    "box": "log",
    "jp": "……っ",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s1_400_33a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　どうかした？",
-   "en": ""
+   "en": "Hmm? What's wrong?"
   },
   {
    "id": "s1_400_376",
@@ -84,35 +84,35 @@
    "box": "sub",
    "jp": "ねっ！　お姉ちゃんっ！　心ちゃん、だって！[next]うわーうわー",
    "whole": "ねっ！　お姉ちゃんっ！　心ちゃん、だって！　うわーうわー",
-   "en": ""
+   "en": "Hey! Big Sis! He called me Kokoro-chan![next]Wow! Wow!"
   },
   {
    "id": "s1_400_410",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　え？　え？",
-   "en": ""
+   "en": "Huh? Huh? Huh?"
   },
   {
    "id": "s1_400_448",
    "speaker": "心",
    "box": "sub",
    "jp": "感激だよぉ～！　お姉ちゃんの彼氏いい人だぁ～",
-   "en": ""
+   "en": "I'm so happy! Your boyfriend's such a nice guy, Big Sis!"
   },
   {
    "id": "s1_400_4b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと……？",
-   "en": ""
+   "en": "Um...?"
   },
   {
    "id": "s1_400_4e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう……",
-   "en": ""
+   "en": "Oh, honestly..."
   }
  ]
 }

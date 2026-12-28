@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もう別れたから",
-   "en": ""
+   "en": "We already broke up."
   },
   {
    "id": "s1_583_44",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s1_583_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんか、うまくいかなくてさ",
-   "en": ""
+   "en": "Things just weren't working out."
   },
   {
    "id": "s1_583_ba",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うまくいかなくてって……[next]ちょっとケンカしただけだろ？",
-   "en": ""
+   "en": "What do you mean, things weren't working out...?[next]You just had a little fight, right?"
   },
   {
    "id": "s1_583_150",
    "speaker": "誠",
    "box": "sub",
    "jp": "ケンカっていうか、気持ちがすれちが……[next]って、なんでお前がそんなこと知ってんだよ！？",
-   "en": ""
+   "en": "It wasn't really a fight. We just weren't on the same—[next]Hey, how do you know about that!?"
   },
   {
    "id": "s1_583_220",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "んなことはどうでもいいだろ！[next]いいか？　ケンカってのは[n]お互いの距離が近いからするもんだろ",
    "whole": "んなことはどうでもいいだろ！　いいか？　ケンカってのは、お互いの距離が近いからするもんだろ",
-   "en": ""
+   "en": "Who cares about that!?[next]Listen, you know why couples[n]fight? It's because they're close!"
   },
   {
    "id": "s1_583_2ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……かな？",
-   "en": ""
+   "en": "You... think so?"
   },
   {
    "id": "s1_583_333",
@@ -56,84 +56,84 @@
    "box": "sub",
    "jp": "一度や二度、ケンカして気まずくなったからって[n]ハイ別れましょうってのは、ダメだろ！",
    "whole": "一度や二度、ケンカして気まずくなったからって、ハイ別れましょうってのは、ダメだろ！",
-   "en": ""
+   "en": "You can't just go, \"Let's break up,\" because[n]things got awkward after a fight or two!"
   },
   {
    "id": "s1_583_3f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_583_418",
    "speaker": "泰介",
    "box": "sub",
    "jp": "男だったら、彼女の立場にもなって考えてやれ",
-   "en": ""
+   "en": "Be a man and try to see things from her side, too."
   },
   {
    "id": "s1_583_486",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……そうだな",
-   "en": ""
+   "en": "Yeah... You're right."
   },
   {
    "id": "s1_583_4be",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いいか！　お前は仲直りしろ！",
-   "en": ""
+   "en": "Listen up! Go make up with her!"
   },
   {
    "id": "s1_583_510",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか……考えておくよ",
-   "en": ""
+   "en": "O-Okay... I'll think about it."
   },
   {
    "id": "s1_583_55c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "考えるだけじゃない。　実行だ！　いいな！",
-   "en": ""
+   "en": "Don't just think about it. Do it! Got it?"
   },
   {
    "id": "s1_583_5c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった。　仲直りする",
-   "en": ""
+   "en": "Okay. I'll make up with her."
   },
   {
    "id": "s1_583_60a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よし。　それで、だ",
-   "en": ""
+   "en": "Good. Now, where were we?"
   },
   {
    "id": "s1_583_648",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　何の話だったか",
-   "en": ""
+   "en": "Oh, yeah. What were we talking about?"
   },
   {
    "id": "s1_583_68c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺が、西園寺を学祭に誘うって話だよ",
-   "en": ""
+   "en": "Me asking Saionji to the festival."
   },
   {
    "id": "s1_583_6ea",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_583_6fe",
@@ -141,14 +141,14 @@
    "box": "sub",
    "jp": "ま、俺は俺で頑張るから[next]お前も彼女と仲直り頑張れ",
    "whole": "ま、俺は俺で頑張るから。　お前も彼女と仲直り頑張れ",
-   "en": ""
+   "en": "Well, I'll give it my best shot.[next]You do your best to make up with your girlfriend, too."
   },
   {
    "id": "s1_583_78c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s1_583_7bc",
@@ -156,21 +156,21 @@
    "box": "sub",
    "jp": "はぁ。　言うだけ言ったら、すっきりした[n]じゃあ、明日な",
    "whole": "はぁ。　言うだけ言ったら、すっきりした。　じゃあ、明日な",
-   "en": ""
+   "en": "Ahh. Feels good to get that off my chest. See you tomorrow."
   },
   {
    "id": "s1_583_843",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　明日……",
-   "en": ""
+   "en": "Yeah. See you tomorrow..."
   },
   {
    "id": "s1_583_87b",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

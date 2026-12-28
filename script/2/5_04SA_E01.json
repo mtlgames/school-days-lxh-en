@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなことない",
-   "en": ""
+   "en": "Not really."
   },
   {
    "id": "s2_150_44",
    "speaker": "泰介",
    "box": "sub",
    "jp": "謙遜するなって",
-   "en": ""
+   "en": "Come on, don't be so modest."
   },
   {
    "id": "s2_150_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "してない",
-   "en": ""
+   "en": "I'm not."
   },
   {
    "id": "s2_150_a2",
@@ -27,28 +27,28 @@
    "box": "sub",
    "jp": "なぁ。　頼みがあるんだって。[n]聞いてくれよ",
    "whole": "なぁ。　頼みがあるんだって。　聞いてくれよ",
-   "en": ""
+   "en": "Look, I need a favor. Hear me out, will you?"
   },
   {
    "id": "s2_150_10f",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　頼みって",
-   "en": ""
+   "en": "What's this favor?"
   },
   {
    "id": "s2_150_14b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "聞いてくれるか！？",
-   "en": ""
+   "en": "You'll do it!?"
   },
   {
    "id": "s2_150_189",
    "speaker": "誠",
    "box": "sub",
    "jp": "内容による",
-   "en": ""
+   "en": "Depends on what it is."
   }
  ]
 }

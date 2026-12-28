@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉に、ちゃんと言うよ",
-   "en": ""
+   "en": "I'll tell Kotonoha the truth."
   },
   {
    "id": "s1_296_54",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, you should."
   },
   {
    "id": "s1_296_7e",
@@ -20,42 +20,42 @@
    "box": "sub",
    "jp": "言葉は怒るかもしれないけど[n]俺の本当の気持ちを伝えなくちゃ",
    "whole": "言葉は怒るかもしれないけど、俺の本当の気持ちを伝えなくちゃ",
-   "en": ""
+   "en": "Kotonoha might get mad, but I've[n]got to tell her how I really feel."
   },
   {
    "id": "s1_296_109",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も、一緒に言う",
-   "en": ""
+   "en": "I'll tell her with you."
   },
   {
    "id": "s1_296_143",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_296_163",
    "speaker": "世界",
    "box": "sub",
    "jp": "私が、桂さんを紹介して……[next]こんなことになっちゃったんだもん",
-   "en": ""
+   "en": "I'm the one who introduced you to Katsura-san...[next]and look how things turned out."
   },
   {
    "id": "s1_296_205",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_296_217",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいでしょ？",
-   "en": ""
+   "en": "That's okay, right?"
   }
  ]
 }

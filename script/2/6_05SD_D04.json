@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_825_22",
@@ -28,21 +28,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……私のこと嫌いなの？",
-   "en": ""
+   "en": "Makoto... do you hate me?"
   },
   {
    "id": "s2_825_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……俺のこと好きなら、どうして、[n]転校のこと、もっと早く教えてくれなかったんだよ",
-   "en": ""
+   "en": "Sekai... if you love me, why didn't you tell[n]me sooner you were changing schools?"
   },
   {
    "id": "s2_825_171",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは……急に決まったから",
-   "en": ""
+   "en": "Well... it was decided all of a sudden."
   },
   {
    "id": "s2_825_1bf",
@@ -50,28 +50,28 @@
    "box": "sub",
    "jp": "嘘つけ。[n]清浦は、学祭よりずっと前から決まってたって言ってたぞ",
    "whole": "嘘つけ。　清浦は、学祭よりずっと前から決まってたって言ってたぞ",
-   "en": ""
+   "en": "That's a lie. Kiyoura said it was[n]settled long before the festival."
   },
   {
    "id": "s2_825_252",
    "speaker": "世界",
    "box": "sub",
    "jp": "違う……そんなことない……",
-   "en": ""
+   "en": "No... that's not true..."
   },
   {
    "id": "s2_825_2a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦が嘘つく理由なんてないだろ",
-   "en": ""
+   "en": "What reason would Kiyoura have to lie?"
   },
   {
    "id": "s2_825_2f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "あるよ……だって、刹那は入学式のときからずっと……",
-   "en": ""
+   "en": "She has one... Ever since the[n]entrance ceremony, Setsuna's been..."
   },
   {
    "id": "s2_825_372",
@@ -134,14 +134,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ずっと？",
-   "en": ""
+   "en": "Been what?"
   },
   {
    "id": "s2_825_641",
    "speaker": "世界",
    "box": "sub",
    "jp": "…何でもない",
-   "en": ""
+   "en": "...Nothing."
   },
   {
    "id": "s2_825_673",
@@ -149,210 +149,210 @@
    "box": "sub",
    "jp": "……とにかく、清浦が言ったように[next]お前が俺のことなんか忘れて[n]転校するって言ってるんだったら、俺は……",
    "whole": "……とにかく、清浦が言ったように、お前が俺のことなんか忘れて転校するって言ってるんだったら、俺は……",
-   "en": ""
+   "en": "...Anyway, if it's like Kiyoura said...[next]if you're saying you're gonna forget all[n]about me and change schools, then I..."
   },
   {
    "id": "s2_825_766",
    "speaker": "世界",
    "box": "sub",
    "jp": "言ってないっ！　そんなこと言うわけないよ……！",
-   "en": ""
+   "en": "I didn't say that! I'd never say anything like that...!"
   },
   {
    "id": "s2_825_7dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、転校するだろっ！",
-   "en": ""
+   "en": "But you're still changing schools!"
   },
   {
    "id": "s2_825_820",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_825_846",
    "speaker": "誠",
    "box": "sub",
    "jp": "だったら……しょうがないだろ",
-   "en": ""
+   "en": "Then... there's nothing we can do."
   },
   {
    "id": "s2_825_896",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那のこと、好き？",
-   "en": ""
+   "en": "Do you like Setsuna?"
   },
   {
    "id": "s2_825_8d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ……判らないよ",
-   "en": ""
+   "en": "I don't... know yet."
   },
   {
    "id": "s2_825_910",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きじゃないの？",
-   "en": ""
+   "en": "You don't like her?"
   },
   {
    "id": "s2_825_94a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつ、世界がいなくなったら……[n]その寂しさを埋めてあげるって……そう言われただけだよ",
-   "en": ""
+   "en": "She just said once you're gone, Sekai... she'd[n]make sure I didn't feel so lonely. That's all."
   },
   {
    "id": "s2_825_a0b",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s2_825_a31",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、まだ実感ないし……",
-   "en": ""
+   "en": "So it hasn't really sunk in yet..."
   },
   {
    "id": "s2_825_a7d",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、私が転校したらつき合うの？",
-   "en": ""
+   "en": "So once I change schools, are you gonna go out with her?"
   },
   {
    "id": "s2_825_adb",
    "speaker": "誠",
    "box": "sub",
    "jp": "……かもしれない",
-   "en": ""
+   "en": "...Maybe."
   },
   {
    "id": "s2_825_b13",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだよ！　つき合っちゃやだ！",
-   "en": ""
+   "en": "No! Don't go out with her!"
   },
   {
    "id": "s2_825_b65",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_825_b77",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ぉ……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_825_ba1",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_825_bb3",
    "speaker": "世界",
    "box": "sub",
    "jp": "キス……して……",
-   "en": ""
+   "en": "Kiss me... please..."
   },
   {
    "id": "s2_825_bee",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_825_c16",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねぇ……して、お願い…",
-   "en": ""
+   "en": "Come on... kiss me, please..."
   },
   {
    "id": "s2_825_c5c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_825_c6e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……？",
-   "en": ""
+   "en": "Makoto...?"
   },
   {
    "id": "s2_825_c98",
    "speaker": "誠",
    "box": "sub",
    "jp": "……やめとくよ",
-   "en": ""
+   "en": "...I'd better not."
   },
   {
    "id": "s2_825_ccc",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s2_825_cf2",
    "speaker": "誠",
    "box": "sub",
    "jp": "転校していなくなるヤツとしても、しょうがないよ",
-   "en": ""
+   "en": "What's the point of kissing someone[n]who's changing schools and going away?"
   },
   {
    "id": "s2_825_d66",
    "speaker": "世界",
    "box": "sub",
    "jp": "やぁ……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_825_d90",
    "speaker": "誠",
    "box": "sub",
    "jp": "忘れられなくなったら……[n]それはそれで辛いだろ。　お互い",
-   "en": ""
+   "en": "If we can't forget each other... that's[n]gonna hurt, too. For both of us."
   },
   {
    "id": "s2_825_e15",
    "speaker": "世界",
    "box": "sub",
    "jp": "辛くないよ……",
-   "en": ""
+   "en": "It wouldn't hurt..."
   },
   {
    "id": "s2_825_e4b",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界はそうかもしれないけど",
-   "en": ""
+   "en": "Maybe not for you, Sekai."
   },
   {
    "id": "s2_825_e97",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ぉ……ねぇ……誠ぉ……っ",
-   "en": ""
+   "en": "Makoto... please... Makoto...!"
   }
  ]
 }

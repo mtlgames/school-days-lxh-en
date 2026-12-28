@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "みんなで行く",
-   "en": ""
+   "en": "We'll all go."
   },
   {
    "id": "s2_173_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_173_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "チケットをもう一枚買えば行けるわけだしな",
-   "en": ""
+   "en": "All we have to do is buy one more ticket."
   },
   {
    "id": "s2_173_d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういえば、そうだね",
-   "en": ""
+   "en": "Oh, yeah. I guess you're right."
   },
   {
    "id": "s2_173_118",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "泰介は、うまく黒田を誘うように誘導するから[n]世界は泰介が連れてくる女子と泰介を引き離すのを頼むな",
    "whole": "泰介は、うまく黒田を誘うように誘導するから、世界は泰介が連れてくる女子と泰介を引き離すのを頼むな",
-   "en": ""
+   "en": "I'll steer Taisuke into asking Kuroda. Sekai, keep[n]Taisuke away from the girl he brings, okay?"
   },
   {
    "id": "s2_173_1ef",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

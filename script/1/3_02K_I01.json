@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_238_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_238_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "メール見ました",
-   "en": ""
+   "en": "I read your text."
   },
   {
    "id": "s1_238_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_238_aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "これって……",
-   "en": ""
+   "en": "What does this mean...?"
   },
   {
    "id": "s1_238_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "色々考えたんだ。　それで……",
-   "en": ""
+   "en": "I gave it a lot of thought. And..."
   },
   {
    "id": "s1_238_12c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_238_140",
@@ -55,21 +55,21 @@
    "box": "sub",
    "jp": "しばらく、距離を置いた方がいいと思ったんだ[next]俺たちは",
    "whole": "しばらく、距離を置いた方がいいと思ったんだ。　俺たちは",
-   "en": ""
+   "en": "I thought it'd be better to spend some time apart.[next]For the two of us."
   },
   {
    "id": "s1_238_1d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_238_202",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、このままじゃ言葉の嫌うことばかりして[n]傷つけるだけだし、言葉だって……",
-   "en": ""
+   "en": "If we go on like this, I'll just keep doing things[n]you hate and hurting you, Kotonoha. And you..."
   },
   {
    "id": "s1_238_2af",
@@ -77,7 +77,7 @@
    "box": "sub",
    "jp": "そんなこと……ないです[n]少し、時間があれば、私たちきっと……",
    "whole": "そんなこと……ないです。　少し、時間があれば、私たちきっと……",
-   "en": ""
+   "en": "That's... not true. If we just had[n]a little time, I'm sure we could..."
   },
   {
    "id": "s1_238_342",
@@ -85,41 +85,41 @@
    "box": "sub",
    "jp": "時間が解決するかとも思ったけど……[next]時間が経って、お互いが分かり合うには[n]距離も必要だって思う",
    "whole": "時間が解決するかとも思ったけど……時間が経って、お互いが分かり合うには、距離も必要だって思う",
-   "en": ""
+   "en": "I thought maybe time would take care of it, too...[next]But I think we need some space, too, if we're[n]gonna understand each other better over time."
   },
   {
    "id": "s1_238_425",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで……",
-   "en": ""
+   "en": "So...?"
   },
   {
    "id": "s1_238_453",
    "speaker": "誠",
    "box": "sub",
    "jp": "しばらく、会わないようにしよう",
-   "en": ""
+   "en": "Let's not see each other for a while."
   },
   {
    "id": "s1_238_4a7",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_238_4bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "……さよなら",
-   "en": ""
+   "en": "...Goodbye."
   },
   {
    "id": "s1_238_e2e",
    "box": "title",
    "jp": "3話｢すれ違う想い｣",
-   "en": ""
+   "en": "Episode 3: Missed Connections"
   }
  ]
 }

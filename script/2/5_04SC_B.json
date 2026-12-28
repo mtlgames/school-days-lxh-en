@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の家って……お風呂は広いよね",
-   "en": ""
+   "en": "You know, Makoto... you've got a really big tub."
   },
   {
    "id": "s2_288_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　それ、母さんの趣味",
-   "en": ""
+   "en": "Yeah. That's my mom's thing."
   },
   {
    "id": "s2_288_b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "はー……いい趣味だ",
-   "en": ""
+   "en": "Ahh... She's got good taste."
   },
   {
    "id": "s2_288_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかなあ",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_288_11c",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "うち、お風呂すっごく狭いの。[n]一人で入るのもやっとのスペースだもん。[next]あー……いいお湯",
    "whole": "うち、お風呂すっごく狭いの。　一人で入るのもやっとのスペースだもん。　あー……いいお湯",
-   "en": ""
+   "en": "Our tub's so tiny. There's barely enough room for one person.[next]Ahh... This feels so good."
   },
   {
    "id": "s2_288_1f3",
@@ -42,56 +42,56 @@
    "box": "sub",
    "jp": "それはいいけどさ、いい加減あがってきたらどうだ？[n]結構な時間、入ってるだろ",
    "whole": "それはいいけどさ、いい加減あがってきたらどうだ？　結構な時間、入ってるだろ",
-   "en": ""
+   "en": "That's great, but don't you think it's time[n]you got out? You've been in there a while."
   },
   {
    "id": "s2_288_29e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん～、もう少し。　はぁ～、極楽極楽",
-   "en": ""
+   "en": "Mmm, just a little longer. Ahh... This is heaven. Pure heaven."
   },
   {
    "id": "s2_288_2fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく、何しに来たんだよ。　家は銭湯じゃないぞ",
-   "en": ""
+   "en": "Seriously, what'd you come over[n]for? This isn't a public bathhouse."
   },
   {
    "id": "s2_288_370",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは、ゴメンゴメン。　でも、もうちょっと～",
-   "en": ""
+   "en": "Ahaha, sorry, sorry. Just a little longer, though!"
   },
   {
    "id": "s2_288_3e2",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　お風呂もご飯もいただいちゃったし……[n]すっかり遅くなっちゃったね",
-   "en": ""
+   "en": "Hehe. You let me take a bath and fed[n]me dinner... Look how late it's gotten."
   },
   {
    "id": "s2_288_48d",
    "speaker": "誠",
    "box": "sub",
    "jp": "大丈夫か？　こんな時間になっちゃって……[n]なんなら、泊まっていけば？",
-   "en": ""
+   "en": "You gonna be okay? It's pretty late...[n]You could stay the night if you want."
   },
   {
    "id": "s2_288_52a",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　今日は、お母さん帰って来るから",
-   "en": ""
+   "en": "No. Mom's coming home tonight."
   },
   {
    "id": "s2_288_594",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s2_288_5b8",
@@ -99,14 +99,14 @@
    "box": "sub",
    "jp": "誠、料理上手いよねー[n]今日はデザートまで作ってもらっちゃって",
    "whole": "誠、料理上手いよねー。　今日はデザートまで作ってもらっちゃって",
-   "en": ""
+   "en": "You're such a good cook, Makoto.[n]You even made me dessert today."
   },
   {
    "id": "s2_288_64b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ババロアなんて、簡単に作れるもんだし",
-   "en": ""
+   "en": "Bavarian cream's easy to make."
   },
   {
    "id": "s2_288_6ab",
@@ -114,42 +114,42 @@
    "box": "sub",
    "jp": "簡単じゃないよー。[n]あんなにおいしいババロアはなかなか食べられないね",
    "whole": "簡単じゃないよー。　あんなにおいしいババロアはなかなか食べられないね",
-   "en": ""
+   "en": "No, it's not! You don't get to have[n]Bavarian cream that good very often."
   },
   {
    "id": "s2_288_74c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_288_774",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん！　あんなおいしいババロアを[n]食べられるなんて幸せだよ～",
-   "en": ""
+   "en": "Yeah! I'm so lucky I got to have such delicious Bavarian cream!"
   },
   {
    "id": "s2_288_803",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなにおいしかったんなら、また作ってやるよ",
-   "en": ""
+   "en": "If you liked it that much, I'll make it for you again."
   },
   {
    "id": "s2_288_873",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホント！？",
-   "en": ""
+   "en": "Really?!"
   },
   {
    "id": "s2_288_8a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_288_8c1",
@@ -157,14 +157,14 @@
    "box": "sub",
    "jp": "えへへ。　誠、最高！[n]彼氏にしてあげるから、明日からつき合って下さい",
    "whole": "えへへ。　誠、最高！　彼氏にしてあげるから、明日からつき合って下さい",
-   "en": ""
+   "en": "Hehe. Makoto, you're the best! I'll let you be my[n]boyfriend, so please go out with me starting tomorrow."
   },
   {
    "id": "s2_288_962",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_288_982",
@@ -187,14 +187,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はは……ごめん",
-   "en": ""
+   "en": "Haha... Sorry."
   },
   {
    "id": "s2_288_a06",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_288_a18",
@@ -202,35 +202,35 @@
    "box": "sub",
    "jp": "あんまりババロアがおいしくて[n]ちょっとギャグを外してしまいました。　ごめんなさい",
    "whole": "あんまりババロアがおいしくて、ちょっとギャグを外してしまいました。　ごめんなさい",
-   "en": ""
+   "en": "That Bavarian cream was so good I[n]went and blew my joke. My apologies."
   },
   {
    "id": "s2_288_ad1",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No, it's..."
   },
   {
    "id": "s2_288_af9",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホント、あのババロアおいしくて……うん",
-   "en": ""
+   "en": "That Bavarian cream really was delicious... Yeah."
   },
   {
    "id": "s2_288_b5f",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっと……おみやげに、包もうか？",
-   "en": ""
+   "en": "Um... Want me to wrap some up for you to take home?"
   },
   {
    "id": "s2_288_bb7",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_288_be1",
@@ -238,56 +238,56 @@
    "box": "sub",
    "jp": "それに……学祭の後[n]急に清浦が転校して、気落ちしてたろ？",
    "whole": "それに……学祭の後、急に清浦が転校して、気落ちしてたろ？",
-   "en": ""
+   "en": "And... you were pretty down when Kiyoura[n]suddenly transferred after the festival, right?"
   },
   {
    "id": "s2_288_c68",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……刹那とは、ずっと一緒だと[n]思ってたから、ショックだった",
-   "en": ""
+   "en": "Yeah... I thought Setsuna and I'd always[n]be together, so it was a real shock."
   },
   {
    "id": "s2_288_cfb",
    "speaker": "誠",
    "box": "sub",
    "jp": "少しでも、元気出ればと思って",
-   "en": ""
+   "en": "I was hoping it'd cheer you up a little."
   },
   {
    "id": "s2_288_d4b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s2_288_d81",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、気をつけて帰れよ",
-   "en": ""
+   "en": "Well, get home safe."
   },
   {
    "id": "s2_288_dc5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　……あっ",
-   "en": ""
+   "en": "Okay. ...Oh!"
   },
   {
    "id": "s2_288_dff",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ……明日、お弁当作っていってあげようか？",
-   "en": ""
+   "en": "Hey... Want me to make you lunch and bring it tomorrow?"
   },
   {
    "id": "s2_288_e75",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_288_e99",
@@ -295,27 +295,27 @@
    "box": "sub",
    "jp": "今日の誠のごはんほどはうまくできないけど[n]頑張って作ってみるから",
    "whole": "今日の誠のごはんほどはうまくできないけど、頑張って作ってみるから",
-   "en": ""
+   "en": "It won't be as good as what you made[n]today, Makoto, but I'll give it my best shot."
   },
   {
    "id": "s2_288_f32",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_288_1b2e.0",
    "box": "choice",
    "jp": "いいね",
-   "en": "",
+   "en": "Sounds good.",
    "dup": "s2_288_1b2e"
   },
   {
    "id": "s2_288_1b2e.1",
    "box": "choice",
    "jp": "いや…",
-   "en": "",
+   "en": "Well...",
    "dup": "s2_288_1b2e"
   }
  ]

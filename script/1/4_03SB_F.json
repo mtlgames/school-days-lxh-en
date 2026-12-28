@@ -6,91 +6,91 @@
    "box": "sub",
    "jp": "おかけになった電話は、現在使用中です。[next]もう一度かけなおすか、発信音の後に[n]メッセージをお願いします……",
    "whole": "おかけになった電話は、現在使用中です。　もう一度かけなおすか、発信音の後にメッセージをお願いします……",
-   "en": ""
+   "en": "The line you're calling is currently busy.[next]Please call again or leave a message after the tone..."
   },
   {
    "id": "s1_827_10d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_827_121",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言葉です。　また、お電話します。　おやすみなさい",
-   "en": ""
+   "en": "It's Kotonoha. I'll call you again later. Good night."
   },
   {
    "id": "s1_827_19b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s1_827_1c5",
    "speaker": "心",
    "box": "sub",
    "jp": "お姉ちゃん、お風呂……って、何ため息ついてんの？",
-   "en": ""
+   "en": "Big Sis, the bath is... Hey, what are you sighing about?"
   },
   {
    "id": "s1_827_23d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何でもない",
-   "en": ""
+   "en": "It's nothing."
   },
   {
    "id": "s1_827_26b",
    "speaker": "心",
    "box": "sub",
    "jp": "あー。　恋の悩みだ。　例の彼氏？",
-   "en": ""
+   "en": "Ohhh, boy trouble! Is it that boyfriend of yours?"
   },
   {
    "id": "s1_827_2c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うるさい。　あっち行ってなさい",
-   "en": ""
+   "en": "Be quiet. Go away."
   },
   {
    "id": "s1_827_319",
    "speaker": "心",
    "box": "sub",
    "jp": "はいはい。　お母さーん。　お姉ちゃんがねー…",
-   "en": ""
+   "en": "Okay, okay. Mom! You know what Big Sis is..."
   },
   {
    "id": "s1_827_389",
    "speaker": "言葉",
    "box": "sub",
    "jp": "心っ！",
-   "en": ""
+   "en": "Kokoro!"
   },
   {
    "id": "s1_827_3af",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_827_3c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょっと……電話するだけなのにな",
-   "en": ""
+   "en": "It's just... a quick phone call."
   },
   {
    "id": "s1_827_41d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ、緊張するよ……はぁ",
-   "en": ""
+   "en": "I still get so nervous... Hah..."
   }
  ]
 }

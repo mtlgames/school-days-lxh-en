@@ -6,140 +6,140 @@
    "box": "sub",
    "jp": "実はさぁ……私[n]ここに来る前に、伊藤と会ってるんだよね",
    "whole": "実はさぁ……私、ここに来る前に、伊藤と会ってるんだよね",
-   "en": ""
+   "en": "Actually... I saw Itou before I came here."
   },
   {
    "id": "s1_752_95",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_752_bf",
    "speaker": "乙女",
    "box": "sub",
    "jp": "それで、今日約束してるかどうか聞いちゃった",
-   "en": ""
+   "en": "So I went ahead and asked him if he had plans today."
   },
   {
    "id": "s1_752_12d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_752_141",
    "speaker": "乙女",
    "box": "sub",
    "jp": "この後、誰かと約束してる？",
-   "en": ""
+   "en": "Got plans with anyone after this?"
   },
   {
    "id": "s1_752_18f",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_752_1a3",
    "speaker": "",
    "box": "sub",
    "jp": "そういう意味で……",
-   "en": ""
+   "en": "So that's what she meant..."
   },
   {
    "id": "s1_752_1dd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂の言ってることと、ちょっと違うんだよねー",
-   "en": ""
+   "en": "His story's a little different from yours, Katsura."
   },
   {
    "id": "s1_752_24b",
    "speaker": "来実",
    "box": "sub",
    "jp": "ちょっと違うって？",
-   "en": ""
+   "en": "A little different how?"
   },
   {
    "id": "s1_752_289",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂と約束なんかしてないって",
-   "en": ""
+   "en": "He said he didn't have any plans with Katsura."
   },
   {
    "id": "s1_752_2d7",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あはは。　それ、ちょっとじゃないって",
-   "en": ""
+   "en": "Ahaha. That's more than a little different."
   },
   {
    "id": "s1_752_33b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あれー？　そう？　あはは",
-   "en": ""
+   "en": "Oh, really? You think so? Ahaha."
   },
   {
    "id": "s1_752_385",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_752_399",
    "speaker": "来実",
    "box": "sub",
    "jp": "嘘つき確定じゃん",
-   "en": ""
+   "en": "Well, that settles it. She's a liar."
   },
   {
    "id": "s1_752_3d3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……嘘じゃないです",
-   "en": ""
+   "en": "...I'm not lying."
   },
   {
    "id": "s1_752_411",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_752_435",
    "speaker": "言葉",
    "box": "sub",
    "jp": "来ます",
-   "en": ""
+   "en": "He'll come."
   },
   {
    "id": "s1_752_45b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "何言ってんの？",
-   "en": ""
+   "en": "What are you talking about?"
   },
   {
    "id": "s1_752_491",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは……きっと来ますっ！",
-   "en": ""
+   "en": "Makoto-kun... I know he'll come!"
   },
   {
    "id": "s1_752_4e3",
    "speaker": "来実",
    "box": "sub",
    "jp": "ばーか。　来るわけないのっ。　いい加減にしなさいよ",
-   "en": ""
+   "en": "You idiot. He's not coming. Give it a rest already."
   },
   {
    "id": "s1_752_561",
@@ -147,21 +147,21 @@
    "box": "sub",
    "jp": "わっかんない娘ねぇ～。[n]ホントのこと教えてやってんのにさ",
    "whole": "わっかんない娘ねぇ～。　ホントのこと教えてやってんのにさ",
-   "en": ""
+   "en": "You really don't get it, do you? I'm[n]trying to tell you the truth here."
   },
   {
    "id": "s1_752_5ea",
    "speaker": "乙女",
    "box": "sub",
    "jp": "これ以上嘘ついて、困るのはアンタだよ？",
-   "en": ""
+   "en": "You're the one who's gonna be in[n]trouble if you keep lying, you know?"
   },
   {
    "id": "s1_752_650",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

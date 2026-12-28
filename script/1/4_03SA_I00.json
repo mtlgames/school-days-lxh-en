@@ -5,56 +5,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "後夜祭……",
-   "en": ""
+   "en": "The after-party..."
   },
   {
    "id": "s1_779_3e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "フォークダンス……踊りたかったな……誠くんと……",
-   "en": ""
+   "en": "The folk dance... I wanted to dance... with Makoto-kun..."
   },
   {
    "id": "s1_779_b8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_779_ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "まーことっ！",
-   "en": ""
+   "en": "Ma-koto!"
   },
   {
    "id": "s1_779_fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうしたの？　元気ないけど",
-   "en": ""
+   "en": "What's wrong? You look kinda down."
   },
   {
    "id": "s1_779_14a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何でもないよ",
-   "en": ""
+   "en": "It's nothing."
   },
   {
    "id": "s1_779_17a",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかった。　疲れたからでしょ！",
-   "en": ""
+   "en": "I know! You're tired, right?"
   },
   {
    "id": "s1_779_1d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "外って……校外か？",
-   "en": ""
+   "en": "Outside... Did she mean off campus?"
   },
   {
    "id": "s1_195_4c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠。　どうしたんだ？",
-   "en": ""
+   "en": "Hey, Makoto. What's up?"
   },
   {
    "id": "s1_195_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介……",
-   "en": ""
+   "en": "Taisuke..."
   },
   {
    "id": "s1_195_b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ。　お前も外行くのか？",
-   "en": ""
+   "en": "Oh, you heading out, too?"
   },
   {
    "id": "s1_195_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_195_128",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "俺もさ。　購買のパンに飽きて[n]最近は校門近くのコンビニに行ってるんだよ[next]やっぱ、飽きるよな。　毎日同じメニューじゃ",
    "whole": "俺もさ。　購買のパンに飽きて、最近は校門近くのコンビニに行ってるんだよ。　やっぱ、飽きるよな。　毎日同じメニューじゃ",
-   "en": ""
+   "en": "Me too. I got sick of the bread at school, so[n]lately I go to the convenience store by the gate.[next]You get tired of eating the same stuff every day, huh?"
   },
   {
    "id": "s1_195_239",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ。　泰介",
-   "en": ""
+   "en": "Hey, Taisuke."
   },
   {
    "id": "s1_195_269",
@@ -56,28 +56,28 @@
    "box": "sub",
    "jp": "何だよ[next]分けてやんねーぞ",
    "whole": "何だよ。　分けてやんねーぞ",
-   "en": ""
+   "en": "What?[next]I'm not sharing."
   },
   {
    "id": "s1_195_2c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界、見なかったか？",
-   "en": ""
+   "en": "Have you seen Sekai?"
   },
   {
    "id": "s1_195_307",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　いつもの待ち合わせ場所にいたぞ",
-   "en": ""
+   "en": "Yeah. She was at your usual meeting spot."
   },
   {
    "id": "s1_195_36d",
    "speaker": "誠",
    "box": "sub",
    "jp": "いつもの……？",
-   "en": ""
+   "en": "Our usual...?"
   },
   {
    "id": "s1_195_3a1",
@@ -85,28 +85,28 @@
    "box": "sub",
    "jp": "お前ら、こっそりつき合ってるつもり[n]なんだろうけどな、わかりやすすぎ[next]俺、ここんとこ毎日西園寺がお前を待ってるの見てるぞ",
    "whole": "お前ら、こっそりつき合ってるつもりなんだろうけどな、わかりやすすぎ。　俺、ここんとこ毎日西園寺がお前を待ってるの見てるぞ",
-   "en": ""
+   "en": "You guys think you're keeping your little[n]romance a secret, but you're way too obvious.[next]I've seen Saionji waiting for you every day lately."
   },
   {
    "id": "s1_195_4bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこで？",
-   "en": ""
+   "en": "Where?"
   },
   {
    "id": "s1_195_4e4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "中庭のベンチって、校門から丸見えなんだよな",
-   "en": ""
+   "en": "You can see that bench in the courtyard[n]plain as day from the school gate."
   },
   {
    "id": "s1_195_552",
    "speaker": "誠",
    "box": "sub",
    "jp": "中庭……？",
-   "en": ""
+   "en": "The courtyard...?"
   },
   {
    "id": "s1_195_57e",
@@ -114,7 +114,7 @@
    "box": "sub",
    "jp": "あんなところ待ち合わせにしてると[n]他のやつらにも気づかれるぞ[next]幸い、うちのクラスでコンビニに行ってるのは[n]俺ぐらいだから……",
    "whole": "あんなところ待ち合わせにしてると、他のやつらにも気づかれるぞ。　幸い、うちのクラスでコンビニに行ってるのは俺ぐらいだから……",
-   "en": ""
+   "en": "Keep meeting there and the others'll catch on, too.[next]Lucky for you, I'm about the only one in our[n]class who goes to the convenience store..."
   },
   {
    "id": "s1_195_6a0",
@@ -122,7 +122,7 @@
    "box": "sub",
    "jp": "ま、そうだな[next]俺に女でも紹介してくれたら[n]これは黙っといてやる[next]って…おおい！",
    "whole": "ま、そうだな。俺に女でも紹介してくれたら、これは黙っといてやる。　って…おおい！",
-   "en": ""
+   "en": "Well, let's see...[next]Set me up with a girl and I'll keep my mouth shut.[next]Wait... Hey!"
   }
  ]
 }

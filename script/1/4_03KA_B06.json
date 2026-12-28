@@ -21,28 +21,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　何？",
-   "en": ""
+   "en": "Oh. What is it?"
   },
   {
    "id": "s1_411_78",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……何でもないです",
-   "en": ""
+   "en": "...It's nothing."
   },
   {
    "id": "s1_411_b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_411_da",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

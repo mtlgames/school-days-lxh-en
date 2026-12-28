@@ -5,27 +5,27 @@
    "speaker": "世界",
    "box": "log",
    "jp": "～～～っ",
-   "en": ""
+   "en": "Nnngh!"
   },
   {
    "id": "s1_126_28",
    "speaker": "誠",
    "box": "sub",
    "jp": "バカって……",
-   "en": ""
+   "en": "Who are you calling an idiot...?"
   },
   {
    "id": "s1_126_58",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、その間俺と喋ってたのって、世界じゃん……",
-   "en": ""
+   "en": "But Sekai, you're the one who was[n]talking to me the whole time..."
   },
   {
    "id": "s1_126_3a9.0",
    "box": "choice",
    "jp": "次は話すよ",
-   "en": ""
+   "en": "I'll talk to her next time."
   }
  ]
 }

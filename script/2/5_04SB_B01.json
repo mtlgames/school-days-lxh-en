@@ -5,14 +5,14 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "学祭が終わって……[n]暮れなずむ４組の前で、ひとり泣いていたんだ",
-   "en": ""
+   "en": "The festival was over... The sun was setting,[n]and she was crying all alone outside Class 4."
   },
   {
    "id": "s2_244_a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_244_c3",
@@ -20,21 +20,21 @@
    "box": "sub",
    "jp": "事情を聞いたら、ひどい彼氏が約束をすっぽかして[n]どこか行ったらしくて[next]俺が代わりに一緒に踊ったってわけだ",
    "whole": "事情を聞いたら、ひどい彼氏が約束をすっぽかしてどこか行ったらしくて、俺が代わりに一緒に踊ったってわけだ",
-   "en": ""
+   "en": "I asked what was wrong. Turns out her lousy[n]boyfriend stood her up and took off somewhere.[next]So I danced with her in his place."
   },
   {
    "id": "s2_244_1bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s2_244_1de",
    "speaker": "誠",
    "box": "sub",
    "jp": "ひどい彼氏…",
-   "en": ""
+   "en": "Her lousy boyfriend..."
   },
   {
    "id": "s2_244_20e",
@@ -42,28 +42,28 @@
    "box": "sub",
    "jp": "ホント言うと、その前に俺は[n]桂さんを誘って断られてたからな[next]そりゃもう天にも昇る気持ちで嬉しかったさ！",
    "whole": "ホント言うと、その前に俺は桂さんを誘って断られてたからな。　そりゃもう天にも昇る気持ちで嬉しかったさ！",
-   "en": ""
+   "en": "Truth is, I'd already asked Katsura-san[n]to dance once, and she'd turned me down.[next]So I was on cloud nine!"
   },
   {
    "id": "s2_244_305",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Hahaha."
   },
   {
    "id": "s2_244_32b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そういうわけで、俺たちはつきあい始めたってわけ",
-   "en": ""
+   "en": "And that's how we started going out."
   },
   {
    "id": "s2_244_3a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、澤永は、桂さんの酷い彼氏に感謝しなくちゃだね",
-   "en": ""
+   "en": "Well, Sawanaga, I guess you owe Katsura-san's[n]lousy boyfriend a big thank-you."
   },
   {
    "id": "s2_244_41f",
@@ -71,35 +71,35 @@
    "box": "sub",
    "jp": "そこが難しいところでな。[n]桂さんを泣かせた憎い奴！とも思えるし[next]俺を桂さんに引き合わせてくれた[n]すばらしい人！とも思うんだよなあ…",
    "whole": "そこが難しいところでな。　桂さんを泣かせた憎い奴！とも思えるし、俺を桂さんに引き合わせてくれたすばらしい人！とも思うんだよなあ…",
-   "en": ""
+   "en": "See, that's a tough one. Part of me hates[n]the guy for making Katsura-san cry![next]But part of me thinks he's a great guy for[n]bringing me and Katsura-san together..."
   },
   {
    "id": "s2_244_54b",
    "speaker": "世界",
    "box": "sub",
    "jp": "なるほどねえ",
-   "en": ""
+   "en": "I see what you mean."
   },
   {
    "id": "s2_244_57d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ま。　俺の仕事は、まず桂さんの前の彼氏の[n]思い出を忘れさせてあげることだな",
-   "en": ""
+   "en": "Well, my first job is to help Katsura-san[n]forget all about her old boyfriend."
   },
   {
    "id": "s2_244_628",
    "speaker": "世界",
    "box": "sub",
    "jp": "うんうん。　頑張れっ",
-   "en": ""
+   "en": "Uh-huh! Good luck!"
   },
   {
    "id": "s2_244_66a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おうっ！",
-   "en": ""
+   "en": "You bet!"
   },
   {
    "id": "s2_244_694",
@@ -107,28 +107,28 @@
    "box": "sub",
    "jp": "俺が、あのとき……言葉を置き去りにして[n]世界と後夜祭に行ったりしたから……",
    "whole": "俺が、あのとき……言葉を置き去りにして、世界と後夜祭に行ったりしたから……",
-   "en": ""
+   "en": "It's because I... left Kotonoha behind that[n]night and went to the dance with Sekai..."
   },
   {
    "id": "s2_244_73d",
    "speaker": "",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "That's why..."
   },
   {
    "id": "s2_244_767",
    "speaker": "",
    "box": "sub",
    "jp": "だから、こんなことに……っ",
-   "en": ""
+   "en": "That's why things turned out like this...!"
   },
   {
    "id": "s2_244_7b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   }
  ]
 }

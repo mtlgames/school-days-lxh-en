@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "さて……世界",
-   "en": ""
+   "en": "Well then... Sekai."
   },
   {
    "id": "s1_40_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？　何？",
-   "en": ""
+   "en": "Hm? What?"
   },
   {
    "id": "s1_40_6e",
@@ -20,63 +20,63 @@
    "box": "sub",
    "jp": "昼飯。　桂と購買で何か買ってくるから[n]先行っててくれよ",
    "whole": "昼飯。　桂と購買で何か買ってくるから、先行っててくれよ",
-   "en": ""
+   "en": "Lunch. Katsura and I are gonna grab[n]something at the school store. Go on ahead."
   },
   {
    "id": "s1_40_f1",
    "speaker": "世界",
    "box": "sub",
    "jp": "何言ってんの。　行かないよ",
-   "en": ""
+   "en": "What are you talking about? I'm not going."
   },
   {
    "id": "s1_40_13f",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_40_15f",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね。　誠は、桂さんとふたりで御飯食べなきゃ",
-   "en": ""
+   "en": "Listen, Makoto. You and Katsura-san[n]need to have lunch alone together."
   },
   {
    "id": "s1_40_1d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "急に二人なんて、変だよ",
-   "en": ""
+   "en": "It'd be weird, just the two of us all of a sudden."
   },
   {
    "id": "s1_40_219",
    "speaker": "世界",
    "box": "sub",
    "jp": "変じゃない。　それが付き合うってことなの",
-   "en": ""
+   "en": "It's not weird. That's what going out means."
   },
   {
    "id": "s1_40_283",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな……",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s1_40_2b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうでーす",
-   "en": ""
+   "en": "Yeeep."
   },
   {
    "id": "s1_40_2e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "でもな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_40_30d",
@@ -84,27 +84,27 @@
    "box": "sub",
    "jp": "でもとか言わないっ！[next]ほら、桂さん待ってるよ！　行った行った",
    "whole": "でもとか言わないっ！　ほら、桂さん待ってるよ！　行った行った",
-   "en": ""
+   "en": "No buts![next]Look, Katsura-san's waiting for you! Go on, get going!"
   },
   {
    "id": "s1_40_3b1",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_40_8dc.0",
    "box": "choice",
    "jp": "やっぱり世界も来い",
-   "en": "",
+   "en": "Come on, Sekai.[n]You're coming too.",
    "dup": "s1_40_8dc"
   },
   {
    "id": "s1_40_8dc.1",
    "box": "choice",
    "jp": "桂とふたりで食べよう",
-   "en": "",
+   "en": "I'll eat alone with Katsura.",
    "dup": "s1_40_8dc"
   }
  ]

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_190_30",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー。　しつこい",
-   "en": ""
+   "en": "Oh, come on. Give it a rest."
   },
   {
    "id": "s1_190_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "だって、お前がホントのことを……",
-   "en": ""
+   "en": "But you won't tell me the truth..."
   },
   {
    "id": "s1_190_c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "私がお昼にどこでどうしててもいいでしょ？",
-   "en": ""
+   "en": "I can go wherever I want and do[n]whatever I want at lunch, can't I?"
   },
   {
    "id": "s1_190_12c",
    "speaker": "誠",
    "box": "sub",
    "jp": "よくない",
-   "en": ""
+   "en": "No, you can't."
   },
   {
    "id": "s1_190_154",
@@ -41,42 +41,42 @@
    "box": "sub",
    "jp": "三人でお昼したいから？[next]あのね。　いい加減二人きりで[n]お昼するのになれなくちゃダメだよ",
    "whole": "三人でお昼したいから？　あのね。　いい加減二人きりでお昼するのになれなくちゃダメだよ",
-   "en": ""
+   "en": "Because you want the three of us to have lunch together?[next]Look, it's about time you two got[n]used to having lunch alone together."
   },
   {
    "id": "s1_190_229",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_190_249",
    "speaker": "世界",
    "box": "sub",
    "jp": "ダメ。　二人はつき合ってるんだから、さ",
-   "en": ""
+   "en": "No. You two are dating, remember?"
   },
   {
    "id": "s1_190_2af",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_190_2d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "おおっと。　今日は、バイトあるんだ",
-   "en": ""
+   "en": "Oh, whoops! I've got work today."
   },
   {
    "id": "s1_190_335",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前、バイトは夏休みだけじゃ？",
-   "en": ""
+   "en": "I thought you only worked over summer break?"
   },
   {
    "id": "s1_190_389",
@@ -84,21 +84,21 @@
    "box": "sub",
    "jp": "人手が足りないときに、臨時で呼ばれたりするの[next]じゃね",
    "whole": "人手が足りないときに、臨時で呼ばれたりするの。　じゃね",
-   "en": ""
+   "en": "Sometimes they call me in to fill[n]in when they're short on people.[next]See ya."
   },
   {
    "id": "s1_190_41f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s1_190_443",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

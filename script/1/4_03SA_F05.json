@@ -5,14 +5,14 @@
    "speaker": "",
    "box": "sub",
    "jp": "これ以上見てられない……っ",
-   "en": ""
+   "en": "I can't watch this anymore..."
   },
   {
    "id": "s1_755_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　言葉……",
-   "en": ""
+   "en": "I'm sorry, Kotonoha..."
   },
   {
    "id": "s1_755_96",
@@ -20,63 +20,63 @@
    "box": "sub",
    "jp": "桂、いい加減にしなさいよ[n]私らだって、我慢の限度があるんだからね",
    "whole": "桂、いい加減にしなさいよ。　私らだって、我慢の限度があるんだからね",
-   "en": ""
+   "en": "Give it a rest already, Katsura. There's[n]only so much we'll put up with, you know."
   },
   {
    "id": "s1_755_131",
    "speaker": "言葉",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_755_158",
    "speaker": "来実",
    "box": "sub",
    "jp": "桂！　あんたねえ……",
-   "en": ""
+   "en": "Katsura! You know what..."
   },
   {
    "id": "s1_755_19a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おいっ。　何やってんだ！",
-   "en": ""
+   "en": "Hey! What are you doing?!"
   },
   {
    "id": "s1_755_1e4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_755_20e",
    "speaker": "夏美",
    "box": "sub",
    "jp": "３組の……澤永だっけ？",
-   "en": ""
+   "en": "You're in Class 3... Sawanaga, was it?"
   },
   {
    "id": "s1_755_254",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_755_276",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前ら、桂さんを囲んで何やってんだよ",
-   "en": ""
+   "en": "What are you all crowding around Katsura-san for?"
   },
   {
    "id": "s1_755_2d8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "澤永には関係ない",
-   "en": ""
+   "en": "It's none of your business, Sawanaga."
   },
   {
    "id": "s1_755_312",
@@ -84,49 +84,49 @@
    "box": "sub",
    "jp": "関係ある……いや、無いか。　とにかくっ！[n]桂さん困らせることしてんじゃねーよっ！",
    "whole": "関係ある……いや、無いか。　とにかくっ！　桂さん困らせることしてんじゃねーよっ！",
-   "en": ""
+   "en": "It is my business... Well, maybe not. Anyway![n]Quit giving Katsura-san a hard time!"
   },
   {
    "id": "s1_755_3cb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？　澤永って、桂のこと好きなの？",
-   "en": ""
+   "en": "What? Do you like Katsura, Sawanaga?"
   },
   {
    "id": "s1_755_429",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……っせえ！　何言ってんだよ！",
-   "en": ""
+   "en": "Ah... Shut up! What are you talking about?!"
   },
   {
    "id": "s1_755_483",
    "speaker": "夏美",
    "box": "sub",
    "jp": "あ。　マジっぽい",
-   "en": ""
+   "en": "Oh. I think he does."
   },
   {
    "id": "s1_755_4bd",
    "speaker": "来実",
    "box": "sub",
    "jp": "ひょっとして、桂の彼氏って、澤永のことだったりしてぇ",
-   "en": ""
+   "en": "Hey, maybe Sawanaga's the[n]boyfriend Katsura was talking about!"
   },
   {
    "id": "s1_755_53f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ち、違います！",
-   "en": ""
+   "en": "N-no, he isn't!"
   },
   {
    "id": "s1_755_575",
    "speaker": "泰介",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_755_58b",
@@ -134,42 +134,42 @@
    "box": "sub",
    "jp": "澤永、落ち込んでるじゃん[n]そんな寂しいこと言わないほうがいいって",
    "whole": "澤永、落ち込んでるじゃん。　そんな寂しいこと言わないほうがいいって",
-   "en": ""
+   "en": "Look how down Sawanaga is. You[n]really shouldn't say things like that."
   },
   {
    "id": "s1_755_626",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、違うから……",
-   "en": ""
+   "en": "But he isn't..."
   },
   {
    "id": "s1_755_664",
    "speaker": "乙女",
    "box": "sub",
    "jp": "澤永",
-   "en": ""
+   "en": "Sawanaga."
   },
   {
    "id": "s1_755_686",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_755_6a8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私ら、別に桂を困らせてるわけじゃないんだよね",
-   "en": ""
+   "en": "We're not giving Katsura a hard time or anything, you know."
   },
   {
    "id": "s1_755_71a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "嘘つけ",
-   "en": ""
+   "en": "Yeah, right."
   },
   {
    "id": "s1_755_740",
@@ -177,14 +177,14 @@
    "box": "sub",
    "jp": "嘘じゃないって[next]桂が、彼氏を連れてくるって言うから待ってたんだけど[n]全然来ないからみんなあきれてたとこなのよね",
    "whole": "嘘じゃないって。　桂が、彼氏を連れてくるって言うから待ってたんだけど、全然来ないからみんなあきれてたとこなのよね",
-   "en": ""
+   "en": "I'm serious.[next]Katsura said she'd bring her boyfriend. We waited[n]and waited, and we were all getting fed up."
   },
   {
    "id": "s1_755_849",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん……彼氏いたんだ",
-   "en": ""
+   "en": "Katsura-san... You have a boyfriend?"
   },
   {
    "id": "s1_755_88f",
@@ -192,217 +192,217 @@
    "box": "sub",
    "jp": "桂、すっぽかされて落ち込んでるみたいだからさ[n]アンタが代わりに彼氏になってあげたら？",
    "whole": "桂、すっぽかされて落ち込んでるみたいだからさ、アンタが代わりに彼氏になってあげたら？",
-   "en": ""
+   "en": "Katsura seems pretty down about getting stood[n]up. Why don't you be her boyfriend instead?"
   },
   {
    "id": "s1_755_950",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_755_97e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂のメンツも立つし、澤永も満足でしょ",
-   "en": ""
+   "en": "Katsura gets to save face, and you'll[n]be happy too, right, Sawanaga?"
   },
   {
    "id": "s1_755_9e0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "満足って……そんな",
-   "en": ""
+   "en": "Happy...? I wouldn't..."
   },
   {
    "id": "s1_755_a1e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "見ればわかるって。　澤永、桂のこと好きでしょ",
-   "en": ""
+   "en": "It's written all over your face. You[n]like Katsura, don't you, Sawanaga?"
   },
   {
    "id": "s1_755_a90",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……まあ",
-   "en": ""
+   "en": "...Well, yeah."
   },
   {
    "id": "s1_755_aba",
    "speaker": "乙女",
    "box": "sub",
    "jp": "じゃ、決まり。　話し合わせてよ。　いい？",
-   "en": ""
+   "en": "Then it's settled. Just play along, okay?"
   },
   {
    "id": "s1_755_b24",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_755_b4e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_755_b78",
    "speaker": "乙女",
    "box": "sub",
    "jp": "いやーっ。　私、勘違いしてたっ！　桂さんっ！",
-   "en": ""
+   "en": "Oh, wow! I had it all wrong, Katsura-san!"
   },
   {
    "id": "s1_755_bea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "桂さん？",
-   "en": ""
+   "en": "Katsura-san?"
   },
   {
    "id": "s1_755_c14",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂さん、彼氏に会わせてくれるって言ってたんだよねえ",
-   "en": ""
+   "en": "Katsura-san, you said you'd introduce[n]us to your boyfriend, right?"
   },
   {
    "id": "s1_755_c92",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_755_cb6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ごめんなさいね。　私、彼氏が誰か勘違いしてたみたい",
-   "en": ""
+   "en": "I'm so sorry. I guess I got mixed[n]up about who your boyfriend was."
   },
   {
    "id": "s1_755_d34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "I'm sorry?"
   },
   {
    "id": "s1_755_d5a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂さん、澤永とつき合ってたんだよね！",
-   "en": ""
+   "en": "Katsura-san, you're dating Sawanaga, right?!"
   },
   {
    "id": "s1_755_dbc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？　違……",
-   "en": ""
+   "en": "What? No, I—"
   },
   {
    "id": "s1_755_dee",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ちゃんと彼氏来たし、私たちの負け！",
-   "en": ""
+   "en": "Your boyfriend showed up after all, so we lose!"
   },
   {
    "id": "s1_755_e4c",
    "speaker": "来実",
    "box": "sub",
    "jp": "え？　だって、彼氏は伊藤で……",
-   "en": ""
+   "en": "Huh? But her boyfriend's Itou..."
   },
   {
    "id": "s1_755_ea2",
    "speaker": "夏美",
    "box": "sub",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s1_755_ec4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ほら、みんなっ。　謝ろうよ",
-   "en": ""
+   "en": "Come on, everyone. Let's apologize."
   },
   {
    "id": "s1_755_f12",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_755_f3e",
    "speaker": "夏美",
    "box": "sub",
    "jp": "桂、ごめん",
-   "en": ""
+   "en": "Sorry, Katsura."
   },
   {
    "id": "s1_755_f6c",
    "speaker": "来実",
    "box": "sub",
    "jp": "桂、ごめんなさい",
-   "en": ""
+   "en": "I'm sorry, Katsura."
   },
   {
    "id": "s1_755_fa6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ということで、みなさん。　お騒がせしましたっ！",
-   "en": ""
+   "en": "Well, folks, sorry for all the commotion!"
   },
   {
    "id": "s1_755_101c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの。　私、違うんです……[n]澤永さんとはつきあってません",
-   "en": ""
+   "en": "Um, you've got it wrong... I'm not dating Sawanaga-san."
   },
   {
    "id": "s1_755_10a3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうだよ。　俺たち……",
-   "en": ""
+   "en": "Yeah, that's right. We're..."
   },
   {
    "id": "s1_755_10e9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "澤永",
-   "en": ""
+   "en": "Sawanaga."
   },
   {
    "id": "s1_755_110b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_755_1131",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂、振られたのにまだ納得いってないらしいのよ",
-   "en": ""
+   "en": "Katsura got dumped, but she hasn't quite accepted it yet."
   },
   {
    "id": "s1_755_11a3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s1_755_11d9",
@@ -410,42 +410,42 @@
    "box": "sub",
    "jp": "だから、慰めてあげて……ガバァっと抱きしめて[n]キスでもしてやれば、澤永のこと好きになるって",
    "whole": "だから、慰めてあげて……ガバァっと抱きしめて、キスでもしてやれば、澤永のこと好きになるって",
-   "en": ""
+   "en": "So comfort her... Just grab her and hold her tight.[n]Give her a kiss and she'll fall for you, Sawanaga."
   },
   {
    "id": "s1_755_12a6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ほ、本当か？",
-   "en": ""
+   "en": "R-really?"
   },
   {
    "id": "s1_755_12d8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "いい？　あの子、こういうこと初めてっぽいから",
-   "en": ""
+   "en": "Listen, I think this is her first time doing anything like this."
   },
   {
    "id": "s1_755_134a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ……何で、そんなこと知ってるんだよ",
-   "en": ""
+   "en": "Huh...? How do you know that?"
   },
   {
    "id": "s1_755_13b0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "女の子同士なら、判るに決まってるでしょ",
-   "en": ""
+   "en": "We're both girls. Of course I can tell."
   },
   {
    "id": "s1_755_1416",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そうなのか……",
-   "en": ""
+   "en": "O-oh, yeah...?"
   },
   {
    "id": "s1_755_1454",
@@ -453,21 +453,21 @@
    "box": "sub",
    "jp": "だから、ちょっとくらい拒絶されても[n]諦めちゃ駄目よ",
    "whole": "だから、ちょっとくらい拒絶されても、諦めちゃ駄目よ",
-   "en": ""
+   "en": "So even if she pushes you away a little, don't give up."
   },
   {
    "id": "s1_755_14d1",
    "speaker": "泰介",
    "box": "log",
    "jp": "ええっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_755_14eb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "突然抱きしめられたら、驚くのは当たり前でしょ",
-   "en": ""
+   "en": "Of course she'll be surprised if you[n]suddenly throw your arms around her."
   },
   {
    "id": "s1_755_155d",
@@ -475,7 +475,7 @@
    "box": "sub",
    "jp": "そ、そうか……。　でも[n]嫌がってるのを強引にってのも……",
    "whole": "そ、そうか……。　でも、嫌がってるのを強引にってのも……",
-   "en": ""
+   "en": "Y-yeah, I guess... But forcing myself[n]on her when she doesn't want me to..."
   },
   {
    "id": "s1_755_15e6",
@@ -483,7 +483,7 @@
    "box": "sub",
    "jp": "バカね。　そこで自分が悪者になってでも[next]彼女を慰めてあげるくらいの[n]度量がなくてどうすんのよ",
    "whole": "バカね。　そこで自分が悪者になってでも、彼女を慰めてあげるくらいの度量がなくてどうすんのよ",
-   "en": ""
+   "en": "You idiot. Even if it means making yourself the bad guy,[next]shouldn't you be man enough to[n]comfort her at a time like this?"
   },
   {
    "id": "s1_755_16c7",
@@ -491,42 +491,42 @@
    "box": "sub",
    "jp": "女の子ってのはね[n]そういう男にクラクラくるんだから",
    "whole": "女の子ってのはね、そういう男にクラクラくるんだから",
-   "en": ""
+   "en": "You know, that's the kind of guy[n]girls go weak in the knees for."
   },
   {
    "id": "s1_755_1744",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そっか～。　なるほど……",
-   "en": ""
+   "en": "O-oh, yeah? I get it now..."
   },
   {
    "id": "s1_755_1796",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だから、抵抗してもひるんじゃ駄目よ",
-   "en": ""
+   "en": "So even if she fights back, don't back down."
   },
   {
    "id": "s1_755_17f4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "が、頑張る",
-   "en": ""
+   "en": "I-I'll do my best."
   },
   {
    "id": "s1_755_1822",
    "speaker": "乙女",
    "box": "sub",
    "jp": "それが、オトコってもんでしょ",
-   "en": ""
+   "en": "That's what being a man's all about, right?"
   },
   {
    "id": "s1_755_1874",
    "speaker": "泰介",
    "box": "sub",
    "jp": "男か……",
-   "en": ""
+   "en": "Being a man, huh...?"
   },
   {
    "id": "s1_755_189e",
@@ -534,14 +534,14 @@
    "box": "sub",
    "jp": "男らしくせまったら[n]アンタのこと好きになるわよ",
    "whole": "男らしくせまったら、アンタのこと好きになるわよ",
-   "en": ""
+   "en": "Make a move like a man and she'll fall for you."
   },
   {
    "id": "s1_755_1913",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そんなモンかなぁ……",
-   "en": ""
+   "en": "I-is that really how it works...?"
   },
   {
    "id": "s1_755_195d",
@@ -549,84 +549,84 @@
    "box": "sub",
    "jp": "そうなのよ！[n]それとも何？　ビビってんの？",
    "whole": "そうなのよ！　それとも何？　ビビってんの？",
-   "en": ""
+   "en": "Yes, it is! What, are you scared?"
   },
   {
    "id": "s1_755_19ca",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誰がビビってるって？",
-   "en": ""
+   "en": "Who are you calling scared?"
   },
   {
    "id": "s1_755_1a0c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "澤永",
-   "en": ""
+   "en": "You, Sawanaga."
   },
   {
    "id": "s1_755_1a2e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そんなワケあるかよ！　わかった。　やってやるよ",
-   "en": ""
+   "en": "Like hell I am! All right. I'll do it!"
   },
   {
    "id": "s1_755_1aa4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうそう。　その意気",
-   "en": ""
+   "en": "Yeah, that's the spirit."
   },
   {
    "id": "s1_755_1ae6",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_755_1afa",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s1_755_1b20",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_755_1b4a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "澤永が、さっきの件、言い訳したいって",
-   "en": ""
+   "en": "Sawanaga says he wants to explain[n]himself about what happened earlier."
   },
   {
    "id": "s1_755_1bac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s1_755_1bda",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ここだと、人目あるし、奥使っていいよ",
-   "en": ""
+   "en": "Everyone can see you out here. You can use the room in back."
   },
   {
    "id": "s1_755_1c3c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？　でも奥は……",
-   "en": ""
+   "en": "Huh? But the room in back..."
   },
   {
    "id": "s1_755_1c7a",
@@ -634,28 +634,28 @@
    "box": "sub",
    "jp": "いいって。　今は誰も使ってないし[n]桂さんも澤永の誤解は解いておかないといけないでしょ",
    "whole": "いいって。　今は誰も使ってないし、桂さんも澤永の誤解は解いておかないといけないでしょ",
-   "en": ""
+   "en": "It's fine. It's empty. You need to clear things[n]up with Sawanaga too, right, Katsura-san?"
   },
   {
    "id": "s1_755_1d3b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね……ありがとうございます",
-   "en": ""
+   "en": "You're right... Thank you."
   },
   {
    "id": "s1_755_1d99",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ううん。　じゃ、奥へどうぞ",
-   "en": ""
+   "en": "Sure. Go right on back, then."
   },
   {
    "id": "s1_755_1de7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

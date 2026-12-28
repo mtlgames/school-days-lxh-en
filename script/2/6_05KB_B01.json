@@ -5,112 +5,112 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_454_43",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_454_71",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "よっと",
-   "en": ""
+   "en": "Hup!"
   },
   {
    "id": "s2_454_99",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s2_454_bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……！",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "s2_454_e9",
    "speaker": "来実",
    "box": "sub",
    "jp": "あーら。　何か引っかけちゃった？",
-   "en": ""
+   "en": "Oops. Did I catch my foot on something?"
   },
   {
    "id": "s2_454_143",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_454_16d",
    "speaker": "来実",
    "box": "sub",
    "jp": "ごめんねえ。　桂さん",
-   "en": ""
+   "en": "So sorry, Katsura-san."
   },
   {
    "id": "s2_454_1af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お弁当……",
-   "en": ""
+   "en": "My lunch..."
   },
   {
    "id": "s2_454_1dd",
    "speaker": "夏美",
    "box": "sub",
    "jp": "あーあ。　汚いなあ",
-   "en": ""
+   "en": "Ugh. What a mess."
   },
   {
    "id": "s2_454_21b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂さん、教室を汚さないで貰える？",
-   "en": ""
+   "en": "Katsura-san, could you please keep our classroom clean?"
   },
   {
    "id": "s2_454_275",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_454_289",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うわ。　こいつ、目に涙いっぱい溜めてる",
-   "en": ""
+   "en": "Whoa, look at her eyes. She's about to cry."
   },
   {
    "id": "s2_454_2ef",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そんなに、お腹が空いてたのぉー？",
-   "en": ""
+   "en": "Were you that hungry?"
   },
   {
    "id": "s2_454_34b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "じゃ、行こうか",
-   "en": ""
+   "en": "Well, shall we go?"
   },
   {
    "id": "s2_454_381",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そうね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_454_3a7",
@@ -118,14 +118,14 @@
    "box": "sub",
    "jp": "アンタが、悪いんだからね。[n]ちゃんと床掃除して、綺麗にしておきなさいよ",
    "whole": "アンタが、悪いんだからね。　ちゃんと床掃除して、綺麗にしておきなさいよ",
-   "en": ""
+   "en": "It's your own fault, you know. Make[n]sure you get that floor nice and clean."
   },
   {
    "id": "s2_454_44c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_454_460",
@@ -133,28 +133,28 @@
    "box": "sub",
    "jp": "しかし、桂もこりないね。[n]女バス連中もみんな連絡回ってるんでしょ？",
    "whole": "しかし、桂もこりないね。　女バス連中もみんな連絡回ってるんでしょ？",
-   "en": ""
+   "en": "Katsura never learns, huh? Everyone on the[n]girls' basketball team got the word, right?"
   },
   {
    "id": "s2_454_4fd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん。　みんな協力するって",
-   "en": ""
+   "en": "Yeah. They all said they'd help."
   },
   {
    "id": "s2_454_54b",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "バーカ。　伊藤に手を出すなってのに",
-   "en": ""
+   "en": "Idiot. We told her to keep her hands off Itou."
   },
   {
    "id": "s2_454_5ab",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭にいかなくちゃ",
-   "en": ""
+   "en": "I've gotta go to the after-party."
   },
   {
    "id": "s1_809_50",
    "speaker": "世界",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_809_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんな",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "s1_809_a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s1_809_c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "……それじゃ",
-   "en": ""
+   "en": "...See ya."
   },
   {
    "id": "s1_809_f8",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_809_10c",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってる……けど……",
-   "en": ""
+   "en": "I know... but..."
   },
   {
    "id": "s1_809_14e",
    "speaker": "世界",
    "box": "sub",
    "jp": "キツいなぁ……",
-   "en": ""
+   "en": "This really hurts..."
   },
   {
    "id": "s1_809_184",
    "speaker": "世界",
    "box": "sub",
    "jp": "っく……ぅ……",
-   "en": ""
+   "en": "Hk... Ngh..."
   }
  ]
 }

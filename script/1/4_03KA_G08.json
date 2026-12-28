@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "違う",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_445_30",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s1_445_52",
@@ -20,56 +20,56 @@
    "box": "sub",
    "jp": "えーとな。　泰介たちが食堂にいるだろうから[next]合流しようと思って",
    "whole": "えーとな。　泰介たちが食堂にいるだろうから、合流しようと思って",
-   "en": ""
+   "en": "Well, uh, Taisuke and the guys are probably in the cafeteria,[next]so I thought I'd go join them."
   },
   {
    "id": "s1_445_f8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "澤永なら、今、職員室",
-   "en": ""
+   "en": "Sawanaga's in the faculty room right now."
   },
   {
    "id": "s1_445_13a",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんで、そんなこと知ってるんだよ",
-   "en": ""
+   "en": "How do you know that?"
   },
   {
    "id": "s1_445_192",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今月、遅刻３回目だから、職員室に呼ばれてる",
-   "en": ""
+   "en": "He got called to the faculty room.[n]Third time he's been late this month."
   },
   {
    "id": "s1_445_200",
    "speaker": "誠",
    "box": "sub",
    "jp": "…そういや、ホームルームで山本に呼び出されてたな",
-   "en": ""
+   "en": "...Come to think of it, Yamamoto[n]did call him in during homeroom."
   },
   {
    "id": "s1_445_278",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_445_29a",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかったよ。　俺もここで食うか",
-   "en": ""
+   "en": "All right. Guess I'll eat here, too."
   },
   {
    "id": "s1_445_2ee",
    "speaker": "刹那",
    "box": "sub",
    "jp": "パンなら分けてあげられるけど？",
-   "en": ""
+   "en": "I can share my bread if you want."
   },
   {
    "id": "s1_445_344",
@@ -77,7 +77,7 @@
    "box": "sub",
    "jp": "ありがたくもらっとくよ",
    "whole": "",
-   "en": ""
+   "en": "Thanks. I'll take you up on that."
   }
  ]
 }

@@ -6,34 +6,34 @@
    "box": "sub",
    "jp": "距離を置くって言っても、隣のクラスなんだから[n]そりゃ会うこともあるよな",
    "whole": "距離を置くって言っても、隣のクラスなんだから、そりゃ会うこともあるよな",
-   "en": ""
+   "en": "Even if we're keeping our distance, she's in the[n]next class. We're bound to run into each other."
   },
   {
    "id": "s1_562_b3",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s1_562_db",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、言葉のこと……",
-   "en": ""
+   "en": "When it comes to Kotonoha, I..."
   },
   {
    "id": "s1_562_20c.0",
    "box": "choice",
    "jp": "未練あるよな",
-   "en": "",
+   "en": "I'm still hung up on her.",
    "dup": "s1_562_20c"
   },
   {
    "id": "s1_562_20c.1",
    "box": "choice",
    "jp": "諦めつつあるのかな",
-   "en": "",
+   "en": "Am I starting to[n]give up on her?",
    "dup": "s1_562_20c"
   }
  ]

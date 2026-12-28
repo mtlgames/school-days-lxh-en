@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_338_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_338_4e",
    "speaker": "世界",
    "box": "sub",
    "jp": "話あるんだけど……いい？",
-   "en": ""
+   "en": "There's something I want to talk[n]to you about... Got a minute?"
   },
   {
    "id": "s1_338_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   }
  ]
 }

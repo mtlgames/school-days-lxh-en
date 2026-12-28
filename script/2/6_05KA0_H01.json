@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "違う…",
-   "en": ""
+   "en": "It's not my fault..."
   },
   {
    "id": "s2_439_4a",
    "speaker": "七海",
    "box": "sub",
    "jp": "まだしらばっくれるの？",
-   "en": ""
+   "en": "You're still playing dumb?"
   },
   {
    "id": "s2_439_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_439_b0",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "さっき……泣いてた世界が[n]かすかにアンタの名前を言ってたの、聞こえてるんだよ",
    "whole": "さっき……泣いてた世界が、かすかにアンタの名前を言ってたの、聞こえてるんだよ",
-   "en": ""
+   "en": "Earlier... when Sekai was crying, I heard her[n]say your name. Just barely, but I heard it."
   },
   {
    "id": "s2_439_161",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

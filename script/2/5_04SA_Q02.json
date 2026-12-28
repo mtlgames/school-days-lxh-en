@@ -6,42 +6,42 @@
    "box": "sub",
    "jp": "ぐは……そういう便利なのがあるなら[n]姉ちゃんに頭下げて[next]食事当番に便所当番に、洗濯当番に[n]風呂掃除当番までして譲ってもらうんじゃなかった……",
    "whole": "ぐは……そういう便利なのがあるなら、姉ちゃんに頭下げて、食事当番に便所当番に、洗濯当番に、風呂掃除当番までして譲ってもらうんじゃなかった……",
-   "en": ""
+   "en": "Ugh... If I'd known it was that easy, I[n]wouldn't have begged my sister for hers...[next]and done the cooking, cleaned the toilet,[n]done the laundry, even scrubbed the tub..."
   },
   {
    "id": "s2_236_152",
    "speaker": "光",
    "box": "sub",
    "jp": "アンタ、そこまでしてたの……",
-   "en": ""
+   "en": "You went to all that trouble...?"
   },
   {
    "id": "s2_236_1a2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "プール行きたかったんだよ",
-   "en": ""
+   "en": "I wanted to go to the pool!"
   },
   {
    "id": "s2_236_1ec",
    "speaker": "光",
    "box": "sub",
    "jp": "はいはい。　努力は認めてあげる",
-   "en": ""
+   "en": "Okay, okay. I'll give you points for effort."
   },
   {
    "id": "s2_236_240",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_236_26a",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃ、入ろう",
-   "en": ""
+   "en": "Well, let's go in."
   },
   {
    "id": "s2_236_29a",
@@ -113,112 +113,112 @@
    "box": "sub",
    "jp": "ちょっと、俺らそこのビーチサイド行ってるから[n]先行っててくれよ",
    "whole": "ちょっと、俺らそこのビーチサイド行ってるから、先行っててくれよ",
-   "en": ""
+   "en": "We're gonna head over to the beach[n]there for a bit. You guys go on ahead."
   },
   {
    "id": "s2_236_54c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺らって？",
-   "en": ""
+   "en": "Who's \"we\"?"
   },
   {
    "id": "s2_236_57a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺と、世界と……",
-   "en": ""
+   "en": "Me and Sekai and..."
   },
   {
    "id": "s2_236_5b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "早く早くーっ！",
-   "en": ""
+   "en": "Hurry up! Come on!"
   },
   {
    "id": "s2_236_5e8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_236_5fa",
    "speaker": "泰介",
    "box": "sub",
    "jp": "んじゃ、誠と西園寺は後から来いよ。　先行ってるからな",
-   "en": ""
+   "en": "All right, Makoto, Saionji, you two can[n]catch up later. We're going on ahead."
   },
   {
    "id": "s2_236_67c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s2_236_6ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田……頑張れ",
-   "en": ""
+   "en": "Kuroda... Good luck."
   },
   {
    "id": "s2_236_6e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "意外だね",
-   "en": ""
+   "en": "That's a surprise."
   },
   {
    "id": "s2_236_70a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_236_72e",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんて、もっとおとなしい人だと思ってた",
-   "en": ""
+   "en": "I thought Katsura-san was a lot quieter than that."
   },
   {
    "id": "s2_236_798",
    "speaker": "誠",
    "box": "sub",
    "jp": "プールは好きみたいだな",
-   "en": ""
+   "en": "Guess she likes the pool."
   },
   {
    "id": "s2_236_7dc",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_236_7fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田の健闘を祈りながら、俺らはのんびり待ってようか",
-   "en": ""
+   "en": "How about we wish Kuroda luck and[n]just take it easy while we wait?"
   },
   {
    "id": "s2_236_87a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_236_89c",
    "speaker": "世界",
    "box": "sub",
    "jp": "なかなか戻ってこないね",
-   "en": ""
+   "en": "They're taking a while to get back, huh?"
   },
   {
    "id": "s2_236_8e2",
@@ -241,48 +241,48 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_236_944",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_236_96a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_236_97e",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_236_9a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きだよ……",
-   "en": ""
+   "en": "I love you..."
   },
   {
    "id": "s2_236_9d6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_236_12d4",
    "box": "title",
    "jp": "5話｢プールサイドのキス｣",
-   "en": ""
+   "en": "Episode 5: A Poolside Kiss"
   }
  ]
 }

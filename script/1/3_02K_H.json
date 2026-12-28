@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_230_24",
    "speaker": "",
    "box": "sub",
    "jp": "どうしよう",
-   "en": ""
+   "en": "What should I do?"
   },
   {
    "id": "s1_230_4e",
    "speaker": "",
    "box": "sub",
    "jp": "返信……したほうがいいのかな……",
-   "en": ""
+   "en": "Should I... text her back...?"
   },
   {
    "id": "s1_230_a4",
    "speaker": "",
    "box": "sub",
    "jp": "返信するとしても、どう答えたら……",
-   "en": ""
+   "en": "Even if I do, what should I say...?"
   },
   {
    "id": "s1_230_31c.0",
    "box": "choice",
    "jp": "気にしないで",
-   "en": "",
+   "en": "Don't worry about it.",
    "dup": "s1_230_31c"
   },
   {
    "id": "s1_230_31c.1",
    "box": "choice",
    "jp": "また抱きしめたいな",
-   "en": "",
+   "en": "I'd like to hold you again.",
    "dup": "s1_230_31c"
   }
  ]

@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "用事があるんだ",
-   "en": ""
+   "en": "I've got something to do."
   },
   {
    "id": "s2_685_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……どんな用事ですか？",
-   "en": ""
+   "en": "...What do you have to do?"
   },
   {
    "id": "s2_685_8a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_685_9c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言えないような用事なら、いいですよね？",
-   "en": ""
+   "en": "If it's something you can't tell me[n]about, you can skip it, can't you?"
   },
   {
    "id": "s2_685_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界の見舞いに行くんだ",
-   "en": ""
+   "en": "...I'm going to check on Sekai."
   },
   {
    "id": "s2_685_14e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_685_174",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ",
-   "en": ""
+   "en": "See you."
   },
   {
    "id": "s2_685_194",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

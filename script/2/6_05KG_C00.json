@@ -5,41 +5,41 @@
    "speaker": "",
    "box": "sub",
    "jp": "本当に好きな人……か",
-   "en": ""
+   "en": "The person she really loves... huh?"
   },
   {
    "id": "s2_523_4e",
    "speaker": "",
    "box": "sub",
    "jp": "そこまで思われているのに、俺は……",
-   "en": ""
+   "en": "She feels that strongly about me, and here I am..."
   },
   {
    "id": "s2_523_a8",
    "speaker": "",
    "box": "sub",
    "jp": "何やってんだろうな……",
-   "en": ""
+   "en": "What am I doing...?"
   },
   {
    "id": "s2_523_ea",
    "speaker": "",
    "box": "sub",
    "jp": "俺、言葉のこと……",
-   "en": ""
+   "en": "The way I feel about Kotonoha..."
   },
   {
    "id": "s2_523_3c5.0",
    "box": "choice",
    "jp": "好きなのかな",
-   "en": "",
+   "en": "Do I like her?",
    "dup": "s2_523_3c5"
   },
   {
    "id": "s2_523_3c5.1",
    "box": "choice",
    "jp": "同情してるのかな",
-   "en": "",
+   "en": "Do I feel sorry for her?",
    "dup": "s2_523_3c5"
   }
  ]

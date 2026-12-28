@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s2_78_3f",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "s2_78_67",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、誠。　アレ",
-   "en": ""
+   "en": "Hey, Makoto. Look over there."
   },
   {
    "id": "s2_78_a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_78_c5",
    "speaker": "世界",
    "box": "sub",
    "jp": "ナンパだね",
-   "en": ""
+   "en": "They're hitting on her."
   },
   {
    "id": "s2_78_f3",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "はぁ……しょうがない。[n]行ってくる。　俺、彼氏だしな",
    "whole": "はぁ……しょうがない。　行ってくる。　俺、彼氏だしな",
-   "en": ""
+   "en": "*sigh*... Guess I'd better get over[n]there. I am her boyfriend, after all."
   },
   {
    "id": "s2_78_172",
    "speaker": "世界",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_78_198",
@@ -71,210 +71,210 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　誠くん",
-   "en": ""
+   "en": "Oh! Makoto-kun."
   },
   {
    "id": "s2_78_202",
    "speaker": "誠",
    "box": "sub",
    "jp": "……あいつら、誰？",
-   "en": ""
+   "en": "...Who are those guys?"
   },
   {
    "id": "s2_78_23e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ、えっとですね。　さっき一緒に[n]冷たい飲み物でも飲まないかって誘われまして……",
-   "en": ""
+   "en": "Oh, um, they just asked me if I'd[n]like to join them for a cold drink..."
   },
   {
    "id": "s2_78_2f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱり、ナンパか",
-   "en": ""
+   "en": "So they were hitting on you."
   },
   {
    "id": "s2_78_335",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　なんだか、ここの関係者の人って言ってました",
-   "en": ""
+   "en": "No. They said they were involved with this place somehow."
   },
   {
    "id": "s2_78_3b3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ここの職員？",
-   "en": ""
+   "en": "They work here?"
   },
   {
    "id": "s2_78_3e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃなくてですね。　その……ここに顔がきくんだって",
-   "en": ""
+   "en": "No, it's just... they said they have connections here."
   },
   {
    "id": "s2_78_461",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなでまかせな……",
-   "en": ""
+   "en": "They're just making that up..."
   },
   {
    "id": "s2_78_4a1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、私のお父さんと一緒だなって思って、[n]そのこと話したら、[next]あの人たち、私のお父さんとも知り合いかもって",
-   "en": ""
+   "en": "Well, I thought, so does my father. And when I told them that,[next]they said they might even know my father."
   },
   {
    "id": "s2_78_5a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなわけないだろ",
-   "en": ""
+   "en": "There's no way they do."
   },
   {
    "id": "s2_78_5dc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうでしょうか……？",
-   "en": ""
+   "en": "You don't think so...?"
   },
   {
    "id": "s2_78_61e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ナンパするのに、相手を信用させようとして[n]口からでまかせ言ってるんだよ",
-   "en": ""
+   "en": "They're trying to pick you up. They'll[n]say anything to get you to trust them."
   },
   {
    "id": "s2_78_6bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_78_6f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_78_719",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うふふ。　まるで、誠くんも[n]ナンパをしたことあるみたいですね",
-   "en": ""
+   "en": "Hehe. You sound like you've tried[n]picking up girls yourself, Makoto-kun."
   },
   {
    "id": "s2_78_7a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "関係ないだろ。　そんなこと",
-   "en": ""
+   "en": "What's that got to do with anything?"
   },
   {
    "id": "s2_78_7f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_78_81a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_82c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……それで、さっきの人たちから誘われたんですけど",
-   "en": ""
+   "en": "Oh... Anyway, those men invited[n]me to go somewhere with them."
   },
   {
    "id": "s2_78_8aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "誘われた……？",
-   "en": ""
+   "en": "Invited you...?"
   },
   {
    "id": "s2_78_8de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "上のフロアにスペシャルルームっていうのが[n]あるそうなんですよ",
-   "en": ""
+   "en": "Apparently, there's a room upstairs called the Special Room."
   },
   {
    "id": "s2_78_96d",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって……",
-   "en": ""
+   "en": "Wait, isn't that..."
   },
   {
    "id": "s2_78_99d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "すごく綺麗なネオンライトの明かりで[n]ウォーターベッドが浮かび上がる仕掛けがあって、[next]深海の中みたいな幻想的な部屋なんだそうですよ",
-   "en": ""
+   "en": "They have these beautiful neon lights[n]that make a waterbed seem to float...[next]They say the whole room feels like a[n]dream, like you're deep under the sea."
   },
   {
    "id": "s2_78_ac4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_ad6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "後で来てって言われたんですけど……[n]誠くんも一緒に行きませんか？",
-   "en": ""
+   "en": "They asked me to come by later... Would[n]you like to come with me, Makoto-kun?"
   },
   {
    "id": "s2_78_b6d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……言葉は、行きたいの？",
-   "en": ""
+   "en": "...Do you want to go, Kotonoha?"
   },
   {
    "id": "s2_78_bb5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、はい。　とっても楽しそうです",
-   "en": ""
+   "en": "Oh, yes. It sounds like so much fun."
   },
   {
    "id": "s2_78_c0f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_c21",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さっきの人たちも、とっても面白い人たちだったから、[n]きっと誠くんも仲良くなれますよ",
-   "en": ""
+   "en": "Those men were so funny, too. I'm sure[n]you'd get along with them, Makoto-kun."
   },
   {
    "id": "s2_78_cdc",
    "speaker": "誠",
    "box": "sub",
    "jp": "なれるわけないだろ！",
-   "en": ""
+   "en": "Like hell I would!"
   },
   {
    "id": "s2_78_d1c",
@@ -297,105 +297,105 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ま、誠くん……？",
-   "en": ""
+   "en": "M-Makoto-kun...?"
   },
   {
    "id": "s2_78_d7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "……一人で行ってくればいいだろ",
-   "en": ""
+   "en": "...Why don't you just go by yourself?"
   },
   {
    "id": "s2_78_dce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな言い方……誠くんは嫌なんですか？",
-   "en": ""
+   "en": "You don't have to put it that way...[n]You don't want to go, Makoto-kun?"
   },
   {
    "id": "s2_78_e34",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が行きたければ行けばいいって言ってるんだ",
-   "en": ""
+   "en": "I'm saying if you want to go, Kotonoha, go ahead."
   },
   {
    "id": "s2_78_ea4",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_eb8",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は何も言わないからさ、[n]他のやつと遊んでくればいいだろ",
-   "en": ""
+   "en": "I won't say a word. Go have fun with some other guys."
   },
   {
    "id": "s2_78_f3d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_f51",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ふん",
-   "en": ""
+   "en": "...Hmph."
   },
   {
    "id": "s2_78_f79",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……そんなこと言ったら、[n]本当に一人で行っちゃいますよ",
-   "en": ""
+   "en": "...If you keep saying that, I really will go by myself."
   },
   {
    "id": "s2_78_ffc",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きにしろよ",
-   "en": ""
+   "en": "Do whatever you want."
   },
   {
    "id": "s2_78_102c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_1040",
    "speaker": "男Ａ",
    "box": "sub",
    "jp": "よーよー。　言葉ちゃーん。　話を聞いてくれよ",
-   "en": ""
+   "en": "Hey, hey! Kotonoha-chan! Hear me out, will you?"
   },
   {
    "id": "s2_78_10b2",
    "speaker": "男Ｃ",
    "box": "sub",
    "jp": "彼氏とだけじゃなくてさー、[n]俺らとも、もっとお話しようよー",
-   "en": ""
+   "en": "Come on, don't just talk to your[n]boyfriend. Talk to us some more, too!"
   },
   {
    "id": "s2_78_113d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……呼んでるけど？",
-   "en": ""
+   "en": "...They're calling you, you know?"
   },
   {
    "id": "s2_78_1179",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Yes."
   },
   {
    "id": "s2_78_11a7",
@@ -403,42 +403,42 @@
    "box": "sub",
    "jp": "スペシャルルームで、俺らと仲良くしようよー。[n]何なら、彼氏も混ぜてやってもいいぜぇー",
    "whole": "スペシャルルームで、俺らと仲良くしようよー。　何なら、彼氏も混ぜてやってもいいぜぇー",
-   "en": ""
+   "en": "Come get cozy with us in the Special Room![n]We could even let your boyfriend join in!"
   },
   {
    "id": "s2_78_1268",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_127a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……ほら、一緒に遊ぼうって……",
-   "en": ""
+   "en": "U-Um... See? They want us all to hang out together..."
   },
   {
    "id": "s2_78_12e0",
    "speaker": "男Ｂ",
    "box": "sub",
    "jp": "言葉ちゃーん。　彼氏がいかないなら、[n]言葉ちゃんだけでも、一緒に行こうよー",
-   "en": ""
+   "en": "Kotonoha-chan! If your boyfriend won't come,[n]you can still come with us, Kotonoha-chan!"
   },
   {
    "id": "s2_78_138b",
    "speaker": "男Ｃ",
    "box": "sub",
    "jp": "そーそー。　彼氏なんてほっといて、一緒に行こうよ",
-   "en": ""
+   "en": "Yeah, yeah! Forget your boyfriend and come with us!"
   },
   {
    "id": "s2_78_1405",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_1417",
@@ -446,28 +446,28 @@
    "box": "sub",
    "jp": "さっき言ってたろ。　彼氏に不満って。[n]俺らなら、満たしてやれっからさー",
    "whole": "さっき言ってたろ。　彼氏に不満って。　俺らなら、満たしてやれっからさー",
-   "en": ""
+   "en": "You said your boyfriend wasn't satisfying[n]you, right? Well, we can take care of that!"
   },
   {
    "id": "s2_78_14bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "っ！？",
-   "en": ""
+   "en": "...!?"
   },
   {
    "id": "s2_78_14e0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえっ。　不満とかじゃなくっ……",
-   "en": ""
+   "en": "N-No! It's not that I'm not satisfied..."
   },
   {
    "id": "s2_78_1542",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_1554",
@@ -475,63 +475,63 @@
    "box": "sub",
    "jp": "アンタ、彼女のことわかってないんじゃない？[n]彼女、アンタのことつまらないって思ってるみたいだぜえ",
    "whole": "アンタ、彼女のことわかってないんじゃない？　彼女、アンタのことつまらないって思ってるみたいだぜえ",
-   "en": ""
+   "en": "You don't really get your girlfriend, do[n]you? Sounds like she thinks you're boring."
   },
   {
    "id": "s2_78_162d",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_78_1651",
    "speaker": "男Ａ",
    "box": "sub",
    "jp": "そーそー。　言葉ちゃん、彼氏に退屈してるから、[n]僕らと遊んでくれるんだもんねえ！",
-   "en": ""
+   "en": "Yeah! You're bored with your boyfriend, so you're[n]gonna hang out with us, right, Kotonoha-chan?"
   },
   {
    "id": "s2_78_1708",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちっ、違いますっ！　ただ誠くんと一緒に遊びたいって[n]言ってただけで、そんなこと……",
-   "en": ""
+   "en": "N-No! All I said was I wanted to have[n]fun with Makoto-kun! I never said..."
   },
   {
    "id": "s2_78_17c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "……遊べばいいだろ",
-   "en": ""
+   "en": "...Go ahead and have fun with them."
   },
   {
    "id": "s2_78_17ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s2_78_1829",
    "speaker": "男Ｃ",
    "box": "sub",
    "jp": "あんな彼氏ほっといてさ",
-   "en": ""
+   "en": "Forget about that boyfriend of yours."
   },
   {
    "id": "s2_78_186f",
    "speaker": "男Ａ",
    "box": "sub",
    "jp": "行こうぜ！　ＶＩＰルーム",
-   "en": ""
+   "en": "Come on! Let's hit the VIP Room!"
   },
   {
    "id": "s2_78_18b9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "行きませんっ！",
-   "en": ""
+   "en": "I'm not going!"
   },
   {
    "id": "s2_78_18ef",
@@ -554,49 +554,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "どこに行くんですか",
-   "en": ""
+   "en": "Where are you going?"
   },
   {
    "id": "s2_78_1969",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰る",
-   "en": ""
+   "en": "Home."
   },
   {
    "id": "s2_78_1989",
    "speaker": "言葉",
    "box": "sub",
    "jp": "で、でもっ。　みんなと合流してからっ",
-   "en": ""
+   "en": "B-But we should meet up with everyone first!"
   },
   {
    "id": "s2_78_19eb",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_19fd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん！",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s2_78_1a27",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_1a39",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s2_78_1a67",
@@ -619,35 +619,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "一人で遊べって。　俺は、退屈だから",
-   "en": ""
+   "en": "I said go have fun on your own. I'm boring, remember?"
   },
   {
    "id": "s2_78_1b03",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないですっ！　一緒にいてくれれば、[n]いつだって、退屈なんてしませんっ！",
-   "en": ""
+   "en": "That's not true! As long as you're with me, I'm never bored!"
   },
   {
    "id": "s2_78_1bba",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　一緒になんていられない",
-   "en": ""
+   "en": "Forget it. I can't be with you."
   },
   {
    "id": "s2_78_1c12",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いられますっ！",
-   "en": ""
+   "en": "Yes, you can!"
   },
   {
    "id": "s2_78_1c48",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いたくないよ",
-   "en": ""
+   "en": "...I don't want to."
   },
   {
    "id": "s2_78_1c80",
@@ -678,7 +678,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……もういい",
-   "en": ""
+   "en": "...Forget it."
   },
   {
    "id": "s2_78_1d02",
@@ -701,133 +701,133 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "…みんなのところに、戻りましょう",
-   "en": ""
+   "en": "...Let's go back to the others."
   },
   {
    "id": "s2_78_1d82",
    "speaker": "誠",
    "box": "sub",
    "jp": "……わかったよ",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s2_78_1db6",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_78_1dca",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いやー。　楽しかったね！",
-   "en": ""
+   "en": "Man, that was fun!"
   },
   {
    "id": "s2_78_1e14",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It was."
   },
   {
    "id": "s2_78_1e42",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、帰るか",
-   "en": ""
+   "en": "Well, ready to head home?"
   },
   {
    "id": "s2_78_1e74",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_78_1e94",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、帰りは、ちょっと寄ってくところがあるから[n]ここで解散ね",
-   "en": ""
+   "en": "I've got somewhere to stop on the[n]way home, so let's split up here."
   },
   {
    "id": "s2_78_1f1f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どこ行くんですか？",
-   "en": ""
+   "en": "Where are you going?"
   },
   {
    "id": "s2_78_1f5d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へへへ。　それはねえ",
-   "en": ""
+   "en": "Heh heh heh. Well, you see..."
   },
   {
    "id": "s2_78_1f9f",
    "speaker": "世界",
    "box": "sub",
    "jp": "お姉ちゃんが、榊野町のレストランで[n]ごちそうしてくれるらしいよ",
-   "en": ""
+   "en": "I hear his big sister's treating him to[n]dinner at a restaurant in Sakakino."
   },
   {
    "id": "s2_78_2032",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうなんだ！",
-   "en": ""
+   "en": "That's right!"
   },
   {
    "id": "s2_78_2064",
    "speaker": "誠",
    "box": "sub",
    "jp": "彼氏にドタキャンされた代わりらしいからな",
-   "en": ""
+   "en": "Only 'cause her boyfriend canceled on her at the last minute."
   },
   {
    "id": "s2_78_20cc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "っせえよ！　俺の楽しいディナーにケチつけんな！",
-   "en": ""
+   "en": "Shut up! Don't ruin my nice dinner for me!"
   },
   {
    "id": "s2_78_2142",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい。　んじゃ、頑張ってこいよ",
-   "en": ""
+   "en": "Yeah, yeah. Well, good luck out there."
   },
   {
    "id": "s2_78_219e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おう。　じゃな！",
-   "en": ""
+   "en": "Yeah! See ya!"
   },
   {
    "id": "s2_78_21d8",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……じゃあ、私もここで",
-   "en": ""
+   "en": "Oh... I guess I'll say goodbye here, too."
   },
   {
    "id": "s2_78_2222",
    "speaker": "誠",
    "box": "sub",
    "jp": "どっか行くのか？",
-   "en": ""
+   "en": "Going somewhere?"
   },
   {
    "id": "s2_78_225a",
    "speaker": "世界",
    "box": "sub",
    "jp": "バスで帰る",
-   "en": ""
+   "en": "I'm taking the bus home."
   },
   {
    "id": "s2_78_2288",
@@ -835,7 +835,7 @@
    "box": "sub",
    "jp": "そっか。　気をつけろよ。[n]ピンチになっても、清浦は助けに来ないぞ",
    "whole": "そっか。　気をつけろよ。　ピンチになっても、清浦は助けに来ないぞ",
-   "en": ""
+   "en": "Oh, okay. Be careful. If you get in trouble,[n]Kiyoura won't be there to bail you out."
   },
   {
    "id": "s2_78_231f",
@@ -843,42 +843,42 @@
    "box": "sub",
    "jp": "何言ってんのよ。　もー。[n]そんときは、誠が助けるように",
    "whole": "何言ってんのよ。　もー。　そんときは、誠が助けるように",
-   "en": ""
+   "en": "What's that supposed to mean? Geez. If I get[n]in trouble, it's your job to save me, Makoto."
   },
   {
    "id": "s2_78_23a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　了解",
-   "en": ""
+   "en": "Haha. Got it."
   },
   {
    "id": "s2_78_23d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、桂さんも。　さよなら",
-   "en": ""
+   "en": "Well, goodbye to you too, Katsura-san."
   },
   {
    "id": "s2_78_2422",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　さようなら",
-   "en": ""
+   "en": "Yes. Goodbye."
   },
   {
    "id": "s2_78_2460",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺らも、帰ろうか",
-   "en": ""
+   "en": "Ready to head home, too?"
   },
   {
    "id": "s2_78_2498",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   }
  ]
 }

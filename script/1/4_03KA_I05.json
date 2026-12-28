@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界だってそうだろ",
-   "en": ""
+   "en": "Sekai does it too, right?"
   },
   {
    "id": "s1_464_4c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "確かに",
-   "en": ""
+   "en": "True."
   },
   {
    "id": "s1_464_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "仲いいやつは、下の名前で呼んだりするって",
-   "en": ""
+   "en": "I'm telling you, sometimes friends[n]call each other by their first names."
   },
   {
    "id": "s1_464_da",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうなんだ……わかった。　誠",
-   "en": ""
+   "en": "Oh, I see... Got it. Makoto."
   },
   {
    "id": "s1_464_12c",
    "speaker": "誠",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_464_14c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "誠。　次は、そっち塗る",
-   "en": ""
+   "en": "Makoto. We'll paint over there next."
   },
   {
    "id": "s1_464_192",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　何で、お前も名前で呼ぶの",
-   "en": ""
+   "en": "W-wait. Why are you calling me by my first name, too?"
   },
   {
    "id": "s1_464_1f2",
@@ -69,14 +69,14 @@
    "id": "s1_464_40d.0",
    "box": "choice",
    "jp": "そうかもな",
-   "en": "",
+   "en": "Maybe we are",
    "dup": "s1_464_40d"
   },
   {
    "id": "s1_464_40d.1",
    "box": "choice",
    "jp": "良くはないだろ",
-   "en": "",
+   "en": "We're not that close",
    "dup": "s1_464_40d"
   }
  ]

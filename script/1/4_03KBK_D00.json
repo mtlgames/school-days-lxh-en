@@ -5,181 +5,181 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよー……あ",
-   "en": ""
+   "en": "Morning... Oh."
   },
   {
    "id": "s1_686_44",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よっ。　おはよう",
-   "en": ""
+   "en": "Hey. Morning."
   },
   {
    "id": "s1_686_7e",
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよ",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_686_a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　おはよう",
-   "en": ""
+   "en": "Oh, uh, morning."
   },
   {
    "id": "s1_686_e4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なあ。　誠",
-   "en": ""
+   "en": "Hey, Makoto."
   },
   {
    "id": "s1_686_112",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_686_136",
    "speaker": "泰介",
    "box": "sub",
    "jp": "どう見える？",
-   "en": ""
+   "en": "What do we look like?"
   },
   {
    "id": "s1_686_168",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_686_188",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺ら",
-   "en": ""
+   "en": "The two of us."
   },
   {
    "id": "s1_686_1aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうって……同じクラスの下僕？",
-   "en": ""
+   "en": "What do you mean...? A couple of class lackeys?"
   },
   {
    "id": "s1_686_1fe",
    "speaker": "泰介",
    "box": "sub",
    "jp": "下僕じゃねえよ！",
-   "en": ""
+   "en": "We're not lackeys!"
   },
   {
    "id": "s1_686_238",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるよ",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s1_686_268",
    "speaker": "泰介",
    "box": "sub",
    "jp": "な。　恋人同士に見えないか？",
-   "en": ""
+   "en": "Come on. Don't we look like a couple?"
   },
   {
    "id": "s1_686_2ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　俺、マジそういう趣味は……",
-   "en": ""
+   "en": "N-no. I'm really not into that sort of..."
   },
   {
    "id": "s1_686_31e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前じゃない！",
-   "en": ""
+   "en": "Not you!"
   },
   {
    "id": "s1_686_354",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるって",
-   "en": ""
+   "en": "I know, I know."
   },
   {
    "id": "s1_686_388",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺と世界だよ",
-   "en": ""
+   "en": "Me and Sekai."
   },
   {
    "id": "s1_686_3ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "…世界？",
-   "en": ""
+   "en": "...Sekai?"
   },
   {
    "id": "s1_686_3e2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　俺ら、つきあうことにしたんだ。なっ、世界",
-   "en": ""
+   "en": "Yeah. We decided to go out. Right, Sekai?"
   },
   {
    "id": "s1_686_45c",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_686_486",
    "speaker": "誠",
    "box": "sub",
    "jp": "は……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s1_686_4aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "You did?"
   },
   {
    "id": "s1_686_4d6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_686_4f8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_686_93b.0",
    "box": "choice",
    "jp": "似合ってないよ",
-   "en": "",
+   "en": "You two don't look[n]good together.",
    "dup": "s1_686_93b"
   },
   {
    "id": "s1_686_93b.1",
    "box": "choice",
    "jp": "おめでとう",
-   "en": "",
+   "en": "Congratulations.",
    "dup": "s1_686_93b"
   }
  ]

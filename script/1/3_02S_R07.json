@@ -5,70 +5,70 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_373_2e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_373_54",
    "speaker": "乙女",
    "box": "sub",
    "jp": "学祭のことで、話があるんだけど、いい？",
-   "en": ""
+   "en": "Got a minute to talk about the festival?"
   },
   {
    "id": "s1_373_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_373_e0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "お化け屋敷の仕掛けのことなんけど",
-   "en": ""
+   "en": "It's about the tricks we're setting up in the haunted house."
   },
   {
    "id": "s1_373_13a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "s1_373_16c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？　これから用事あるの？",
-   "en": ""
+   "en": "What? You got somewhere to be?"
   },
   {
    "id": "s1_373_1ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ。　ちょっと……",
-   "en": ""
+   "en": "Yes. I was just about to..."
   },
   {
    "id": "s1_373_1fc",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "どうせ、大した用じゃないんでしょ",
-   "en": ""
+   "en": "It's probably nothing important anyway, right?"
   },
   {
    "id": "s1_373_258",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_373_26c",
@@ -76,63 +76,63 @@
    "box": "sub",
    "jp": "お弁当出してるんだもん[n]これから、どこかで食べるところだったんじゃない？",
    "whole": "お弁当出してるんだもん。　これから、どこかで食べるところだったんじゃない？",
-   "en": ""
+   "en": "She's got her lunch out. I bet she[n]was about to go eat somewhere."
   },
   {
    "id": "s1_373_317",
    "speaker": "夏美",
    "box": "sub",
    "jp": "えーっ。　お昼食べるから、話したくないってこと？",
-   "en": ""
+   "en": "What? You don't wanna talk to us[n]because you're going to eat lunch?"
   },
   {
    "id": "s1_373_391",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "男？",
-   "en": ""
+   "en": "A guy?"
   },
   {
    "id": "s1_373_3b5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ、あの……",
-   "en": ""
+   "en": "No, um..."
   },
   {
    "id": "s1_373_3eb",
    "speaker": "来実",
    "box": "sub",
    "jp": "男なんだ",
-   "en": ""
+   "en": "Oh, so it is a guy."
   },
   {
    "id": "s1_373_415",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "彼氏待たせてるんだ",
-   "en": ""
+   "en": "You've got your boyfriend waiting for you."
   },
   {
    "id": "s1_373_455",
    "speaker": "夏美",
    "box": "sub",
    "jp": "それじゃ、私たちの話なんて聞いてらんないわよね",
-   "en": ""
+   "en": "Well, then you sure don't have time to listen to us, do you?"
   },
   {
    "id": "s1_373_4cb",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "どんなヤツ？　桂の彼氏って",
-   "en": ""
+   "en": "So what's he like? Katsura's boyfriend?"
   },
   {
    "id": "s1_373_51b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "聞いてもしょうがないんじゃない。　桂の彼氏なんて",
-   "en": ""
+   "en": "What's the point of asking? He's Katsura's boyfriend."
   },
   {
    "id": "s1_373_595",
@@ -140,7 +140,7 @@
    "box": "sub",
    "jp": "ま、そうだけどさ[n]桂とつき合いたいなんて思うってことは、やっぱり……",
    "whole": "ま、そうだけどさ。　桂とつき合いたいなんて思うってことは、やっぱり……",
-   "en": ""
+   "en": "Well, yeah. I mean, if he actually wants[n]to go out with Katsura, he's gotta be..."
   },
   {
    "id": "s1_373_63a",
@@ -148,42 +148,42 @@
    "box": "sub",
    "jp": "桂。　そうなの？[n]クラスの用事より彼氏のほうが大事って？",
    "whole": "桂。　そうなの？　クラスの用事より彼氏のほうが大事って？",
-   "en": ""
+   "en": "Katsura. Is that it? Your boyfriend's[n]more important than our class?"
   },
   {
    "id": "s1_373_6c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そうじゃない……です",
-   "en": ""
+   "en": "Th-That's not... what I meant."
   },
   {
    "id": "s1_373_70d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "じゃあ、いいでしょ",
-   "en": ""
+   "en": "Then we can talk, right?"
   },
   {
    "id": "s1_373_74b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-Yes."
   },
   {
    "id": "s1_373_775",
    "speaker": "乙女",
    "box": "sub",
    "jp": "時間とらせないから。　いいでしょ",
-   "en": ""
+   "en": "We won't take long. Okay?"
   },
   {
    "id": "s1_373_7cf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Okay."
   }
  ]
 }

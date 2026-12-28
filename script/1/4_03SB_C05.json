@@ -5,126 +5,126 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "I can't."
   },
   {
    "id": "s1_817_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_817_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、俺、明日厨房にこもりきりだから",
-   "en": ""
+   "en": "See, I'll be stuck in the kitchen all day tomorrow."
   },
   {
    "id": "s1_817_c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……交代とかないんですか？",
-   "en": ""
+   "en": "Oh... Don't you take turns?"
   },
   {
    "id": "s1_817_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉だって、ずっと詰めっぱなしじゃないのか？",
-   "en": ""
+   "en": "Won't you be on duty the whole time too, Kotonoha?"
   },
   {
    "id": "s1_817_184",
    "speaker": "言葉",
    "box": "sub",
    "jp": "交代は……確かに来ないかもしれないです",
-   "en": ""
+   "en": "I guess... it's possible no one will come to take over for me."
   },
   {
    "id": "s1_817_1ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ？",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s1_817_20e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s1_817_238",
    "speaker": "誠",
    "box": "sub",
    "jp": "しょうがないよ",
-   "en": ""
+   "en": "There's not much we can do about it."
   },
   {
    "id": "s1_817_26c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、後夜祭だけでも",
-   "en": ""
+   "en": "Then how about just the after-party?"
   },
   {
    "id": "s1_817_2b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭？",
-   "en": ""
+   "en": "The after-party?"
   },
   {
    "id": "s1_817_2da",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学祭終了後に、グランドで後夜祭があるんです",
-   "en": ""
+   "en": "There's an after-party out on the[n]field when the festival's over."
   },
   {
    "id": "s1_817_348",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭ねえ",
-   "en": ""
+   "en": "The after-party, huh?"
   },
   {
    "id": "s1_817_374",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その……フォークダンスで、一緒に……",
-   "en": ""
+   "en": "Um... For the folk dance, could we..."
   },
   {
    "id": "s1_817_3d6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_817_3ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "踊るの？",
-   "en": ""
+   "en": "Dance together?"
   },
   {
    "id": "s1_817_412",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が、フォークダンスねえ……",
-   "en": ""
+   "en": "Me, doing a folk dance, huh..."
   },
   {
    "id": "s1_817_462",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ダメですか？",
-   "en": ""
+   "en": "Is that a no?"
   },
   {
    "id": "s1_817_494",
@@ -138,14 +138,14 @@
    "id": "s1_817_cb4.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure.",
    "dup": "s1_817_cb4"
   },
   {
    "id": "s1_817_cb4.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "I can't.",
    "dup": "s1_817_cb4"
   }
  ]

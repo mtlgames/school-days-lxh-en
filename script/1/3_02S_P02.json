@@ -21,84 +21,84 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……帰る",
-   "en": ""
+   "en": "...I'm going home."
   },
   {
    "id": "s1_357_5e",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめんね",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s1_357_90",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_357_a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、すごい焼き餅焼きだー……恥ずかしー……",
-   "en": ""
+   "en": "I get sooo jealous... It's so embarrassing..."
   },
   {
    "id": "s1_357_110",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_357_138",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、私のこと好きって言ってくれたのに……[next]お昼の様子見てたら、すごく不安になった",
-   "en": ""
+   "en": "You told me you love me, Makoto, but...[next]seeing you two at lunch made me really nervous."
   },
   {
    "id": "s1_357_206",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの……",
-   "en": ""
+   "en": "But that's..."
   },
   {
    "id": "s1_357_236",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかってる……わかってるけど",
-   "en": ""
+   "en": "I know... I know, but..."
   },
   {
    "id": "s1_357_288",
    "speaker": "誠",
    "box": "sub",
    "jp": "信じろよ",
-   "en": ""
+   "en": "Trust me."
   },
   {
    "id": "s1_357_2b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……信じる",
-   "en": ""
+   "en": "Okay... I will."
   },
   {
    "id": "s1_357_2e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだ",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s1_357_30a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　私も、好き……",
-   "en": ""
+   "en": "Yeah. I love you, too..."
   }
  ]
 }

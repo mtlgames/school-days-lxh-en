@@ -69,7 +69,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "中学のとき以来か？　あのころは、[n]みんなつるんで、バカやったりしたよな",
-   "en": ""
+   "en": "Has it been since middle school? We all[n]used to hang out and goof off back then."
   },
   {
    "id": "s1_882_342",
@@ -92,35 +92,35 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんなことないよ、接点ある",
-   "en": ""
+   "en": "That's not true. We still see each other."
   },
   {
    "id": "s1_882_453",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "Do we?"
   },
   {
    "id": "s1_882_47b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん。クラスが離れてても、あるよ。私たち",
-   "en": ""
+   "en": "Yeah. Even in different classes, we still do. You and me."
   },
   {
    "id": "s1_882_4e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、いいけど",
-   "en": ""
+   "en": "Well, okay."
   },
   {
    "id": "s1_882_519",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ、あとひとつぐらいは回れるか？　どこか行くか？",
-   "en": ""
+   "en": "Think we've got time for one more[n]stop? Anywhere you wanna go?"
   },
   {
    "id": "s1_882_595",
@@ -272,7 +272,7 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "みんな遊びに行きたいから、[n]受付は全部あの子に押しつけてて、[next]他の子はみんな遊び回ってるんだ",
-   "en": "",
+   "en": "We all wanted to go have fun, so we[n]stuck her with every shift at the desk.[next]Everyone else is out having a good time.",
    "same": "s1_634_c41"
   },
   {
@@ -312,35 +312,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、行くわ",
-   "en": ""
+   "en": "I'm gonna go."
   },
   {
    "id": "s1_882_d8b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_882_dad",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ",
-   "en": ""
+   "en": "See ya."
   },
   {
    "id": "s1_882_dcd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ちょっ！？",
-   "en": ""
+   "en": "Wait—!"
   },
   {
    "id": "s1_882_dfb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤……？",
-   "en": ""
+   "en": "Itou...?"
   }
  ]
 }

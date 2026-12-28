@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふふ……",
-   "en": ""
+   "en": "Heh heh..."
   },
   {
    "id": "s2_307_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_307_4a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_307_70",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　来ちゃいました",
-   "en": ""
+   "en": "Hehe. I came over."
   },
   {
    "id": "s2_307_ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして……？",
-   "en": ""
+   "en": "How come...?"
   },
   {
    "id": "s2_307_ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "クラスの名簿……[n]３組の掲示板に貼ってあるのを見て、調べました",
-   "en": ""
+   "en": "The class roster... I looked up your address[n]on the one posted on Class 3's bulletin board."
   },
   {
    "id": "s2_307_181",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃなくて……放課後約束したのに、来なくて",
-   "en": ""
+   "en": "That's not what I meant... We were supposed[n]to meet after school, but you never showed up."
   },
   {
    "id": "s2_307_1f5",
@@ -70,14 +70,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの家、お母さんの帰りが遅いんですか？",
-   "en": ""
+   "en": "Does your mother get home late, Makoto-kun?"
   },
   {
    "id": "s2_307_2a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_307_2c3",
@@ -85,7 +85,7 @@
    "box": "sub",
    "jp": "うちと一緒です。　うちも、帰りが遅かったり[n]帰ってこなかったり……仕事ばっかりですよ",
    "whole": "うちと一緒です。　うちも、帰りが遅かったり、帰ってこなかったり……仕事ばっかりですよ",
-   "en": ""
+   "en": "It's the same at my house. Mine gets home late or[n]doesn't come home at all... All she does is work."
   },
   {
    "id": "s2_307_384",
@@ -116,41 +116,41 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "……あがっていって、いいですか？",
-   "en": ""
+   "en": "...May I come in for a bit?"
   },
   {
    "id": "s2_307_436",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_307_448",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのおうちに、来たかったんです",
-   "en": ""
+   "en": "I've been wanting to come over to your place, Makoto-kun."
   },
   {
    "id": "s2_307_4a6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_307_92f.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure",
    "dup": "s2_307_92f"
   },
   {
    "id": "s2_307_92f.1",
    "box": "choice",
    "jp": "駄目だ",
-   "en": "",
+   "en": "No",
    "dup": "s2_307_92f"
   }
  ]

@@ -21,49 +21,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ああ。　ごめん",
-   "en": ""
+   "en": "Oh... Yeah. Sorry."
   },
   {
    "id": "s1_835_a4",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_835_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと。　なんだっけ",
-   "en": ""
+   "en": "Um... What was that again?"
   },
   {
    "id": "s1_835_f8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……もういいです",
-   "en": ""
+   "en": "...Never mind."
   },
   {
    "id": "s1_835_132",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_835_152",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何でもないです",
-   "en": ""
+   "en": "It's nothing."
   },
   {
    "id": "s1_835_188",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

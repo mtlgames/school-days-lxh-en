@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界なんて必要ない",
-   "en": ""
+   "en": "I don't need you, Sekai."
   },
   {
    "id": "s2_516_4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "まこ……とぉ……",
-   "en": ""
+   "en": "Mako...to..."
   },
   {
    "id": "s2_516_86",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうワケだから……世界、もう行ってもいいよ",
-   "en": ""
+   "en": "So there you have it... You can go now, Sekai."
   },
   {
    "id": "s2_516_fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ誠くん",
-   "en": ""
+   "en": "Well then, Makoto-kun..."
   },
   {
    "id": "s2_516_12c",
@@ -49,28 +49,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ま、待って",
-   "en": ""
+   "en": "W-Wait."
   },
   {
    "id": "s2_516_18e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ何かあるんですか？　それとも",
-   "en": ""
+   "en": "Was there something else? Or..."
   },
   {
    "id": "s2_516_1e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "気が変りましたか？",
-   "en": ""
+   "en": "Have you changed your mind?"
   },
   {
    "id": "s2_516_226",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

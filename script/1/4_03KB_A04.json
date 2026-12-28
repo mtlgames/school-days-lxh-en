@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "手伝おうか？",
-   "en": ""
+   "en": "Want some help?"
   },
   {
    "id": "s1_560_40",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えと……だ、大丈夫…です",
-   "en": ""
+   "en": "Um... I-I'm... all right."
   },
   {
    "id": "s1_560_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、そんな重いものを",
-   "en": ""
+   "en": "But those things are so heavy."
   },
   {
    "id": "s1_560_ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "平気ですから",
-   "en": ""
+   "en": "I'll be fine."
   },
   {
    "id": "s1_560_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよな。　手伝えるような立場じゃないか",
-   "en": ""
+   "en": "Right. I guess I'm in no position to offer to help."
   }
  ]
 }

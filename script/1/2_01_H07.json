@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_73_30",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_73_44",
@@ -20,56 +20,56 @@
    "box": "sub",
    "jp": "世界の言うとおりだよ[next]桂に都合がいいときに、またどっか行こうぜ",
    "whole": "世界の言うとおりだよ。　桂に都合がいいときに、またどっか行こうぜ",
-   "en": ""
+   "en": "Sekai's right.[next]Let's go out again sometime when you're free, Katsura."
   },
   {
    "id": "s1_73_ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_73_10e",
    "speaker": "誠",
    "box": "sub",
    "jp": "よし",
-   "en": ""
+   "en": "Great."
   },
   {
    "id": "s1_73_12e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_73_142",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの",
-   "en": ""
+   "en": "Um, I..."
   },
   {
    "id": "s1_73_16c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_73_18c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ、何でも……",
-   "en": ""
+   "en": "No, it's nothing..."
   },
   {
    "id": "s1_73_1c6",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん？",
-   "en": ""
+   "en": "Katsura-san?"
   }
  ]
 }

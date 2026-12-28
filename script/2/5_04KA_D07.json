@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "止めろっ",
-   "en": ""
+   "en": "Stop it!"
   },
   {
    "id": "s2_20_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり、好きなように触りたいですか？　だったら……",
-   "en": ""
+   "en": "Would you rather touch me however[n]you like after all? In that case..."
   },
   {
    "id": "s2_20_ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうじゃなくて",
-   "en": ""
+   "en": "N-No, that's not it."
   },
   {
    "id": "s2_20_f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしてこんなこと……[n]この前まで、あんなに嫌がってたのに……",
-   "en": ""
+   "en": "Why are you doing this...? You hated[n]it so much up until just recently..."
   },
   {
    "id": "s2_20_187",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……だからですよ",
-   "en": ""
+   "en": "...That's why."
   },
   {
    "id": "s2_20_1c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_20_1e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの言うとおり、[n]私、男の子に触れられることをすごく怖がってました",
-   "en": ""
+   "en": "You were right, Makoto-kun. I was[n]terribly afraid of boys touching me."
   },
   {
    "id": "s2_20_284",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんにそうしたいって言われた時も、[n]私、応えることができなくて……",
-   "en": ""
+   "en": "Even when you told me you wanted to,[n]Makoto-kun, I couldn't give you what you wanted..."
   },
   {
    "id": "s2_20_323",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_20_335",
@@ -69,119 +69,119 @@
    "box": "sub",
    "jp": "だから私、変ったんです。[n]誠くんに喜んでもらえるように",
    "whole": "だから私、変ったんです。　誠くんに喜んでもらえるように",
-   "en": ""
+   "en": "So I changed... to make you happy, Makoto-kun."
   },
   {
    "id": "s2_20_3ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、こういう積極的な娘がいいんですよね",
-   "en": ""
+   "en": "You like girls who take the initiative[n]like this, don't you, Makoto-kun?"
   },
   {
    "id": "s2_20_428",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんも、だいぶ節操がないみたいですし",
-   "en": ""
+   "en": "Saionji-san seems pretty loose, too."
   },
   {
    "id": "s2_20_496",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おい",
-   "en": ""
+   "en": "H-Hey!"
   },
   {
    "id": "s2_20_4be",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ、冗談です",
-   "en": ""
+   "en": "Hehe, I'm kidding."
   },
   {
    "id": "s2_20_4f4",
    "speaker": "誠",
    "box": "sub",
    "jp": "……積極的と変態は違う",
-   "en": ""
+   "en": "...There's a difference between[n]being forward and being a pervert."
   },
   {
    "id": "s2_20_538",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、嫌じゃないですよね。　こういうこと",
-   "en": ""
+   "en": "But you don't mind this sort of thing, do you?"
   },
   {
    "id": "s2_20_5a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかもしれないけど…こんなところで",
-   "en": ""
+   "en": "Maybe I don't, but... here?"
   },
   {
    "id": "s2_20_602",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ここじゃなければいいんですか？",
-   "en": ""
+   "en": "So it would be all right somewhere else?"
   },
   {
    "id": "s2_20_658",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_20_66a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Well, then..."
   },
   {
    "id": "s2_20_698",
    "speaker": "アナウンス",
    "box": "log",
    "jp": "次は…原巳浜～…",
-   "en": ""
+   "en": "Next stop... Haramihama..."
   },
   {
    "id": "s2_20_6be",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉も、ここじゃ……",
-   "en": ""
+   "en": "You wouldn't want to do this here either, Kotonoha..."
   },
   {
    "id": "s2_20_6fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのおうちに行きます",
-   "en": ""
+   "en": "I'll come over to your house, Makoto-kun."
   },
   {
    "id": "s2_20_748",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_20_768",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ここじゃない場所がいいなら……誠くんの部屋に……",
-   "en": ""
+   "en": "If you'd prefer somewhere else... we[n]could go to your room, Makoto-kun..."
   },
   {
    "id": "s2_20_7e2",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   }
  ]
 }

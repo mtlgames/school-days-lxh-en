@@ -53,49 +53,49 @@
    "speaker": "アナウンス",
    "box": "sub",
    "jp": "第４２回榊野学園祭は、終了致しました…",
-   "en": ""
+   "en": "The 42nd Sakakino Academy[n]Festival has now come to a close..."
   },
   {
    "id": "s1_797_1b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_797_1dc",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "はい。　嘘つき確定ーっ",
-   "en": ""
+   "en": "And there you have it! She's a liar!"
   },
   {
    "id": "s1_797_224",
    "speaker": "夏美",
    "box": "sub",
    "jp": "何で、ギリギリまで粘ったんだか",
-   "en": ""
+   "en": "Why'd she drag it out till the very last second?"
   },
   {
    "id": "s1_797_27a",
    "speaker": "来実",
    "box": "sub",
    "jp": "ムカつくよね",
-   "en": ""
+   "en": "Really ticks you off, huh?"
   },
   {
    "id": "s1_797_2ac",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_797_2ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_797_2f4",
@@ -103,35 +103,35 @@
    "box": "sub",
    "jp": "アンタ、明日の撤収ひとりでやんなさいよね[n]私たち、今日アンタにつき合わされて、クタクタだし",
    "whole": "アンタ、明日の撤収ひとりでやんなさいよね。　私たち、今日アンタにつき合わされて、クタクタだし",
-   "en": ""
+   "en": "You're doing all the cleanup tomorrow. We're[n]worn out from putting up with you all day."
   },
   {
    "id": "s1_797_3c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_797_3ed",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ったく。　素直に、伊藤とはつき合ってないって[n]認めれば、赦してやったのに",
-   "en": ""
+   "en": "Geez. If you'd just admitted you weren't[n]dating Itou, I'd have let you off the hook."
   },
   {
    "id": "s1_797_494",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと……つき合ってます",
-   "en": ""
+   "en": "Makoto-kun and I... are dating."
   },
   {
    "id": "s1_797_4e2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "まだ言う！？",
-   "en": ""
+   "en": "You're still saying that?!"
   },
   {
    "id": "s1_797_514",
@@ -139,28 +139,28 @@
    "box": "sub",
    "jp": "誠くん……今は、怒ってて……[next]でも、本当は私のこと好きだから……後で[n]きっと笑って赦してくれるから……っく……",
    "whole": "誠くん……今は、怒ってて……でも、本当は私のこと好きだから……後で、きっと笑って赦してくれるから……っく……",
-   "en": ""
+   "en": "Makoto-kun's... angry with me right now...[next]But he really does love me... I'm sure[n]he'll smile and forgive me later... Hic..."
   },
   {
    "id": "s1_797_619",
    "speaker": "乙女",
    "box": "sub",
    "jp": "はっ。　もう行こ",
-   "en": ""
+   "en": "Hah. Let's go."
   },
   {
    "id": "s1_797_653",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "はーい",
-   "en": ""
+   "en": "Okay!"
   },
   {
    "id": "s1_797_67b",
    "speaker": "世界",
    "box": "log",
    "jp": "………",
-   "en": ""
+   "en": "......"
   }
  ]
 }

@@ -5,56 +5,56 @@
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ。　ありがと！",
-   "en": ""
+   "en": "Big Bro! Thanks!"
   },
   {
    "id": "s2_182_58",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s2_182_7c",
    "speaker": "止",
    "box": "sub",
    "jp": "くま！",
-   "en": ""
+   "en": "A bear!"
   },
   {
    "id": "s2_182_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　クマだ。　欲しがってたろ",
-   "en": ""
+   "en": "Yeah, a bear. You wanted one, right?"
   },
   {
    "id": "s2_182_f8",
    "speaker": "止",
    "box": "sub",
    "jp": "うん！",
-   "en": ""
+   "en": "Uh-huh!"
   },
   {
    "id": "s2_182_11c",
    "speaker": "誠",
    "box": "sub",
    "jp": "よかったな",
-   "en": ""
+   "en": "Glad you like it."
   },
   {
    "id": "s2_182_148",
    "speaker": "止",
    "box": "sub",
    "jp": "うんっ！",
-   "en": ""
+   "en": "Uh-huh!"
   },
   {
    "id": "s2_182_170",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは",
-   "en": ""
+   "en": "Ha ha."
   },
   {
    "id": "s2_182_190",
@@ -62,48 +62,48 @@
    "box": "sub",
    "jp": "あのね……いたる[next]これ、おにーちゃっておもってたいせつにするね",
    "whole": "あのね……いたる、これ、おにーちゃっておもってたいせつにするね",
-   "en": ""
+   "en": "You know what? I'm gonna...[next]pretend he's you, Big Bro, and take real good care of him!"
   },
   {
    "id": "s2_182_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺なのか……それ",
-   "en": ""
+   "en": "That's... me?"
   },
   {
    "id": "s2_182_26e",
    "speaker": "止",
    "box": "sub",
    "jp": "えへへぇ",
-   "en": ""
+   "en": "Hee hee!"
   },
   {
    "id": "s2_182_296",
    "speaker": "誠",
    "box": "sub",
    "jp": "大事にしろよ",
-   "en": ""
+   "en": "You take good care of him, okay?"
   },
   {
    "id": "s2_182_2c6",
    "speaker": "止",
    "box": "sub",
    "jp": "うんっ！　ねっ、おにーちゃっ！",
-   "en": ""
+   "en": "I will! Hey, Big Bro!"
   },
   {
    "id": "s2_182_31a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　えーと……",
-   "en": ""
+   "en": "Oh. Uh..."
   },
   {
    "id": "s2_182_67a.0",
    "box": "choice",
    "jp": "電話に出る",
-   "en": ""
+   "en": "Answer the phone"
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_741_22",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤？",
-   "en": ""
+   "en": "Itou?"
   },
   {
    "id": "s1_741_48",
@@ -20,49 +20,49 @@
    "box": "sub",
    "jp": "あのっ。これから、私と一緒に[n]行くところあるんですけど",
    "whole": "あのっ。　これから、私と一緒に行くところあるんですけど",
-   "en": ""
+   "en": "Um! He and I have somewhere we're going together now."
   },
   {
    "id": "s1_741_cd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あっ。　そうなんだ",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_741_10b",
    "speaker": "世界",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s1_741_131",
    "speaker": "乙女",
    "box": "sub",
    "jp": "クラスの用事かぁ……良かった",
-   "en": ""
+   "en": "Oh, it's something for your class... That's a relief."
   },
   {
    "id": "s1_741_183",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　いや……",
-   "en": ""
+   "en": "Oh. Well..."
   },
   {
    "id": "s1_741_1b9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ありがと。　じゃあ",
-   "en": ""
+   "en": "Thanks. See you."
   },
   {
    "id": "s1_741_1f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　またな",
-   "en": ""
+   "en": "Yeah. See you."
   }
  ]
 }

@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…ってことらしいよ",
-   "en": ""
+   "en": "...or so I hear."
   },
   {
    "id": "s1_18_4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホントに？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_18_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジで",
-   "en": ""
+   "en": "Seriously."
   },
   {
    "id": "s1_18_9e",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   },
   {
    "id": "s1_18_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、そうだ",
-   "en": ""
+   "en": "Oh, right."
   },
   {
    "id": "s1_18_e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_18_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ……",
-   "en": ""
+   "en": "Hey, uh..."
   },
   {
    "id": "s1_18_12e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_18_150",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、すごく感謝してるんだ。　世界に",
-   "en": ""
+   "en": "I'm really grateful to you, Sekai."
   },
   {
    "id": "s1_18_1ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　急に",
-   "en": ""
+   "en": "What's this all of a sudden?"
   },
   {
    "id": "s1_18_1de",
@@ -76,69 +76,69 @@
    "box": "sub",
    "jp": "いや。　本当だって。電車の中で見てるだけだった桂と[next]一緒に話せるようになったのも……世界のお陰なんだよな",
    "whole": "いや。　本当だって。　電車の中で見てるだけだった桂と、一緒に話せるようになったのも……世界のお陰なんだよな",
-   "en": ""
+   "en": "No, I mean it. All I ever did was watch Katsura on the train.[next]And now I get to talk to her... It's all thanks to you, Sekai."
   },
   {
    "id": "s1_18_2da",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいってば",
-   "en": ""
+   "en": "Don't mention it."
   },
   {
    "id": "s1_18_308",
    "speaker": "誠",
    "box": "sub",
    "jp": "ずっと見てるだけでいいって思ってたし……[next]世界が手伝ってくれなかったら、絶対無理だった",
-   "en": ""
+   "en": "I always figured I'd be happy just watching her...[next]I never could've done it without your help, Sekai."
   },
   {
    "id": "s1_18_3dc",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_18_402",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、明日、桂を誘おうと思う",
-   "en": ""
+   "en": "I think I'm gonna ask Katsura out tomorrow."
   },
   {
    "id": "s1_18_44e",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_18_470",
    "speaker": "誠",
    "box": "sub",
    "jp": "デートだよ",
-   "en": ""
+   "en": "On a date."
   },
   {
    "id": "s1_18_49c",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_18_4c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂、読書好きだし……",
-   "en": ""
+   "en": "Katsura likes to read, so..."
   },
   {
    "id": "s1_18_7a2.0",
    "box": "choice",
    "jp": "漫画喫茶",
-   "en": ""
+   "en": "A manga cafe"
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "柔らかいね",
-   "en": ""
+   "en": "You're so soft."
   },
   {
    "id": "s1_220_3c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっ！",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s1_220_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s1_220_86",
@@ -33,14 +33,14 @@
    "id": "s1_220_1eb.0",
    "box": "choice",
    "jp": "ごめん",
-   "en": "",
+   "en": "I'm sorry.",
    "dup": "s1_220_1eb"
   },
   {
    "id": "s1_220_1eb.1",
    "box": "choice",
    "jp": "どうして？",
-   "en": "",
+   "en": "Why?",
    "dup": "s1_220_1eb"
   }
  ]

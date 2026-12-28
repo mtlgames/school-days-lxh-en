@@ -5,84 +5,84 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、触りたい……",
-   "en": ""
+   "en": "Then I wanna touch you..."
   },
   {
    "id": "s2_72_5d",
    "speaker": "世界",
    "box": "sub",
    "jp": "触りたいって……なんだか露骨だねぇ？",
-   "en": ""
+   "en": "You wanna touch me...? That's pretty blunt, huh?"
   },
   {
    "id": "s2_72_bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "バ、バカ、勘違いすんなよ",
-   "en": ""
+   "en": "Y-You idiot! Don't get the wrong idea!"
   },
   {
    "id": "s2_72_107",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんないやらしい意味じゃなくて、[next]抱きしめたいっていうか、[n]温もりを感じあいたいっていうか……",
-   "en": ""
+   "en": "I didn't mean it in a dirty way.[next]I guess I wanna hold you, or... feel[n]each other's warmth, or something..."
   },
   {
    "id": "s2_72_1e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "あーっ、もう何でもないって！　忘れろっ！",
-   "en": ""
+   "en": "Ah, just forget it! I didn't say anything!"
   },
   {
    "id": "s2_72_250",
    "speaker": "世界",
    "box": "sub",
    "jp": "抱きしめたい…か……",
-   "en": ""
+   "en": "You wanna hold me... huh..."
   },
   {
    "id": "s2_72_292",
    "speaker": "誠",
    "box": "sub",
    "jp": "忘れろって！",
-   "en": ""
+   "en": "I said forget it!"
   },
   {
    "id": "s2_72_2c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "……いいよ",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s2_72_2f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s2_72_318",
    "speaker": "世界",
    "box": "sub",
    "jp": "私で良ければ",
-   "en": ""
+   "en": "If you're okay with me."
   },
   {
    "id": "s2_72_34a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……もちろん！　じゃなくて、いや、その……",
-   "en": ""
+   "en": "Oh... Of course! I mean, no, uh..."
   },
   {
    "id": "s2_72_3ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、こういうこと桂さんとじゃなくていいの？",
-   "en": ""
+   "en": "But are you sure you're okay doing[n]this with me instead of Katsura-san?"
   },
   {
    "id": "s2_72_42c",
@@ -90,55 +90,55 @@
    "box": "sub",
    "jp": "なんだか、誰でもいいから人肌に触れたいって感じ。[n]うわ！　やらしー！",
    "whole": "なんだか、誰でもいいから人肌に触れたいって感じ。　うわ！　やらしー！",
-   "en": ""
+   "en": "Sounds like you just wanna feel someone's skin[n]against yours, no matter who. Ew! You perv!"
   },
   {
    "id": "s2_72_4cd",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_72_4df",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、ウソウソ。　誠も寂しい思いしてるんだもんね",
-   "en": ""
+   "en": "Oh, I'm kidding! I know you've been lonely too, Makoto."
   },
   {
    "id": "s2_72_555",
    "speaker": "世界",
    "box": "sub",
    "jp": "……いいよ。　触っても",
-   "en": ""
+   "en": "...It's okay. You can touch me."
   },
   {
    "id": "s2_72_59b",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_72_5c3",
    "speaker": "世界",
    "box": "sub",
    "jp": "触ったら、元気出るんだよね",
-   "en": ""
+   "en": "Touching me would cheer you up, right?"
   },
   {
    "id": "s2_72_611",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_72_a13.0",
    "box": "choice",
    "jp": "やっぱり止める",
-   "en": ""
+   "en": "On second thought, I'll pass."
   }
  ]
 }

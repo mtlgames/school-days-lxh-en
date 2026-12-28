@@ -21,42 +21,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あのっ。　これから、私たち[n]一緒に行かなきゃならないんですけど",
-   "en": ""
+   "en": "Um! We have somewhere we need to go together now."
   },
   {
    "id": "s1_744_db",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ。　あ、ああ。　ごめんなさい",
-   "en": ""
+   "en": "Huh? O-oh. I'm sorry."
   },
   {
    "id": "s1_744_135",
    "speaker": "世界",
    "box": "sub",
    "jp": "行っていいですか？",
-   "en": ""
+   "en": "Can we go now?"
   },
   {
    "id": "s1_744_173",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ、はい",
-   "en": ""
+   "en": "Oh, sure."
   },
   {
    "id": "s1_744_19d",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、失礼します",
-   "en": ""
+   "en": "Well, excuse us."
   },
   {
    "id": "s1_744_1d7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s1_744_1f9",
@@ -64,14 +64,14 @@
    "box": "sub",
    "jp": "お、おい。　待てって[next]…じゃあ。　またな",
    "whole": "お、おい。　待てって。　…じゃあ。　またな",
-   "en": ""
+   "en": "H-hey, wait up![next]...Well, see you."
   },
   {
    "id": "s1_744_275",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

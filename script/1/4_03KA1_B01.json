@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もしかして昨日の？",
-   "en": ""
+   "en": "Is it about yesterday?"
   },
   {
    "id": "s1_510_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえ。　その……[next]昨日のこと、気にしてるわけじゃないんです",
-   "en": ""
+   "en": "N-No. It's just...[next]It's not that what happened yesterday is bothering me."
   },
   {
    "id": "s1_510_f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "気にしてるよ",
-   "en": ""
+   "en": "It is bothering you."
   },
   {
    "id": "s1_510_122",
    "speaker": "言葉",
    "box": "sub",
    "jp": "気にしてても……嫌がってはいないっていうか",
-   "en": ""
+   "en": "Even if it's on my mind... it's not like I didn't like it, I mean."
   },
   {
    "id": "s1_510_190",
    "speaker": "誠",
    "box": "sub",
    "jp": "本当に？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_510_1b8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_510_1da",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、近づいても平気だよね",
-   "en": ""
+   "en": "Then you don't mind if I get closer, right?"
   },
   {
    "id": "s1_510_226",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_510_248",
    "speaker": "誠",
    "box": "sub",
    "jp": "こうやって、手を……",
-   "en": ""
+   "en": "And take your hand like this..."
   },
   {
    "id": "s1_510_288",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ひっ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_510_2ae",
    "speaker": "誠",
    "box": "log",
    "jp": "つっ！",
-   "en": ""
+   "en": "Ow!"
   },
   {
    "id": "s1_510_2c2",
@@ -98,28 +98,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ご、ごめんなさいっ！",
-   "en": ""
+   "en": "I-I'm sorry!"
   },
   {
    "id": "s1_510_32c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_510_33e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ。　ごめんなさい……[next]私、その……ごめんなさい……",
-   "en": ""
+   "en": "Makoto-kun! I'm sorry...[next]I, um... I'm sorry..."
   },
   {
    "id": "s1_510_3dc",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

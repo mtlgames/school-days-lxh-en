@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱ、マズいって",
-   "en": ""
+   "en": "I still think this is a bad idea."
   },
   {
    "id": "s1_273_4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "……だよね",
-   "en": ""
+   "en": "...Yeah, you're right."
   },
   {
    "id": "s1_273_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、世界のこと嫌いじゃないけど、言葉を……",
-   "en": ""
+   "en": "It's not that I don't like you, Sekai, but I... Kotonoha..."
   },
   {
    "id": "s1_273_e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま。　良いアイディアだと思ったんだけど[next]そうだよねー！　忘れて！",
-   "en": ""
+   "en": "Well, I thought it was a good idea, but...[next]Yeah, you're right! Forget it!"
   },
   {
    "id": "s1_273_e6_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　ま。　良いアイディアだと思ったんだけど、そうだよねー！　忘れて！",
-   "en": ""
+   "en": "Ahaha. Well, I thought it was a good idea, but... Yeah, you're right! Forget it!"
   },
   {
    "id": "s1_273_19c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah."
   }
  ]
 }

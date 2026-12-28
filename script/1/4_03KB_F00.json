@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "で、電話ぐらいなら……いいかな？",
-   "en": ""
+   "en": "I-I guess it'd be okay... just to call him?"
   },
   {
    "id": "s1_598_6a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいんじゃない？　この時間ならまだ起きてると思うけど",
-   "en": ""
+   "en": "Sure. He's probably still up at this hour."
   },
   {
    "id": "s1_598_ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "で、でも。　予定あるよ。　絶対！",
-   "en": ""
+   "en": "B-But he's got plans. I know he does!"
   },
   {
    "id": "s1_598_146",
@@ -27,7 +27,7 @@
    "box": "sub",
    "jp": "誰と？　他の女子の誘いを受けるなんて[n]ないでしょ。　伊藤だったら",
    "whole": "誰と？　他の女子の誘いを受けるなんて、ないでしょ。　伊藤だったら",
-   "en": ""
+   "en": "With who? Itou wouldn't say yes if some other girl asked him."
   },
   {
    "id": "s1_598_1df",
@@ -35,63 +35,63 @@
    "box": "sub",
    "jp": "受けるに決まってるよ～[n]桂さんとつきあってるんだもん……",
    "whole": "受けるに決まってるよ～。　桂さんとつきあってるんだもん……",
-   "en": ""
+   "en": "Of course he would! He's going out with Katsura-san..."
   },
   {
    "id": "s1_598_26a",
    "speaker": "刹那",
    "box": "log",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_598_27e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ななな、何でもないっ",
-   "en": ""
+   "en": "N-N-Nothing!"
   },
   {
    "id": "s1_598_2c0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ほら、電話しなよ",
-   "en": ""
+   "en": "Come on, call him."
   },
   {
    "id": "s1_598_2fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "一応電話するけど！",
-   "en": ""
+   "en": "Fine, I'll give him a call!"
   },
   {
    "id": "s1_598_338",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_598_35a",
    "speaker": "世界",
    "box": "sub",
    "jp": "５回コールして、出なかったら終わりね！",
-   "en": ""
+   "en": "If he doesn't pick up after five rings, that's it!"
   },
   {
    "id": "s1_598_3c0",
    "speaker": "刹那",
    "box": "log",
    "jp": "？",
-   "en": ""
+   "en": "?"
   },
   {
    "id": "s1_598_3d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "決めたから！　じゃ、電話するっ！",
-   "en": ""
+   "en": "I've made up my mind! Okay, here goes!"
   }
  ]
 }

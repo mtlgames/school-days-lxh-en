@@ -5,62 +5,62 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s2_437_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘露寺かよ……",
-   "en": ""
+   "en": "Oh, it's you, Kanroji..."
   },
   {
    "id": "s2_437_76",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界は？",
-   "en": ""
+   "en": "Where's Sekai?"
   },
   {
    "id": "s2_437_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "眠ってる",
-   "en": ""
+   "en": "She's asleep."
   },
   {
    "id": "s2_437_c8",
    "speaker": "七海",
    "box": "sub",
    "jp": "……世界の様子が変だったのって、アンタのせいでしょ",
-   "en": ""
+   "en": "...You're the reason Sekai's been acting weird, aren't you?"
   },
   {
    "id": "s2_437_146",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_437_158",
    "speaker": "七海",
    "box": "sub",
    "jp": "違う？",
-   "en": ""
+   "en": "Am I wrong?"
   },
   {
    "id": "s2_437_2d5.0",
    "box": "choice",
    "jp": "そうだ",
-   "en": "",
+   "en": "It's my fault",
    "dup": "s2_437_2d5"
   },
   {
    "id": "s2_437_2d5.1",
    "box": "choice",
    "jp": "違う",
-   "en": "",
+   "en": "It's not my fault",
    "dup": "s2_437_2d5"
   }
  ]

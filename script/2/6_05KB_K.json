@@ -21,76 +21,76 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……あのっ",
-   "en": ""
+   "en": "U... Um!"
   },
   {
    "id": "s2_489_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_489_88",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お昼……",
-   "en": ""
+   "en": "About lunch..."
   },
   {
    "id": "s2_489_b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　今日？　学食だったけど……",
-   "en": ""
+   "en": "Huh? Today? I ate at the cafeteria..."
   },
   {
    "id": "s2_489_10a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_489_134",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_489_154",
    "speaker": "言葉",
    "box": "sub",
    "jp": "明日なんですけど……一緒に食べませんか？",
-   "en": ""
+   "en": "I meant tomorrow... Would you like to have lunch together?"
   },
   {
    "id": "s2_489_1be",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……明日？",
-   "en": ""
+   "en": "Huh... Tomorrow?"
   },
   {
    "id": "s2_489_1f2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s2_489_218",
    "speaker": "誠",
    "box": "sub",
    "jp": "明日ね……",
-   "en": ""
+   "en": "Tomorrow, huh..."
   },
   {
    "id": "s2_489_717.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの。　誠は、私のこと好きって[n]言ってくれたんだから、信じる",
-   "en": ""
+   "en": "It's okay. You told me you love me, Makoto, so I'll believe you."
   },
   {
    "id": "s1_348_a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼のこと？",
-   "en": ""
+   "en": "Is this about lunch?"
   },
   {
    "id": "s1_348_cf",
@@ -20,21 +20,21 @@
    "box": "sub",
    "jp": "信じてるんだよ。　信じてるんだけどね……[next]誠と桂さんが楽しそうにしてるの見てたら[next]不安になったの",
    "whole": "信じてるんだよ。　信じてるんだけどね……誠と桂さんが楽しそうにしてるの見てたら、不安になったの",
-   "en": ""
+   "en": "I do believe you. I do, but...[next]when I saw you and Katsura-san having[n]so much fun together, Makoto...[next]I started to worry."
   },
   {
    "id": "s1_348_1cb",
    "speaker": "世界",
    "box": "sub",
    "jp": "バカだね。　私……[n]誠の気持ちは、こんなに伝わってるのに",
-   "en": ""
+   "en": "I'm such an idiot... I can tell how you[n]feel about me, Makoto, and I still worry."
   },
   {
    "id": "s1_348_252",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_348_27a",
@@ -42,105 +42,105 @@
    "box": "sub",
    "jp": "おかしいなぁ……私[next]こんなに、焼き餅焼きだなんて、知らなかった",
    "whole": "おかしいなぁ……私、こんなに、焼き餅焼きだなんて、知らなかった",
-   "en": ""
+   "en": "It's funny... I...[next]I never knew I was the jealous type."
   },
   {
    "id": "s1_348_322",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねっ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_348_344",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_348_364",
    "speaker": "世界",
    "box": "sub",
    "jp": "キスして",
-   "en": ""
+   "en": "Kiss me."
   },
   {
    "id": "s1_348_38e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_348_3ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ダメ？",
-   "en": ""
+   "en": "...You don't want to?"
   },
   {
    "id": "s1_348_3e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダ、ダメじゃないけど……どうして急に",
-   "en": ""
+   "en": "N-no, it's not that... Why all of a sudden?"
   },
   {
    "id": "s1_348_448",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんに負けたくないから",
-   "en": ""
+   "en": "Because I don't want to lose to Katsura-san."
   },
   {
    "id": "s1_348_492",
    "speaker": "誠",
    "box": "sub",
    "jp": "負けるって……",
-   "en": ""
+   "en": "Lose...?"
   },
   {
    "id": "s1_348_4c6",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、お昼に誠としてるもん",
-   "en": ""
+   "en": "Katsura-san got to kiss you at lunch, Makoto."
   },
   {
    "id": "s1_348_518",
    "speaker": "誠",
    "box": "sub",
    "jp": "キス？　してないって",
-   "en": ""
+   "en": "Kiss? We didn't kiss."
   },
   {
    "id": "s1_348_558",
    "speaker": "世界",
    "box": "sub",
    "jp": "間接キス",
-   "en": ""
+   "en": "An indirect kiss."
   },
   {
    "id": "s1_348_582",
    "speaker": "誠",
    "box": "sub",
    "jp": "間接……？",
-   "en": ""
+   "en": "Indirect...?"
   },
   {
    "id": "s1_348_5ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんの水筒のコップ、二人で一緒に飲んでたから",
-   "en": ""
+   "en": "You both drank out of the same[n]cup from Katsura-san's thermos."
   },
   {
    "id": "s1_348_624",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　ああ。　あれ？",
-   "en": ""
+   "en": "Oh. Right. That?"
   },
   {
    "id": "s1_348_668",
@@ -148,56 +148,56 @@
    "box": "sub",
    "jp": "誠が、そういうコト意識してないのはわかってる[next]だけど、私は嫌だったの",
    "whole": "誠が、そういうコト意識してないのはわかってる。　だけど、私は嫌だったの",
-   "en": ""
+   "en": "I know you don't think about stuff like that, Makoto.[next]But I didn't like it."
   },
   {
    "id": "s1_348_71e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_348_746",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんが間接キスなら、私は……",
-   "en": ""
+   "en": "If Katsura-san got an indirect kiss, then I..."
   },
   {
    "id": "s1_348_79c",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_348_7c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_348_7ea",
    "speaker": "世界",
    "box": "sub",
    "jp": "しちゃったね。　キス",
-   "en": ""
+   "en": "We did it, huh? We kissed."
   },
   {
    "id": "s1_348_82c",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_348_84c",
    "speaker": "世界",
    "box": "sub",
    "jp": "大好きだよ",
-   "en": ""
+   "en": "I love you so much."
   }
  ]
 }

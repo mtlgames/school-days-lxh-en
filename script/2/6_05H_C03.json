@@ -5,49 +5,49 @@
    "speaker": "子供",
    "box": "sub",
    "jp": "それじゃ行ってくるね、おばぁちゃん",
-   "en": ""
+   "en": "I'm off, Grandma!"
   },
   {
    "id": "s2_389_6e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "おばぁちゃんか……。[n]私もまだまだ若いつもりなんだけどなぁ",
-   "en": ""
+   "en": "Grandma, huh...? I still like to think I'm pretty young."
   },
   {
    "id": "s2_389_fd",
    "speaker": "子供",
    "box": "sub",
    "jp": "なにやってんだよ、早く行こうぜ～",
-   "en": ""
+   "en": "What are you doing? Come on, let's go!"
   },
   {
    "id": "s2_389_157",
    "speaker": "子供",
    "box": "sub",
    "jp": "うわ、待ってよぉ～",
-   "en": ""
+   "en": "Hey, wait for me!"
   },
   {
    "id": "s2_389_195",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "親はなくても子は育つ…か……",
-   "en": ""
+   "en": "Kids grow up even without their parents... huh..."
   },
   {
    "id": "s2_389_1eb",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "もう、何年経つのかしら……",
-   "en": ""
+   "en": "I wonder how many years it's been now..."
   },
   {
    "id": "s2_389_23d",
    "speaker": "世界の母",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_255",
@@ -55,140 +55,140 @@
    "box": "sub",
    "jp": "ずいぶんと恨んでいるでしょう？[n]あの娘の事……",
    "whole": "ずいぶんと恨んでいるでしょう？　あの娘の事……",
-   "en": ""
+   "en": "You must really hate her, don't you? My daughter..."
   },
   {
    "id": "s2_389_2ce",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あなたには申し訳ない事をしたと思ってるわ……[n]でもね……",
-   "en": ""
+   "en": "I know I've done you a terrible wrong... But you see..."
   },
   {
    "id": "s2_389_359",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "それでもやっぱり、私は世界の母親なの……",
-   "en": ""
+   "en": "Even so, I'm still Sekai's mother..."
   },
   {
    "id": "s2_389_3c7",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "許してくれとは言わない……だけど……",
-   "en": ""
+   "en": "I won't ask you to forgive me... But..."
   },
   {
    "id": "s2_389_42d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ連絡は……ないんですか？",
-   "en": ""
+   "en": "You still haven't... heard from her?"
   },
   {
    "id": "s2_389_47f",
    "speaker": "世界の母",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_497",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "生きていて欲しい…娘には……",
-   "en": ""
+   "en": "I want her to be alive... My daughter..."
   },
   {
    "id": "s2_389_4ed",
    "speaker": "言葉",
    "box": "sub",
    "jp": "生きていてくれないと困ります",
-   "en": ""
+   "en": "I need her to be alive."
   },
   {
    "id": "s2_389_53f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "生きていてくれないと……",
-   "en": ""
+   "en": "She has to be alive..."
   },
   {
    "id": "s2_389_589",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "言葉さん……",
-   "en": ""
+   "en": "Kotonoha-san..."
   },
   {
    "id": "s2_389_5bf",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "もし……もし、あの娘が帰ってきたら……",
-   "en": ""
+   "en": "If... if my daughter ever comes home..."
   },
   {
    "id": "s2_389_629",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "……言葉さんは、どうなさるおつもりですか？",
-   "en": ""
+   "en": "...What do you intend to do, Kotonoha-san?"
   },
   {
    "id": "s2_389_69b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなの……なってみないと分かりません……",
-   "en": ""
+   "en": "That... I won't know until it happens..."
   },
   {
    "id": "s2_389_709",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂…さん…？",
-   "en": ""
+   "en": "Katsura...-san...?"
   },
   {
    "id": "s2_389_73b",
    "speaker": "光",
    "box": "sub",
    "jp": "ち、ちょっと泰介、なにあんなヤツに声かけてんのよ",
-   "en": ""
+   "en": "H-hey, Taisuke, what are you talking to someone like her for?"
   },
   {
    "id": "s2_389_7b3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんでって、一応知り合いなんだし……",
-   "en": ""
+   "en": "What do you mean? I do know her, after all..."
   },
   {
    "id": "s2_389_815",
    "speaker": "光",
    "box": "sub",
    "jp": "け、けど、アイツのせいで世界は……",
-   "en": ""
+   "en": "B-but because of her, Sekai..."
   },
   {
    "id": "s2_389_871",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_885",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あら、たしか世界のお友達の……",
-   "en": ""
+   "en": "Oh, aren't you a friend of Sekai's...?"
   },
   {
    "id": "s2_389_8df",
    "speaker": "光",
    "box": "sub",
    "jp": "あ、はいっ！",
-   "en": ""
+   "en": "Oh, yes!"
   },
   {
    "id": "s2_389_90f",
@@ -196,238 +196,238 @@
    "box": "sub",
    "jp": "……世界の……お母さんですよね？[n]世界には……その、ずっと仲良くしてもらって……",
    "whole": "……世界の……お母さんですよね？　世界には……その、ずっと仲良くしてもらって……",
-   "en": ""
+   "en": "...You're Sekai's... mother, right? Sekai's...[n]um, always been such a good friend to me..."
   },
   {
    "id": "s2_389_9c6",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そう……ごめんなさいね……",
-   "en": ""
+   "en": "I see... I'm sorry..."
   },
   {
    "id": "s2_389_a18",
    "speaker": "光",
    "box": "sub",
    "jp": "そ、そんなっ！",
-   "en": ""
+   "en": "Oh, no, please!"
   },
   {
    "id": "s2_389_a4c",
    "speaker": "光",
    "box": "sub",
    "jp": "世界とは、何があってもずっと友達です。[n]そう思ってます",
-   "en": ""
+   "en": "No matter what happens, Sekai and I[n]will always be friends. That's how I feel."
   },
   {
    "id": "s2_389_acd",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you."
   },
   {
    "id": "s2_389_b07",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そちらの方は、ご主人？",
-   "en": ""
+   "en": "Is this your husband?"
   },
   {
    "id": "s2_389_b51",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え？　あ、そうっス",
-   "en": ""
+   "en": "Huh? Oh, yes, ma'am."
   },
   {
    "id": "s2_389_b8f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "西園寺や誠とは、学生の時から仲よくって～",
-   "en": ""
+   "en": "Saionji and Makoto and I have been good[n]friends since we were in school together."
   },
   {
    "id": "s2_389_bf9",
    "speaker": "光",
    "box": "sub",
    "jp": "こ、こら、泰介っ！",
-   "en": ""
+   "en": "H-hey, Taisuke!"
   },
   {
    "id": "s2_389_c35",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え？　あ、悪ぃ……誠の事は禁句だったよな",
-   "en": ""
+   "en": "Huh? Oh, sorry... I wasn't supposed[n]to bring up Makoto, was I?"
   },
   {
    "id": "s2_389_c9f",
    "speaker": "光",
    "box": "sub",
    "jp": "あ、あのぉ、あれから世界は……",
-   "en": ""
+   "en": "U-um, has Sekai... since then...?"
   },
   {
    "id": "s2_389_cf3",
    "speaker": "世界の母",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_d0b",
    "speaker": "光",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_389_d3f",
    "speaker": "光",
    "box": "sub",
    "jp": "それで……そのぉ……",
-   "en": ""
+   "en": "And... um..."
   },
   {
    "id": "s2_389_d7f",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "……？　あぁ、言葉さん？",
-   "en": ""
+   "en": "...? Oh, Kotonoha-san?"
   },
   {
    "id": "s2_389_dcd",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "彼女とは……その……",
-   "en": ""
+   "en": "She and I... well..."
   },
   {
    "id": "s2_389_e13",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おばさまとは、いいお付き合いをさせてもらってます",
-   "en": ""
+   "en": "Sekai's mother and I have been on very good terms."
   },
   {
    "id": "s2_389_e8d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あんな事がありましたから……",
-   "en": ""
+   "en": "After what happened..."
   },
   {
    "id": "s2_389_edf",
    "speaker": "世界の母",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_ef7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "三年か……早いよなぁ……",
-   "en": ""
+   "en": "Three years, huh...? Time sure flies..."
   },
   {
    "id": "s2_389_f41",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "すみません……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_389_f7b",
    "speaker": "光",
    "box": "sub",
    "jp": "そ、そんなつもりじゃないんですよ。[n]ち、ちょっと泰介っ！",
-   "en": ""
+   "en": "Th-that's not what he meant. H-hey, Taisuke!"
   },
   {
    "id": "s2_389_1000",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、ああそうか……すまん",
-   "en": ""
+   "en": "Oh, r-right... Sorry."
   },
   {
    "id": "s2_389_104a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ううん、気にしないで……子供だって、[n]もうあんなに大きくなってるんですから",
-   "en": ""
+   "en": "No, don't worry about it... Just look[n]how big the little one's gotten already."
   },
   {
    "id": "s2_389_10f9",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "お二人のお子さん？",
-   "en": ""
+   "en": "Is that your child?"
   },
   {
    "id": "s2_389_113b",
    "speaker": "光",
    "box": "sub",
    "jp": "あっ！？　いつの間に……",
-   "en": ""
+   "en": "Oh! When did...?"
   },
   {
    "id": "s2_389_1183",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ふふ、無邪気ね……子供って……",
-   "en": ""
+   "en": "Hehe. So innocent, aren't they... children..."
   },
   {
    "id": "s2_389_11dd",
    "speaker": "光",
    "box": "sub",
    "jp": "そ、そうですね。[n]あの子もコイツに似てきて、手がつけられないんですよ",
-   "en": ""
+   "en": "Y-yes, they are. Mine's starting to take[n]after this guy here. A real handful."
   },
   {
    "id": "s2_389_127a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ううぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_389_12a8",
    "speaker": "光",
    "box": "sub",
    "jp": "まったく、アンタももうちょっと[n]親としての自覚持ちなさいよね……[next]ん？　どうしたのよ",
-   "en": ""
+   "en": "Seriously, you need to start acting a little more like a father...[next]Huh? What's wrong?"
   },
   {
    "id": "s2_389_1375",
    "speaker": "泰介",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "N-Nothing..."
   },
   {
    "id": "s2_389_13a7",
    "speaker": "光",
    "box": "sub",
    "jp": "はぁ、でも……",
-   "en": ""
+   "en": "*sigh* But..."
   },
   {
    "id": "s2_389_13db",
    "speaker": "光",
    "box": "sub",
    "jp": "気のせいかな……。こうしてると、[n]子供なんてぜんぜん見分けがつかないね……ね、泰介",
-   "en": ""
+   "en": "Is it just me...? I can't tell the kids[n]apart at all like this... Can you, Taisuke?"
   },
   {
    "id": "s2_389_1494",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そんな事ないだろ？　たぶん……",
-   "en": ""
+   "en": "S-Sure you can, right? I think..."
   },
   {
    "id": "s2_389_14f2",
@@ -435,84 +435,84 @@
    "box": "sub",
    "jp": "そ、それよりほら、これから出かけるんだろ？[n]いいかげん、呼んできてくれよ",
    "whole": "そ、それよりほら、これから出かけるんだろ？　いいかげん、呼んできてくれよ",
-   "en": ""
+   "en": "A-Anyway, we're about to head out,[n]right? Go call them over already."
   },
   {
    "id": "s2_389_159b",
    "speaker": "光",
    "box": "sub",
    "jp": "ん？　そうだね",
-   "en": ""
+   "en": "Hm? Oh, right."
   },
   {
    "id": "s2_389_15cf",
    "speaker": "光",
    "box": "sub",
    "jp": "ほら～、いつまで遊んでんの？　そろそろ行くわよ～～",
-   "en": ""
+   "en": "Hey, how long are you gonna keep[n]playing? It's almost time to go!"
   },
   {
    "id": "s2_389_164b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s2_389_1675",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり似ちゃうんですね……子供って……",
-   "en": ""
+   "en": "Children really do end up looking alike, don't they...?"
   },
   {
    "id": "s2_389_16df",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、あの、桂さん……俺……",
-   "en": ""
+   "en": "U-Um, Katsura-san... I..."
   },
   {
    "id": "s2_389_172d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "謝るのなら、私じゃなくて誠くんにじゃないですか",
-   "en": ""
+   "en": "If you're going to apologize, shouldn't[n]it be to Makoto-kun instead of me?"
   },
   {
    "id": "s2_389_17a3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "s2_389_17d5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あなたは、最低です……",
-   "en": ""
+   "en": "You're the worst..."
   },
   {
    "id": "s2_389_181b",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_389_182f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "安心してください。[n]こんな事、誰にも言えませんから……",
-   "en": ""
+   "en": "Don't worry. I couldn't tell anyone about this..."
   },
   {
    "id": "s2_389_18b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私だけじゃ……なかったみたいですし……",
-   "en": ""
+   "en": "And it seems... I wasn't the only one..."
   },
   {
    "id": "s2_389_1ac7",

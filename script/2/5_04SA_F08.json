@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと、世界",
-   "en": ""
+   "en": "Hey, Sekai."
   },
   {
    "id": "s2_168_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s2_168_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "話がある",
-   "en": ""
+   "en": "We need to talk."
   },
   {
    "id": "s2_168_92",
    "speaker": "光",
    "box": "sub",
    "jp": "あっ。　何、世界とだけ話そうとしてんのよぅ！",
-   "en": ""
+   "en": "Hey! How come you only wanna talk to Sekai?!"
   },
   {
    "id": "s2_168_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから",
-   "en": ""
+   "en": "Just let me, okay?"
   },
   {
    "id": "s2_168_12a",
    "speaker": "光",
    "box": "sub",
    "jp": "むー……",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "s2_168_152",
@@ -64,7 +64,7 @@
    "box": "sub",
    "jp": "泰介の奴……昼休みに[n]誰か別の女子を誘ったらしいんだ。[next]そうしたら、いいよって言った女子がいたらしい",
    "whole": "泰介の奴……昼休みに、誰か別の女子を誘ったらしいんだ。　そうしたら、いいよって言った女子がいたらしい",
-   "en": ""
+   "en": "That idiot Taisuke... Apparently[n]he asked some other girl at lunch.[next]And I guess she said yes."
   },
   {
    "id": "s2_168_2d5",
@@ -87,7 +87,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　澤永、悪い奴じゃないけど……親しくない女子が[n]ナンパされてホイホイついてくるタイプじゃないもん",
-   "en": ""
+   "en": "Yeah. Sawanaga's a nice guy, but... girls who[n]barely know him wouldn't just go off with him."
   },
   {
    "id": "s2_168_43e",
@@ -168,14 +168,14 @@
    "id": "s2_168_c34.0",
    "box": "choice",
    "jp": "俺が遠慮する",
-   "en": "",
+   "en": "I'll sit this one out",
    "dup": "s2_168_c34"
   },
   {
    "id": "s2_168_c34.1",
    "box": "choice",
    "jp": "みんなで行く",
-   "en": "",
+   "en": "We'll all go",
    "dup": "s2_168_c34"
   }
  ]

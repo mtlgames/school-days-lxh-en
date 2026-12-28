@@ -4,28 +4,28 @@
    "id": "s1_0_2ec.0",
    "box": "choice",
    "jp": "第１章から？",
-   "en": "",
+   "en": "From Chapter 1?",
    "dup": "s1_0_2ec"
   },
   {
    "id": "s1_0_2ec.1",
    "box": "choice",
    "jp": "第２章から",
-   "en": "",
+   "en": "From Chapter 2",
    "dup": "s1_0_2ec"
   },
   {
    "id": "s1_0_2ec.2",
    "box": "choice",
    "jp": "第３章から",
-   "en": "",
+   "en": "From Chapter 3",
    "dup": "s1_0_2ec"
   },
   {
    "id": "s1_0_2ec.3",
    "box": "choice",
    "jp": "レイヤー１",
-   "en": "",
+   "en": "Layer 1",
    "dup": "s1_0_2ec"
   }
  ]

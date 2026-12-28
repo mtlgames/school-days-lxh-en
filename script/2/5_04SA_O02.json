@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_224_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "気にしてる",
-   "en": ""
+   "en": "It does bother you."
   },
   {
    "id": "s2_224_50",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_224_70",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね。　うちのお母さん、社交的っていうか……[n]誰彼構わず、ああやって、お茶誘って話したがる人だから",
-   "en": ""
+   "en": "Sorry. My mom's kinda outgoing... She'll invite[n]just about anyone in for tea and a chat."
   },
   {
    "id": "s2_224_153",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……楽しかったよ",
-   "en": ""
+   "en": "No... I had fun."
   },
   {
    "id": "s2_224_193",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ。　フォローしなくて",
-   "en": ""
+   "en": "It's okay. You don't have to be nice about it."
   },
   {
    "id": "s2_224_1e1",
@@ -48,28 +48,28 @@
    "box": "sub",
    "jp": "楽しかったって。　本当に。[n]…ちょっと緊張したけど",
    "whole": "楽しかったって。　本当に。　…ちょっと緊張したけど",
-   "en": ""
+   "en": "I told you, I had fun. Really. ...I was a little nervous, though."
   },
   {
    "id": "s2_224_25c",
    "speaker": "世界",
    "box": "sub",
    "jp": "はは。　確かに、ちょっと緊張してた感じ判った",
-   "en": ""
+   "en": "Haha. Yeah, I could tell you were a little nervous."
   },
   {
    "id": "s2_224_2ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のお母さんだもん。　緊張するって",
-   "en": ""
+   "en": "She's your mom, Sekai. Of course I was nervous."
   },
   {
    "id": "s2_224_32e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... yeah."
   }
  ]
 }

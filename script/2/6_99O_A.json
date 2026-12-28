@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく。　俺は、そんなことしてねーっての",
-   "en": ""
+   "en": "Jeez. I'm telling you, I didn't do anything like that."
   },
   {
    "id": "s2_838_78",
    "speaker": "乙女",
    "box": "sub",
    "jp": "嘘ばっかり！　知ってるんだから！",
-   "en": ""
+   "en": "Liar! I know you did!"
   },
   {
    "id": "s2_838_d2",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "何を知ってるってんだよ[n]何でもいちいちうるさいんだよ、お前は",
    "whole": "何を知ってるってんだよ。　何でもいちいちうるさいんだよ、お前は",
-   "en": ""
+   "en": "What do you know? You're always[n]on my case about every little thing!"
   },
   {
    "id": "s2_838_163",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何よう！",
-   "en": ""
+   "en": "Excuse me?!"
   },
   {
    "id": "s2_838_18d",
@@ -35,49 +35,49 @@
    "box": "sub",
    "jp": "帰りの榊野町の駅前で、西園寺さんに会ったとき[n]誠デレデレしてた！",
    "whole": "帰りの榊野町の駅前で、西園寺さんに会ったとき、誠デレデレしてた！",
-   "en": ""
+   "en": "Makoto, you were all smiles when we ran into Saionji-san[n]outside Sakakinocho Station on the way home!"
   },
   {
    "id": "s2_838_226",
    "speaker": "誠",
    "box": "sub",
    "jp": "してねーよ！",
-   "en": ""
+   "en": "I was not!"
   },
   {
    "id": "s2_838_256",
    "speaker": "乙女",
    "box": "sub",
    "jp": "西園寺さんとよく話してるみたいじゃない",
-   "en": ""
+   "en": "You sure seem to talk to Saionji-san a lot."
   },
   {
    "id": "s2_838_2bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "席となりだし、当たり前だろ！",
-   "en": ""
+   "en": "We sit next to each other! Of course we talk!"
   },
   {
    "id": "s2_838_30c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "西園寺さんが病欠したとき、お見舞いに行ったんでしょ！",
-   "en": ""
+   "en": "You went to see Saionji-san when[n]she was home sick, didn't you?!"
   },
   {
    "id": "s2_838_38e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぐっ。　ど、どうしてそんなこと知ってるんだよ！",
-   "en": ""
+   "en": "Ugh! H-how'd you know about that?!"
   },
   {
    "id": "s2_838_402",
    "speaker": "乙女",
    "box": "sub",
    "jp": "山県に聞いたもん",
-   "en": ""
+   "en": "Yamagata told me."
   },
   {
    "id": "s2_838_43c",
@@ -85,28 +85,28 @@
    "box": "sub",
    "jp": "あ、あいつ……あ、あれはだな[n]清浦が転校して世界が気落ちしてるっていうから[next]励ましに行っただけで[n]お前が疑うようなことはしてないって",
    "whole": "あ、あいつ……あ、あれはだな。　清浦が転校して世界が気落ちしてるっていうから、励ましに行っただけで、お前が疑うようなことはしてないって",
-   "en": ""
+   "en": "Sh-she... L-look, I heard Sekai was feeling[n]down because Kiyoura transferred out.[next]I just went to cheer her up. I didn't[n]do any of the stuff you think I did."
   },
   {
    "id": "s2_838_56e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "どーだか！　それだけじゃないでしょ",
-   "en": ""
+   "en": "Yeah, right! There's more to it than that!"
   },
   {
    "id": "s2_838_5cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前なー",
-   "en": ""
+   "en": "Oh, come on..."
   },
   {
    "id": "s2_838_5f4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "他にも、桂とまだメールで話してるの知ってるんだから",
-   "en": ""
+   "en": "And I know you're still texting Katsura, too."
   },
   {
    "id": "s2_838_672",
@@ -114,21 +114,21 @@
    "box": "sub",
    "jp": "い、いいだろ[n]お前だって、言葉と話すのはいいって言ったじゃないか",
    "whole": "い、いいだろ。　お前だって、言葉と話すのはいいって言ったじゃないか",
-   "en": ""
+   "en": "S-so what? You said it was okay for me to talk to Kotonoha!"
   },
   {
    "id": "s2_838_70b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "言ったけど！",
-   "en": ""
+   "en": "I did, but...!"
   },
   {
    "id": "s2_838_73d",
    "speaker": "誠",
    "box": "sub",
    "jp": "疑うなよ。　メールだって、見せてるだろ！",
-   "en": ""
+   "en": "Quit doubting me. I even show you my texts!"
   },
   {
    "id": "s2_838_7a5",
@@ -136,49 +136,49 @@
    "box": "sub",
    "jp": "見てるけど！[n]この間、桂が他の男子に告白されてて[next]ずっと好きな人がいるからって断ってたもん[n]それって、誠のことでしょ！",
    "whole": "見てるけど！　この間、桂が他の男子に告白されてて、ずっと好きな人がいるからって断ってたもん。　それって、誠のことでしょ！",
-   "en": ""
+   "en": "I do read them! But the other day,[n]some guy told Katsura he liked her...[next]and she turned him down, saying she'd liked someone[n]for ages. She meant you, didn't she, Makoto?!"
   },
   {
    "id": "s2_838_8bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと、俺が知るか！",
-   "en": ""
+   "en": "How should I know?!"
   },
   {
    "id": "s2_838_905",
    "speaker": "乙女",
    "box": "sub",
    "jp": "もー！　すごい浮気ものだよ",
-   "en": ""
+   "en": "Jeez! You're such a two-timer!"
   },
   {
    "id": "s2_838_953",
    "speaker": "誠",
    "box": "sub",
    "jp": "全部誤解だっての",
-   "en": ""
+   "en": "I'm telling you, you've got it all wrong."
   },
   {
    "id": "s2_838_98b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "誤解じゃないよ。　他の３組の子とも怪しいって聞いた",
-   "en": ""
+   "en": "No, I don't. I heard there's something[n]going on with another girl in Class 3, too."
   },
   {
    "id": "s2_838_a09",
    "speaker": "誠",
    "box": "sub",
    "jp": "また、山県情報かよ",
-   "en": ""
+   "en": "More news from Yamagata?"
   },
   {
    "id": "s2_838_a45",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そーよ",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s2_838_a6b",
@@ -186,14 +186,14 @@
    "box": "sub",
    "jp": "はぁ…最近、山県がよくうちに来るのって[n]お前の差し金だったのか",
    "whole": "はぁ…最近、山県がよくうちに来るのって、お前の差し金だったのか",
-   "en": ""
+   "en": "Man... So you're the one who's been putting[n]Yamagata up to coming over so much lately?"
   },
   {
    "id": "s2_838_afe",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？　来てるの？",
-   "en": ""
+   "en": "Huh? She's been coming over?"
   },
   {
    "id": "s2_838_b38",
@@ -201,35 +201,35 @@
    "box": "sub",
    "jp": "ほら、中学のとき山県が転校してきて[n]一時は一緒に遊んだけど[next]そのうち離れていって、俺らとは遠かっただろ",
    "whole": "ほら、中学のとき山県が転校してきて、一時は一緒に遊んだけど、そのうち離れていって、俺らとは遠かっただろ",
-   "en": ""
+   "en": "Remember how we hung out with Yamagata for a[n]while when she transferred to our middle school?[next]Then she kind of drifted away, and we[n]hardly ever saw her anymore, right?"
   },
   {
    "id": "s2_838_c2d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うん……だって、あのとき誠と[n]仲良さそうにしてたし、アブないと思って……",
-   "en": ""
+   "en": "Y-yeah... Well, you two seemed pretty close back[n]then, Makoto, and I thought she was a threat..."
   },
   {
    "id": "s2_838_cdc",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……よく来るの？",
-   "en": ""
+   "en": "...Does she come over a lot?"
   },
   {
    "id": "s2_838_d16",
    "speaker": "誠",
    "box": "sub",
    "jp": "へっ？　あ、ああ。　最近は、パソコン教えてー…[n]なんて言って、週に何度か来るけど",
-   "en": ""
+   "en": "Huh? Oh, yeah. Lately she comes over a few times a[n]week, saying, \"Teach me how to use a computer...\""
   },
   {
    "id": "s2_838_dcb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "浮気だ",
-   "en": ""
+   "en": "You're cheating on me."
   },
   {
    "id": "s2_838_df1",
@@ -237,55 +237,55 @@
    "box": "sub",
    "jp": "は？　何だそれ[n]うちに来て、パソコン触ってるだけだろ",
    "whole": "は？　何だそれ。　うちに来て、パソコン触ってるだけだろ",
-   "en": ""
+   "en": "Huh? How do you figure? All she does[n]is come over and use my computer."
   },
   {
    "id": "s2_838_e72",
    "speaker": "乙女",
    "box": "sub",
    "jp": "二人きりででしょ",
-   "en": ""
+   "en": "Just the two of you, right?"
   },
   {
    "id": "s2_838_eac",
    "speaker": "誠",
    "box": "sub",
    "jp": "二人きりって……そうだけど、変な誤解すんな",
-   "en": ""
+   "en": "Just the two of us...? Well, yeah,[n]but don't get the wrong idea."
   },
   {
    "id": "s2_838_f18",
    "speaker": "乙女",
    "box": "sub",
    "jp": "信じらんないよ！　誠、無防備すぎ！",
-   "en": ""
+   "en": "I can't believe you! Makoto, you let[n]your guard down way too easily!"
   },
   {
    "id": "s2_838_f76",
    "speaker": "誠",
    "box": "sub",
    "jp": "知るか！　バカ！",
-   "en": ""
+   "en": "Like I care! Idiot!"
   },
   {
    "id": "s2_838_fae",
    "speaker": "乙女",
    "box": "sub",
    "jp": "もー！　…誠のばかー！",
-   "en": ""
+   "en": "Oh, for... Makoto, you idiot!"
   },
   {
    "id": "s2_838_ff4",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぐ…",
-   "en": ""
+   "en": "Oof..."
   },
   {
    "id": "s2_838_1346",
    "box": "title",
    "jp": "最終話｢一途な想いは報われて｣",
-   "en": ""
+   "en": "Final Episode: Devotion Rewarded"
   }
  ]
 }

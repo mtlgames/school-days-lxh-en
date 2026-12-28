@@ -5,104 +5,104 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　誠くん",
-   "en": ""
+   "en": "Oh, Makoto-kun."
   },
   {
    "id": "s1_828_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_828_62",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい。　今、大丈夫ですか？",
-   "en": ""
+   "en": "I'm sorry. Is now a good time?"
   },
   {
    "id": "s1_828_bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいけど",
-   "en": ""
+   "en": "Yeah, it's fine."
   },
   {
    "id": "s1_828_e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……明日、学祭準備で設営日ですよね",
-   "en": ""
+   "en": "Um... Tomorrow's the day we set up for the festival, right?"
   },
   {
    "id": "s1_828_14d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_828_175",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、明後日は、学祭じゃないですか",
-   "en": ""
+   "en": "And the festival's the day after tomorrow, right?"
   },
   {
    "id": "s1_828_1d7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_828_1f7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それでですね……",
-   "en": ""
+   "en": "So, um..."
   },
   {
    "id": "s1_828_231",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで……？",
-   "en": ""
+   "en": "So...?"
   },
   {
    "id": "s1_828_261",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学祭のとき……一緒に回りませんか！",
-   "en": ""
+   "en": "At the festival... would you like to look around together?"
   },
   {
    "id": "s1_828_2bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_828_2e7",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_828_521.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure.",
    "dup": "s1_828_521"
   },
   {
    "id": "s1_828_521.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "I can't.",
    "dup": "s1_828_521"
   }
  ]

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_439_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ぼーっとしないで、そこ座る",
-   "en": ""
+   "en": "Quit spacing out. Sit there."
   },
   {
    "id": "s1_439_70",
    "speaker": "誠",
    "box": "sub",
    "jp": "……はいはい",
-   "en": ""
+   "en": "...Yeah, yeah."
   },
   {
    "id": "s1_439_a0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、プリント出して。　確認から",
-   "en": ""
+   "en": "Okay, get your handout out. Let's go over it first."
   },
   {
    "id": "s1_439_fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

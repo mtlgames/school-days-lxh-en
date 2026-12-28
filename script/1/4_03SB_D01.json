@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　ちょっと、キャッチ",
-   "en": ""
+   "en": "Sorry. I've got another call."
   },
   {
    "id": "s1_823_5c",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　あ、うん",
-   "en": ""
+   "en": "Huh? Oh, okay."
   },
   {
    "id": "s1_823_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "かけ直すよ",
-   "en": ""
+   "en": "I'll call you back."
   },
   {
    "id": "s1_823_be",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ。　もうお風呂入る",
-   "en": ""
+   "en": "That's okay. I'm gonna take a bath now."
   },
   {
    "id": "s1_823_108",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　じゃな",
-   "en": ""
+   "en": "Haha. See ya."
   }
  ]
 }

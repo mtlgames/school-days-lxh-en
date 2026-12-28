@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ",
-   "en": ""
+   "en": "Well, see you."
   },
   {
    "id": "s1_428_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_428_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰ったら、メールする",
-   "en": ""
+   "en": "I'll text you when I get home."
   },
   {
    "id": "s1_428_9a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　あ、あの……",
-   "en": ""
+   "en": "Okay. Um, excuse me..."
   },
   {
    "id": "s1_428_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_428_fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょっとだけ、うつむいてもらえますか？",
-   "en": ""
+   "en": "Could you lower your head a little?"
   },
   {
    "id": "s1_428_162",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと……こう？",
-   "en": ""
+   "en": "Uh... Like this?"
   },
   {
    "id": "s1_428_19a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　それで、じっと……",
-   "en": ""
+   "en": "Yes. Now hold still..."
   },
   {
    "id": "s1_428_1e8",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_428_1fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おやすみなさい",
-   "en": ""
+   "en": "Good night."
   },
   {
    "id": "s1_428_232",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

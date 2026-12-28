@@ -5,91 +5,91 @@
    "speaker": "スクリーンの中の女性",
    "box": "log",
    "jp": "ギャー！！",
-   "en": ""
+   "en": "Aaagh!!"
   },
   {
    "id": "s1_156_3a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_156_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "平気……なのかな？",
-   "en": ""
+   "en": "You okay... with this?"
   },
   {
    "id": "s1_156_8a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_156_b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや。　言葉って、こういうの……好き？",
-   "en": ""
+   "en": "Oh, nothing. Kotonoha, do you... like this kind of thing?"
   },
   {
    "id": "s1_156_11c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ。　私、スプラッタとかホラーって[n]割と得意なほうなんです",
-   "en": ""
+   "en": "Yes. I'm actually pretty good with gore and horror movies."
   },
   {
    "id": "s1_156_1ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そう",
-   "en": ""
+   "en": "O-oh, yeah?"
   },
   {
    "id": "s1_156_1d3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あんまり、人に誇れるような趣味じゃないから[n]黙ってたんですけど……[next]誠くんも、こういうの[n]好きだったなんて、意外ですね",
-   "en": ""
+   "en": "It's hardly a hobby I can brag[n]about, so I've kept it to myself...[next]I'm surprised you like this kind of thing too, Makoto-kun."
   },
   {
    "id": "s1_156_1d3_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "あんまり、人に誇れるような趣味じゃないから黙ってたんですけど……誠くんも、こういうの好きだったなんて、意外ですね。　うふふ",
-   "en": ""
+   "en": "It's hardly a hobby I can brag about, so I've kept it to myself... I'm surprised you like this kind of thing too, Makoto-kun. Hee hee."
   },
   {
    "id": "s1_156_2ed",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s1_156_303",
    "speaker": "スクリーンの中の女性",
    "box": "log",
    "jp": "ギィヤァァァーー！！",
-   "en": ""
+   "en": "Aaaaaaagh!!"
   },
   {
    "id": "s1_156_337",
    "speaker": "誠",
    "box": "log",
    "jp": "ひっ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_156_34b",
    "speaker": "誠",
    "box": "log",
    "jp": "は、はは……",
-   "en": ""
+   "en": "Ha, haha..."
   }
  ]
 }

@@ -21,7 +21,7 @@
    "speaker": "",
    "box": "sub",
    "jp": "クラス中の噂になっていた……",
-   "en": ""
+   "en": "It was all over the class..."
   },
   {
    "id": "s2_364_84",
@@ -29,7 +29,7 @@
    "box": "sub",
    "jp": "何が何だか判らないうちに[n]俺は加藤と浮気をしている男となり……",
    "whole": "何が何だか判らないうちに、俺は加藤と浮気をしている男となり……",
-   "en": ""
+   "en": "Before I knew it, everyone thought I was[n]cheating on my girlfriend with Katou..."
   },
   {
    "id": "s2_364_115",
@@ -37,7 +37,7 @@
    "box": "sub",
    "jp": "言葉、世界と渡り歩く極悪なプレイボーイというのが[n]噂のおおよそのところなんだろう……",
    "whole": "言葉、世界と渡り歩く極悪なプレイボーイというのが、噂のおおよそのところなんだろう……",
-   "en": ""
+   "en": "A real scumbag who'd played Kotonoha, then[n]Sekai... I guess that was the gist of it..."
   },
   {
    "id": "s2_364_1d2",
@@ -45,21 +45,21 @@
    "box": "sub",
    "jp": "世界が好きだと思って、世界とつき合おうと思って[n]世界といようと思った……なのに……",
    "whole": "世界が好きだと思って、世界とつき合おうと思って、世界といようと思った……なのに……",
-   "en": ""
+   "en": "I thought I liked Sekai. I wanted to[n]date Sekai, to be with Sekai... And yet..."
   },
   {
    "id": "s2_364_28b",
    "speaker": "",
    "box": "sub",
    "jp": "どうして、こうなってしまうんだろう……",
-   "en": ""
+   "en": "How'd things end up like this...?"
   },
   {
    "id": "s2_364_2ed",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s2_364_315",
@@ -82,84 +82,84 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、何でこうなったか……全然わかんない",
-   "en": ""
+   "en": "I have no idea... how things got like this."
   },
   {
    "id": "s2_364_3ad",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_364_3c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、ちゃんと話しようぜ……ダメか？",
-   "en": ""
+   "en": "So let's talk this through... Okay?"
   },
   {
    "id": "s2_364_425",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　したい",
-   "en": ""
+   "en": "Yeah. I'd like that."
   },
   {
    "id": "s2_364_45f",
    "speaker": "誠",
    "box": "sub",
    "jp": "屋上、行くか",
-   "en": ""
+   "en": "Wanna go up to the roof?"
   },
   {
    "id": "s2_364_48f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_364_4b1",
    "speaker": "光",
    "box": "sub",
    "jp": "ふぉぉ。　今、屋上って言ってたね",
-   "en": ""
+   "en": "Ooh! He just said the roof, didn't he?"
   },
   {
    "id": "s2_364_509",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行こう",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s2_364_52f",
    "speaker": "七海",
    "box": "sub",
    "jp": "あ、私は部活……",
-   "en": ""
+   "en": "Oh, I've got practice..."
   },
   {
    "id": "s2_364_569",
    "speaker": "刹那",
    "box": "sub",
    "jp": "明日、報告する",
-   "en": ""
+   "en": "I'll fill you in tomorrow."
   },
   {
    "id": "s2_364_59f",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん。　よろしくー……",
-   "en": ""
+   "en": "Okay. Thanks..."
   },
   {
    "id": "s2_364_5e5",
    "speaker": "七海",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   }
  ]
 }

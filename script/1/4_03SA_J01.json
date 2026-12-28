@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉に会いにきた",
-   "en": ""
+   "en": "I came to see Kotonoha."
   },
   {
    "id": "s1_784_48",
@@ -28,21 +28,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はいっ",
-   "en": ""
+   "en": "Y-Yes!"
   },
   {
    "id": "s1_784_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_784_ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_784_118",
@@ -56,7 +56,7 @@
    "id": "s1_784_1c5.0",
    "box": "choice",
    "jp": "世界が好きなんだ",
-   "en": ""
+   "en": "I like Sekai."
   }
  ]
 }

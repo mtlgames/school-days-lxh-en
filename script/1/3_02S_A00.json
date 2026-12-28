@@ -30,7 +30,7 @@
    "box": "sub",
    "jp": "すぐ着替えます[next]…お母さん、ここのところ帰り早いよね",
    "whole": "すぐ着替えます。　…お母さん、ここのところ帰り早いよね",
-   "en": ""
+   "en": "I'll go change right away.[next]...Mom, you've been getting home early lately."
   },
   {
    "id": "s1_291_190",
@@ -38,133 +38,133 @@
    "box": "sub",
    "jp": "ま。　普段いない分の罪滅ぼしにね[n]また、しばらく遅くなりそうだし",
    "whole": "ま。　普段いない分の罪滅ぼしにね。　また、しばらく遅くなりそうだし",
-   "en": ""
+   "en": "Well, I'm making up for being gone so much.[n]Looks like I'll be home late again for a while."
   },
   {
    "id": "s1_291_22f",
    "speaker": "心",
    "box": "sub",
    "jp": "えー",
-   "en": ""
+   "en": "Aww!"
   },
   {
    "id": "s1_291_24f",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "それはそうと……今日、どうだった？",
-   "en": ""
+   "en": "Anyway... how'd it go today?"
   },
   {
    "id": "s1_291_2b1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうって…？",
-   "en": ""
+   "en": "How'd what go...?"
   },
   {
    "id": "s1_291_2e3",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "レモネード、喜んでくれてた？",
-   "en": ""
+   "en": "Did he like the lemonade?"
   },
   {
    "id": "s1_291_339",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_291_34f",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "何よう。　内緒にしてないで、教えなさいよ",
-   "en": ""
+   "en": "Well? Come on, don't keep it a secret. Tell me."
   },
   {
    "id": "s1_291_3bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えとね……うん",
-   "en": ""
+   "en": "Well... yes."
   },
   {
    "id": "s1_291_3f3",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "おぉー。　良かったわね",
-   "en": ""
+   "en": "Ooh! I'm happy for you."
   },
   {
    "id": "s1_291_43d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん。　ありがとう。　お母さん",
-   "en": ""
+   "en": "Yeah. Thanks, Mom."
   },
   {
    "id": "s1_291_493",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "いえいえ[next]……あ、そうだ。　コレ、あげる",
-   "en": ""
+   "en": "You're welcome.[next]...Oh, that's right. Here, these are for you."
   },
   {
    "id": "s1_291_511",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……何？",
-   "en": ""
+   "en": "Huh...? What are they?"
   },
   {
    "id": "s1_291_543",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "映画のチケット。　得意先から貰ったんだけどね",
-   "en": ""
+   "en": "Movie tickets. I got them from a client."
   },
   {
    "id": "s1_291_5b9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "映画かぁ……",
-   "en": ""
+   "en": "A movie, huh..."
   },
   {
    "id": "s1_291_5eb",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "あー。　そういうコトいうなら、あげない",
-   "en": ""
+   "en": "Oh, well, if that's how you feel, I'll keep them."
   },
   {
    "id": "s1_291_655",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって、映画は、この間行ったんだもの",
-   "en": ""
+   "en": "But we just went to the movies the other day."
   },
   {
    "id": "s1_291_6b7",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "彼と？",
-   "en": ""
+   "en": "With your boyfriend?"
   },
   {
    "id": "s1_291_6e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_291_703",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "へえ。　そうなんだ",
-   "en": ""
+   "en": "Oh, did you now?"
   },
   {
    "id": "s1_291_745",
@@ -172,28 +172,28 @@
    "box": "sub",
    "jp": "あっ。　でも、貰う[n]この間と違う映画なら、平気だもの",
    "whole": "あっ。　でも、貰う。　この間と違う映画なら、平気だもの",
-   "en": ""
+   "en": "Oh! I'll take them, though. It's fine[n]as long as it's a different movie."
   },
   {
    "id": "s1_291_7c8",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "古い恋愛映画のリメイクみたいよ",
-   "en": ""
+   "en": "Looks like it's a remake of an old romance."
   },
   {
    "id": "s1_291_822",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、大丈夫。　貰っていい？",
-   "en": ""
+   "en": "Then it's fine. May I have them?"
   },
   {
    "id": "s1_291_878",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "いいわよぉ",
-   "en": ""
+   "en": "Of course you can."
   }
  ]
 }

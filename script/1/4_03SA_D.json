@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_733_24",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_733_4a",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_733_72",
    "speaker": "言葉",
    "box": "sub",
    "jp": "これから、休憩ですよね",
-   "en": ""
+   "en": "You're going on break now, right?"
   },
   {
    "id": "s1_733_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_733_e0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……これからお時間ありますか？",
-   "en": ""
+   "en": "Um... Do you have some time now?"
   },
   {
    "id": "s1_733_13e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_733_150",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つき合って欲しいんです。　うちのクラスに",
-   "en": ""
+   "en": "I'd like you to come with me. To my classroom."
   },
   {
    "id": "s1_733_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_733_1e2",
@@ -69,14 +69,14 @@
    "box": "sub",
    "jp": "うちのクラスですね。[next]一見お化け屋敷なんですけど[n]ちょっと仕掛けがあって…",
    "whole": "うちのクラスですね。　一見お化け屋敷なんですけど、ちょっと仕掛けがあって…",
-   "en": ""
+   "en": "You see, what our class is doing...[next]It looks like a haunted house at[n]first, but there's a little twist..."
   },
   {
    "id": "s1_733_2a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪いけど",
-   "en": ""
+   "en": "Sorry, but..."
   },
   {
    "id": "s1_733_2c9",
@@ -84,14 +84,14 @@
    "box": "sub",
    "jp": "今、忙しいですか？[next]じゃあ、後でもいいです",
    "whole": "今、忙しいですか？　じゃあ、後でもいいです",
-   "en": ""
+   "en": "Are you busy right now?[next]Later's fine, too."
   },
   {
    "id": "s1_733_349",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_733_35b",
@@ -99,77 +99,77 @@
    "box": "sub",
    "jp": "急ぎってワケじゃないんですよ。　ただ[n]どうしても今日つき合って欲しいところがあって……",
    "whole": "急ぎってワケじゃないんですよ。　ただ、どうしても今日つき合って欲しいところがあって……",
-   "en": ""
+   "en": "There's no rush. It's just... there's someplace[n]I really want you to come with me today..."
   },
   {
    "id": "s1_733_420",
    "speaker": "誠",
    "box": "sub",
    "jp": "……これから、世界と学祭回るから",
-   "en": ""
+   "en": "...I'm about to go around the festival with Sekai."
   },
   {
    "id": "s1_733_478",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_733_48e",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから……つき合えない",
-   "en": ""
+   "en": "So... I can't go with you."
   },
   {
    "id": "s1_733_4d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんと回った後でも、いいですから",
-   "en": ""
+   "en": "I don't mind waiting until you're[n]done going around with Saionji-san."
   },
   {
    "id": "s1_733_538",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_733_54a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s1_733_574",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_733_586",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……お願いしますっ",
-   "en": ""
+   "en": "...Please!"
   },
   {
    "id": "s1_733_5c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "……悪いけど",
-   "en": ""
+   "en": "...I'm sorry, but..."
   },
   {
    "id": "s1_733_5f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうか……",
-   "en": ""
+   "en": "Please..."
   },
   {
    "id": "s1_733_622",
@@ -192,35 +192,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "４組で、待ってます",
-   "en": ""
+   "en": "I'll be waiting in Class 4."
   },
   {
    "id": "s1_733_686",
    "speaker": "誠",
    "box": "sub",
    "jp": "行けない",
-   "en": ""
+   "en": "I can't go."
   },
   {
    "id": "s1_733_6ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "待ってますから",
-   "en": ""
+   "en": "I'll be waiting."
   },
   {
    "id": "s1_733_6e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は…",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_733_708",
    "speaker": "言葉",
    "box": "sub",
    "jp": "待ってますからっ！",
-   "en": ""
+   "en": "I'll be waiting!"
   }
  ]
 }

@@ -1,0 +1,3 @@
+# Independent bilingual review
+
+Read every marked pair through END. Different scene files are often alternate paths. Report concrete mistranslations, missing content, name or pronoun errors, honorific or register changes and serious unnatural English. Check timed [next] alignment. Ignore [n] wrapping. Avoid speculative changes and stylistic churn. A log may repeat a subtitle. Mark meaning changes or conspicuous English errors Important, plot-breaking errors Critical, optional polish Minor. For each issue give the exact ID, explanation and complete corrected English with all timed breaks. Do not edit files.

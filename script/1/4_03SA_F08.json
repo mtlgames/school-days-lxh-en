@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだ",
-   "en": ""
+   "en": "Yeah, I did."
   },
   {
    "id": "s1_758_34",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_758_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_758_84",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s1_758_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_758_157.0",
    "box": "choice",
    "jp": "世界が好きなんだ",
-   "en": ""
+   "en": "I like Sekai."
   }
  ]
 }

@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s1_705_3c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん……悪いのは……私",
-   "en": ""
+   "en": "No... It's... my fault."
   },
   {
    "id": "s1_705_86",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_705_98",
    "speaker": "世界",
    "box": "sub",
    "jp": "彼女がいるのに……好きになるなんて……[n]いけないのに……",
-   "en": ""
+   "en": "Falling for you... when you've got[n]a girlfriend... I know I shouldn't..."
   },
   {
    "id": "s1_705_11f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_705_131",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s1_705_163",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_705_18b",
    "speaker": "世界",
    "box": "log",
    "jp": "うっ……うぅ……",
-   "en": ""
+   "en": "*sob*... *sob*..."
   }
  ]
 }

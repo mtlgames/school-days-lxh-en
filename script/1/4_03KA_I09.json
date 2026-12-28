@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_468_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そっち、塗り残し",
-   "en": ""
+   "en": "You missed a spot over there."
   },
   {
    "id": "s1_468_5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Oh, right..."
   }
  ]
 }

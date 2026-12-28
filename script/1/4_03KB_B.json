@@ -5,49 +5,49 @@
    "speaker": "夏美",
    "box": "sub",
    "jp": "みなみ。　設計図出来たって？",
-   "en": ""
+   "en": "Minami, I hear you finished the floor plan?"
   },
   {
    "id": "s1_566_62",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "しっ。　声大きい",
-   "en": ""
+   "en": "Shh! You're too loud."
   },
   {
    "id": "s1_566_9e",
    "speaker": "来実",
    "box": "sub",
    "jp": "そーだよ。　男子に内緒なんだから",
-   "en": ""
+   "en": "Yeah. We're keeping it a secret from the guys, remember?"
   },
   {
    "id": "s1_566_f8",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "まあ、見てよ",
-   "en": ""
+   "en": "Well, take a look."
   },
   {
    "id": "s1_566_12c",
    "speaker": "来実",
    "box": "sub",
    "jp": "わぁ。　これが、お化け屋敷の設計図？",
-   "en": ""
+   "en": "Wow. This is the floor plan for the haunted house?"
   },
   {
    "id": "s1_566_18e",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_566_1b2",
    "speaker": "夏美",
    "box": "sub",
    "jp": "だけど、例のアレ……ないんじゃない？",
-   "en": ""
+   "en": "But that thing we talked about... It's not on here, is it?"
   },
   {
    "id": "s1_566_214",
@@ -55,70 +55,70 @@
    "box": "sub",
    "jp": "うん。　これは、男子に見せるヤツ[n]それでね、これが……",
    "whole": "うん。　これは、男子に見せるヤツ。　それでね、これが……",
-   "en": ""
+   "en": "Right. This is the one we're showing[n]the guys. And this one here is..."
   },
   {
    "id": "s1_566_29d",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ホントの設計図",
-   "en": ""
+   "en": "The real floor plan."
   },
   {
    "id": "s1_566_2d5",
    "speaker": "来実",
    "box": "sub",
    "jp": "二枚あるんだぁ",
-   "en": ""
+   "en": "Oh, so there are two!"
   },
   {
    "id": "s1_566_30b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "えーと……",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "s1_566_339",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あっ。　黒板がこっちだから、こう見てみて",
-   "en": ""
+   "en": "Oh, the blackboard's on this side,[n]so try looking at it this way."
   },
   {
    "id": "s1_566_3a5",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うん。　えーと……あっ。　ここ？",
-   "en": ""
+   "en": "Okay. Let's see... Oh! Here?"
   },
   {
    "id": "s1_566_3ff",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_566_423",
    "speaker": "夏美",
    "box": "sub",
    "jp": "ちょっと狭すぎない？",
-   "en": ""
+   "en": "Isn't it a little too cramped?"
   },
   {
    "id": "s1_566_465",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "これ以上広くすると、バレるって",
-   "en": ""
+   "en": "Any bigger and they'll catch on."
   },
   {
    "id": "s1_566_4bd",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_566_4e7",
@@ -126,63 +126,63 @@
    "box": "sub",
    "jp": "それに、二人横になれればいいんだから[n]そんなに広くなくていいの",
    "whole": "それに、二人横になれればいいんだから、そんなに広くなくていいの",
-   "en": ""
+   "en": "Besides, as long as two people can lie[n]down, it doesn't need to be that big."
   },
   {
    "id": "s1_566_57e",
    "speaker": "夏美",
    "box": "sub",
    "jp": "わ。　やらしー",
-   "en": ""
+   "en": "Wow. You've got a dirty mind!"
   },
   {
    "id": "s1_566_5b4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ベニヤ貰ってきたよ。　あっ、出来たの？",
-   "en": ""
+   "en": "I got some plywood. Oh, you finished it?"
   },
   {
    "id": "s1_566_61a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うん。　ほら見て",
-   "en": ""
+   "en": "Yeah. Here, look."
   },
   {
    "id": "s1_566_656",
    "speaker": "乙女",
    "box": "sub",
    "jp": "へえ。　こうなるんだ。　何だかすごいね",
-   "en": ""
+   "en": "Wow. So that's how it works. That's pretty impressive."
   },
   {
    "id": "s1_566_6bc",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "でしょ。　ねえ、乙女も誘うんでしょ",
-   "en": ""
+   "en": "Right? Hey, Otome, you're gonna ask him, too, right?"
   },
   {
    "id": "s1_566_71c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_566_742",
    "speaker": "夏美",
    "box": "sub",
    "jp": "例の片思いの彼？",
-   "en": ""
+   "en": "That guy you've got a crush on?"
   },
   {
    "id": "s1_566_77c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え、えっと……わかんないよ。　断られると思うし",
-   "en": ""
+   "en": "U-Um... I don't know. I think he'd turn me down."
   },
   {
    "id": "s1_566_7f2",
@@ -190,35 +190,35 @@
    "box": "sub",
    "jp": "そんなことないよ[n]乙女ちゃんに告白されて断る男子なんていないよ",
    "whole": "そんなことないよ。　乙女ちゃんに告白されて断る男子なんていないよ",
-   "en": ""
+   "en": "No way! What guy would turn you down if[n]you told him you liked him, Otome-chan?"
   },
   {
    "id": "s1_566_889",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そうそう",
-   "en": ""
+   "en": "Yeah, exactly."
   },
   {
    "id": "s1_566_8b5",
    "speaker": "夏美",
    "box": "sub",
    "jp": "…それで、乙女の好きな子って、誰なの？",
-   "en": ""
+   "en": "...So, Otome, who is it you like?"
   },
   {
    "id": "s1_566_91b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "言えない",
-   "en": ""
+   "en": "I can't tell you."
   },
   {
    "id": "s1_566_945",
    "speaker": "夏美",
    "box": "sub",
    "jp": "えー？",
-   "en": ""
+   "en": "Aww, why?"
   },
   {
    "id": "s1_566_96b",
@@ -226,21 +226,21 @@
    "box": "sub",
    "jp": "ほ、ほらっ[next]話してばっかりいたら明日までに間に合わないよ",
    "whole": "ほ、ほらっ。　話してばっかりいたら明日までに間に合わないよ",
-   "en": ""
+   "en": "C-Come on![next]If we keep standing around talking,[n]we won't be done by tomorrow."
   },
   {
    "id": "s1_566_a09",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うん。　じゃ、始めよう",
-   "en": ""
+   "en": "Yeah. Let's get started, then."
   },
   {
    "id": "s1_566_a51",
    "speaker": "来実",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_566_a73",
@@ -248,21 +248,21 @@
    "box": "sub",
    "jp": "あ、そうだ[next]後で、女バスのみんなも手伝ってくれるって",
    "whole": "あ、そうだ。　後で、女バスのみんなも手伝ってくれるって",
-   "en": ""
+   "en": "Oh, right.[next]The girls on the basketball team[n]said they'd come help us later, too."
   },
   {
    "id": "s1_566_b09",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "s1_566_b3b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "なんだよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_566_b65",
@@ -270,14 +270,14 @@
    "box": "sub",
    "jp": "小泉さんたちの担当箇所も、そろそろ作り始めないと[n]下校時間に間に合わないと思うんだけど……",
    "whole": "小泉さんたちの担当箇所も、そろそろ作り始めないと、下校時間に間に合わないと思うんだけど……",
-   "en": ""
+   "en": "Koizumi-san, if you all don't start your part[n]soon, you might not finish before we have to go..."
   },
   {
    "id": "s1_566_c32",
    "speaker": "夏美",
    "box": "sub",
    "jp": "っせーな。　今からやるところだよ",
-   "en": ""
+   "en": "Shut up. We were just about to."
   },
   {
    "id": "s1_566_c8c",
@@ -285,28 +285,28 @@
    "box": "sub",
    "jp": "いちいち、口出しすんな[next]私らは、自分のペースでやってんだよ",
    "whole": "いちいち、口出しすんな。　私らは、自分のペースでやってんだよ",
-   "en": ""
+   "en": "Quit butting in all the time.[next]We're working at our own pace."
   },
   {
    "id": "s1_566_d30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ご、ごめんなさい……",
-   "en": ""
+   "en": "I-I'm sorry..."
   },
   {
    "id": "s1_566_d72",
    "speaker": "来実",
    "box": "sub",
    "jp": "あっち行ってなさいよ！",
-   "en": ""
+   "en": "Go away!"
   },
   {
    "id": "s1_566_db8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "O-Okay..."
   },
   {
    "id": "s1_566_dea",
@@ -314,7 +314,7 @@
    "box": "sub",
    "jp": "ったく。　ちょうどやろうとしてるときに[n]ウザいんだから",
    "whole": "ったく。　ちょうどやろうとしてるときに、ウザいんだから",
-   "en": ""
+   "en": "Jeez. Right when we were about to[n]get started, too. She's so annoying."
   },
   {
    "id": "s1_566_e71",
@@ -322,7 +322,7 @@
    "box": "sub",
    "jp": "男子だって、サボってるんだから[n]そっち注意しろよな",
    "whole": "男子だって、サボってるんだから、そっち注意しろよな",
-   "en": ""
+   "en": "The guys are slacking off, too. Go yell at them."
   },
   {
    "id": "s1_566_eee",
@@ -330,147 +330,147 @@
    "box": "sub",
    "jp": "男子にウケたいからって[n]あたしらばっかり目の敵にしてるんだよ",
    "whole": "男子にウケたいからって、あたしらばっかり目の敵にしてるんだよ",
-   "en": ""
+   "en": "She wants the guys to like her, so she's always picking on us."
   },
   {
    "id": "s1_566_f7f",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うわ。　それサイテー",
-   "en": ""
+   "en": "Ugh. That's the worst."
   },
   {
    "id": "s1_566_fc3",
    "speaker": "乙女",
    "box": "sub",
    "jp": "学祭当日は男とっかえひっかえ？",
-   "en": ""
+   "en": "What's she gonna do at the festival,[n]go through one guy after another?"
   },
   {
    "id": "s1_566_1019",
    "speaker": "来実",
    "box": "sub",
    "jp": "うわーうわー",
-   "en": ""
+   "en": "Whoa, whoa!"
   },
   {
    "id": "s1_566_104b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そういえばさあ",
-   "en": ""
+   "en": "Oh, speaking of which..."
   },
   {
    "id": "s1_566_1081",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_566_10a5",
    "speaker": "夏美",
    "box": "sub",
    "jp": "桂って、彼氏いるよね？",
-   "en": ""
+   "en": "Katsura's got a boyfriend, right?"
   },
   {
    "id": "s1_566_10eb",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "嘘！？　誰？",
-   "en": ""
+   "en": "No way! Who?"
   },
   {
    "id": "s1_566_111f",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うーん……噂なんだけど",
-   "en": ""
+   "en": "Well... it's just a rumor, but..."
   },
   {
    "id": "s1_566_1165",
    "speaker": "来実",
    "box": "sub",
    "jp": "聞きたい！",
-   "en": ""
+   "en": "Let's hear it!"
   },
   {
    "id": "s1_566_1193",
    "speaker": "夏美",
    "box": "sub",
    "jp": "２組の友達が、この間、榊野町で３組の男子と[n]一緒に歩いてるのを見たって言ってたんだけど",
-   "en": ""
+   "en": "A friend in Class 2 saw her walking with a[n]guy from Class 3 in Sakakino the other day."
   },
   {
    "id": "s1_566_1256",
    "speaker": "来実",
    "box": "sub",
    "jp": "ふわー。　それは、絶対つきあってるよね！",
-   "en": ""
+   "en": "Wow! They're definitely going out, then!"
   },
   {
    "id": "s1_566_12c0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "それで、誰と歩いてたの？",
-   "en": ""
+   "en": "So who was she walking with?"
   },
   {
    "id": "s1_566_130a",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うん。　３組の何て言ったかな……ほら、えーと……[next]伊藤っていたじゃない？　ちょっと地味な",
-   "en": ""
+   "en": "Well, this guy in Class 3... What was[n]his name again? You know, um...[next]Remember that guy Itou? Kinda plain?"
   },
   {
    "id": "s1_566_13e4",
    "speaker": "乙女",
    "box": "log",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "s1_566_13f8",
    "speaker": "来実",
    "box": "sub",
    "jp": "伊藤？　いたっけ？",
-   "en": ""
+   "en": "Itou? Do we know him?"
   },
   {
    "id": "s1_566_1436",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うん。　間違いないよ。　３組の伊藤",
-   "en": ""
+   "en": "Yeah, I'm sure of it. Itou from Class 3."
   },
   {
    "id": "s1_566_1494",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そうするとー、伊藤は桂と？",
-   "en": ""
+   "en": "So then... Itou and Katsura are...?"
   },
   {
    "id": "s1_566_14e4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんなわけないでしょ！",
-   "en": ""
+   "en": "There's no way!"
   },
   {
    "id": "s1_566_152a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "乙女…？",
-   "en": ""
+   "en": "Otome...?"
   },
   {
    "id": "s1_566_1556",
    "speaker": "乙女",
    "box": "sub",
    "jp": "一緒に歩いてたからって……[n]たまたま偶然会っただけかもしれないでしょ",
-   "en": ""
+   "en": "Just because they were walking together...[n]Maybe they just ran into each other."
   },
   {
    "id": "s1_566_15f5",
@@ -478,63 +478,63 @@
    "box": "sub",
    "jp": "ああいう男をたらし込むような女相手だと[n]男はみんな騙されるだけで……[next]絶対つきあってなんてない",
    "whole": "ああいう男をたらし込むような女相手だと、男はみんな騙されるだけで……絶対つきあってなんてない",
-   "en": ""
+   "en": "Guys always fall for it when a[n]girl like her strings them along...[next]There's no way they're going out."
   },
   {
    "id": "s1_566_16da",
    "speaker": "夏美",
    "box": "sub",
    "jp": "ふぅん",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_566_1700",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……何？",
-   "en": ""
+   "en": "...What?"
   },
   {
    "id": "s1_566_172a",
    "speaker": "夏美",
    "box": "sub",
    "jp": "乙女が誘おうとしてる相手がわかっちゃった",
-   "en": ""
+   "en": "I just figured out who you're gonna ask, Otome."
   },
   {
    "id": "s1_566_1794",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ちょっ、何言ってんのよ！",
-   "en": ""
+   "en": "Hey, what are you talking about?!"
   },
   {
    "id": "s1_566_17de",
    "speaker": "来実",
    "box": "sub",
    "jp": "えー？　誰？　誰？",
-   "en": ""
+   "en": "Huh? Who? Who?"
   },
   {
    "id": "s1_566_181c",
    "speaker": "夏美",
    "box": "sub",
    "jp": "言っちゃってよいですカナ？　よいですカナ？",
-   "en": ""
+   "en": "May I tell them? May I?"
   },
   {
    "id": "s1_566_181c_log",
    "speaker": "夏美",
    "box": "log",
    "jp": "ふふふー。　言っちゃってよいですカナ？　よいですカナ？",
-   "en": ""
+   "en": "Hee hee hee. May I tell them? May I?"
   },
   {
    "id": "s1_566_1896",
    "speaker": "乙女",
    "box": "sub",
    "jp": "やめてよー！",
-   "en": ""
+   "en": "Cut it out!"
   }
  ]
 }

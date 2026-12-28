@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……夕日、綺麗だね",
-   "en": ""
+   "en": "Ah... What a pretty sunset, huh?"
   },
   {
    "id": "s1_803_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "だな",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_803_76",
    "speaker": "世界",
    "box": "sub",
    "jp": "いやー。　なんだかね",
-   "en": ""
+   "en": "Man... I don't know."
   },
   {
    "id": "s1_803_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘露寺たち、マジで俺らがつき合ってると思ってるんだな",
-   "en": ""
+   "en": "Kanroji and the others really think we're going out, huh?"
   },
   {
    "id": "s1_803_138",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　みんな、私とつきあい長いし……[n]バレバレだったもん。　私の気持ち",
-   "en": ""
+   "en": "Yeah. They've all known me a long[n]time... It was pretty obvious how I felt."
   },
   {
    "id": "s1_803_1df",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_803_1f1",
@@ -48,41 +48,41 @@
    "box": "sub",
    "jp": "だから、一緒にご飯食べに行き始めた頃から、[n]すっかりつき合ってるもんだと信じてるんだよね。[next]困った困った",
    "whole": "だから、一緒にご飯食べに行き始めた頃から、すっかりつき合ってるもんだと信じてるんだよね。　困った困った",
-   "en": ""
+   "en": "So ever since we started going out to eat[n]together, they've been sure we're dating.[next]Oh, what a mess."
   },
   {
    "id": "s1_803_2ea",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_803_2fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の本当の恋人は、桂さんなのにねえ",
-   "en": ""
+   "en": "And here your real girlfriend's Katsura-san, Makoto."
   },
   {
    "id": "s1_803_35a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_803_83c.0",
    "box": "choice",
    "jp": "そういうこと言うな",
-   "en": "",
+   "en": "Don't say things like that",
    "dup": "s1_803_83c"
   },
   {
    "id": "s1_803_83c.1",
    "box": "choice",
    "jp": "しょうがないだろ",
-   "en": "",
+   "en": "What can I do about it?",
    "dup": "s1_803_83c"
   }
  ]

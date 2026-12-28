@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あっー、そうだ",
-   "en": ""
+   "en": "Ohhh, right!"
   },
   {
    "id": "s1_72_46",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_72_6c",
@@ -20,70 +20,70 @@
    "box": "sub",
    "jp": "昨日のデート！　榊野ヒルズに行ってきたんでしょ？[next]どうだった？",
    "whole": "昨日のデート！　榊野ヒルズに行ってきたんでしょ？　どうだった？",
-   "en": ""
+   "en": "Your date yesterday! You went to Sakakino Hills, right?[next]How was it?"
   },
   {
    "id": "s1_72_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうって……？",
-   "en": ""
+   "en": "How was it...?"
   },
   {
    "id": "s1_72_148",
    "speaker": "世界",
    "box": "sub",
    "jp": "榊野ヒルズって、榊野町にあるじゃない",
-   "en": ""
+   "en": "You know how Sakakino Hills is in the town of Sakakino?"
   },
   {
    "id": "s1_72_1aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "そりゃそうだよ。　だから”榊野”ヒルズっていうんだし",
-   "en": ""
+   "en": "Well, yeah. That's why they call it \"Sakakino\" Hills."
   },
   {
    "id": "s1_72_22a",
    "speaker": "世界",
    "box": "sub",
    "jp": "あーもう。　混ぜっ返さない",
-   "en": ""
+   "en": "Oh, come on. Quit messing around."
   },
   {
    "id": "s1_72_278",
    "speaker": "世界",
    "box": "sub",
    "jp": "それで、榊野町ってうちからだと[n]そう遠くないんだけど……[next]近いせいか、実は一度も行ったことないんだよね",
-   "en": ""
+   "en": "Anyway, Sakakino isn't all that far from my house...[next]Maybe it's 'cause it's so close,[n]but I've actually never been there."
   },
   {
    "id": "s1_72_36b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_72_3a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "おおはらウォーカー見て、面白そうなところだなーって[n]思ってたんだけど。　どう？",
-   "en": ""
+   "en": "I saw it in Ohara Walker and thought[n]it looked like a fun place. Was it?"
   },
   {
    "id": "s1_72_454",
    "speaker": "誠",
    "box": "sub",
    "jp": "面白いっていうか……[n]まあ、バカみたくでかいビルだったよ",
-   "en": ""
+   "en": "Fun? I don't know... Well, the building was ridiculously huge."
   },
   {
    "id": "s1_72_4d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホテルとかプールとか色々入ってるんだよね",
-   "en": ""
+   "en": "It's got a hotel and a pool and all kinds of stuff in it, right?"
   },
   {
    "id": "s1_72_543",
@@ -91,21 +91,21 @@
    "box": "sub",
    "jp": "ああ。　ショッピングモールみたいなトコとか[next]アミューズメントなんとかって……[n]ゲームセンターみたいなトコとか",
    "whole": "ああ。　ショッピングモールみたいなトコとか、アミューズメントなんとかって……ゲームセンターみたいなトコとか",
-   "en": ""
+   "en": "Yeah. There's this place that's like a shopping mall...[next]And an amusement something or other... It's like an arcade."
   },
   {
    "id": "s1_72_642",
    "speaker": "世界",
    "box": "sub",
    "jp": "へえ。　ゲームいいよね",
-   "en": ""
+   "en": "Oh, cool. Games are fun."
   },
   {
    "id": "s1_72_688",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界、ゲーム好きなのか",
-   "en": ""
+   "en": "You like games, Sekai?"
   },
   {
    "id": "s1_72_6cc",
@@ -113,112 +113,112 @@
    "box": "sub",
    "jp": "好き好き。　ほら、なんて言ったっけ[next]ゲームセンターにあるでっかい銃持って[n]バンバン撃つやつとか、大好き",
    "whole": "好き好き。　ほら、なんて言ったっけ、ゲームセンターにあるでっかい銃持ってバンバン撃つやつとか、大好き",
-   "en": ""
+   "en": "Love 'em! You know, what do you call those things?[next]I love those arcade games where you pick[n]up this huge gun and just blast away."
   },
   {
    "id": "s1_72_7c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、普通女子なら、そんなのしないだろ",
-   "en": ""
+   "en": "But girls don't usually play stuff like that."
   },
   {
    "id": "s1_72_825",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの。　いつも七海や刹那を[n]無理矢理引っ張ってやってるよ",
-   "en": ""
+   "en": "So what? I drag Nanami and Setsuna[n]along to play with me all the time."
   },
   {
    "id": "s1_72_8b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "勇ましいなあ……",
-   "en": ""
+   "en": "Pretty fierce, huh..."
   },
   {
    "id": "s1_72_8e8",
    "speaker": "世界",
    "box": "log",
    "jp": "へへへ",
-   "en": ""
+   "en": "Hehehe."
   },
   {
    "id": "s1_72_8fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、俺も嫌いじゃないけどな。　ああいうの",
-   "en": ""
+   "en": "Well, I kinda like those games myself."
   },
   {
    "id": "s1_72_96b",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうでしょ",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s1_72_999",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、今度一緒にやろうぜ",
-   "en": ""
+   "en": "Then let's go play together sometime."
   },
   {
    "id": "s1_72_9e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ。　じゃ、いつにしよ[next]……って、桂さんは？",
-   "en": ""
+   "en": "Sure! So when should we go?[next]...Wait, what about you, Katsura-san?"
   },
   {
    "id": "s1_72_a6f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……私、ゲームとか苦手で……",
-   "en": ""
+   "en": "Oh... I'm not very good at games..."
   },
   {
    "id": "s1_72_ac5",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_72_af1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "s1_72_b1b",
    "speaker": "誠",
    "box": "sub",
    "jp": "しょうがないな。　じゃあ、二人で行くか",
-   "en": ""
+   "en": "Oh well. Guess it'll just be the two of us, then."
   },
   {
    "id": "s1_72_b7f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_72_ba5",
    "speaker": "世界",
    "box": "sub",
    "jp": "バカ",
-   "en": ""
+   "en": "Idiot."
   },
   {
    "id": "s1_72_bc7",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何だよ",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s1_72_bf3",
@@ -226,70 +226,70 @@
    "box": "sub",
    "jp": "彼女ほっぽって[next]ゲームセンターに入り浸ってんじゃないの",
    "whole": "彼女ほっぽって、ゲームセンターに入り浸ってんじゃないの",
-   "en": ""
+   "en": "Don't ditch your girlfriend[next]to hang out at the arcade all day!"
   },
   {
    "id": "s1_72_c8b",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ、自分だって乗り気だったくせに",
-   "en": ""
+   "en": "Hey, you were all for it yourself!"
   },
   {
    "id": "s1_72_ceb",
    "speaker": "世界",
    "box": "sub",
    "jp": "うるさい",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s1_72_d15",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく……",
-   "en": ""
+   "en": "Geez..."
   },
   {
    "id": "s1_72_d41",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんはどうだった？　榊野ヒルズ",
-   "en": ""
+   "en": "How'd you like Sakakino Hills, Katsura-san?"
   },
   {
    "id": "s1_72_d9b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本がいっぱいあって……[n]すごく広いブックセンターがありましたよ",
-   "en": ""
+   "en": "There were so many books... They had a really big bookstore."
   },
   {
    "id": "s1_72_e2e",
    "speaker": "世界",
    "box": "sub",
    "jp": "へえ。　そっか。　桂さん、本好きだもんね",
-   "en": ""
+   "en": "Oh, right. You love books, don't you, Katsura-san?"
   },
   {
    "id": "s1_72_e98",
    "speaker": "誠",
    "box": "sub",
    "jp": "ブックセンターなんて、あったっけ？",
-   "en": ""
+   "en": "Was there a bookstore?"
   },
   {
    "id": "s1_72_ef4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ。　ＣＤショップの隣でしたよ",
-   "en": ""
+   "en": "Yes. It was right next to the CD store."
   },
   {
    "id": "s1_72_f4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、そうだっけ",
-   "en": ""
+   "en": "Oh, was it?"
   },
   {
    "id": "s1_72_f82",
@@ -297,140 +297,140 @@
    "box": "sub",
    "jp": "伊藤くん、欲しいＣＤがあるって[n]急いで通り過ぎたから",
    "whole": "伊藤くん、欲しいＣＤがあるって、急いで通り過ぎたから",
-   "en": ""
+   "en": "You said there was a CD you wanted,[n]Itou-kun, so you hurried right past it."
   },
   {
    "id": "s1_72_1003",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　覚えてないな",
-   "en": ""
+   "en": "Haha. I don't remember."
   },
   {
    "id": "s1_72_1043",
    "speaker": "世界",
    "box": "sub",
    "jp": "バカ",
-   "en": ""
+   "en": "Idiot."
   },
   {
    "id": "s1_72_1065",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いいんだよ。　欲しい新譜があったんだ",
-   "en": ""
+   "en": "H-Hey, there was a new release I wanted!"
   },
   {
    "id": "s1_72_10cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "バカバカバカ",
-   "en": ""
+   "en": "Idiot, idiot, idiot!"
   },
   {
    "id": "s1_72_10ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "うるさい",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s1_72_1127",
    "speaker": "世界",
    "box": "sub",
    "jp": "まあ、昨日の失敗はいい",
-   "en": ""
+   "en": "Well, let's forget about how you messed up yesterday."
   },
   {
    "id": "s1_72_116d",
    "speaker": "誠",
    "box": "sub",
    "jp": "失敗って……",
-   "en": ""
+   "en": "Messed up...?"
   },
   {
    "id": "s1_72_119d",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日は、そういうことはないように",
-   "en": ""
+   "en": "Just make sure you don't do that again today."
   },
   {
    "id": "s1_72_11f7",
    "speaker": "誠",
    "box": "log",
    "jp": "うぅ",
-   "en": ""
+   "en": "Ugh."
   },
   {
    "id": "s1_72_1209",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日は、どうするの？",
-   "en": ""
+   "en": "So what are you doing today?"
   },
   {
    "id": "s1_72_124b",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうって……",
-   "en": ""
+   "en": "What do you mean...?"
   },
   {
    "id": "s1_72_127b",
    "speaker": "世界",
    "box": "sub",
    "jp": "一緒に帰るとか、どっか寄り道してくとか",
-   "en": ""
+   "en": "Like, are you going home together?[n]Stopping somewhere on the way?"
   },
   {
    "id": "s1_72_12e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　そうだな。　一緒に……帰る？",
-   "en": ""
+   "en": "Oh, yeah. Good idea. Wanna go home... together?"
   },
   {
    "id": "s1_72_1349",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……私、今日も委員会があって",
-   "en": ""
+   "en": "Oh... I have another committee meeting today."
   },
   {
    "id": "s1_72_139f",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、昨日みたく委員会が終わってから",
-   "en": ""
+   "en": "Then how about after your meeting, like yesterday?"
   },
   {
    "id": "s1_72_13ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、門限過ぎちゃって、お父さんに[n]今日は早く帰って来いって言われてるから……",
-   "en": ""
+   "en": "I got home past curfew yesterday, so[n]Dad told me to come home early today..."
   },
   {
    "id": "s1_72_14b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……そう",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "s1_72_14de",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんちって、門限厳しいんだ",
-   "en": ""
+   "en": "They're pretty strict about curfew[n]at your house, huh, Katsura-san?"
   },
   {
    "id": "s1_72_1530",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんはそうでもないんですけど……お父さんが……",
-   "en": ""
+   "en": "Mom isn't all that strict... but Dad..."
   },
   {
    "id": "s1_72_15ae",
@@ -438,56 +438,56 @@
    "box": "sub",
    "jp": "そっか。　うちは母子家庭だから[n]お父さんが厳しいってよくわかんないけど……大変だね",
    "whole": "そっか。　うちは母子家庭だから、お父さんが厳しいってよくわかんないけど……大変だね",
-   "en": ""
+   "en": "Oh. It's just me and my mom, so I don't know[n]what having a strict dad's like... Sounds tough."
   },
   {
    "id": "s1_72_166b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_72_168d",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま、まあ、じゃあ、今日はしょうがないよね",
-   "en": ""
+   "en": "W-Well, I guess there's nothing you can do about today, then."
   },
   {
    "id": "s1_72_16f7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_72_1719",
    "speaker": "世界",
    "box": "sub",
    "jp": "委員会って、毎日なの？",
-   "en": ""
+   "en": "Do you have committee meetings every day?"
   },
   {
    "id": "s1_72_175f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "毎日って訳じゃないんですけど……[n]学祭までは実行委員会が忙しくて",
-   "en": ""
+   "en": "Well, not every day, but... the organizing[n]committee's busy until the festival."
   },
   {
    "id": "s1_72_17f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "学祭かぁ。　刹那も実行委員会が大変って言ってた",
-   "en": ""
+   "en": "The festival, huh? Setsuna said the[n]organizing committee's a lot of work, too."
   },
   {
    "id": "s1_72_186c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから……ごめんなさい",
-   "en": ""
+   "en": "So... I'm sorry."
   },
   {
    "id": "s1_72_18b2",
@@ -495,13 +495,13 @@
    "box": "sub",
    "jp": "や、やだな。　そんな申し訳なさそうにしなくていいよ[next]ねっ、誠",
    "whole": "や、やだな。　そんな申し訳なさそうにしなくていいよ。　ねっ、誠",
-   "en": ""
+   "en": "Oh, c-come on. You don't have to look so sorry.[next]Right, Makoto?"
   },
   {
    "id": "s1_72_358e.0",
    "box": "choice",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

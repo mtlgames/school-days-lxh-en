@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……はぁっ",
-   "en": ""
+   "en": "Hah... Hah!"
   },
   {
    "id": "s1_868_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_868_6a",
@@ -43,21 +43,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_868_1ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "カップルの行事だって言うし……",
-   "en": ""
+   "en": "They say it's a thing for couples, so..."
   },
   {
    "id": "s1_868_1ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は……はいっ",
-   "en": ""
+   "en": "Y... Yes!"
   },
   {
    "id": "s1_868_231",
@@ -79,7 +79,7 @@
    "id": "s1_868_954",
    "box": "title",
    "jp": "4話｢学祭の相手｣",
-   "en": ""
+   "en": "Episode 4: A Festival Date"
   }
  ]
 }

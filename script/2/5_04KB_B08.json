@@ -5,69 +5,69 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "私にぐらい言ってもいいよ",
-   "en": ""
+   "en": "You can at least tell me."
   },
   {
    "id": "s2_70_5a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_70_6c",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、言ったよね。　俺が支えるって",
-   "en": ""
+   "en": "Remember what you said, Makoto? \"I'll be there for you.\""
   },
   {
    "id": "s2_70_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_70_e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "だったら、私も誠を支えるから",
-   "en": ""
+   "en": "Well, I'll be there for you too, Makoto."
   },
   {
    "id": "s2_70_138",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界",
-   "en": ""
+   "en": "...Sekai."
   },
   {
    "id": "s2_70_160",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　何か、偉そう？",
-   "en": ""
+   "en": "Hehe. Did that sound kinda high and mighty?"
   },
   {
    "id": "s2_70_1aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_70_1d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、言って",
-   "en": ""
+   "en": "So tell me."
   },
   {
    "id": "s2_70_373.0",
    "box": "choice",
    "jp": "言う",
-   "en": ""
+   "en": "Tell her."
   }
  ]
 }

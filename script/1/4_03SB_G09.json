@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_847_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……どうしてもダメ？",
-   "en": ""
+   "en": "...You really can't?"
   },
   {
    "id": "s1_847_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういう訳じゃないけどさ……[n]俺、さっき交代したばっかだぜ？",
-   "en": ""
+   "en": "It's not that I can't, but... I just got off my shift, you know?"
   },
   {
    "id": "s1_847_f1",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_847_105",
@@ -34,35 +34,35 @@
    "box": "sub",
    "jp": "ほ、ほら。　さっきまで手伝ってただけに、わかるだろ[n]客が増えたらすぐ厨房は大忙しになるって",
    "whole": "ほ、ほら。　さっきまで手伝ってただけに、わかるだろ。　客が増えたらすぐ厨房は大忙しになるって",
-   "en": ""
+   "en": "Y-you were just in there. You know how fast[n]the kitchen gets swamped when it gets busy."
   },
   {
    "id": "s1_847_1d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かに、大忙しだった",
-   "en": ""
+   "en": "Yeah, we were swamped."
   },
   {
    "id": "s1_847_214",
    "speaker": "七海",
    "box": "sub",
    "jp": "だから、ちょっと手伝うぐらい……",
-   "en": ""
+   "en": "So if you could just help out for a little while..."
   },
   {
    "id": "s1_847_26e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっとねえ…",
-   "en": ""
+   "en": "A little while, huh..."
   },
   {
    "id": "s1_847_2a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "お願い",
-   "en": ""
+   "en": "Please."
   },
   {
    "id": "s1_847_2c8",
@@ -76,7 +76,7 @@
    "id": "s1_847_452.0",
    "box": "choice",
    "jp": "わかったよ",
-   "en": ""
+   "en": "Okay, fine."
   }
  ]
 }

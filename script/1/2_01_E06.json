@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言ってよ",
-   "en": ""
+   "en": "Come on, tell me."
   },
   {
    "id": "s1_53_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……いえ、何でもないです",
-   "en": ""
+   "en": "...No, it's nothing."
   },
   {
    "id": "s1_53_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か言いかけただろ",
-   "en": ""
+   "en": "You were about to say something."
   },
   {
    "id": "s1_53_be",
@@ -27,63 +27,63 @@
    "box": "sub",
    "jp": "何でもないですから[n]ほら、行かないと授業始まっちゃう……",
    "whole": "何でもないですから。　ほら、行かないと授業始まっちゃう……",
-   "en": ""
+   "en": "It's really nothing. Come on, class[n]is going to start if we don't hurry..."
   },
   {
    "id": "s1_53_149",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから、言いかけたこと教えてくれよ",
-   "en": ""
+   "en": "Just tell me what you were gonna say."
   },
   {
    "id": "s1_53_1a9",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_53_1bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_53_1d9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……それ、です",
-   "en": ""
+   "en": "...That's it."
   },
   {
    "id": "s1_53_20f",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_53_22f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "呼び方…",
-   "en": ""
+   "en": "What you call me..."
   },
   {
    "id": "s1_53_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "呼び方？",
-   "en": ""
+   "en": "What I call you?"
   },
   {
    "id": "s1_53_281",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんは世界って",
-   "en": ""
+   "en": "You call Saionji-san Sekai."
   },
   {
    "id": "s1_53_2c3",
@@ -91,35 +91,35 @@
    "box": "sub",
    "jp": "あ？　ああ[n]世界のヤツ、そう呼べって無理強いするんだよ",
    "whole": "あ？　ああ。　世界のヤツ、そう呼べって無理強いするんだよ",
-   "en": ""
+   "en": "Huh? Oh, yeah. Sekai practically forces me to call her that."
   },
   {
    "id": "s1_53_348",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も……",
-   "en": ""
+   "en": "Me too..."
   },
   {
    "id": "s1_53_372",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……何て？",
-   "en": ""
+   "en": "Huh... What was that?"
   },
   {
    "id": "s1_53_3a2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえ。　忘れて下さいっ",
-   "en": ""
+   "en": "N-nothing. Please forget I said anything!"
   },
   {
    "id": "s1_53_3f0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "忘れてた",
-   "en": ""
+   "en": "I forgot."
   },
   {
    "id": "s1_410_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もぉ……[next]週末、うちに遊びにきたときも忘れてたんですか？",
-   "en": ""
+   "en": "Oh, honestly...[next]You forgot even when you came[n]over to my house this weekend?"
   },
   {
    "id": "s1_410_d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "すっかり",
-   "en": ""
+   "en": "Completely."
   },
   {
    "id": "s1_410_fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんらしいけど……",
-   "en": ""
+   "en": "That's just like you, Makoto-kun, but..."
   },
   {
    "id": "s1_410_13c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

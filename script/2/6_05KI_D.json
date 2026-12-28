@@ -126,14 +126,14 @@
    "id": "s2_598_7ba.0",
    "box": "choice",
    "jp": "彼女じゃない",
-   "en": "",
+   "en": "She's not my girlfriend.",
    "dup": "s2_598_7ba"
   },
   {
    "id": "s2_598_7ba.1",
    "box": "choice",
    "jp": "まあね",
-   "en": "",
+   "en": "Well, yeah.",
    "dup": "s2_598_7ba"
   }
  ]

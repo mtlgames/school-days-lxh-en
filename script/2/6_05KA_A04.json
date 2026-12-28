@@ -5,63 +5,63 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_406_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_406_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こんばんわ",
-   "en": ""
+   "en": "Good evening."
   },
   {
    "id": "s2_406_76",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_406_9e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　今日も、来ちゃいました",
-   "en": ""
+   "en": "Hehe. I ended up coming over again today."
   },
   {
    "id": "s2_406_f8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_406_10a",
    "speaker": "誠",
    "box": "sub",
    "jp": "…もう、やめよう",
-   "en": ""
+   "en": "...Let's stop."
   },
   {
    "id": "s2_406_142",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_406_168",
    "speaker": "誠",
    "box": "sub",
    "jp": "こんなこと……してちゃ駄目だ",
-   "en": ""
+   "en": "We can't... keep doing this."
   },
   {
    "id": "s2_406_1b8",
@@ -69,76 +69,76 @@
    "box": "sub",
    "jp": "どうしてですか？　この前も……あんなに……",
    "whole": "どうしてですか？ この前も……あんなに……",
-   "en": ""
+   "en": "Why not? Just last time... we were so..."
   },
   {
    "id": "s2_406_225",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_406_237",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　私のこと、好きですよね",
-   "en": ""
+   "en": "Makoto-kun. You do love me, don't you?"
   },
   {
    "id": "s2_406_291",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_406_2a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "前に、あんなに怖がってたのが嘘みたい……[next]今は、毎日でも誠くんの腕の中にいたいって……[n]思ってます",
-   "en": ""
+   "en": "I can hardly believe I used to be so scared...[next]Now I feel like... I'd love to be in[n]your arms every day, Makoto-kun."
   },
   {
    "id": "s2_406_38e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_406_3a0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんがしたんですよ……私を、こんな風に……",
-   "en": ""
+   "en": "You're the one who made me... this way, Makoto-kun..."
   },
   {
    "id": "s2_406_412",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_406_43a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから……いつもみたく",
-   "en": ""
+   "en": "So... just like always..."
   },
   {
    "id": "s2_406_480",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_406_768.0",
    "box": "choice",
    "jp": "拒む",
-   "en": ""
+   "en": "Turn her down"
   }
  ]
 }

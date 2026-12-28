@@ -5,105 +5,105 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "窓際か……",
-   "en": ""
+   "en": "By the window, huh..."
   },
   {
    "id": "s1_3_3c",
    "speaker": "",
    "box": "sub",
    "jp": "しかし……",
-   "en": ""
+   "en": "Still..."
   },
   {
    "id": "s1_3_66",
    "speaker": "",
    "box": "sub",
    "jp": "危なかったな",
-   "en": ""
+   "en": "That was close."
   },
   {
    "id": "s1_3_94",
    "speaker": "",
    "box": "sub",
    "jp": "好きなヤツの写真を撮って、待ち受けにして……３週間か",
-   "en": ""
+   "en": "Take a picture of your crush and set it[n]as your wallpaper... Three weeks, huh?"
   },
   {
    "id": "s1_3_112",
    "speaker": "",
    "box": "sub",
    "jp": "全く、何てつまらない遊びが流行ってるんだ",
-   "en": ""
+   "en": "Man, how'd such a stupid game catch on?"
   },
   {
    "id": "s1_3_178",
    "speaker": "",
    "box": "sub",
    "jp": "うっかり見られたりしたら……",
-   "en": ""
+   "en": "If I slipped up and someone saw it..."
   },
   {
    "id": "s1_3_1c6",
    "speaker": "",
    "box": "sub",
    "jp": "俺が、桂のこと好きなんじゃないかって[n]疑われるじゃないか……",
-   "en": ""
+   "en": "They'd start wondering if I had a thing for Katsura..."
   },
   {
    "id": "s1_3_251",
    "speaker": "",
    "box": "sub",
    "jp": "桂のことを……",
-   "en": ""
+   "en": "For Katsura..."
   },
   {
    "id": "s1_3_283",
    "speaker": "女の子",
    "box": "sub",
    "jp": "何見てるの？",
-   "en": ""
+   "en": "What are you looking at?"
   },
   {
    "id": "s1_3_2b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわぁぁっ！！",
-   "en": ""
+   "en": "Aaaah!!"
   },
   {
    "id": "s1_3_2eb",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんでもないっ",
-   "en": ""
+   "en": "N-Nothing!"
   },
   {
    "id": "s1_3_327",
    "speaker": "女の子",
    "box": "sub",
    "jp": "ふうん",
-   "en": ""
+   "en": "Hmm."
   },
   {
    "id": "s1_3_34f",
    "speaker": "誠",
    "box": "sub",
    "jp": "人の携帯見るんじゃねえよ",
-   "en": ""
+   "en": "Quit looking at my phone."
   },
   {
    "id": "s1_3_397",
    "speaker": "女の子",
    "box": "sub",
    "jp": "まぁまぁ",
-   "en": ""
+   "en": "Easy, easy."
   },
   {
    "id": "s1_3_3c3",
    "speaker": "",
    "box": "sub",
    "jp": "こいつは、同じクラスの西園寺世界",
-   "en": ""
+   "en": "This is Sekai Saionji. She's in my class."
   },
   {
    "id": "s1_3_419",
@@ -111,98 +111,98 @@
    "box": "sub",
    "jp": "クラスの中では可愛いほうなんだけど……[next]いわゆる黙っていればモテるってタイプの[next]小うるさいヤツだ",
    "whole": "クラスの中では可愛いほうなんだけど……いわゆる黙っていればモテるってタイプの、小うるさいヤツだ",
-   "en": ""
+   "en": "She's one of the cuter girls in class, but...[next]you know the type who'd be popular[n]if she'd just keep her mouth shut?[next]She's a real pain."
   },
   {
    "id": "s1_3_511",
    "speaker": "世界",
    "box": "sub",
    "jp": "何々？　こうるさいヤツとか思ったでしょ？",
-   "en": ""
+   "en": "What? What? You were just thinking I'm a pain, weren't you?"
   },
   {
    "id": "s1_3_57b",
    "speaker": "誠",
    "box": "sub",
    "jp": "思ってない",
-   "en": ""
+   "en": "No, I wasn't."
   },
   {
    "id": "s1_3_5a7",
    "speaker": "",
    "box": "sub",
    "jp": "と、少々察しがいいところもやっかいだ",
-   "en": ""
+   "en": "And she picks up on things a little too easily for my liking."
   },
   {
    "id": "s1_3_605",
    "speaker": "世界",
    "box": "sub",
    "jp": "これからは、隣の席だね",
-   "en": ""
+   "en": "Looks like we're sitting next to each other from now on."
   },
   {
    "id": "s1_3_64b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうらしい",
-   "en": ""
+   "en": "Looks that way."
   },
   {
    "id": "s1_3_677",
    "speaker": "世界",
    "box": "sub",
    "jp": "よろしくね",
-   "en": ""
+   "en": "Let's get along, okay?"
   },
   {
    "id": "s1_3_677_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　よろしくね",
-   "en": ""
+   "en": "Hehe. Let's get along, okay?"
   },
   {
    "id": "s1_3_6af",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yeah, yeah."
   },
   {
    "id": "s1_3_6d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "つまんなそう",
-   "en": ""
+   "en": "You sure sound bored."
   },
   {
    "id": "s1_3_709",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "Not really..."
   },
   {
    "id": "s1_3_731",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_3_75f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、授業始まるぞ",
-   "en": ""
+   "en": "Hey, class is about to start."
   },
   {
    "id": "s1_3_79b",
    "speaker": "世界",
    "box": "sub",
    "jp": "だね",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_3_7bd",
@@ -210,63 +210,63 @@
    "box": "sub",
    "jp": "浜口のヤツ、うるさいんだから[n]授業中は話しかけてくんなよな",
    "whole": "浜口のヤツ、うるさいんだから、授業中は話しかけてくんなよな",
-   "en": ""
+   "en": "Hamaguchi's real strict about talking[n]in class, so don't talk to me, okay?"
   },
   {
    "id": "s1_3_848",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　そっちこそ",
-   "en": ""
+   "en": "Hey, same goes for you."
   },
   {
    "id": "s1_3_886",
    "speaker": "誠",
    "box": "log",
    "jp": "ふん",
-   "en": ""
+   "en": "Hmph."
   },
   {
    "id": "s1_3_898",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、ひとつだけ",
-   "en": ""
+   "en": "Hey, just one thing."
   },
   {
    "id": "s1_3_8d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_3_8f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "伊藤ってさ、４組の桂さんのこと好きでしょ",
-   "en": ""
+   "en": "Itou, you like Katsura-san from Class 4, don't you?"
   },
   {
    "id": "s1_3_960",
    "speaker": "誠",
    "box": "sub",
    "jp": "なっ！！？",
-   "en": ""
+   "en": "Wha—?!"
   },
   {
    "id": "s1_3_98c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、浜口来たよ",
-   "en": ""
+   "en": "Look, here comes Hamaguchi."
   },
   {
    "id": "s1_3_9c6",
    "speaker": "誠",
    "box": "log",
    "jp": "ぐ……",
-   "en": ""
+   "en": "Ugh..."
   }
  ]
 }

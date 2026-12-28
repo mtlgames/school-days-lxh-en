@@ -13,42 +13,42 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、起きてるんでしょ",
-   "en": ""
+   "en": "Sekai, you're awake, aren't you?"
   },
   {
    "id": "s1_554_90",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_554_a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那。　山本、何だって？",
-   "en": ""
+   "en": "Setsuna. What'd Yamamoto say?"
   },
   {
    "id": "s1_554_ee",
    "speaker": "刹那",
    "box": "sub",
    "jp": "席替えだって",
-   "en": ""
+   "en": "We're changing seats."
   },
   {
    "id": "s1_554_120",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーっ。　二学期始まって早々なのに！？",
-   "en": ""
+   "en": "What?! But the second term just started!"
   },
   {
    "id": "s1_554_186",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今の席順だとみんな騒ぐから変えるって言ってた",
-   "en": ""
+   "en": "They said everyone's too rowdy sitting[n]where we are, so we're switching seats."
   },
   {
    "id": "s1_554_1f8",
@@ -56,56 +56,56 @@
    "box": "sub",
    "jp": "むー。　騒いでるのって[n]澤永とか一部の男子だけじゃんねえ",
    "whole": "むー。　騒いでるのって、澤永とか一部の男子だけじゃんねえ",
-   "en": ""
+   "en": "Aww. It's just Sawanaga and a few of the[n]other guys making all the noise, right?"
   },
   {
    "id": "s1_554_281",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_554_2a3",
    "speaker": "世界",
    "box": "sub",
    "jp": "あー……でも、席替え自体は嬉しいかも！",
-   "en": ""
+   "en": "Ah... But I might actually be glad we're switching seats!"
   },
   {
    "id": "s1_554_309",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_554_32f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　なんかさー、新しい出会いがあるかもじゃない？",
-   "en": ""
+   "en": "Yeah. I mean, you never know, I[n]might meet someone new, right?"
   },
   {
    "id": "s1_554_3b1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "好きな男子とか？",
-   "en": ""
+   "en": "Like a guy you like?"
   },
   {
    "id": "s1_554_3eb",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー！　そういうんじゃないよ！",
-   "en": ""
+   "en": "Oh, come on! It's nothing like that!"
   },
   {
    "id": "s1_554_441",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、好きな男子出来たんだ",
-   "en": ""
+   "en": "So you've got a crush on someone, Sekai."
   },
   {
    "id": "s1_554_48f",
@@ -113,35 +113,35 @@
    "box": "sub",
    "jp": "ち、違うよー！　その……[next]た、ただちょっと気になってるくらいはいるかなーとか[next]そういう程度だけど[next]好きとか嫌いとかじゃなくてさー…[next]ま、ずっと気になってたっていうのはあるけど[next]それでもねえ……",
    "whole": "ち、違うよー！　その……た、ただちょっと気になってるくらいはいるかなーとか、そういう程度だけど、好きとか嫌いとかじゃなくてさー…ま、ずっと気になってたっていうのはあるけど、それでもねえ……",
-   "en": ""
+   "en": "N-no, I don't! It's just...[next]M-maybe there's a guy I'm a little curious about or something.[next]That's about it, though.[next]It's not like I like him or anything...[next]Well, I guess I've been curious about him for a while now.[next]But even so..."
   },
   {
    "id": "s1_554_67f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界も、ついに好きな男子なんてものができる年頃に…[next]…ふっ",
-   "en": ""
+   "en": "Even Sekai's finally old enough to get crushes on boys...[next]...Heh."
   },
   {
    "id": "s1_554_71d",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー！　からかわないで！",
-   "en": ""
+   "en": "Oh, come on! Quit teasing me!"
   },
   {
    "id": "s1_554_767",
    "speaker": "刹那",
    "box": "sub",
    "jp": "はいはい。　で、誰？",
-   "en": ""
+   "en": "Okay, okay. So who is it?"
   },
   {
    "id": "s1_554_7a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "だーかーらー、そういうのじゃないもん！",
-   "en": ""
+   "en": "I keep telling you, it's nothing like that!"
   },
   {
    "id": "s1_554_80f",
@@ -149,84 +149,84 @@
    "box": "sub",
    "jp": "はー……ま、いいけど。[n]席替えのくじ貰ってきたから、配るの手伝って",
    "whole": "はー……ま、いいけど。　席替えのくじ貰ってきたから、配るの手伝って",
-   "en": ""
+   "en": "*sigh*... Well, whatever. I got the slips for[n]the seat drawing. Help me pass them out."
   },
   {
    "id": "s1_554_8ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_554_8ce",
    "speaker": "世界",
    "box": "sub",
    "jp": "はー……",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "s1_554_8f8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうだった？",
-   "en": ""
+   "en": "What'd you get?"
   },
   {
    "id": "s1_554_92a",
    "speaker": "世界",
    "box": "sub",
    "jp": "全然ダメ。　窓側の一番前。　最悪だよぅ……",
-   "en": ""
+   "en": "No luck at all. Front row by the window. That's the worst..."
   },
   {
    "id": "s1_554_998",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうかな？　結構眺めがいいと思うけど",
-   "en": ""
+   "en": "You think so? I bet the view's pretty good."
   },
   {
    "id": "s1_554_9fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "眺めはいいけどさ……あっ。　刹那はどこだったの？",
-   "en": ""
+   "en": "Sure, the view's nice, but... Oh! Where'd you end up, Setsuna?"
   },
   {
    "id": "s1_554_a74",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ……うん",
-   "en": ""
+   "en": "Huh...? Oh, right."
   },
   {
    "id": "s1_554_aa6",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーっ。　何々っ！？　もったいぶらずに教えてよ",
-   "en": ""
+   "en": "What? What is it?! Come on, quit keeping me in suspense!"
   },
   {
    "id": "s1_554_b1c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "窓際の……一番後ろ",
-   "en": ""
+   "en": "By the window... All the way in back."
   },
   {
    "id": "s1_554_b5a",
    "speaker": "世界",
    "box": "sub",
    "jp": "へえ。　結構いいね",
-   "en": ""
+   "en": "Wow. That's pretty good."
   },
   {
    "id": "s1_554_b98",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_554_bba",
@@ -234,49 +234,49 @@
    "box": "sub",
    "jp": "あーあ。　ついてないなー[n]私、隣の席が田中だよ、田中[next]刹那は同じクラス委員だから平気かもしれないけど[next]田中って柔道部じゃない。　私大きい男子苦手ー……",
    "whole": "あーあ。　ついてないなー。　私、隣の席が田中だよ、田中。　刹那は同じクラス委員だから平気かもしれないけど、田中って柔道部じゃない。　私大きい男子苦手ー……",
-   "en": ""
+   "en": "Man, just my luck. Guess who I'm[n]sitting next to. Tanaka! Tanaka![next]You might be fine with him, Setsuna,[n]since you're both class reps.[next]But Tanaka's on the judo team, you[n]know? I'm no good around big guys..."
   },
   {
    "id": "s1_554_d27",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_554_d49",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那は、隣誰？",
-   "en": ""
+   "en": "Who's next to you, Setsuna?"
   },
   {
    "id": "s1_554_d7f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私は……",
-   "en": ""
+   "en": "I'm sitting next to..."
   },
   {
    "id": "s1_554_da9",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_554_dcb",
    "speaker": "刹那",
    "box": "sub",
    "jp": "その……伊藤……",
-   "en": ""
+   "en": "Um... Itou..."
   },
   {
    "id": "s1_554_e05",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_554_e2b",
@@ -284,91 +284,91 @@
    "box": "sub",
    "jp": "あ、あのね。　別にズルしたわけじゃなくて、偶然だし[next]世界が思ってるような伊藤と仲良くとかそういうこと[n]ないと思うし、私だから、その…………世界？",
    "whole": "あ、あのね。　別にズルしたわけじゃなくて、偶然だし、世界が思ってるような伊藤と仲良くとかそういうことないと思うし、私だから、その…………世界？",
-   "en": ""
+   "en": "L-listen. I didn't cheat or anything. It was just a coincidence.[next]I doubt I'll get close to Itou like you[n]think, Sekai. I mean, it's me, so... Sekai?"
   },
   {
    "id": "s1_554_f74",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那っ！",
-   "en": ""
+   "en": "Setsuna!"
   },
   {
    "id": "s1_554_f9e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s1_554_fc8",
    "speaker": "世界",
    "box": "sub",
    "jp": "替わって",
-   "en": ""
+   "en": "Switch with me."
   },
   {
    "id": "s1_554_ff2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_554_101c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ね！　席取りかえっこしよ！",
-   "en": ""
+   "en": "Come on! Let's trade seats!"
   },
   {
    "id": "s1_554_106a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……？",
-   "en": ""
+   "en": "Sekai...?"
   },
   {
    "id": "s1_554_1098",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいでしょ？　お願いっ！",
-   "en": ""
+   "en": "You don't mind, do you? Please!"
   },
   {
    "id": "s1_554_10e2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "…………そっか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_554_1118",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_554_112c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界が好きな男子って……伊藤なんだ……",
-   "en": ""
+   "en": "So the guy you like, Sekai... It's Itou..."
   },
   {
    "id": "s1_554_1192",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_554_11bc",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_554_11d0",
@@ -376,14 +376,14 @@
    "box": "sub",
    "jp": "最初はね、刹那に優しくしてくれた男子だし[n]刹那に似合うかもなんて思って[next]伊藤のこと聞いて回ってたりしたんだ……[n]でも……だんだん気になって……",
    "whole": "最初はね、刹那に優しくしてくれた男子だし、刹那に似合うかもなんて思って伊藤のこと聞いて回ってたりしたんだ……でも……だんだん気になって……",
-   "en": ""
+   "en": "At first, he'd been so nice to you, Setsuna, I[n]thought you two might make a good couple.[next]So I started asking around about Itou...[n]But... little by little, I got interested in him..."
   },
   {
    "id": "s1_554_1312",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_554_133c",
@@ -391,14 +391,14 @@
    "box": "sub",
    "jp": "刹那、クラス委員で……[n]結構伊藤と話す機会多かったじゃない[next]刹那と話してる伊藤を見てて[n]かっこいいなって思うようになって……[next]それで、どんどん止まらなくなって……",
    "whole": "刹那、クラス委員で……結構伊藤と話す機会多かったじゃない。　刹那と話してる伊藤を見てて、かっこいいなって思うようになって……それで、どんどん止まらなくなって……",
-   "en": ""
+   "en": "You were class rep, Setsuna, so...[n]you got to talk to Itou a lot, right?[next]Watching Itou talk to you, Setsuna,[n]I started thinking how cool he was...[next]And then I just kept falling for him, and I couldn't stop..."
   },
   {
    "id": "s1_554_14ba",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_554_14e4",
@@ -406,14 +406,14 @@
    "box": "sub",
    "jp": "隣の席になれるチャンスなんて[n]もうないかもしれないんだもん……[next]隣に……なりたいよ……",
    "whole": "隣の席になれるチャンスなんて、もうないかもしれないんだもん……隣に……なりたいよ……",
-   "en": ""
+   "en": "I might never get another chance to sit next to him...[next]I wanna sit... next to him..."
   },
   {
    "id": "s1_554_15b9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_554_15e3",
@@ -421,77 +421,77 @@
    "box": "sub",
    "jp": "刹那も、応援してくれるよね？[n]刹那も、伊藤はいいやつだって言ってたもん",
    "whole": "刹那も、応援してくれるよね？　刹那も、伊藤はいいやつだって言ってたもん",
-   "en": ""
+   "en": "You'll root for me too, right, Setsuna?[n]You said Itou was a good guy too, Setsuna."
   },
   {
    "id": "s1_554_1688",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_554_16b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから……お願いっ！",
-   "en": ""
+   "en": "So... please!"
   },
   {
    "id": "s1_554_16f4",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_554_1708",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那ぁ……",
-   "en": ""
+   "en": "Setsunaaa..."
   },
   {
    "id": "s1_554_1736",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……いいよ",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_554_1764",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……",
-   "en": ""
+   "en": "Setsuna..."
   },
   {
    "id": "s1_554_178e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "頑張って",
-   "en": ""
+   "en": "Good luck."
   },
   {
    "id": "s1_554_17b8",
    "speaker": "世界",
    "box": "sub",
    "jp": "……うんっ！",
-   "en": ""
+   "en": "...Yeah!"
   },
   {
    "id": "s1_554_17ea",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_554_1814",
    "speaker": "刹那",
    "box": "sub",
    "jp": "入るよ",
-   "en": ""
+   "en": "I'm coming in."
   }
  ]
 }

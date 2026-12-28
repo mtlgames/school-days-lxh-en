@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　どこ？",
-   "en": ""
+   "en": "Sure. Where?"
   },
   {
    "id": "s1_735_48",
    "speaker": "世界",
    "box": "sub",
    "jp": "天文部",
-   "en": ""
+   "en": "The astronomy club."
   },
   {
    "id": "s1_735_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "天文部……あったっけ？",
-   "en": ""
+   "en": "The astronomy club... We have one?"
   },
   {
    "id": "s1_735_b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　来て",
-   "en": ""
+   "en": "Yeah. Come on."
   },
   {
    "id": "s1_735_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

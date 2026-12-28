@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん……",
-   "en": ""
+   "en": "Saionji-san..."
   },
   {
    "id": "s2_365_46",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_365_70",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "今日ですね……加藤さんが[n]すごく眠そうにしながら[next]誠くんと朝までどうこうって[n]友達と話してるの聞いちゃったんですよ",
    "whole": "今日ですね……加藤さんが、すごく眠そうにしながら、誠くんと朝までどうこうって友達と話してるの聞いちゃったんですよ",
-   "en": ""
+   "en": "Well, today... Katou-san looked[n]awfully sleepy, and I overheard her[next]telling her friends something about[n]being up till morning with Makoto-kun."
   },
   {
    "id": "s2_365_17c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_365_1a6",
@@ -35,70 +35,70 @@
    "box": "sub",
    "jp": "これってやっぱり……加藤さん[n]誠くんとそういう関係ってことですよね……[next]朝帰りなんて……やらしい……",
    "whole": "これってやっぱり……加藤さん、誠くんとそういう関係ってことですよね……朝帰りなんて……やらしい……",
-   "en": ""
+   "en": "So I guess Katou-san and Makoto-kun really[n]are... doing that sort of thing, aren't they...[next]Staying out all night... How dirty..."
   },
   {
    "id": "s2_365_297",
    "speaker": "世界",
    "box": "sub",
    "jp": "違うよ……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_365_2c5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_365_2e7",
    "speaker": "世界",
    "box": "sub",
    "jp": "朝まで電話してたって",
-   "en": ""
+   "en": "I heard they were on the phone till morning."
   },
   {
    "id": "s2_365_329",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……あ、そ、そ、そうなんですか……[n]やだ。　私……てっきり……",
-   "en": ""
+   "en": "Huh...? Oh, i-i-is that so...? Oh, dear. I... I just assumed..."
   },
   {
    "id": "s2_365_3c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、朝まで長電話するくらい仲いいんだよね……",
-   "en": ""
+   "en": "But they're close enough to talk on the phone all night..."
   },
   {
    "id": "s2_365_43a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい……",
-   "en": ""
+   "en": "Oh... Yes..."
   },
   {
    "id": "s2_365_470",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s2_365_49a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……私、加藤さんに負けないように[n]頑張ろうと思うんですけど……どうでしょう？",
-   "en": ""
+   "en": "Um, I... I was thinking I'd give it my all so I[n]don't lose to Katou-san... What do you think?"
   },
   {
    "id": "s2_365_559",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……いいんじゃない？",
-   "en": ""
+   "en": "Yeah... Why not?"
   },
   {
    "id": "s2_365_5a3",
@@ -106,28 +106,28 @@
    "box": "sub",
    "jp": "そうですか！[n]いや、西園寺さんにそう言って貰えると勇気百倍です",
    "whole": "そうですか！　いや、西園寺さんにそう言って貰えると勇気百倍です",
-   "en": ""
+   "en": "Really?! Hearing you say that gives[n]me so much courage, Saionji-san."
   },
   {
    "id": "s2_365_638",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_365_662",
    "speaker": "言葉",
    "box": "sub",
    "jp": "頑張ります……はい",
-   "en": ""
+   "en": "I'll do my best... Yes, I will."
   },
   {
    "id": "s2_365_6a0",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

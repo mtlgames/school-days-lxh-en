@@ -21,14 +21,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……俺が喋るまで、ずっとそうしてるつもりかよ",
-   "en": ""
+   "en": "...Are you just gonna stay like that till I talk?"
   },
   {
    "id": "s1_524_a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_524_c8",
@@ -51,28 +51,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……わかったよ",
-   "en": ""
+   "en": "Oh, man... Fine."
   },
   {
    "id": "s1_524_12a",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_524_13e",
    "speaker": "誠",
    "box": "sub",
    "jp": "話せばいいんだろ",
-   "en": ""
+   "en": "You want me to tell you, right?"
   },
   {
    "id": "s1_524_176",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

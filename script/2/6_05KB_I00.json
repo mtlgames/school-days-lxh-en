@@ -5,35 +5,35 @@
    "speaker": "夏美",
    "box": "sub",
    "jp": "あれ？　乙女は？",
-   "en": ""
+   "en": "Huh? Where's Otome?"
   },
   {
    "id": "s2_484_57",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "例の件で、女バス集まってるから、そっちに行ったよ",
-   "en": ""
+   "en": "The girls' basketball team's meeting[n]about that thing, so she went over there."
   },
   {
    "id": "s2_484_d3",
    "speaker": "来実",
    "box": "sub",
    "jp": "乙女ちゃん、大忙しだね",
-   "en": ""
+   "en": "Otome-chan's got her hands full, huh?"
   },
   {
    "id": "s2_484_119",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "３組の甘露寺さんの指示なんでしょ？",
-   "en": ""
+   "en": "Kanroji-san from Class 3 put her up to it, right?"
   },
   {
    "id": "s2_484_179",
    "speaker": "来実",
    "box": "sub",
    "jp": "桂、そいつとつき合ってたのかな",
-   "en": ""
+   "en": "I wonder if Katsura was going out with that guy."
   },
   {
    "id": "s2_484_1cf",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "つき合ってても、なくても[n]粉かけた時点でアウトなんでしょ。[next]甘露寺さんの友達が好きな男らしいじゃん",
    "whole": "つき合ってても、なくても、粉かけた時点でアウトなんでしょ。　甘露寺さんの友達が好きな男らしいじゃん",
-   "en": ""
+   "en": "Either way, she was out of line[n]the second she hit on him, right?[next]I hear he's the guy Kanroji-san's friend likes."
   },
   {
    "id": "s2_484_2c0",
    "speaker": "来実",
    "box": "sub",
    "jp": "怖ーい",
-   "en": ""
+   "en": "Ooh, scary."
   },
   {
    "id": "s2_484_2e6",
@@ -56,28 +56,28 @@
    "box": "sub",
    "jp": "３組の……なんて言ったっけ？[n]あー……そうそう。　西園寺さんだ",
    "whole": "３組の……なんて言ったっけ？　あー……そうそう。　西園寺さんだ",
-   "en": ""
+   "en": "That girl in Class 3... What was her[n]name again? Oh... Right. Saionji-san."
   },
   {
    "id": "s2_484_37b",
    "speaker": "来実",
    "box": "sub",
    "jp": "その人が影の黒幕なんだ",
-   "en": ""
+   "en": "So she's the secret mastermind working in secret."
   },
   {
    "id": "s2_484_3c1",
    "speaker": "夏美",
    "box": "sub",
    "jp": "影の黒幕って、なんか表現おかしくない？",
-   "en": ""
+   "en": "\"The secret mastermind working in[n]secret\"? Doesn't that sound kinda weird?"
   },
   {
    "id": "s2_484_427",
    "speaker": "来実",
    "box": "sub",
    "jp": "そうかなあ？",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_484_459",
@@ -85,63 +85,63 @@
    "box": "sub",
    "jp": "まあ、私らだけじゃなく、甘露寺さんの指示なら女バスも[n]他の運動部も動くだろうし、これから桂大変だよ",
    "whole": "まあ、私らだけじゃなく、甘露寺さんの指示なら女バスも、他の運動部も動くだろうし、これから桂大変だよ",
-   "en": ""
+   "en": "If Kanroji-san says so, girls' basketball and[n]the other teams'll join us. Katsura's in for it."
   },
   {
    "id": "s2_484_538",
    "speaker": "夏美",
    "box": "sub",
    "jp": "でもさあ、３組のって……アレだよね？　乙女の",
-   "en": ""
+   "en": "But that guy in Class 3... He's the one, right? The one Otome..."
   },
   {
    "id": "s2_484_5aa",
    "speaker": "来実",
    "box": "sub",
    "jp": "あっ。　そうなの？",
-   "en": ""
+   "en": "Oh! He is?"
   },
   {
    "id": "s2_484_5e8",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "じゃあ、乙女も気合いが入る訳だ",
-   "en": ""
+   "en": "No wonder Otome's so fired up."
   },
   {
    "id": "s2_484_640",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そういうこと。　あのときの桂の表情……見た？",
-   "en": ""
+   "en": "Exactly. Did you see the look on Katsura's face back there?"
   },
   {
    "id": "s2_484_6b2",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "みたみた。　目に涙ためて、チョー笑えたよ",
-   "en": ""
+   "en": "Oh, yeah! She had tears in her eyes. It was so funny!"
   },
   {
    "id": "s2_484_71e",
    "speaker": "来実",
    "box": "sub",
    "jp": "あんなでっかい重箱持ってくんなっての",
-   "en": ""
+   "en": "Who told her to bring a huge stack of lunch boxes like that?"
   },
   {
    "id": "s2_484_780",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ホント",
-   "en": ""
+   "en": "Seriously."
   },
   {
    "id": "s2_484_7a8",
    "speaker": "夏美",
    "box": "sub",
    "jp": "来実の蹴り、すごかったよねー",
-   "en": ""
+   "en": "That was some kick, Kumi!"
   },
   {
    "id": "s2_484_7fa",
@@ -149,7 +149,7 @@
    "box": "sub",
    "jp": "私が足引っかけたときさ、重箱無事だったじゃん。[n]来実の蹴りで全部ひっくりがえったもんね",
    "whole": "私が足引っかけたときさ、重箱無事だったじゃん。　来実の蹴りで全部ひっくりがえったもんね",
-   "en": ""
+   "en": "When I tripped her, the boxes were fine,[n]right? Then Kumi kicked the whole stack over!"
   },
   {
    "id": "s2_484_8c1",
@@ -157,28 +157,28 @@
    "box": "sub",
    "jp": "みなみちゃんの足が無かったら[n]あそこまでうまくはけれなかったよぉ",
    "whole": "みなみちゃんの足が無かったら、あそこまでうまくはけれなかったよぉ",
-   "en": ""
+   "en": "I couldn't have gotten such a good kick in[n]if you hadn't tripped her, Minami-chan!"
   },
   {
    "id": "s2_484_95a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "来実、ナイスアシスト",
-   "en": ""
+   "en": "Nice assist, Kumi!"
   },
   {
    "id": "s2_484_99e",
    "speaker": "来実",
    "box": "sub",
    "jp": "えへへ。　ストライカー？",
-   "en": ""
+   "en": "Hee hee. Am I a striker?"
   },
   {
    "id": "s2_484_9e8",
    "speaker": "夏美",
    "box": "sub",
    "jp": "サッカー選手になれちゃうかもっ",
-   "en": ""
+   "en": "You could be a soccer player!"
   }
  ]
 }

@@ -5,55 +5,55 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_188_34",
    "speaker": "誠",
    "box": "sub",
    "jp": "止の誕生日プレゼント買っておかないと",
-   "en": ""
+   "en": "I'd better get Itaru's birthday present."
   },
   {
    "id": "s2_188_94",
    "speaker": "店員",
    "box": "sub",
    "jp": "ありがとうございましたー！",
-   "en": ""
+   "en": "Thank you very much!"
   },
   {
    "id": "s2_188_e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "高っ",
-   "en": ""
+   "en": "That much?!"
   },
   {
    "id": "s2_188_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと……残金は……げっ。　２０００円か",
-   "en": ""
+   "en": "Let's see... How much have I got left... Ugh. 2,000 yen, huh?"
   },
   {
    "id": "s2_188_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "プールのチケットって、いくらだったかな",
-   "en": ""
+   "en": "How much was a ticket to the pool again?"
   },
   {
    "id": "s2_188_1ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "足りなかったら、シャレにならないぞ……",
-   "en": ""
+   "en": "I'm in real trouble if I don't have enough..."
   },
   {
    "id": "s2_188_418.0",
    "box": "choice",
    "jp": "確かめる",
-   "en": ""
+   "en": "Check the price"
   }
  ]
 }

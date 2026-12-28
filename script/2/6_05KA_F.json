@@ -5,70 +5,70 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんが、伊藤をたぶらかしてるって聞いた",
-   "en": ""
+   "en": "I heard Katsura-san's been seducing you, Itou."
   },
   {
    "id": "s2_434_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_434_9a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もしそうなら、私が……",
-   "en": ""
+   "en": "If that's true, I'll..."
   },
   {
    "id": "s2_434_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_434_100",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_434_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "本当に悪いのは……俺だ",
-   "en": ""
+   "en": "The one who's really to blame... is me."
   },
   {
    "id": "s2_434_158",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんは？",
-   "en": ""
+   "en": "What about Katsura-san?"
   },
   {
    "id": "s2_434_186",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉の好意に甘えて……世界の気持ちを裏切って[n]……全部最低な俺のせいなんだ",
-   "en": ""
+   "en": "I took advantage of Kotonoha's feelings...[n]betrayed Sekai... It's all my fault. I'm such a jerk."
   },
   {
    "id": "s2_434_22f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_434_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_434_285",
@@ -115,7 +115,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

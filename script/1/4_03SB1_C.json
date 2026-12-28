@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_884_22",
    "speaker": "校内放送",
    "box": "sub",
    "jp": "後夜祭準備ができました……[n]後夜祭に参加する人はグランドに集合して下さい……[next]また、残る生徒は、校舎から……",
-   "en": ""
+   "en": "We're ready for the after-party... Anyone[n]attending, please gather on the field...[next]All other students, please leave the school building..."
   },
   {
    "id": "s1_884_125",
    "speaker": "誠",
    "box": "sub",
    "jp": "グランドか……",
-   "en": ""
+   "en": "The field, huh..."
   }
  ]
 }

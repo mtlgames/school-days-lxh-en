@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "わからないから……",
-   "en": ""
+   "en": "Because I don't know..."
   },
   {
    "id": "s2_659_4c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "わからないって",
-   "en": ""
+   "en": "Don't know what?"
   },
   {
    "id": "s2_659_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "自分の気持ちがだよ……[n]そんな気持ちで、世界に会うのは違う気がする",
-   "en": ""
+   "en": "How I feel... It just doesn't seem right[n]to go see Sekai when I feel like this."
   },
   {
    "id": "s2_659_11b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "会って自分の気持ちを確かめるのも、必要",
-   "en": ""
+   "en": "Sometimes you need to see her to figure out how you feel."
   },
   {
    "id": "s2_659_181",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_659_1a9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行って",
-   "en": ""
+   "en": "Go."
   },
   {
    "id": "s2_659_1cf",
@@ -54,7 +54,7 @@
    "id": "s2_659_425.0",
    "box": "choice",
    "jp": "行く",
-   "en": ""
+   "en": "I'll go."
   }
  ]
 }

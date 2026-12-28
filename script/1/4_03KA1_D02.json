@@ -5,83 +5,83 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_517_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんとつき合って……",
-   "en": ""
+   "en": "Are you going out with Katsura-san..."
   },
   {
    "id": "s1_517_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "聞こえてるって！",
-   "en": ""
+   "en": "I said I heard you!"
   },
   {
    "id": "s1_517_a0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……答えたくない？",
-   "en": ""
+   "en": "...You don't want to answer?"
   },
   {
    "id": "s1_517_de",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうこと",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_517_10e",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_517_122",
    "speaker": "誠",
    "box": "sub",
    "jp": "不満そうだな",
-   "en": ""
+   "en": "You don't look too happy about it."
   },
   {
    "id": "s1_517_152",
    "speaker": "刹那",
    "box": "sub",
    "jp": "不満",
-   "en": ""
+   "en": "I'm not."
   },
   {
    "id": "s1_517_174",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺の個人的なことだぞ。　ほっといてくれ",
-   "en": ""
+   "en": "That's my business. Leave me alone."
   },
   {
    "id": "s1_517_1d8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ほっときたくない",
-   "en": ""
+   "en": "I don't want to leave you alone."
   },
   {
    "id": "s1_517_212",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_517_57c.0",
    "box": "choice",
    "jp": "言葉のことを話す",
-   "en": ""
+   "en": "Tell her about Kotonoha."
   }
  ]
 }

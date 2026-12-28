@@ -6,119 +6,119 @@
    "box": "sub",
    "jp": "世界に言われた通りに[n]俺は言葉とつき合ってみたけど……[next]ギクシャクするだけで、うまくいかなくて……",
    "whole": "世界に言われた通りに、俺は言葉とつき合ってみたけど……ギクシャクするだけで、うまくいかなくて……",
-   "en": ""
+   "en": "I tried going out with Kotonoha like Sekai told me to...[next]But things were just awkward between[n]us, and it wasn't working out..."
   },
   {
    "id": "s1_525_fb",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤……",
-   "en": ""
+   "en": "Itou..."
   },
   {
    "id": "s1_525_125",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、もう誰が好きとか、よくわかんないんだよ……",
-   "en": ""
+   "en": "I don't even know who I like anymore..."
   },
   {
    "id": "s1_525_199",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_525_1c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしたらいいのかも……もう……わからない……",
-   "en": ""
+   "en": "I don't know what to do, either...[n]I just... don't know anymore..."
   },
   {
    "id": "s1_525_237",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_525_24b",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺自身の気持ちにも……自信ないんだ……",
-   "en": ""
+   "en": "I'm not even sure... how I feel..."
   },
   {
    "id": "s1_525_2af",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_525_2d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ごめん",
-   "en": ""
+   "en": "...Sorry."
   },
   {
    "id": "s1_525_301",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_525_323",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦に関係ないのに……変なこと聞かせてる……",
-   "en": ""
+   "en": "This has nothing to do with you, Kiyoura...[n]And here I am dumping all this on you..."
   },
   {
    "id": "s1_525_393",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s1_525_3b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_525_3e5",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_525_407",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_525_433",
    "speaker": "刹那",
    "box": "sub",
    "jp": "話したほうが、すっきりする",
-   "en": ""
+   "en": "You'll feel better if you talk about it."
   },
   {
    "id": "s1_525_481",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……っく……",
-   "en": ""
+   "en": "Yeah... ngh..."
   }
  ]
 }

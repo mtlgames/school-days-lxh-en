@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　清浦。　俺、プリントの仕分けやるわ",
-   "en": ""
+   "en": "Sorry, Kiyoura. I'm gonna sort the handouts."
   },
   {
    "id": "s1_460_7c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_460_a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、後で手伝うから",
-   "en": ""
+   "en": "I-I'll help you later."
   },
   {
    "id": "s1_460_e2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いい",
-   "en": ""
+   "en": "Don't bother."
   },
   {
    "id": "s1_460_104",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_460_116",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと……２、３、４…と。　合ってるな",
-   "en": ""
+   "en": "Let's see... Two, three, four... Yeah, that's right."
   },
   {
    "id": "s1_460_17a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "Yes, it is."
   },
   {
    "id": "s1_460_1a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "よし。　じゃ、次な",
-   "en": ""
+   "en": "Okay. Next up."
   },
   {
    "id": "s1_460_1e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_460_20e",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s1_460_232",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さっき、良かったんですか？",
-   "en": ""
+   "en": "Are you sure that was all right back there?"
   },
   {
    "id": "s1_460_280",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s1_460_2a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "清浦さんのこと……",
-   "en": ""
+   "en": "With Kiyoura-san..."
   },
   {
    "id": "s1_460_2e2",
@@ -97,42 +97,42 @@
    "box": "sub",
    "jp": "ああ。　クラスの作業じゃないし[next]こういうのはいいんじゃない？",
    "whole": "ああ。　クラスの作業じゃないし、こういうのはいいんじゃない？",
-   "en": ""
+   "en": "Oh. Well, we're not doing this by class,[next]so it should be fine, don't you think?"
   },
   {
    "id": "s1_460_384",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうでしょうか",
-   "en": ""
+   "en": "Do you think so?"
   },
   {
    "id": "s1_460_3ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "……気になる？",
-   "en": ""
+   "en": "...Does it bother you?"
   },
   {
    "id": "s1_460_3ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないですけど",
-   "en": ""
+   "en": "No, it doesn't, but..."
   },
   {
    "id": "s1_460_434",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、次は、１、３、５と……",
-   "en": ""
+   "en": "Okay, next up, one, three, five..."
   },
   {
    "id": "s1_460_484",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

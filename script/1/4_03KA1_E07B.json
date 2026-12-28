@@ -5,63 +5,63 @@
    "speaker": "刹那",
    "box": "log",
    "jp": "……っく……",
-   "en": ""
+   "en": "...Hic..."
   },
   {
    "id": "s1_535_2c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、泣くなって",
-   "en": ""
+   "en": "Hey, don't cry."
   },
   {
    "id": "s1_535_64",
    "speaker": "刹那",
    "box": "log",
    "jp": "ぐす……っく……",
-   "en": ""
+   "en": "Sniff... Hic..."
   },
   {
    "id": "s1_535_84",
    "speaker": "誠",
    "box": "sub",
    "jp": "ハンカチいるか？",
-   "en": ""
+   "en": "Need a handkerchief?"
   },
   {
    "id": "s1_535_bc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……持ってる",
-   "en": ""
+   "en": "...I have one."
   },
   {
    "id": "s1_535_ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "気ぃ、強そうな顔してんのにな……[next]ちょっとからかわれたぐらいで、泣くなよ",
-   "en": ""
+   "en": "You look like you're pretty tough, too...[next]Don't cry just 'cause they teased you a little."
   },
   {
    "id": "s1_535_1a6",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、えーと……清浦だっけ？",
-   "en": ""
+   "en": "Hey, uh... It's Kiyoura, right?"
   },
   {
    "id": "s1_535_20a",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_21e",
@@ -69,42 +69,42 @@
    "box": "sub",
    "jp": "いいか。　また、あいつらがちょっかい出して来たら[next]俺を呼べば何とかしてやるから",
    "whole": "いいか。　また、あいつらがちょっかい出して来たら、俺を呼べば何とかしてやるから",
-   "en": ""
+   "en": "Listen. If those guys start picking on you again,[next]just come get me and I'll take care of it."
   },
   {
    "id": "s1_535_2e4",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_2f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、安心しろって",
-   "en": ""
+   "en": "So don't worry, okay?"
   },
   {
    "id": "s1_535_338",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……安心？",
-   "en": ""
+   "en": "...Don't worry?"
   },
   {
    "id": "s1_535_366",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　任せろ",
-   "en": ""
+   "en": "Yeah. Leave it to me."
   },
   {
    "id": "s1_535_39a",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_3ae",
@@ -112,84 +112,84 @@
    "box": "sub",
    "jp": "あいつらなら、俺の知り合いだし[next]言って判らないヤツじゃ……",
    "whole": "あいつらなら、俺の知り合いだし、言って判らないヤツじゃ……",
-   "en": ""
+   "en": "I know those guys.[next]If I talk to 'em, they'll listen..."
   },
   {
    "id": "s1_535_44c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "しない",
-   "en": ""
+   "en": "That doesn't make me feel any better."
   },
   {
    "id": "s1_535_472",
    "speaker": "誠",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_535_492",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あなたが誰かは知らないけど",
-   "en": ""
+   "en": "I don't know who you are, but..."
   },
   {
    "id": "s1_535_4e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ。　俺、伊藤ね",
-   "en": ""
+   "en": "Oh. I'm Itou."
   },
   {
    "id": "s1_535_518",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……とにかく",
-   "en": ""
+   "en": "...Anyway."
   },
   {
    "id": "s1_535_54a",
    "speaker": "誠",
    "box": "sub",
    "jp": "名前は、誠",
-   "en": ""
+   "en": "My name's Makoto."
   },
   {
    "id": "s1_535_576",
    "speaker": "刹那",
    "box": "sub",
    "jp": "とにかくっ",
-   "en": ""
+   "en": "Anyway!"
   },
   {
    "id": "s1_535_5a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_5c4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "誰にも頼らないから",
-   "en": ""
+   "en": "I'm not counting on anyone."
   },
   {
    "id": "s1_535_602",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか。　まあ、そういう強いのもいいか",
-   "en": ""
+   "en": "I see. Well, I guess it's good to be strong like that."
   },
   {
    "id": "s1_535_666",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……強い？",
-   "en": ""
+   "en": "...Strong?"
   },
   {
    "id": "s1_535_694",
@@ -197,42 +197,42 @@
    "box": "sub",
    "jp": "ああ。　その勢いで、クラス委員にでもなって[next]ビシビシとクラスを回していけば[next]誰もつっかかってこないんじゃない？",
    "whole": "ああ。　その勢いで、クラス委員にでもなって、ビシビシとクラスを回していけば、誰もつっかかってこないんじゃない？",
-   "en": ""
+   "en": "Yeah. Keep that up and run for class rep or something.[next]If you run a tight ship,[next]I bet nobody'll give you any trouble."
   },
   {
    "id": "s1_535_7ac",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……そっか",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "s1_535_7da",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　似合ってると思うぜ。　クラス委員",
-   "en": ""
+   "en": "Yeah. I think you'd make a good class rep."
   },
   {
    "id": "s1_535_842",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_864",
    "speaker": "誠",
    "box": "sub",
    "jp": "推薦してやろうか",
-   "en": ""
+   "en": "Want me to nominate you?"
   },
   {
    "id": "s1_535_89c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "自分で立候補する",
-   "en": ""
+   "en": "I'll nominate myself."
   },
   {
    "id": "s1_535_8d6",
@@ -240,462 +240,462 @@
    "box": "sub",
    "jp": "よし、じゃあ俺は清浦に投票してやるよ[next]なっちゃえなっちゃえ",
    "whole": "よし、じゃあ俺は清浦に投票してやるよ。　なっちゃえなっちゃえ",
-   "en": ""
+   "en": "All right, then I'll vote for you, Kiyoura.[next]Go for it, go for it!"
   },
   {
    "id": "s1_535_976",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_535_9a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "んじゃ、泣きやんだみたいだし、行くか",
-   "en": ""
+   "en": "Well, looks like you've stopped crying. Shall we go?"
   },
   {
    "id": "s1_535_a00",
    "speaker": "刹那",
    "box": "sub",
    "jp": "…泣いてない",
-   "en": ""
+   "en": "...I wasn't crying."
   },
   {
    "id": "s1_535_a32",
    "speaker": "誠",
    "box": "sub",
    "jp": "あーはいはい。　そうだった。　強い清浦は泣いてない",
-   "en": ""
+   "en": "Oh, right, right. I forgot. Kiyoura's strong. She wasn't crying."
   },
   {
    "id": "s1_535_aae",
    "speaker": "刹那",
    "box": "log",
    "jp": "むー……",
-   "en": ""
+   "en": "Hmph..."
   },
   {
    "id": "s1_535_ac6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、入学式。　行こうぜ",
-   "en": ""
+   "en": "Come on. Let's get to the entrance ceremony."
   },
   {
    "id": "s1_535_b0e",
    "speaker": "",
    "box": "sub",
    "jp": "ああ。　そうだった",
-   "en": ""
+   "en": "Oh, right. I remember now."
   },
   {
    "id": "s1_535_b48",
    "speaker": "",
    "box": "sub",
    "jp": "清浦は、そういうヤツだったよな……",
-   "en": ""
+   "en": "That's the kind of girl Kiyoura was..."
   },
   {
    "id": "s1_535_ba2",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわぁっ！？",
-   "en": ""
+   "en": "Whoa!?"
   },
   {
    "id": "s1_535_bd2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "起きた？",
-   "en": ""
+   "en": "You awake?"
   },
   {
    "id": "s1_535_bfc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……悪い。　待っててくれたのか？",
-   "en": ""
+   "en": "Yeah... Sorry. Were you waiting for me?"
   },
   {
    "id": "s1_535_c5c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "待っててもらったのは、私",
-   "en": ""
+   "en": "I'm the one who asked you to wait."
   },
   {
    "id": "s1_535_ca6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだっけ？　確か黒田が……",
-   "en": ""
+   "en": "You did? I thought Kuroda..."
   },
   {
    "id": "s1_535_cf6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "光に、伝言頼んだの",
-   "en": ""
+   "en": "I asked Hikari to give you a message."
   },
   {
    "id": "s1_535_d34",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……段々頭がはっきりしてきた",
-   "en": ""
+   "en": "Oh... My head's starting to clear."
   },
   {
    "id": "s1_535_d8c",
    "speaker": "誠",
    "box": "sub",
    "jp": "待ってるうちに、寝ちゃったんだな",
-   "en": ""
+   "en": "I guess I fell asleep waiting for you."
   },
   {
    "id": "s1_535_de4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_e06",
    "speaker": "誠",
    "box": "sub",
    "jp": "すっかり暗いし……もう後夜祭始まってるか",
-   "en": ""
+   "en": "It's dark out already... Has the after-party started?"
   },
   {
    "id": "s1_535_e6e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "始まってる",
-   "en": ""
+   "en": "It has."
   },
   {
    "id": "s1_535_e9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "今、起きる前。　夢見てたんだけど……[next]それが、清浦の夢なんだぜ",
-   "en": ""
+   "en": "Just now, before I woke up, I was having this dream...[next]And get this. It was about you, Kiyoura."
   },
   {
    "id": "s1_535_f40",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私の……？",
-   "en": ""
+   "en": "About me...?"
   },
   {
    "id": "s1_535_f6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼に、昔の話をしたせいかな……[next]入学式のときの俺と清浦の",
-   "en": ""
+   "en": "Maybe it's 'cause we talked about old times at lunch...[next]It was about you and me at the entrance ceremony, Kiyoura."
   },
   {
    "id": "s1_535_1006",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_101a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのころから、お前、こういうヤツだったよなあ",
-   "en": ""
+   "en": "You've been like this ever since then, huh?"
   },
   {
    "id": "s1_535_108a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_535_10b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……懐かしい",
-   "en": ""
+   "en": "Ha ha... That takes me back."
   },
   {
    "id": "s1_535_10ec",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_1100",
    "speaker": "誠",
    "box": "sub",
    "jp": "入学式なんて、まだほんの何ヶ月か前のことなのにな",
-   "en": ""
+   "en": "And the entrance ceremony was only a few months ago."
   },
   {
    "id": "s1_535_1178",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのときから……ずっと好きだったから",
-   "en": ""
+   "en": "I've liked you... ever since then."
   },
   {
    "id": "s1_535_11da",
    "speaker": "誠",
    "box": "sub",
    "jp": "……は？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s1_535_1202",
    "speaker": "刹那",
    "box": "sub",
    "jp": "好き",
-   "en": ""
+   "en": "I like you."
   },
   {
    "id": "s1_535_1224",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……清浦……？",
-   "en": ""
+   "en": "Huh... Kiyoura...?"
   },
   {
    "id": "s1_535_125c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤のことが好き",
-   "en": ""
+   "en": "I like you, Itou."
   },
   {
    "id": "s1_535_1296",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、だって……え……？",
-   "en": ""
+   "en": "But, I mean... huh...?"
   },
   {
    "id": "s1_535_12de",
    "speaker": "刹那",
    "box": "sub",
    "jp": "好きなの",
-   "en": ""
+   "en": "I do."
   },
   {
    "id": "s1_535_1308",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_535_1330",
    "speaker": "刹那",
    "box": "sub",
    "jp": "たった一度だけでいい……[next]誰にも言わない、二人だけの秘密なの",
-   "en": ""
+   "en": "Just this once is all I ask...[next]I won't tell anyone. It'll be our little secret."
   },
   {
    "id": "s1_535_13d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "秘密……？",
-   "en": ""
+   "en": "A secret...?"
   },
   {
    "id": "s1_535_13fe",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "So..."
   },
   {
    "id": "s1_535_142c",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦……",
-   "en": ""
+   "en": "Kiyoura..."
   },
   {
    "id": "s1_535_1454",
    "speaker": "刹那",
    "box": "sub",
    "jp": "刹那",
-   "en": ""
+   "en": "Setsuna."
   },
   {
    "id": "s1_535_1476",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s1_535_148a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……やっぱいい",
-   "en": ""
+   "en": "...Never mind."
   },
   {
    "id": "s1_535_14c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　聞こえなかった。　何て？",
-   "en": ""
+   "en": "Sorry. I didn't hear you. What was that?"
   },
   {
    "id": "s1_535_151c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……恥ずかしいから、いい",
-   "en": ""
+   "en": "...Forget it. It's embarrassing."
   },
   {
    "id": "s1_535_1566",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいことないって。　言ってくれよ",
-   "en": ""
+   "en": "Come on, don't say that. Tell me."
   },
   {
    "id": "s1_535_15be",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_15d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "なっ？",
-   "en": ""
+   "en": "Please?"
   },
   {
    "id": "s1_535_15f6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……刹那って言って欲しい",
-   "en": ""
+   "en": "...I want you to call me Setsuna."
   },
   {
    "id": "s1_535_1640",
    "speaker": "誠",
    "box": "sub",
    "jp": "刹那か",
-   "en": ""
+   "en": "Setsuna, huh?"
   },
   {
    "id": "s1_535_1664",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_1686",
    "speaker": "誠",
    "box": "sub",
    "jp": "刹那……",
-   "en": ""
+   "en": "Setsuna..."
   },
   {
    "id": "s1_535_16ae",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ね……",
-   "en": ""
+   "en": "Hey..."
   },
   {
    "id": "s1_535_16d4",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_535_16e8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ありがとう……",
-   "en": ""
+   "en": "Thank you..."
   },
   {
    "id": "s1_535_171e",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_535_1732",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_1746",
    "speaker": "誠",
    "box": "sub",
    "jp": "刹那……俺も……刹那のこと……すっ",
-   "en": ""
+   "en": "Setsuna... Me too... Setsuna, I li—"
   },
   {
    "id": "s1_535_17a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_535_17c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_535_17e4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私は、絶対に忘れないから。　最高の思い出にするから",
-   "en": ""
+   "en": "I'll never forget this. I'll make it my happiest memory."
   },
   {
    "id": "s1_535_1862",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も……",
-   "en": ""
+   "en": "Me too..."
   },
   {
    "id": "s1_535_188a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は、忘れて",
-   "en": ""
+   "en": "I want you to forget, Itou."
   },
   {
    "id": "s1_535_18c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "…え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s1_535_18e4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私のこと……私が好きだったこと……全部忘れて",
-   "en": ""
+   "en": "Forget about me... about how I liked you... Forget it all."
   },
   {
    "id": "s1_535_1956",
@@ -703,49 +703,49 @@
    "box": "sub",
    "jp": "お、おいっ。　何言ってんだよ！[next]俺だって、お前のことっ",
    "whole": "お、おいっ。　何言ってんだよ！　俺だって、お前のことっ",
-   "en": ""
+   "en": "H-Hey! What are you talking about?![next]But the way I feel about you—"
   },
   {
    "id": "s1_535_19ec",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そして、世界を大切にして",
-   "en": ""
+   "en": "And take good care of Sekai."
   },
   {
    "id": "s1_535_1a36",
    "speaker": "誠",
    "box": "sub",
    "jp": "なっ……！？",
-   "en": ""
+   "en": "Wha...?!"
   },
   {
    "id": "s1_535_1a66",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤には、世界が似合うの……ずっと、そう思ってた",
-   "en": ""
+   "en": "You and Sekai are good together,[n]Itou... I've always thought so."
   },
   {
    "id": "s1_535_1ae0",
    "speaker": "誠",
    "box": "sub",
    "jp": "似合うって……",
-   "en": ""
+   "en": "Good together...?"
   },
   {
    "id": "s1_535_1b14",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから、伊藤を好きな気持ちも我慢してた",
-   "en": ""
+   "en": "That's why I held back, even though I liked you, Itou."
   },
   {
    "id": "s1_535_1b7a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_1b8c",
@@ -753,14 +753,14 @@
    "box": "sub",
    "jp": "世界は、ずっと待ってる[next]桂さんに譲りたくないのに、我慢して[next]我慢した自分に耐えられなくて、泣いて……",
    "whole": "世界は、ずっと待ってる。　桂さんに譲りたくないのに、我慢して、我慢した自分に耐えられなくて、泣いて……",
-   "en": ""
+   "en": "Sekai's been waiting all this time.[next]She didn't want to let Katsura-san[n]have you, but she held back.[next]Then she couldn't stand herself[n]for holding back, and she cried..."
   },
   {
    "id": "s1_535_1c94",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_1ca6",
@@ -768,112 +768,112 @@
    "box": "sub",
    "jp": "だけど、本当は伊藤のこと大好きで[next]伊藤が迎えに来てくれるのを待ってるから",
    "whole": "だけど、本当は伊藤のこと大好きで、伊藤が迎えに来てくれるのを待ってるから",
-   "en": ""
+   "en": "But deep down, she loves you so much, Itou.[next]She's waiting for you to come get her, Itou."
   },
   {
    "id": "s1_535_1d62",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの……",
-   "en": ""
+   "en": "But that's..."
   },
   {
    "id": "s1_535_1d92",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界を大切にするって約束して",
-   "en": ""
+   "en": "Promise me you'll take good care of Sekai."
   },
   {
    "id": "s1_535_1de4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな約束できないって！　俺は……",
-   "en": ""
+   "en": "I can't promise you that! I..."
   },
   {
    "id": "s1_535_1e40",
    "speaker": "刹那",
    "box": "sub",
    "jp": "約束して",
-   "en": ""
+   "en": "Promise me."
   },
   {
    "id": "s1_535_1e6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_535_1e92",
    "speaker": "刹那",
    "box": "sub",
    "jp": "約束してくれたら……安心して行けるから",
-   "en": ""
+   "en": "If you promise me... I can leave without worrying."
   },
   {
    "id": "s1_535_1ef8",
    "speaker": "誠",
    "box": "sub",
    "jp": "行け……る？",
-   "en": ""
+   "en": "You can... leave?"
   },
   {
    "id": "s1_535_1f28",
    "speaker": "刹那",
    "box": "sub",
    "jp": "転校するの",
-   "en": ""
+   "en": "I'm changing schools."
   },
   {
    "id": "s1_535_1f56",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_535_1f7e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから、お願い",
-   "en": ""
+   "en": "So, please."
   },
   {
    "id": "s1_535_1fb4",
    "speaker": "誠",
    "box": "sub",
    "jp": "転校って……どこに",
-   "en": ""
+   "en": "You're changing schools...? Where to?"
   },
   {
    "id": "s1_535_1ff0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "パリ",
-   "en": ""
+   "en": "Paris."
   },
   {
    "id": "s1_535_2012",
    "speaker": "誠",
    "box": "sub",
    "jp": "パリって、あの……フランスの？",
-   "en": ""
+   "en": "Paris, as in... Paris, France?"
   },
   {
    "id": "s1_535_2066",
    "speaker": "刹那",
    "box": "sub",
    "jp": "フランスの",
-   "en": ""
+   "en": "France."
   },
   {
    "id": "s1_535_2094",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんでそんな遠いところに……",
-   "en": ""
+   "en": "W-Why so far away...?"
   },
   {
    "id": "s1_535_20ec",
@@ -881,188 +881,188 @@
    "box": "sub",
    "jp": "お母さん、今度パリ勤務になるの[next]うちは、世界のうちと同じでお母さんと二人だから[next]一人で行ってきてなんて言えない",
    "whole": "お母さん、今度パリ勤務になるの。　うちは、世界のうちと同じでお母さんと二人だから、一人で行ってきてなんて言えない",
-   "en": ""
+   "en": "My mom's getting transferred to Paris.[next]It's just me and my mom, same as Sekai and her mom.[next]I can't tell her to go all by herself."
   },
   {
    "id": "s1_535_2208",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_221a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう私は世界を守れないから……伊藤が、守ってあげて",
-   "en": ""
+   "en": "I won't be able to protect Sekai[n]anymore... So you protect her, Itou."
   },
   {
    "id": "s1_535_2298",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの、急に言われても……",
-   "en": ""
+   "en": "You can't just spring that on me..."
   },
   {
    "id": "s1_535_22e8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界を……お願い",
-   "en": ""
+   "en": "Please... Take care of Sekai."
   },
   {
    "id": "s1_535_2322",
    "speaker": "誠",
    "box": "sub",
    "jp": "……わかったよ",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s1_535_2356",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you."
   },
   {
    "id": "s1_535_238c",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、それでいいのか。　刹那は",
-   "en": ""
+   "en": "But are you okay with that, Setsuna?"
   },
   {
    "id": "s1_535_23e0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_2402",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、せっかくお前のこと判り始めてたところなのに……[next]お前のこと、好……",
-   "en": ""
+   "en": "I was finally starting to understand you, too...[next]I was starting to li—"
   },
   {
    "id": "s1_535_24b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "駄目っ",
-   "en": ""
+   "en": "Don't!"
   },
   {
    "id": "s1_535_24dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_535_2504",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_535_2518",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう言わないよ",
-   "en": ""
+   "en": "I won't say it again."
   },
   {
    "id": "s1_535_254c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_535_256e",
    "speaker": "誠",
    "box": "sub",
    "jp": "約束するよ。　世界のこと、守るって",
-   "en": ""
+   "en": "I promise. I'll protect Sekai."
   },
   {
    "id": "s1_535_25ca",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you."
   },
   {
    "id": "s1_535_2600",
    "speaker": "誠",
    "box": "sub",
    "jp": "安心した？",
-   "en": ""
+   "en": "Feel better now?"
   },
   {
    "id": "s1_535_262c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_535_264e",
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ、そろそろ帰るか？",
-   "en": ""
+   "en": "Well, should we head home?"
   },
   {
    "id": "s1_535_269a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……その前に、もうひとつだけお願いしていい？",
-   "en": ""
+   "en": "Yeah... Before we do, can I ask you one more favor?"
   },
   {
    "id": "s1_535_2714",
    "speaker": "誠",
    "box": "sub",
    "jp": "何でも",
-   "en": ""
+   "en": "Anything."
   },
   {
    "id": "s1_535_2738",
    "speaker": "刹那",
    "box": "sub",
    "jp": "心の奥にしまって、思い出さないようにするから……",
-   "en": ""
+   "en": "I'll tuck it away deep in my heart[n]and try not to think about it..."
   },
   {
    "id": "s1_535_27b2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "So..."
   },
   {
    "id": "s1_535_27e0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……これは、最後の思い出",
-   "en": ""
+   "en": "...This is one last memory."
   },
   {
    "id": "s1_535_282a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "大好きだった思い出",
-   "en": ""
+   "en": "A memory of how much I loved you."
   },
   {
    "id": "s1_535_2b16",
    "box": "title",
    "jp": "4話｢刹那｣",
-   "en": ""
+   "en": "Episode 4: Setsuna"
   }
  ]
 }

@@ -5,49 +5,49 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "何してんの？",
-   "en": ""
+   "en": "What are you doing?"
   },
   {
    "id": "s1_683_42",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わ。　ごめんなさい！",
-   "en": ""
+   "en": "Oh! I'm sorry!"
   },
   {
    "id": "s1_683_84",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや、俺。　澤永ですが。",
-   "en": ""
+   "en": "Hey, it's me. Sawanaga."
   },
   {
    "id": "s1_683_ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……澤永さん",
-   "en": ""
+   "en": "Oh... Sawanaga-san."
   },
   {
    "id": "s1_683_104",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あのですね。　まこ…伊藤君は？",
-   "en": ""
+   "en": "Um, where's Mako... Itou-kun?"
   },
   {
    "id": "s1_683_15a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "言い直さなくていいって。　誠でいいよ",
-   "en": ""
+   "en": "You don't have to correct yourself. Just call him Makoto."
   },
   {
    "id": "s1_683_1bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、はい",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_683_1e6",
@@ -55,112 +55,112 @@
    "box": "sub",
    "jp": "誠、今日は病欠。なんか、[n]具合が悪いって朝連絡あったらしいよ",
    "whole": "誠、今日は病欠。　なんか、具合が悪いって朝連絡あったらしいよ",
-   "en": ""
+   "en": "Makoto's out sick today. I hear he called[n]this morning and said he wasn't feeling well."
   },
   {
    "id": "s1_683_277",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, is he?"
   },
   {
    "id": "s1_683_2ad",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何か聞いてる？",
-   "en": ""
+   "en": "Did he tell you anything?"
   },
   {
    "id": "s1_683_2e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……昨日、途中で帰っちゃたみたいだったので",
-   "en": ""
+   "en": "Oh... It looked like he left early yesterday, so..."
   },
   {
    "id": "s1_683_355",
    "speaker": "泰介",
    "box": "sub",
    "jp": "それでしんぱいしてたんだ。なるほどね",
-   "en": ""
+   "en": "So that's why you were worried. Now I get it."
   },
   {
    "id": "s1_683_355_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "それで心配してたんだ。なるほどね",
-   "en": ""
+   "en": "So that's why you were worried. Now I get it."
   },
   {
    "id": "s1_683_3b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_683_3d5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ま。　学祭ではしゃぎすぎたんじゃない？",
-   "en": ""
+   "en": "Well, maybe he went a little too wild at the festival."
   },
   {
    "id": "s1_683_43b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_683_471",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠と、仲直りできた？",
-   "en": ""
+   "en": "Did you and Makoto make up?"
   },
   {
    "id": "s1_683_4b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_683_4d5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、ゴメン。　ちょっと気になったから",
-   "en": ""
+   "en": "Oh, sorry. I was just wondering."
   },
   {
    "id": "s1_683_537",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s1_683_561",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そっか。　良かったなあ",
-   "en": ""
+   "en": "Yeah? That's great."
   },
   {
    "id": "s1_683_5a7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_683_5c9",
    "speaker": "泰介",
    "box": "sub",
    "jp": "それじゃあさ、ちょっと提案があるんだけど……",
-   "en": ""
+   "en": "Well, in that case, I've got a little idea..."
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "",
    "box": "sub",
    "jp": "なんだか……",
-   "en": ""
+   "en": "Somehow..."
   },
   {
    "id": "s1_488_3e",
    "speaker": "",
    "box": "sub",
    "jp": "よくわからない気分だった",
-   "en": ""
+   "en": "I couldn't quite figure out how I felt."
   },
   {
    "id": "s1_488_84",
    "speaker": "",
    "box": "sub",
    "jp": "清浦という不思議なヤツと過ごしているせいかもしれない",
-   "en": ""
+   "en": "Maybe it was from spending so much[n]time with that oddball Kiyoura."
   },
   {
    "id": "s1_488_102",
@@ -27,7 +27,7 @@
    "box": "sub",
    "jp": "ぶっきらぼうに見えて、意外に面倒見がよく[next]気がつけば、俺は実行委員が楽しくなっていた",
    "whole": "ぶっきらぼうに見えて、意外に面倒見がよく、気がつけば、俺は実行委員が楽しくなっていた",
-   "en": ""
+   "en": "She comes off as blunt, but she's[n]surprisingly good at looking out for people.[next]Before I knew it, I was enjoying[n]being on the festival committee."
   },
   {
    "id": "s1_488_1d2",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "面倒くさそうな振りをしても[next]清浦にはそれが判ってるんだろう",
    "whole": "面倒くさそうな振りをしても、清浦にはそれが判ってるんだろう",
-   "en": ""
+   "en": "Even if I acted like it was a pain,[next]Kiyoura could probably tell."
   },
   {
    "id": "s1_488_26e",
    "speaker": "",
    "box": "sub",
    "jp": "そんな気がしていた",
-   "en": ""
+   "en": "That was the feeling I got, anyway."
   }
  ]
 }

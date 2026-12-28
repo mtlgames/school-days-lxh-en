@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "今日は、ごめん……",
-   "en": ""
+   "en": "Sorry about today..."
   },
   {
    "id": "s1_113_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　あ、あの……ど、どうしたんですか？",
-   "en": ""
+   "en": "Huh? Um, w-what's the matter?"
   },
   {
    "id": "s1_113_ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、夕方。　怒らせちゃったみたいだし",
-   "en": ""
+   "en": "You know, this evening. I think I made you mad."
   },
   {
    "id": "s1_113_11e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やだ。　あ、あれはですね……その、私が悪くて……[next]私こそ、ごめんなさい……です",
-   "en": ""
+   "en": "Oh, no. Th-That was... well, it was my fault...[next]I'm the one who should be... saying I'm sorry."
   },
   {
    "id": "s1_113_1e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂は、悪くないよ",
-   "en": ""
+   "en": "You didn't do anything wrong, Katsura."
   },
   {
    "id": "s1_113_21c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_113_242",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、昼に桂が何か大事なことを言おうと[n]してたんじゃないかって気になって……[next]それで聞きたいって思ったんだ[next]けど、ああいう聞き方はなかったよな",
-   "en": ""
+   "en": "I kept wondering if you were trying to tell[n]me something important at lunch, Katsura...[next]So I wanted to know what it was.[next]But I shouldn't have asked you like that."
   },
   {
    "id": "s1_113_38f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_113_3b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま、とにかく謝りたかったから……ホント、ごめん",
-   "en": ""
+   "en": "Well, anyway, I wanted to apologize... I'm really sorry."
   },
   {
    "id": "s1_113_42d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……伊藤くん",
-   "en": ""
+   "en": "...Itou-kun."
   },
   {
    "id": "s1_113_45f",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_113_47f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとう……おやすみなさい",
-   "en": ""
+   "en": "Thank you... Good night."
   },
   {
    "id": "s1_113_4d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "おやすみ",
-   "en": ""
+   "en": "Good night."
   }
  ]
 }

@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "で、話って？",
-   "en": ""
+   "en": "So, what did you wanna talk about?"
   },
   {
    "id": "s2_533_40",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……振られた",
-   "en": ""
+   "en": "...I got dumped."
   },
   {
    "id": "s2_533_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_533_92",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、振られちゃったんだよぉ～っ！",
-   "en": ""
+   "en": "I got dumped, man!"
   },
   {
    "id": "s2_533_ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？　そ、それは言葉に？",
-   "en": ""
+   "en": "What?! B-By Kotonoha?"
   },
   {
    "id": "s2_533_140",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうだよ。　他にいるかよっ",
-   "en": ""
+   "en": "Yeah! Who else?!"
   },
   {
    "id": "s2_533_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_533_1ba",
@@ -55,28 +55,28 @@
    "box": "sub",
    "jp": "昨日の夜に、電話かかってきて[n]本当に好きな人を諦められません、さよならっ！[next]　って……",
    "whole": "昨日の夜に、電話かかってきて、本当に好きな人を諦められません、さよならっ！　って……",
-   "en": ""
+   "en": "She called last night. \"I can't give up[n]on the one I really love. Goodbye!\"[next]That's what she said..."
   },
   {
    "id": "s2_533_28f",
    "speaker": "誠",
    "box": "sub",
    "jp": "本当に好きな人……",
-   "en": ""
+   "en": "The one she really loves..."
   },
   {
    "id": "s2_533_2cb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠ぉ～っ！",
-   "en": ""
+   "en": "Makoto!"
   },
   {
    "id": "s2_533_2f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おう",
-   "en": ""
+   "en": "Y-Yeah?"
   }
  ]
 }

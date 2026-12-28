@@ -5,49 +5,49 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "原巳浜ー……原巳浜ー……",
-   "en": ""
+   "en": "Haramihama... Haramihama..."
   },
   {
    "id": "s1_507_3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_507_66",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お、おはようございます",
-   "en": ""
+   "en": "G-Good morning."
   },
   {
    "id": "s1_507_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "s1_507_dc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s1_507_106",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉？",
-   "en": ""
+   "en": "Kotonoha?"
   },
   {
    "id": "s1_507_12a",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_507_13c",
@@ -78,7 +78,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……誠くん",
-   "en": ""
+   "en": "U-Um... Makoto-kun."
   },
   {
    "id": "s1_507_1b4",

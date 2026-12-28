@@ -5,70 +5,70 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_690_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_690_4e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "一緒に、メシ行こうぜ",
-   "en": ""
+   "en": "Let's go grab lunch together."
   },
   {
    "id": "s1_690_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いいよ",
-   "en": ""
+   "en": "...I'm good."
   },
   {
    "id": "s1_690_bc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんか、お前落ち込んでるっぽいしな。[n]わいわいメシくって元気出そぜ",
-   "en": ""
+   "en": "You seem kinda down. Let's all have[n]some fun over lunch and cheer you up."
   },
   {
    "id": "s1_690_bc_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "なんか、お前落ち込んでるっぽいしな。　わいわいメシくってげんきだそうぜ",
-   "en": ""
+   "en": "You seem kinda down. Let's all have some fun over lunch and cheer you up."
   },
   {
    "id": "s1_690_15d",
    "speaker": "誠",
    "box": "sub",
    "jp": "落ち込んでないって",
-   "en": ""
+   "en": "I'm not down, I told you."
   },
   {
    "id": "s1_690_199",
    "speaker": "泰介",
    "box": "sub",
    "jp": "世界と二人だと、まだ何話していいか[n]わかんないし、手を貸せよ",
-   "en": ""
+   "en": "I still don't know what to talk about when[n]it's just me and Sekai. Help me out here."
   },
   {
    "id": "s1_690_199_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "そういうな。　世界と二人だと、まだ何話していいかわかんないし、手を貸せよ",
-   "en": ""
+   "en": "Aw, come on. I still don't know what to talk about when it's just me and Sekai. Help me out here."
   },
   {
    "id": "s1_690_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "待ち合わせあるんだ",
-   "en": ""
+   "en": "I'm meeting someone."
   },
   {
    "id": "s1_690_272",
@@ -76,7 +76,7 @@
    "box": "sub",
    "jp": "え？　あ、ああ。桂さんか？",
    "whole": "え？　あ、ああ。　桂さんか？",
-   "en": ""
+   "en": "Huh? Oh, right. Katsura-san?"
   },
   {
    "id": "s1_690_2c2",
@@ -84,21 +84,21 @@
    "box": "sub",
    "jp": "そっか。　まあ、彼女と二人きりの昼飯って[n]大事だよな。うん。　悪い。　じゃ、俺もそうするわ",
    "whole": "そっか。　まあ、彼女と二人きりの昼飯って大事だよな。　うん。　悪い。　じゃ、俺もそうするわ",
-   "en": ""
+   "en": "Gotcha. Lunch alone with your girlfriend's[n]important, huh? Yeah. Sorry. I'll do that too."
   },
   {
    "id": "s1_690_38f",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあな",
-   "en": ""
+   "en": "See you."
   },
   {
    "id": "s1_690_3b7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おう。　頑張れよ！",
-   "en": ""
+   "en": "Yeah. Good luck!"
   }
  ]
 }

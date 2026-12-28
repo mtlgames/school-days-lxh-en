@@ -5,104 +5,104 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s1_575_30",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よっ。　起きてるか？",
-   "en": ""
+   "en": "Hey! You up?"
   },
   {
    "id": "s1_575_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "ばか。　起きてるから電話出るんだろ",
-   "en": ""
+   "en": "Idiot. How'd I answer the phone if I was asleep?"
   },
   {
    "id": "s1_575_ce",
    "speaker": "泰介",
    "box": "sub",
    "jp": "それもそうか",
-   "en": ""
+   "en": "Good point."
   },
   {
    "id": "s1_575_ce_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "へへ。　それもそうか",
-   "en": ""
+   "en": "Heh heh. Good point."
   },
   {
    "id": "s1_575_108",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで……何だよ？",
-   "en": ""
+   "en": "So... what's up?"
   },
   {
    "id": "s1_575_144",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや、起きてるかなーなんてな",
-   "en": ""
+   "en": "Oh, I was just wondering if you were up."
   },
   {
    "id": "s1_575_196",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　それ",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "s1_575_1ca",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……まあ、何というか",
-   "en": ""
+   "en": "...Well, how do I put this?"
   },
   {
    "id": "s1_575_1ca_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "あはは……まあ、何というか",
-   "en": ""
+   "en": "Ha ha... Well, how do I put this?"
   },
   {
    "id": "s1_575_212",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　何かあるのか？",
-   "en": ""
+   "en": "Hmm? Something up?"
   },
   {
    "id": "s1_575_252",
    "speaker": "泰介",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "N-no..."
   },
   {
    "id": "s1_575_284",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前……",
-   "en": ""
+   "en": "You..."
   },
   {
    "id": "s1_575_482.0",
    "box": "choice",
    "jp": "愛の告白か！？",
-   "en": "",
+   "en": "Confessing your love!?",
    "dup": "s1_575_482"
   },
   {
    "id": "s1_575_482.1",
    "box": "choice",
    "jp": "悩み事か？",
-   "en": "",
+   "en": "Something bothering you?",
    "dup": "s1_575_482"
   }
  ]

@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "よし",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_249_30",
    "speaker": "誠",
    "box": "sub",
    "jp": "よう",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s2_249_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_249_76",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_249_94",
    "speaker": "誠",
    "box": "sub",
    "jp": "今帰り？",
-   "en": ""
+   "en": "Heading home?"
   },
   {
    "id": "s2_249_bc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_249_de",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か、モメてたみたいだったけど？",
-   "en": ""
+   "en": "Looked like you two were arguing or something."
   },
   {
    "id": "s2_249_136",
@@ -55,21 +55,21 @@
    "box": "sub",
    "jp": "んなことねえよ。　ちょっと話をしてただけだって。[n]なっ、桂さん",
    "whole": "んなことねえよ。　ちょっと話をしてただけだって。　なっ、桂さん",
-   "en": ""
+   "en": "Nah, we were just talking. Right, Katsura-san?"
   },
   {
    "id": "s2_249_1cb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい…",
-   "en": ""
+   "en": "Y-Yes..."
   },
   {
    "id": "s2_249_1f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうは見えないけど…",
-   "en": ""
+   "en": "Didn't look that way to me..."
   },
   {
    "id": "s2_249_239",
@@ -77,63 +77,63 @@
    "box": "sub",
    "jp": "ははは。　お前は、まだオコチャマだから[n]アダルトなつき合いってものが判ってないんだよ",
    "whole": "ははは。　お前は、まだオコチャマだから、アダルトなつき合いってものが判ってないんだよ",
-   "en": ""
+   "en": "Hahaha. You're still a little kid. You don't[n]get how grown-up relationships work."
   },
   {
    "id": "s2_249_2fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "アダルトなつき合いね…",
-   "en": ""
+   "en": "Grown-up relationships, huh..."
   },
   {
    "id": "s2_249_33e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん。　だから…",
-   "en": ""
+   "en": "Katsura-san, like I was saying..."
   },
   {
    "id": "s2_249_37c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも…",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_249_3a2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "恋人同士なんだから……ほら",
-   "en": ""
+   "en": "We're a couple, after all... Come on."
   },
   {
    "id": "s2_249_3f0",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_249_404",
    "speaker": "誠",
    "box": "sub",
    "jp": "…何してんだ？",
-   "en": ""
+   "en": "...What are you doing?"
   },
   {
    "id": "s2_249_438",
    "speaker": "泰介",
    "box": "sub",
    "jp": "別れのキスだよ",
-   "en": ""
+   "en": "A goodbye kiss."
   },
   {
    "id": "s2_249_46e",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼につき合うとか言っといて、[n]もう別れるのか。　早いな",
-   "en": ""
+   "en": "You just told me at lunch you two were dating,[n]and you're already breaking up? That was fast."
   },
   {
    "id": "s2_249_4ef",
@@ -141,41 +141,41 @@
    "box": "sub",
    "jp": "その別れじゃないっ！[next]桂さんと俺は電車の方向逆だからな[n]ここでお別れになるだろ",
    "whole": "その別れじゃないっ！　桂さんと俺は電車の方向逆だからな。　ここでお別れになるだろ",
-   "en": ""
+   "en": "Not goodbye for good![next]Katsura-san and I take trains going opposite[n]ways, so this is where we say goodbye."
   },
   {
    "id": "s2_249_5b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_249_5d8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だから、また明日って、ほっぺにむちゅーっと",
-   "en": ""
+   "en": "So I want her to give me a big smooch on[n]the cheek and say, \"See you tomorrow.\""
   },
   {
    "id": "s2_249_646",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前な……",
-   "en": ""
+   "en": "You know..."
   },
   {
    "id": "s2_249_d5e.0",
    "box": "choice",
    "jp": "それなら唇だろ",
-   "en": "",
+   "en": "Then it should be on the lips.",
    "dup": "s2_249_d5e"
   },
   {
    "id": "s2_249_d5e.1",
    "box": "choice",
    "jp": "いい加減にしろ",
-   "en": "",
+   "en": "Knock it off.",
    "dup": "s2_249_d5e"
   }
  ]

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_410_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よう。　今日は遅刻かぁ",
-   "en": ""
+   "en": "Hey. Running late today, huh?"
   },
   {
    "id": "s2_410_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　１時間目はたいした授業じゃなかっただろ",
-   "en": ""
+   "en": "Well, it's not like I missed much first period, right?"
   },
   {
    "id": "s2_410_ee",
    "speaker": "泰介",
    "box": "sub",
    "jp": "乃木の数学だからな……みんな熟睡してたぜ",
-   "en": ""
+   "en": "It was math with Nogi... Everybody was out cold."
   },
   {
    "id": "s2_410_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱりな",
-   "en": ""
+   "en": "Figured as much."
   }
  ]
 }

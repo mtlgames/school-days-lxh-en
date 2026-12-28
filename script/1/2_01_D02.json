@@ -6,7 +6,7 @@
    "box": "sub",
    "jp": "あっ。　私、寄るトコあるから、行くね[next]じゃねー！",
    "whole": "あっ。　私、寄るトコあるから、行くね。　じゃねー！",
-   "en": ""
+   "en": "Oh! I've got somewhere to stop by, so I'm gonna go.[next]See ya!"
   },
   {
    "id": "s1_43_9e",
@@ -14,7 +14,7 @@
    "box": "sub",
    "jp": "仕方ない。　諦めるか……",
    "whole": " 仕方ない。　諦めるか……",
-   "en": ""
+   "en": "Oh well. Guess I'll give up..."
   }
  ]
 }

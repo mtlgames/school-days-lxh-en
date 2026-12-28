@@ -13,14 +13,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "違います",
-   "en": ""
+   "en": "That's not true."
   },
   {
    "id": "s1_786_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "違わない。　俺は……",
-   "en": ""
+   "en": "Yes, it is. I..."
   },
   {
    "id": "s1_786_b2",
@@ -28,28 +28,28 @@
    "box": "sub",
    "jp": "私が、怖がって誠くんを避けたのは謝りますっ！[next]誠くんは、私のせいで、あやまちを[n]犯してしまっただけで……それはっ",
    "whole": "私が、怖がって誠くんを避けたのは謝りますっ！　誠くんは、私のせいで、あやまちを犯してしまっただけで……それはっ",
-   "en": ""
+   "en": "I'm sorry I got scared and avoided you, Makoto-kun![next]You only made that mistake because[n]of me, Makoto-kun... That's—!"
   },
   {
    "id": "s1_786_1bb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それは……本当の気持ちじゃ……ないですっ",
-   "en": ""
+   "en": "That's... not how you really... feel!"
   },
   {
    "id": "s1_786_225",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_786_24d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの彼女でいさせて……下さい",
-   "en": ""
+   "en": "Please... let me stay your girlfriend, Makoto-kun."
   },
   {
    "id": "s1_786_2a7",

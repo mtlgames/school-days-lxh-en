@@ -5,28 +5,28 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s1_529_36",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_529_48",
    "speaker": "刹那",
    "box": "sub",
    "jp": "泣いて",
-   "en": ""
+   "en": "Go ahead and cry."
   },
   {
    "id": "s1_529_6e",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

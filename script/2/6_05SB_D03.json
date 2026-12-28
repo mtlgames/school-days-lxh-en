@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "って、ここどこだよ",
-   "en": ""
+   "en": "Wait, where are we?"
   },
   {
    "id": "s2_739_4c",
    "speaker": "光",
    "box": "sub",
    "jp": "視聴覚室",
-   "en": ""
+   "en": "The audiovisual room."
   },
   {
    "id": "s2_739_74",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "なんで、視聴覚室で昼飯食うんだよっ。[n]ここ、普段は使用禁止だろ",
    "whole": "なんで、視聴覚室で昼飯食うんだよっ。　ここ、普段は使用禁止だろ",
-   "en": ""
+   "en": "Why are we eating lunch in the[n]audiovisual room?! It's usually off-limits."
   },
   {
    "id": "s2_739_107",
    "speaker": "七海",
    "box": "sub",
    "jp": "あれ？　知らなかった？　澤永、映研だよ？",
-   "en": ""
+   "en": "Huh? Didn't you know? Sawanaga's in the film club."
   },
   {
    "id": "s2_739_171",
@@ -35,98 +35,98 @@
    "box": "sub",
    "jp": "映研って、あれか。[n]学祭のときに、くだらない自主映画作ってた…",
    "whole": "映研って、あれか。　学祭のときに、くだらない自主映画作ってた…",
-   "en": ""
+   "en": "The film club? The guys who made[n]that stupid movie for the festival...?"
   },
   {
    "id": "s2_739_204",
    "speaker": "泰介",
    "box": "sub",
    "jp": "くだらないゆーな",
-   "en": ""
+   "en": "Don't call it stupid!"
   },
   {
    "id": "s2_739_23e",
    "speaker": "七海",
    "box": "sub",
    "jp": "確かに、くだらなすぎて話題にはなってたけどね",
-   "en": ""
+   "en": "Well, people sure were talking about how stupid it was."
   },
   {
    "id": "s2_739_2b0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんだとーう！　俺たちの最高傑作になんてことをっ",
-   "en": ""
+   "en": "What?! How dare you talk that way about our masterpiece!"
   },
   {
    "id": "s2_739_32a",
    "speaker": "光",
    "box": "sub",
    "jp": "あれ。　七海。　飲み物忘れてない？",
-   "en": ""
+   "en": "Hey, Nanami. Didn't you forget the drinks?"
   },
   {
    "id": "s2_739_386",
    "speaker": "七海",
    "box": "sub",
    "jp": "あ。　ホントだ",
-   "en": ""
+   "en": "Oh. You're right."
   },
   {
    "id": "s2_739_3bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺の水筒の紅茶分けてやろうか",
-   "en": ""
+   "en": "Want some of the black tea I brought in my thermos?"
   },
   {
    "id": "s2_739_40c",
    "speaker": "光",
    "box": "sub",
    "jp": "うわ。　何？　アンタ、水筒持参？",
-   "en": ""
+   "en": "Whoa. What, you bring your own thermos?"
   },
   {
    "id": "s2_739_464",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　ちなみに、弁当も持参な",
-   "en": ""
+   "en": "Yeah. Brought my own lunch, too, by the way."
   },
   {
    "id": "s2_739_4b8",
    "speaker": "光",
    "box": "sub",
    "jp": "……手作り？",
-   "en": ""
+   "en": "...Homemade?"
   },
   {
    "id": "s2_739_4e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s2_739_508",
    "speaker": "七海",
    "box": "sub",
    "jp": "それって、誰が作ったの？　まさか……",
-   "en": ""
+   "en": "Who made it for you? Don't tell me..."
   },
   {
    "id": "s2_739_56a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺だよ",
-   "en": ""
+   "en": "I did."
   },
   {
    "id": "s2_739_58e",
    "speaker": "光",
    "box": "sub",
    "jp": "はぁ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_739_5b2",
@@ -134,21 +134,21 @@
    "box": "sub",
    "jp": "昨日、妹に弁当せがまれたから[n]自分の分も作ったんだよ。　悪いか？",
    "whole": "昨日、妹に弁当せがまれたから、自分の分も作ったんだよ。　悪いか？",
-   "en": ""
+   "en": "My little sister begged me yesterday to make[n]her lunch, so I made mine, too. Got a problem?"
   },
   {
    "id": "s2_739_649",
    "speaker": "七海",
    "box": "sub",
    "jp": "悪くはないけど……",
-   "en": ""
+   "en": "No, but..."
   },
   {
    "id": "s2_739_687",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤が、料理できるなんて意外",
-   "en": ""
+   "en": "I never would've guessed you could cook, Itou."
   },
   {
    "id": "s2_739_6d7",
@@ -156,14 +156,14 @@
    "box": "sub",
    "jp": "たいしたことやってないっての。[next]ご飯つめて、海苔のっけて[n]卵焼き焼いて冷凍食品詰め込んでるだけだ",
    "whole": "たいしたことやってないっての。　ご飯つめて、海苔のっけて、卵焼き焼いて冷凍食品詰め込んでるだけだ",
-   "en": ""
+   "en": "It's no big deal.[next]I just pack some rice, top it with seaweed, make[n]a rolled omelet and toss in some frozen stuff."
   },
   {
    "id": "s2_739_7c0",
    "speaker": "七海",
    "box": "sub",
    "jp": "それにしてはうまそうな……",
-   "en": ""
+   "en": "Looks pretty good for all that..."
   },
   {
    "id": "s2_739_80e",
@@ -171,133 +171,133 @@
    "box": "sub",
    "jp": "ああ。　こいつ、意外に料理うまいんだよ。[n]俺も、前に食わせて貰ったことが…",
    "whole": "ああ。　こいつ、意外に料理うまいんだよ。　俺も、前に食わせて貰ったことが…",
-   "en": ""
+   "en": "Yeah, he's actually a pretty good[n]cook. He let me try some once, too..."
   },
   {
    "id": "s2_739_8bb",
    "speaker": "光",
    "box": "sub",
    "jp": "アンタは食うなーっ！",
-   "en": ""
+   "en": "You keep your hands off it!"
   },
   {
    "id": "s2_739_8fb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うぅ…",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_739_921",
    "speaker": "七海",
    "box": "sub",
    "jp": "と、とにかく飲み物忘れたから、買ってこようか",
-   "en": ""
+   "en": "A-Anyway, we forgot the drinks,[n]so how about we go buy some?"
   },
   {
    "id": "s2_739_993",
    "speaker": "光",
    "box": "sub",
    "jp": "うん。　そうだね。　そうしよう",
-   "en": ""
+   "en": "Yeah. Good idea. Let's do that."
   },
   {
    "id": "s2_739_9e7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、俺は、誠の水筒の紅茶貰おうかな",
-   "en": ""
+   "en": "Well, I think I'll have some tea from Makoto's thermos."
   },
   {
    "id": "s2_739_a49",
    "speaker": "光",
    "box": "sub",
    "jp": "澤永も買いに行くのっ！",
-   "en": ""
+   "en": "You're coming with us, Sawanaga!"
   },
   {
    "id": "s2_739_a8d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、今月ピンチだから、そんな金ねーって！",
-   "en": ""
+   "en": "I'm strapped this month! I can't afford that!"
   },
   {
    "id": "s2_739_af7",
    "speaker": "光",
    "box": "sub",
    "jp": "おごるからっ！　ほらっ",
-   "en": ""
+   "en": "I'll treat you! Come on!"
   },
   {
    "id": "s2_739_b3b",
    "speaker": "誠",
    "box": "sub",
    "jp": "何なんだ……？",
-   "en": ""
+   "en": "What's that all about...?"
   },
   {
    "id": "s2_739_b6f",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_739_b83",
    "speaker": "誠",
    "box": "sub",
    "jp": "強引に引っ張ってきたクセに、しょうがないな",
-   "en": ""
+   "en": "They drag us all the way here, and then they take off. Geez."
   },
   {
    "id": "s2_739_bef",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_739_c19",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界、最近痩せたよな……なんか、やつれたっぽいぞ",
-   "en": ""
+   "en": "Sekai, you've lost weight lately... You look kinda worn out."
   },
   {
    "id": "s2_739_c91",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかな……",
-   "en": ""
+   "en": "Do I...?"
   },
   {
    "id": "s2_739_cc3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_739_ce3",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、食欲ないからかもしれない",
-   "en": ""
+   "en": "Maybe it's 'cause I haven't had much of an appetite."
   },
   {
    "id": "s2_739_d41",
    "speaker": "誠",
    "box": "sub",
    "jp": "食ってないのか",
-   "en": ""
+   "en": "You haven't been eating?"
   },
   {
    "id": "s2_739_d75",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうでもないよ。　たまには食べてる",
-   "en": ""
+   "en": "It's not that bad. I eat sometimes."
   },
   {
    "id": "s2_739_dd3",
@@ -305,14 +305,14 @@
    "box": "sub",
    "jp": "昔、屋上で二人で食べてたころ[n]世界の手作り弁当を食わせてもらう約束したの覚えてる？",
    "whole": "昔、屋上で二人で食べてたころ、世界の手作り弁当を食わせてもらう約束したの覚えてる？",
-   "en": ""
+   "en": "Remember when we used to have lunch on the roof,[n]just the two of us, Sekai? You promised to make me lunch."
   },
   {
    "id": "s2_739_e8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_739_eb0",
@@ -320,35 +320,35 @@
    "box": "sub",
    "jp": "こんな風に、ちょくちょくみんなで食べる機会が[n]これからもあるようだったらさ[next]今度お互いに作ってきて交換とかやろうぜ。[n]甘露寺たちも混ぜて",
    "whole": "こんな風に、ちょくちょくみんなで食べる機会がこれからもあるようだったらさ、今度お互いに作ってきて交換とかやろうぜ。　甘露寺たちも混ぜて",
-   "en": ""
+   "en": "If we get to have lunch together[n]like this pretty often from now on...[next]let's make lunches and trade sometime. We[n]can get Kanroji and the others in on it, too."
   },
   {
    "id": "s2_739_fe6",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_739_1018",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、あの頃楽しみにしてたんだよ",
-   "en": ""
+   "en": "I was really looking forward to it back then."
   },
   {
    "id": "s2_739_106c",
    "speaker": "世界",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "To what?"
   },
   {
    "id": "s2_739_1092",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の作ったサンドイッチを食べるのをだよ",
-   "en": ""
+   "en": "Getting to try your sandwiches, Sekai."
   },
   {
    "id": "s2_739_10fa",
@@ -371,133 +371,133 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、誠。　…聞いたよ",
-   "en": ""
+   "en": "Hey, Makoto. ...I heard."
   },
   {
    "id": "s2_739_1180",
    "speaker": "誠",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "Heard what?"
   },
   {
    "id": "s2_739_11a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "イブのこと。 桂さんと……その……",
-   "en": ""
+   "en": "About Christmas Eve. You and Katsura-san... um..."
   },
   {
    "id": "s2_739_1200",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……言葉が言ったのか",
-   "en": ""
+   "en": "Oh... Kotonoha told you?"
   },
   {
    "id": "s2_739_1244",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_739_1266",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく……",
-   "en": ""
+   "en": "Geez..."
   },
   {
    "id": "s2_739_1292",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_739_12a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "恥ずかしいから、誰にも言うなよ",
-   "en": ""
+   "en": "It's embarrassing, so don't tell anyone, okay?"
   },
   {
    "id": "s2_739_12fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_739_131c",
    "speaker": "誠",
    "box": "sub",
    "jp": "最近、言葉が積極的っていうか……[n]デートとか強引に誘ってくることが多くて",
-   "en": ""
+   "en": "Lately, Kotonoha's been kinda forward...[n]She practically drags me out on dates a lot."
   },
   {
    "id": "s2_739_13c1",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s2_739_13ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "前に、世界にちょっと愚痴ってただろ。　俺",
-   "en": ""
+   "en": "Remember how I used to complain to you a little, Sekai?"
   },
   {
    "id": "s2_739_1457",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_739_1479",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのときと比べると、全然別人みたいな感じ",
-   "en": ""
+   "en": "Compared to back then, she's like a whole different person."
   },
   {
    "id": "s2_739_14e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_739_150b",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ……それ以外は相変わらずなんだけど",
-   "en": ""
+   "en": "Well... Other than that, she's the same as ever."
   },
   {
    "id": "s2_739_156f",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_739_1583",
    "speaker": "誠",
    "box": "sub",
    "jp": "最近、ようやく、そういうのも有りなのかなって……[n]思うようになってきた。　結構頑張ってるだろ。　俺",
-   "en": ""
+   "en": "I'm finally starting to think maybe that's[n]okay, too... I'm trying pretty hard, huh?"
   },
   {
    "id": "s2_739_165c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

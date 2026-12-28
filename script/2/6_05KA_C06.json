@@ -5,27 +5,27 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_426_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうなの？",
-   "en": ""
+   "en": "Well?"
   },
   {
    "id": "s2_426_147.0",
    "box": "choice",
    "jp": "好き",
-   "en": "",
+   "en": "I like her.",
    "dup": "s2_426_147"
   },
   {
    "id": "s2_426_147.1",
    "box": "choice",
    "jp": "嫌い",
-   "en": "",
+   "en": "I hate her.",
    "dup": "s2_426_147"
   }
  ]

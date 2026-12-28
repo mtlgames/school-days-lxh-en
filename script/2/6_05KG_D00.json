@@ -5,14 +5,14 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前っ！　桂さんに何か言ったのか？",
-   "en": ""
+   "en": "You! Did you say something to Katsura-san?"
   },
   {
    "id": "s2_534_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "s2_534_9e",
@@ -20,35 +20,35 @@
    "box": "sub",
    "jp": "桂さんが好きだったのは、お前だろ？[n]お前が原因としか思えないんだよぉ～！",
    "whole": "桂さんが好きだったのは、お前だろ？　お前が原因としか思えないんだよぉ～！",
-   "en": ""
+   "en": "You're the one Katsura-san liked,[n]right? It's gotta be because of you!"
   },
   {
    "id": "s2_534_147",
    "speaker": "誠",
    "box": "sub",
    "jp": "心当たりはないし、俺が原因って言われても……",
-   "en": ""
+   "en": "I can't think of anything I did, so how[n]am I supposed to be the reason...?"
   },
   {
    "id": "s2_534_1b7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "嘘つけぇ～！　お前が何かしたんだろぉ～！",
-   "en": ""
+   "en": "You liar! You did something, didn't you?!"
   },
   {
    "id": "s2_534_221",
    "speaker": "誠",
    "box": "sub",
    "jp": "し、知らないって！",
-   "en": ""
+   "en": "I-I told you, I don't know!"
   },
   {
    "id": "s2_534_25d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うぁぁぁぁぁーーん！",
-   "en": ""
+   "en": "Waaaaaah!"
   }
  ]
 }

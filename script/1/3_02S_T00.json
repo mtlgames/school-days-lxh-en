@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……悪い。　そういえば、今日はダメだ",
-   "en": ""
+   "en": "Oh... Sorry. Come to think of it, I can't go today."
   },
   {
    "id": "s1_376_74",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_376_96",
    "speaker": "誠",
    "box": "sub",
    "jp": "思い出した。　今日は、妹が来るんだよ",
-   "en": ""
+   "en": "I just remembered. My little sister's coming over today."
   },
   {
    "id": "s1_376_f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "妹が……来る？",
-   "en": ""
+   "en": "Your little sister's... coming over?"
   },
   {
    "id": "s1_376_12c",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "うちの両親、離婚しててさ。　妹……止って言うんだけど[next]親父のほうに引き取られてて[n]月に一度だけ母さんに会いに来るんだ",
    "whole": "うちの両親、離婚しててさ。　妹……止って言うんだけど、親父のほうに引き取られてて、月に一度だけ母さんに会いに来るんだ",
-   "en": ""
+   "en": "My parents are divorced. My little sister... her name's Itaru.[next]She lives with my dad, and she only[n]gets to come see Mom once a month."
   },
   {
    "id": "s1_376_23d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_376_273",
@@ -49,21 +49,21 @@
    "box": "sub",
    "jp": "母さんが月に一度しか会えないだけで[n]俺はいつでも会いにいけるんだけど[next]止が来るときは[n]三人で食事しようって約束してるんだよ",
    "whole": "母さんが月に一度しか会えないだけで、俺はいつでも会いにいけるんだけど、止が来るときは、三人で食事しようって約束してるんだよ",
-   "en": ""
+   "en": "Mom's the only one who can only see her once[n]a month. I can go see her whenever I want.[next]But we promised we'd all have dinner[n]together whenever Itaru comes over."
   },
   {
    "id": "s1_376_38f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか……それじゃ、しょうがないですよね",
-   "en": ""
+   "en": "Oh, I see... Well, in that case, there's nothing you can do."
   },
   {
    "id": "s1_376_411",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_376_435",
@@ -71,14 +71,14 @@
    "box": "sub",
    "jp": "いえ！　私こそ、全然知らなくて[next]妹さんと仲良くしてあげて下さい",
    "whole": "いえ！　私こそ、全然知らなくて。　妹さんと仲良くしてあげて下さい",
-   "en": ""
+   "en": "No! I'm the one who should apologize. I had no idea.[next]Please be good to your little sister."
   },
   {
    "id": "s1_376_4df",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_376_4ff",
@@ -86,7 +86,7 @@
    "box": "sub",
    "jp": "そうか。　誠くんて、一人っ子じゃなくて[n]妹さんが居たんですね[next]いくつなんですか？",
    "whole": "そうか。　誠くんて、一人っ子じゃなくて、妹さんが居たんですね。　いくつなんですか？",
-   "en": ""
+   "en": "So you're not an only child,[n]Makoto-kun. You have a little sister.[next]How old is she?"
   },
   {
    "id": "s1_376_5cc",
@@ -94,21 +94,21 @@
    "box": "sub",
    "jp": "結構歳が離れてて[n]まだピカピカの一年生ってヤツでさ[next]ウチに来るにもランドセル見せびらかしに来るんだぜ",
    "whole": "結構歳が離れてて、まだピカピカの一年生ってヤツでさ。　ウチに来るにもランドセル見せびらかしに来るんだぜ",
-   "en": ""
+   "en": "We're pretty far apart in age. She just started first grade.[next]She even brings her school backpack[n]over to our place to show it off."
   },
   {
    "id": "s1_376_6bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "可愛い",
-   "en": ""
+   "en": "How cute."
   },
   {
    "id": "s1_376_6bf_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ。　可愛い",
-   "en": ""
+   "en": "Hehe. How cute."
   }
  ]
 }

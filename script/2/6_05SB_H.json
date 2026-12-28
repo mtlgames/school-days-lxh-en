@@ -60,14 +60,14 @@
    "id": "s2_750_2d5.0",
    "box": "choice",
    "jp": "そうだ",
-   "en": "",
+   "en": "You're right.",
    "dup": "s2_750_2d5"
   },
   {
    "id": "s2_750_2d5.1",
    "box": "choice",
    "jp": "違う",
-   "en": "",
+   "en": "That's not it.",
    "dup": "s2_750_2d5"
   }
  ]

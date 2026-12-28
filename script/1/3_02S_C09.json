@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行こう",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_305_34",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "うん。　ちょっと待って[next]刹那に話があるの。　すぐ済むから",
    "whole": "うん。　ちょっと待って。　刹那に話があるの。　すぐ済むから",
-   "en": ""
+   "en": "Yeah. Hang on a second.[next]I need to talk to Setsuna. It'll only take a minute."
   },
   {
    "id": "s1_305_d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、うん",
-   "en": ""
+   "en": "Oh, okay."
   }
  ]
 }

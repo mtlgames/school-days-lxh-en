@@ -93,21 +93,21 @@
    "speaker": "来実",
    "box": "sub",
    "jp": "プールの君？",
-   "en": ""
+   "en": "Your Prince of the Pool?"
   },
   {
    "id": "s2_344_44b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そーゆー言い方やめてよ！",
-   "en": ""
+   "en": "Don't call him that!"
   },
   {
    "id": "s2_344_495",
    "speaker": "来実",
    "box": "sub",
    "jp": "わわ。　ごめんなさい",
-   "en": ""
+   "en": "Whoa, whoa! Sorry!"
   },
   {
    "id": "s2_344_4d7",
@@ -115,49 +115,49 @@
    "box": "sub",
    "jp": "たまたま同じ日にプールに行っただけで[n]示し合わせて一緒に行ったわけでもないし……[next]だいたい、そんな名前だとプールで[n]出会っただけの即席みたいじゃない",
    "whole": "たまたま同じ日にプールに行っただけで、示し合わせて一緒に行ったわけでもないし……だいたい、そんな名前だとプールで出会っただけの即席みたいじゃない",
-   "en": ""
+   "en": "We just happened to go to the pool on the[n]same day. We didn't plan to go together...[next]Besides, that makes it sound like some[n]spur-of-the-moment thing with a guy I met at the pool."
   },
   {
    "id": "s2_344_625",
    "speaker": "夏美",
    "box": "sub",
    "jp": "乙女は、中学のころから、ずっと一途だもんね",
-   "en": ""
+   "en": "You've only had eyes for him since middle school, huh, Otome?"
   },
   {
    "id": "s2_344_693",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うるさいっ！",
-   "en": ""
+   "en": "Sh-Shut up!"
   },
   {
    "id": "s2_344_6cd",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "でも、そういうのって、運命かも？",
-   "en": ""
+   "en": "But hey, maybe it was fate?"
   },
   {
    "id": "s2_344_729",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうかなあ……",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s2_344_75f",
    "speaker": "夏美",
    "box": "sub",
    "jp": "その、３組の……なんだっけ",
-   "en": ""
+   "en": "That guy in Class 3... What's his name again?"
   },
   {
    "id": "s2_344_7ad",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……伊藤",
-   "en": ""
+   "en": "...Itou."
   },
   {
    "id": "s2_344_7d7",
@@ -165,28 +165,28 @@
    "box": "sub",
    "jp": "伊藤と一緒にお昼しようとしたら[n]３組の子に邪魔されて、あえなく玉砕したんだよ",
    "whole": "伊藤と一緒にお昼しようとしたら、３組の子に邪魔されて、あえなく玉砕したんだよ",
-   "en": ""
+   "en": "She tried to have lunch with Itou, but a girl[n]from Class 3 got in the way. Total bust."
   },
   {
    "id": "s2_344_888",
    "speaker": "来実",
    "box": "sub",
    "jp": "何て子？",
-   "en": ""
+   "en": "What's her name?"
   },
   {
    "id": "s2_344_8b2",
    "speaker": "夏美",
    "box": "sub",
    "jp": "ほら、いるじゃん。　３組でちょっと目立つ[n]元気っぽい感じの……西園寺だっけ？",
-   "en": ""
+   "en": "You know that bubbly girl who kinda[n]stands out in Class 3... Saionji, was it?"
   },
   {
    "id": "s2_344_961",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "確かそう",
-   "en": ""
+   "en": "Pretty sure, yeah."
   },
   {
    "id": "s2_344_98d",
@@ -194,42 +194,42 @@
    "box": "sub",
    "jp": "その子に邪魔されて[n]じゃ、私向こうだから…なーんて[next]私らのところに戻って来たんだよねー。　乙女？",
    "whole": "その子に邪魔されて、じゃ、私向こうだから…なーんて、私らのところに戻って来たんだよねー。　乙女？",
-   "en": ""
+   "en": "That girl got in the way, so you[n]went, \"Well, I'm over that way...\"[next]And came right back to us, didn't you, Otome?"
   },
   {
    "id": "s2_344_a78",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_344_aa2",
    "speaker": "夏美",
    "box": "sub",
    "jp": "あれ、まるで西園寺さんが伊藤と[n]つき合ってるみたいにも見えたけど",
-   "en": ""
+   "en": "It almost looked like Saionji-san was going out with Itou."
   },
   {
    "id": "s2_344_b39",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんなことはない……と思うけど",
-   "en": ""
+   "en": "She's not... At least, I don't think so."
   },
   {
    "id": "s2_344_b8f",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そうかなあ",
-   "en": ""
+   "en": "You sure about that?"
   },
   {
    "id": "s2_344_bbd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そう思いたい",
-   "en": ""
+   "en": "I'd like to think so."
   },
   {
    "id": "s2_344_bef",
@@ -237,7 +237,7 @@
    "box": "sub",
    "jp": "あーあ。　そんな楽しいお昼なら[n]私も行きたかったなー",
    "whole": "あーあ。　そんな楽しいお昼なら、私も行きたかったなー",
-   "en": ""
+   "en": "Aw, man. If lunch was that much fun, I wish I'd gone too."
   },
   {
    "id": "s2_344_c70",
@@ -245,28 +245,28 @@
    "box": "sub",
    "jp": "来実は、具合悪かったんだから[n]しょうがないじゃん。　何日目？",
    "whole": "来実は、具合悪かったんだから、しょうがないじゃん。　何日目？",
-   "en": ""
+   "en": "You couldn't help it, Kumi. You weren't[n]feeling well. What day are you on?"
   },
   {
    "id": "s2_344_d03",
    "speaker": "来実",
    "box": "sub",
    "jp": "２日目…ちょっと重い",
-   "en": ""
+   "en": "Day two... It's a little heavy."
   },
   {
    "id": "s2_344_d45",
    "speaker": "夏美",
    "box": "sub",
    "jp": "来実、いつもキツそうだよね。　かわいそう",
-   "en": ""
+   "en": "You always seem to have it rough, Kumi. You poor thing."
   },
   {
    "id": "s2_344_daf",
    "speaker": "来実",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_344_dd1",
@@ -274,34 +274,34 @@
    "box": "sub",
    "jp": "薬効かなかったら[n]さっさと早退させて貰ったほうがいいよ",
    "whole": "薬効かなかったら、さっさと早退させて貰ったほうがいいよ",
-   "en": ""
+   "en": "If the medicine doesn't kick in, you[n]should ask to go home right away."
   },
   {
    "id": "s2_344_e56",
    "speaker": "来実",
    "box": "sub",
    "jp": "そうだねえ…",
-   "en": ""
+   "en": "Yeah, I guess..."
   },
   {
    "id": "s2_344_e88",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんだ……",
-   "en": ""
+   "en": "So that's what happened..."
   },
   {
    "id": "s2_344_1f17.0",
    "box": "choice",
    "jp": "何かおごる",
-   "en": "",
+   "en": "I'll treat you to something",
    "dup": "s2_344_1f17"
   },
   {
    "id": "s2_344_1f17.1",
    "box": "choice",
    "jp": "もう知らない",
-   "en": "",
+   "en": "I'm done with you",
    "dup": "s2_344_1f17"
   }
  ]

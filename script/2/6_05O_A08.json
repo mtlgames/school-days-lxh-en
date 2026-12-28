@@ -21,105 +21,105 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "様子見にきてみた",
-   "en": ""
+   "en": "I came to see how you were doing."
   },
   {
    "id": "s2_641_80",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_641_aa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう夜だし、冷えるから中入ってれば？",
-   "en": ""
+   "en": "It's dark out, and it's getting cold. Why don't you wait inside?"
   },
   {
    "id": "s2_641_10c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_641_132",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_641_15c",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那",
-   "en": ""
+   "en": "Setsuna."
   },
   {
    "id": "s2_641_17e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_641_1a0",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱり、来ないよね……誠",
-   "en": ""
+   "en": "He's not coming after all, is he...? Makoto..."
   },
   {
    "id": "s2_641_1ee",
    "speaker": "刹那",
    "box": "sub",
    "jp": "さっき、光から電話で聞いたんだけど",
-   "en": ""
+   "en": "Hikari called me a little while ago."
   },
   {
    "id": "s2_641_24c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_641_26e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんも、伊藤と約束してるって",
-   "en": ""
+   "en": "She said Katsura-san has plans with Itou, too."
   },
   {
    "id": "s2_641_2c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_641_2ee",
    "speaker": "刹那",
    "box": "sub",
    "jp": "駅前で会ったときに聞いたって言ってた",
-   "en": ""
+   "en": "She said Katsura-san told her when they[n]ran into each other outside the station."
   },
   {
    "id": "s2_641_350",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_641_37a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんも、伊藤が世界と約束してるって言ったら[n]驚いてたって言ってた",
-   "en": ""
+   "en": "She said Katsura-san was surprised too when[n]she told her Itou had plans with you, Sekai."
   },
   {
    "id": "s2_641_415",
@@ -127,63 +127,63 @@
    "box": "sub",
    "jp": "私のは、強引に来てって言っただけで[n]約束じゃないもん……",
    "whole": "私のは、強引に来てって言っただけで、約束じゃないもん……",
-   "en": ""
+   "en": "I just kept insisting he come see[n]me. He never actually promised..."
   },
   {
    "id": "s2_641_49e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_641_4c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……そっか……桂さんと約束してるんだ……[n]それじゃ、来れるわけないよね……",
-   "en": ""
+   "en": "Yeah... Oh... He has plans with Katsura-san...[n]Of course he can't come, then..."
   },
   {
    "id": "s2_641_577",
    "speaker": "刹那",
    "box": "sub",
    "jp": "澤永、教室で一人残って何か悩んでる[n]伊藤を見てたからって、桂さんに言ったらしいよ",
-   "en": ""
+   "en": "Sawanaga saw Itou stay behind in class all[n]alone, looking troubled. So he told Katsura-san..."
   },
   {
    "id": "s2_641_62e",
    "speaker": "世界",
    "box": "sub",
    "jp": "…何て？",
-   "en": ""
+   "en": "...Told her what?"
   },
   {
    "id": "s2_641_658",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界を選んでも、伊藤の想いを尊重してやってくれって",
-   "en": ""
+   "en": "To respect how Itou feels, even if he chooses you, Sekai."
   },
   {
    "id": "s2_641_6d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_641_700",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界もだよ",
-   "en": ""
+   "en": "That goes for you too, Sekai."
   },
   {
    "id": "s2_641_72e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……そうだよね",
-   "en": ""
+   "en": "Yeah... You're right."
   },
   {
    "id": "s2_641_76c",
@@ -191,21 +191,21 @@
    "box": "sub",
    "jp": "もし、来たら、本当に伊藤が世界のことを好きだって[n]信じてあげなくちゃいけないよ",
    "whole": "もし、来たら、本当に伊藤が世界のことを好きだって、信じてあげなくちゃいけないよ",
-   "en": ""
+   "en": "If he comes, you have to believe[n]that Itou really does love you, Sekai."
   },
   {
    "id": "s2_641_821",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……だけど……",
-   "en": ""
+   "en": "Y-Yeah... But..."
   },
   {
    "id": "s2_641_867",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だけどは言っちゃダメ",
-   "en": ""
+   "en": "No buts."
   },
   {
    "id": "s2_641_8a9",
@@ -213,42 +213,42 @@
    "box": "sub",
    "jp": "違う。　もし、本当に誠が来てくれるなら[n]もちろん信じるよ。[next]誠は、私のこと好きだって！　……でも、来ないもん",
    "whole": "違う。　もし、本当に誠が来てくれるなら、もちろん信じるよ。　誠は、私のこと好きだって！　……でも、来ないもん",
-   "en": ""
+   "en": "No, I mean, if Makoto really does come, of course I'll believe it.[next]I'll believe Makoto loves me! ...But he's not coming."
   },
   {
    "id": "s2_641_9ac",
    "speaker": "刹那",
    "box": "sub",
    "jp": "来なくても",
-   "en": ""
+   "en": "Even if he doesn't come..."
   },
   {
    "id": "s2_641_9da",
    "speaker": "世界",
    "box": "sub",
    "jp": "来ないときは、諦めるってこと……？",
-   "en": ""
+   "en": "You mean if he doesn't come, I have to give up...?"
   },
   {
    "id": "s2_641_a38",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうなるけど",
-   "en": ""
+   "en": "Well, yes, but..."
   },
   {
    "id": "s2_641_a6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだよ……諦めたくない……よ……",
-   "en": ""
+   "en": "No... I don't want to give up... I don't..."
   },
   {
    "id": "s2_641_ac4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_641_aee",
@@ -256,49 +256,49 @@
    "box": "sub",
    "jp": "誠のこと好きなの……誠が私のこと好きって……[n]もっと信じていれば良かったって[next]ずっと後悔してるもん……[n]だけど、諦めるなんて……できないよ……",
    "whole": "誠のこと好きなの……誠が私のこと好きって……もっと信じていれば良かったって、ずっと後悔してるもん……だけど、諦めるなんて……できないよ……",
-   "en": ""
+   "en": "I love Makoto... I wish I'd had more[n]faith in how Makoto felt about me...[next]I've regretted that all this time...[n]But giving up on him... I can't do it..."
   },
   {
    "id": "s2_641_c30",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのね、世界",
-   "en": ""
+   "en": "Listen, Sekai."
   },
   {
    "id": "s2_641_c62",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってるよ……こんな時間まで来ないって意味ぐらい……",
-   "en": ""
+   "en": "I know... I know what it means when[n]he still hasn't shown up this late..."
   },
   {
    "id": "s2_641_ce4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……その理由なんだけど",
-   "en": ""
+   "en": "Yeah... About the reason for that..."
   },
   {
    "id": "s2_641_d32",
    "speaker": "世界",
    "box": "sub",
    "jp": "うぅ……誠ぉ……",
-   "en": ""
+   "en": "Unh... Makoto..."
   },
   {
    "id": "s2_641_d6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "…はい",
-   "en": ""
+   "en": "...Yes?"
   },
   {
    "id": "s2_641_d90",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_641_dba",
@@ -306,7 +306,7 @@
    "box": "sub",
    "jp": "いざ、世界の家のそばまで来て[next]合わせる顔がないってうろうろしてたから[n]引っ張ってきた",
    "whole": "いざ、世界の家のそばまで来て、合わせる顔がないってうろうろしてたから、引っ張ってきた",
-   "en": ""
+   "en": "He got all the way here, right near your place, Sekai...[next]Then he kept pacing around saying he[n]couldn't face you, so I dragged him over."
   },
   {
    "id": "s2_641_e8d",
@@ -314,7 +314,7 @@
    "box": "sub",
    "jp": "……ごめんな。[n]俺、いざ本当に好きなのは世界だってわかったら",
    "whole": "……ごめんな。　俺、いざ本当に好きなのは世界だってわかったら",
-   "en": ""
+   "en": "...I'm sorry. Once I realized you[n]were the one I really loved, Sekai..."
   },
   {
    "id": "s2_641_f1c",
@@ -322,133 +322,133 @@
    "box": "sub",
    "jp": "今まで世界のこといっぱい傷つけてきたのに[n]今更どんな顔して会えばいいかって思っちゃって……",
    "whole": "今まで世界のこといっぱい傷つけてきたのに、今更どんな顔して会えばいいかって思っちゃって……",
-   "en": ""
+   "en": "I started thinking, after all the times I've[n]hurt you, Sekai, how could I face you now...?"
   },
   {
    "id": "s2_641_fe7",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘……誠なの……？",
-   "en": ""
+   "en": "No way... Makoto, is that you...?"
   },
   {
    "id": "s2_641_1025",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_641_1045",
    "speaker": "世界",
    "box": "sub",
    "jp": "私でいいの？",
-   "en": ""
+   "en": "Are you sure you want me?"
   },
   {
    "id": "s2_641_1077",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_641_1097",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘だよ……私……信じられない",
-   "en": ""
+   "en": "No way... I... I can't believe it."
   },
   {
    "id": "s2_641_10e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "信じろ",
-   "en": ""
+   "en": "Believe it."
   },
   {
    "id": "s2_641_110d",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_641_1133",
    "speaker": "誠",
    "box": "sub",
    "jp": "これからは……信じさせてやる",
-   "en": ""
+   "en": "From now on... I'll make you believe it."
   },
   {
    "id": "s2_641_1183",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……信じる……",
-   "en": ""
+   "en": "Okay... I believe you..."
   },
   {
    "id": "s2_641_11c1",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_641_11d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、世界が好きだから",
-   "en": ""
+   "en": "I love you, Sekai."
   },
   {
    "id": "s2_641_1215",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_641_123f",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰よりも……好きだから……",
-   "en": ""
+   "en": "More than anyone... I love you..."
   },
   {
    "id": "s2_641_128b",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_641_12b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう離さない",
-   "en": ""
+   "en": "I'm never letting you go again."
   },
   {
    "id": "s2_641_12e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_641_130f",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠…",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_641_1331",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界…",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

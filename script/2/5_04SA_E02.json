@@ -5,98 +5,98 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_151_30",
    "speaker": "泰介",
    "box": "sub",
    "jp": "無視するなよぉーっ！",
-   "en": ""
+   "en": "Hey, don't ignore me!"
   },
   {
    "id": "s2_151_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　ちょっと考え事",
-   "en": ""
+   "en": "Oh. Just thinking about something."
   },
   {
    "id": "s2_151_b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "考えるのは、これからだって",
-   "en": ""
+   "en": "Save the thinking for what I'm about to tell you."
   },
   {
    "id": "s2_151_104",
    "speaker": "誠",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "About what?"
   },
   {
    "id": "s2_151_128",
    "speaker": "泰介",
    "box": "sub",
    "jp": "まあ、聞いてくれ",
-   "en": ""
+   "en": "Just hear me out."
   },
   {
    "id": "s2_151_162",
    "speaker": "誠",
    "box": "sub",
    "jp": "面倒くさ……",
-   "en": ""
+   "en": "What a pain..."
   },
   {
    "id": "s2_151_192",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そういわず[n]ほら、ちょっとした相談みたいなものなんだって",
-   "en": ""
+   "en": "Aw, come on. See, I kinda need your advice on something."
   },
   {
    "id": "s2_151_192_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "そういわずに。　ほら、ちょっとした相談みたいなものなんだって",
-   "en": ""
+   "en": "Aw, come on. See, I kinda need your advice on something."
   },
   {
    "id": "s2_151_21f",
    "speaker": "誠",
    "box": "sub",
    "jp": "余計、面倒くさい気がしてきた……",
-   "en": ""
+   "en": "Now it sounds like even more of a pain..."
   },
   {
    "id": "s2_151_277",
    "speaker": "泰介",
    "box": "sub",
    "jp": "頼むっ",
-   "en": ""
+   "en": "Please!"
   },
   {
    "id": "s2_151_29d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……はぁ。　それで、何？",
-   "en": ""
+   "en": "...Fine. So, what is it?"
   },
   {
    "id": "s2_151_2e5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "聞いてくれるかっ！",
-   "en": ""
+   "en": "You'll hear me out?!"
   },
   {
    "id": "s2_151_323",
    "speaker": "誠",
    "box": "sub",
    "jp": "聞くだけなら。　やるかどうかは別",
-   "en": ""
+   "en": "I'll listen. That's no promise I'll do it."
   }
  ]
 }

@@ -21,21 +21,21 @@
    "speaker": "光",
    "box": "sub",
    "jp": "世界、ご飯食べよ？",
-   "en": ""
+   "en": "Sekai, wanna have lunch?"
   },
   {
    "id": "s2_732_86",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_732_b0",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_732_c4",
@@ -43,70 +43,70 @@
    "box": "sub",
    "jp": "そっ、そういえばさっ、駅前のピュアバーガーで[n]限定メニュー復活したの知ってる？",
    "whole": "そっ、そういえばさっ、駅前のピュアバーガーで、限定メニュー復活したの知ってる？",
-   "en": ""
+   "en": "H-Hey, did you hear? Pure Burger by the station[n]brought back one of their limited-time items!"
   },
   {
    "id": "s2_732_177",
    "speaker": "七海",
    "box": "sub",
    "jp": "えっ？　そうなの？　どんなメニュー？",
-   "en": ""
+   "en": "Huh? They did? What is it?"
   },
   {
    "id": "s2_732_1d9",
    "speaker": "光",
    "box": "sub",
    "jp": "ライチシェイク",
-   "en": ""
+   "en": "The lychee shake."
   },
   {
    "id": "s2_732_20d",
    "speaker": "七海",
    "box": "sub",
    "jp": "なーんだ",
-   "en": ""
+   "en": "Oh, that's all?"
   },
   {
    "id": "s2_732_237",
    "speaker": "光",
    "box": "sub",
    "jp": "うわ。　何よ。　ライチシェイクばかにすんの？",
-   "en": ""
+   "en": "Whoa, what's that supposed to mean?[n]You got something against lychee shakes?"
   },
   {
    "id": "s2_732_2a7",
    "speaker": "七海",
    "box": "sub",
    "jp": "あれ、あんまりおいしくないじゃん",
-   "en": ""
+   "en": "They're not that good."
   },
   {
    "id": "s2_732_301",
    "speaker": "光",
    "box": "sub",
    "jp": "そんなことないわよぅ！　ライチシェイク最高！",
-   "en": ""
+   "en": "Yes, they are! Lychee shakes are the best!"
   },
   {
    "id": "s2_732_371",
    "speaker": "七海",
    "box": "sub",
    "jp": "あれ飲むぐらいなら、購買のシナモンロールのほうがマシ",
-   "en": ""
+   "en": "I'd rather have one of those[n]cinnamon rolls from the school store."
   },
   {
    "id": "s2_732_3f3",
    "speaker": "光",
    "box": "sub",
    "jp": "げっ。　なんで、あんなのと比べるの？",
-   "en": ""
+   "en": "Ugh! How can you even compare them to those things?"
   },
   {
    "id": "s2_732_453",
    "speaker": "七海",
    "box": "sub",
    "jp": "そのぐらいマズいんだもん",
-   "en": ""
+   "en": "That's how bad they are."
   },
   {
    "id": "s2_732_49d",
@@ -114,28 +114,28 @@
    "box": "sub",
    "jp": "購買のシナモンロールって[n]シナモンロールじゃないよね。　絶対",
    "whole": "購買のシナモンロールって、シナモンロールじゃないよね。　絶対",
-   "en": ""
+   "en": "Those cinnamon rolls at the school[n]store can't possibly be cinnamon rolls."
   },
   {
    "id": "s2_732_52c",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん。　シナモンじゃない別の…変な味がする",
-   "en": ""
+   "en": "Yeah. They taste like something else...[n]something weird, instead of cinnamon."
   },
   {
    "id": "s2_732_59a",
    "speaker": "光",
    "box": "sub",
    "jp": "あんなのと、ライチシェイクと比べて欲しくないなぁ",
-   "en": ""
+   "en": "I really wish you wouldn't compare[n]lychee shakes to those things."
   },
   {
    "id": "s2_732_612",
    "speaker": "七海",
    "box": "sub",
    "jp": "マズいものはマズいし",
-   "en": ""
+   "en": "Hey, if it tastes bad, it tastes bad."
   },
   {
    "id": "s2_732_654",
@@ -143,119 +143,119 @@
    "box": "sub",
    "jp": "それは、昔の記憶でしょ。[n]もう一回飲んでみたら、評価変わるって",
    "whole": "それは、昔の記憶でしょ。　もう一回飲んでみたら、評価変わるって",
-   "en": ""
+   "en": "That's just how you remember it. Try[n]one again and you'll change your mind."
   },
   {
    "id": "s2_732_6e7",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうは思えないけどなぁ",
-   "en": ""
+   "en": "I kinda doubt it."
   },
   {
    "id": "s2_732_72d",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃ、今日行こうよ",
-   "en": ""
+   "en": "Then let's go today."
   },
   {
    "id": "s2_732_769",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s2_732_78f",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃ、世界も一緒に……",
-   "en": ""
+   "en": "Okay, Sekai, you wanna come, too...?"
   },
   {
    "id": "s2_732_7d3",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_732_7e7",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s2_732_809",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……ごめん。　何の話だっけ",
-   "en": ""
+   "en": "Oh... Sorry. What were we talking about again?"
   },
   {
    "id": "s2_732_85b",
    "speaker": "光",
    "box": "sub",
    "jp": "ピュアバーガーの復活メニューの話",
-   "en": ""
+   "en": "That thing Pure Burger brought back."
   },
   {
    "id": "s2_732_8b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……そうなんだ",
-   "en": ""
+   "en": "Oh... I see."
   },
   {
    "id": "s2_732_8ed",
    "speaker": "光",
    "box": "sub",
    "jp": "世界も行くでしょ。　放課後",
-   "en": ""
+   "en": "You're coming too, right, Sekai? After school."
   },
   {
    "id": "s2_732_939",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は……今日はいいや",
-   "en": ""
+   "en": "I'll... pass today."
   },
   {
    "id": "s2_732_97b",
    "speaker": "光",
    "box": "sub",
    "jp": "どうして？　バイト？",
-   "en": ""
+   "en": "Why? You have work?"
   },
   {
    "id": "s2_732_9bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "バイトとかじゃないけど……なんか、気分乗らなくて",
-   "en": ""
+   "en": "It's not work or anything... I'm just not really in the mood."
   },
   {
    "id": "s2_732_a35",
    "speaker": "光",
    "box": "sub",
    "jp": "アノ日？",
-   "en": ""
+   "en": "On your period?"
   },
   {
    "id": "s2_732_a5d",
    "speaker": "世界",
    "box": "sub",
    "jp": "違うって……ホント、気にしないで。　二人で行って？",
-   "en": ""
+   "en": "No... Really, don't worry about me. You two go ahead, okay?"
   },
   {
    "id": "s2_732_adb",
    "speaker": "光",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   }
  ]
 }

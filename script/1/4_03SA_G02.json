@@ -5,56 +5,56 @@
    "speaker": "世界",
    "box": "log",
    "jp": "はー……",
-   "en": ""
+   "en": "Ahh..."
   },
   {
    "id": "s1_763_28",
    "speaker": "誠",
    "box": "sub",
    "jp": "天文部へようこそ",
-   "en": ""
+   "en": "Welcome to the astronomy club."
   },
   {
    "id": "s1_763_60",
    "speaker": "世界",
    "box": "sub",
    "jp": "私が部長だよ",
-   "en": ""
+   "en": "I'm the club president!"
   },
   {
    "id": "s1_763_60_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　私が部長だよ",
-   "en": ""
+   "en": "Hehehe. I'm the club president!"
   },
   {
    "id": "s1_763_9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界、部長だったんだ",
-   "en": ""
+   "en": "I didn't know you were the club president, Sekai."
   },
   {
    "id": "s1_763_dc",
    "speaker": "世界",
    "box": "sub",
    "jp": "偉い？",
-   "en": ""
+   "en": "Impressed?"
   },
   {
    "id": "s1_763_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　偉い",
-   "en": ""
+   "en": "Yeah. I am."
   },
   {
    "id": "s1_763_132",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_763_148",
@@ -62,34 +62,34 @@
    "box": "sub",
    "jp": "世界の頑張りのおかげで、学祭の最中なのに[n]静かにこんなことできる場所があるんだから",
    "whole": "世界の頑張りのおかげで、学祭の最中なのに、静かにこんなことできる場所があるんだから",
-   "en": ""
+   "en": "Thanks to all your hard work, Sekai, we have a[n]quiet place to do this even during the festival."
   },
   {
    "id": "s1_763_203",
    "speaker": "世界",
    "box": "sub",
    "jp": "褒めて…",
-   "en": ""
+   "en": "Tell me how great I am..."
   },
   {
    "id": "s1_763_22d",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は……",
-   "en": ""
+   "en": "Sekai, you're..."
   },
   {
    "id": "s1_763_754.0",
    "box": "choice",
    "jp": "偉い",
-   "en": "",
+   "en": "Amazing",
    "dup": "s1_763_754"
   },
   {
    "id": "s1_763_754.1",
    "box": "choice",
    "jp": "可愛い",
-   "en": "",
+   "en": "Cute",
    "dup": "s1_763_754"
   }
  ]

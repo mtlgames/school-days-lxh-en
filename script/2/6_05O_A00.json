@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_636_38",
@@ -28,21 +28,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "具合どうかと思って",
-   "en": ""
+   "en": "I was wondering how you were feeling."
   },
   {
    "id": "s2_636_ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……大丈夫だから",
-   "en": ""
+   "en": "Yeah... I'm okay."
   },
   {
    "id": "s2_636_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, good."
   },
   {
    "id": "s2_636_114",
@@ -81,55 +81,55 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "私、誠のこと考えないで……[n]自分の気持ちばっかりで……",
-   "en": ""
+   "en": "I didn't think about you, Makoto... All[n]I could think about was how I felt..."
   },
   {
    "id": "s2_636_217",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_636_229",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、すごく困ったよね……[n]やだよね……こんな子に好きになられて……",
-   "en": ""
+   "en": "I really put you on the spot, Makoto... It must[n]be awful... having a girl like me like you..."
   },
   {
    "id": "s2_636_2c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_636_2ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のこと考えたら……止まらなくなっちゃって……[n]ごめん……ホントに……迷惑かけちゃったよね……",
-   "en": ""
+   "en": "Once I started thinking about you, Makoto... I[n]couldn't stop... I'm sorry... I've been a pain, huh?"
   },
   {
    "id": "s2_636_3bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_636_853.0",
    "box": "choice",
    "jp": "気にしてないよ",
-   "en": "",
+   "en": "I don't care about that.",
    "dup": "s2_636_853"
   },
   {
    "id": "s2_636_853.1",
    "box": "choice",
    "jp": "迷惑じゃないよ",
-   "en": "",
+   "en": "You're not a bother.",
    "dup": "s2_636_853"
   }
  ]

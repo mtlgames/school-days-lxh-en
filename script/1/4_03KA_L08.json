@@ -5,27 +5,27 @@
    "speaker": "",
    "box": "sub",
    "jp": "昨日も今日も、言葉と昼食を共にしていない",
-   "en": ""
+   "en": "I didn't have lunch with Kotonoha yesterday or today."
   },
   {
    "id": "s1_484_76",
    "speaker": "",
    "box": "sub",
    "jp": "ほんの２日間だと言うのに、なんだか……",
-   "en": ""
+   "en": "It's only been two days, but somehow..."
   },
   {
    "id": "s1_484_15f.0",
    "box": "choice",
    "jp": "忘れかけている",
-   "en": "",
+   "en": "I'm starting to forget her",
    "dup": "s1_484_15f"
   },
   {
    "id": "s1_484_15f.1",
    "box": "choice",
    "jp": "恋しくなる",
-   "en": "",
+   "en": "I miss her",
    "dup": "s1_484_15f"
   }
  ]

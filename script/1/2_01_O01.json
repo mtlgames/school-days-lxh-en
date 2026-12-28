@@ -5,41 +5,41 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s1_112_32",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂？",
-   "en": ""
+   "en": "Katsura?"
   },
   {
    "id": "s1_112_52",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_112_74",
    "speaker": "誠",
    "box": "sub",
    "jp": "えと……その……",
-   "en": ""
+   "en": "Um... well..."
   },
   {
    "id": "s1_112_25b.0",
    "box": "choice",
    "jp": "今日はごめん……",
-   "en": "",
+   "en": "Sorry about today...",
    "dup": "s1_112_25b"
   },
   {
    "id": "s1_112_25b.1",
    "box": "choice",
    "jp": "今日言いかけたことって？",
-   "en": "",
+   "en": "What were you[n]going to say today?",
    "dup": "s1_112_25b"
   }
  ]

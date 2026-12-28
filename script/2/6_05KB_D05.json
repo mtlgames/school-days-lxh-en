@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "怒ってるけど",
-   "en": ""
+   "en": "I'm mad, though."
   },
   {
    "id": "s2_465_46",
@@ -13,63 +13,63 @@
    "box": "sub",
    "jp": "本当に、ごめんなさい。　ちょっと入り口まで来て……[next]帰ろうかどうしようか迷っていたら[n]誠くんのお母さんにばったりお会いしちゃって",
    "whole": "本当に、ごめんなさい。　ちょっと入り口まで来て……帰ろうかどうしようか迷っていたら、誠くんのお母さんにばったりお会いしちゃって",
-   "en": ""
+   "en": "I'm really sorry. I only came as far as the entrance...[next]I was trying to decide whether to go home[n]when I ran into your mother, Makoto-kun."
   },
   {
    "id": "s2_465_16f",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……うちの母さんらしい",
-   "en": ""
+   "en": "*sigh*... That's my mom for you."
   },
   {
    "id": "s2_465_1bb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_465_1f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　もう",
-   "en": ""
+   "en": "It's fine. Forget it."
   },
   {
    "id": "s2_465_225",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_465_24f",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰るだろ。　送ってく",
-   "en": ""
+   "en": "You're heading home, right? I'll walk you."
   },
   {
    "id": "s2_465_28f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……でも",
-   "en": ""
+   "en": "Oh... But..."
   },
   {
    "id": "s2_465_2bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから",
-   "en": ""
+   "en": "It's fine."
   },
   {
    "id": "s2_465_2e5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…はい。　ありがとうございます……",
-   "en": ""
+   "en": "...All right. Thank you..."
   }
  ]
 }

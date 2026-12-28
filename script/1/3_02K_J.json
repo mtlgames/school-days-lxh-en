@@ -5,70 +5,70 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "混んで……ますね……",
-   "en": ""
+   "en": "It's... crowded, isn't it...?"
   },
   {
    "id": "s1_239_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "沿線の学校が一斉に終わるから",
-   "en": ""
+   "en": "All the schools along this line let out at the same time."
   },
   {
    "id": "s1_239_a2",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_239_b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……　誠…くん……？",
-   "en": ""
+   "en": "U-um... Makoto...-kun...?"
   },
   {
    "id": "s1_239_108",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_239_128",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その……　もうちょっとだけ…離れて……",
-   "en": ""
+   "en": "Could you... move back just a little...?"
   },
   {
    "id": "s1_239_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？　あ……ゴメン……",
-   "en": ""
+   "en": "Huh...? Oh... Sorry..."
   },
   {
    "id": "s1_239_1da",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_239_1ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、こんなに混んでるし……",
-   "en": ""
+   "en": "But it's so crowded..."
   },
   {
    "id": "s1_239_23e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ……そう…ですよね……",
-   "en": ""
+   "en": "Y-yeah... I know..."
   },
   {
    "id": "s1_239_288",
@@ -91,7 +91,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉って……いつもこの時間には乗らない…の？",
-   "en": ""
+   "en": "Kotonoha... you don't usually take[n]the train at this time... do you?"
   },
   {
    "id": "s1_239_31e",
@@ -99,21 +99,21 @@
    "box": "sub",
    "jp": "え、ええ……　委員会が無い日は[n]図書室で少し時間をつぶして空く時間に乗るんです……",
    "whole": "え、ええ……　委員会が無い日は、図書室で少し時間をつぶして空く時間に乗るんです……",
-   "en": ""
+   "en": "No... When I don't have a committee meeting,[n]I wait in the library till it's less crowded..."
   },
   {
    "id": "s1_239_3db",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう…なんだ……",
-   "en": ""
+   "en": "Oh... I see..."
   },
   {
    "id": "s1_239_413",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-yes..."
   },
   {
    "id": "s1_239_445",
@@ -135,14 +135,14 @@
    "id": "s1_239_5f1.0",
    "box": "choice",
    "jp": "今日はどうして？",
-   "en": "",
+   "en": "Why'd you take it today?",
    "dup": "s1_239_5f1"
   },
   {
    "id": "s1_239_5f1.1",
    "box": "choice",
    "jp": "そうすれば良かったのに",
-   "en": "",
+   "en": "You should've done that.",
    "dup": "s1_239_5f1"
   }
  ]

@@ -5,49 +5,49 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "何も……言ってくれないんだね……",
-   "en": ""
+   "en": "You're not gonna say... anything to me, huh..."
   },
   {
    "id": "s1_706_6a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_706_7c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだよね……悪いのは、私……だもん……",
-   "en": ""
+   "en": "Yeah, I get it... It's my fault... after all..."
   },
   {
    "id": "s1_706_e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_706_10e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね……ごめ……ごめん……",
-   "en": ""
+   "en": "I'm sorry... I'm sor... I'm sorry..."
   },
   {
    "id": "s1_706_10e_log",
    "speaker": "世界",
    "box": "log",
    "jp": "ごめんね……ごめ……ごめん……うぅ……",
-   "en": ""
+   "en": "I'm sorry... I'm sor... I'm sorry... *sob*..."
   },
   {
    "id": "s1_706_16c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

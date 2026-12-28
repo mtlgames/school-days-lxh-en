@@ -5,14 +5,14 @@
    "speaker": "光",
    "box": "sub",
    "jp": "変なやつは、お前じゃーーっ！！",
-   "en": ""
+   "en": "You're the weirdo here!!"
   },
   {
    "id": "s2_147_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "むぅ……",
-   "en": ""
+   "en": "Mmph..."
   },
   {
    "id": "s2_147_8c",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "アンタの計画は、私が…[next]澤永のことを好きだから澤永とデートをしたいので[n]協力してくれって、世界に頼むことでしょ！",
    "whole": "アンタの計画は、私が…澤永のことを好きだから澤永とデートをしたいので、協力してくれって、世界に頼むことでしょ！",
-   "en": ""
+   "en": "Your plan was for me to...[next]tell Sekai I like Sawanaga and ask her to[n]help me get a date with Sawanaga, right?!"
   },
   {
    "id": "s2_147_193",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな",
-   "en": ""
+   "en": "Right."
   },
   {
    "id": "s2_147_1bb",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "で、澤永はアンタと仲いいから、アンタをダシに[n]私と澤永と、世界と伊藤でデートをする",
    "whole": "で、澤永はアンタと仲いいから、アンタをダシに、私と澤永と、世界と伊藤でデートをする",
-   "en": ""
+   "en": "Since you and Sawanaga are buddies, I use you as an excuse[n]for a double date. Me, Sawanaga, Sekai and you, Itou."
   },
   {
    "id": "s2_147_276",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな",
-   "en": ""
+   "en": "Right."
   },
   {
    "id": "s2_147_29e",
@@ -50,28 +50,28 @@
    "box": "sub",
    "jp": "世界は無事学校に出てくるようになって元気になり[n]私は澤永とデートができて一石二鳥……って言ってたよね",
    "whole": "世界は無事学校に出てくるようになって元気になり、私は澤永とデートができて一石二鳥……って言ってたよね",
-   "en": ""
+   "en": "You said Sekai gets back to school and cheers up, and I get[n]a date with Sawanaga. Two birds with one stone, right?"
   },
   {
    "id": "s2_147_37d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　完璧だろ",
-   "en": ""
+   "en": "Yeah. Perfect, right?"
   },
   {
    "id": "s2_147_3b5",
    "speaker": "光",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_147_3d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　何かマズいところがあるか？",
-   "en": ""
+   "en": "Hmm? Is there a problem?"
   },
   {
    "id": "s2_147_42d",
@@ -79,28 +79,28 @@
    "box": "sub",
    "jp": "そのアンタと私が仲良く喋ってたら[n]世界に相談頼む必然性がなくなるんじゃー！！",
    "whole": "そのアンタと私が仲良く喋ってたら、世界に相談頼む必然性がなくなるんじゃー！！",
-   "en": ""
+   "en": "If you and I are chatting like we're buddies,[n]why would I need to ask Sekai for help?!"
   },
   {
    "id": "s2_147_4dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぐはっ",
-   "en": ""
+   "en": "Oof!"
   },
   {
    "id": "s2_147_500",
    "speaker": "光",
    "box": "sub",
    "jp": "判った？",
-   "en": ""
+   "en": "Get it?"
   },
   {
    "id": "s2_147_528",
    "speaker": "誠",
    "box": "sub",
    "jp": "は……はい",
-   "en": ""
+   "en": "Y... Yes."
   },
   {
    "id": "s2_147_554",
@@ -108,42 +108,42 @@
    "box": "sub",
    "jp": "ったく。　演技でも[n]アンタと仲いいと思われたくないわ",
    "whole": "ったく。　演技でも、アンタと仲いいと思われたくないわ",
-   "en": ""
+   "en": "Jeez. Even if it's all an act, I don't[n]want people thinking we're friends."
   },
   {
    "id": "s2_147_5d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、好きこのんでこんな痛い思いしたくないって……",
-   "en": ""
+   "en": "It's not like I'm getting beat up for the fun of it, either..."
   },
   {
    "id": "s2_147_64f",
    "speaker": "光",
    "box": "sub",
    "jp": "まぁ。　それはともかく",
-   "en": ""
+   "en": "Well, anyway."
   },
   {
    "id": "s2_147_693",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か、進展あったのか？",
-   "en": ""
+   "en": "Any luck?"
   },
   {
    "id": "s2_147_6d7",
    "speaker": "光",
    "box": "sub",
    "jp": "世界、今日から出てくるって言ってたよ",
-   "en": ""
+   "en": "Sekai said she'd be back at school today."
   },
   {
    "id": "s2_147_737",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Oh, yeah...?"
   },
   {
    "id": "s2_147_763",
@@ -151,28 +151,28 @@
    "box": "sub",
    "jp": "まだ、元気出たってワケじゃなさそうだから[n]無理して出てくるって感じなんだろうけど",
    "whole": "まだ、元気出たってワケじゃなさそうだから、無理して出てくるって感じなんだろうけど",
-   "en": ""
+   "en": "She still sounds pretty down, though. I get[n]the feeling she's making herself come in."
   },
   {
    "id": "s2_147_81a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよな……",
-   "en": ""
+   "en": "Yeah, I figured..."
   },
   {
    "id": "s2_147_84e",
    "speaker": "光",
    "box": "sub",
    "jp": "世界、アンタに話すのもためらう感じだったけど……",
-   "en": ""
+   "en": "Sekai seemed hesitant about even talking to you..."
   },
   {
    "id": "s2_147_8c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_147_8e6",
@@ -180,14 +180,14 @@
    "box": "sub",
    "jp": "アレだよね。　私なんかより親しいから[n]逆に話しづらいのかもね",
    "whole": "アレだよね。　私なんかより親しいから、逆に話しづらいのかもね",
-   "en": ""
+   "en": "You know, maybe it's harder for her to talk[n]to you because you're closer to her than I am."
   },
   {
    "id": "s2_147_975",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_147_99d",
@@ -195,56 +195,56 @@
    "box": "sub",
    "jp": "どーしてもお願いっ！　って両手合わせて拝み倒して[n]来たから今日にもアンタに相談行くんじゃない？",
    "whole": "どーしてもお願いっ！　って両手合わせて拝み倒して来たから、今日にもアンタに相談行くんじゃない？",
-   "en": ""
+   "en": "I put my hands together and begged her, \"Please,[n]please!\" So she might come ask you today."
   },
   {
    "id": "s2_147_a70",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_147_a9c",
    "speaker": "光",
    "box": "sub",
    "jp": "ってことで、誰かに見られないうちに行くわよ",
-   "en": ""
+   "en": "So I'm getting out of here before somebody sees us."
   },
   {
    "id": "s2_147_b08",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　黒田",
-   "en": ""
+   "en": "Oh, Kuroda."
   },
   {
    "id": "s2_147_b38",
    "speaker": "光",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_147_b58",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s2_147_b84",
    "speaker": "光",
    "box": "sub",
    "jp": "脅迫されながら、感謝されても嬉しくない",
-   "en": ""
+   "en": "It's hard to appreciate a thank-you[n]when you're blackmailing me."
   },
   {
    "id": "s2_147_be8",
    "speaker": "誠",
    "box": "sub",
    "jp": "脅迫じゃなくて、協力だって",
-   "en": ""
+   "en": "It's teamwork, not blackmail."
   },
   {
    "id": "s2_147_c34",
@@ -252,35 +252,35 @@
    "box": "sub",
    "jp": "ばかっ！[n]人に知られたら、すごーく恥ずかしいんだからねっ！",
    "whole": "ばかっ！　人に知られたら、すごーく恥ずかしいんだからねっ！",
-   "en": ""
+   "en": "Idiot! Do you know how embarrassing[n]it'd be if anyone found out?!"
   },
   {
    "id": "s2_147_cbf",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介が？",
-   "en": ""
+   "en": "For Taisuke?"
   },
   {
    "id": "s2_147_ce7",
    "speaker": "光",
    "box": "sub",
    "jp": "私もっ！",
-   "en": ""
+   "en": "For me, too!"
   },
   {
    "id": "s2_147_d0f",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s2_147_d37",
    "speaker": "光",
    "box": "sub",
    "jp": "ふんっ！",
-   "en": ""
+   "en": "Hmph!"
   }
  ]
 }

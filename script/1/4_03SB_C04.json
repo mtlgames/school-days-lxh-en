@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s1_816_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントですか！？",
-   "en": ""
+   "en": "Really?!"
   },
   {
    "id": "s1_816_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_816_8e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "約束です",
-   "en": ""
+   "en": "It's a promise, then."
   },
   {
    "id": "s1_816_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……ああ",
-   "en": ""
+   "en": "Huh... Yeah."
   },
   {
    "id": "s1_816_e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   }
  ]
 }

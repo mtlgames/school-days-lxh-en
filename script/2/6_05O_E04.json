@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだけど……",
-   "en": ""
+   "en": "I like her, but..."
   },
   {
    "id": "s2_658_44",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃあ、行って",
-   "en": ""
+   "en": "Then go."
   },
   {
    "id": "s2_658_7a",
@@ -26,7 +26,7 @@
    "id": "s2_658_1f6.0",
    "box": "choice",
    "jp": "行く",
-   "en": ""
+   "en": "I'll go."
   }
  ]
 }

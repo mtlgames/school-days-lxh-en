@@ -5,42 +5,42 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_645_3e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s2_645_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉。　ごめん",
-   "en": ""
+   "en": "Kotonoha. I'm sorry."
   },
   {
    "id": "s2_645_98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_645_c6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_645_d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Unh..."
   }
  ]
 }

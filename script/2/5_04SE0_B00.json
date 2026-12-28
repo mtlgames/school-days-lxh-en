@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "仲いいよ",
-   "en": ""
+   "en": "We're close."
   },
   {
    "id": "s2_372_4b",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_372_6d",
@@ -20,28 +20,28 @@
    "box": "sub",
    "jp": "中学のときに、特に仲良かったメンバーの一人だし[n]あのころは楽しかったなあ",
    "whole": "中学のときに、特に仲良かったメンバーの一人だし。　あのころは楽しかったなあ",
-   "en": ""
+   "en": "She was one of my closest friends in[n]middle school. Man, those were fun times."
   },
   {
    "id": "s2_372_116",
    "speaker": "世界",
    "box": "sub",
    "jp": "今より、楽しかったんだよね。　きっと",
-   "en": ""
+   "en": "More fun than you're having now, I bet."
   },
   {
    "id": "s2_372_178",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……何？　妬いてる？",
-   "en": ""
+   "en": "Oh... What, are you jealous?"
   },
   {
    "id": "s2_372_1bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "別に",
-   "en": ""
+   "en": "Not really."
   },
   {
    "id": "s2_372_1de",
@@ -49,28 +49,28 @@
    "box": "sub",
    "jp": "バカ。　そういうんじゃないって[next]俺のいた中学、男女分け隔てないっていうか[n]みんな友達だったから、そういうつき合い",
    "whole": "バカ。　そういうんじゃないって。　俺のいた中学、男女分け隔てないっていうか、みんな友達だったから、そういうつき合い",
-   "en": ""
+   "en": "You dummy. It wasn't like that.[next]At my middle school, guys and girls all hung[n]out together. We were all friends, that's all."
   },
   {
    "id": "s2_372_2e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "やらしい",
-   "en": ""
+   "en": "You perv."
   },
   {
    "id": "s2_372_313",
    "speaker": "誠",
    "box": "sub",
    "jp": "何言ってんだよ。　だから、違うって",
-   "en": ""
+   "en": "What are you talking about? I told you, it wasn't like that."
   },
   {
    "id": "s2_372_36f",
    "speaker": "世界",
    "box": "sub",
    "jp": "知らない",
-   "en": ""
+   "en": "Whatever."
   }
  ]
 }

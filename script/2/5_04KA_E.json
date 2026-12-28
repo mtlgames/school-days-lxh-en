@@ -5,70 +5,70 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　誠くん",
-   "en": ""
+   "en": "Oh! Makoto-kun."
   },
   {
    "id": "s2_22_46",
    "speaker": "誠",
    "box": "sub",
    "jp": "…あ",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "s2_22_66",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　今日は遅いんですね",
-   "en": ""
+   "en": "Makoto-kun. You're running late today."
   },
   {
    "id": "s2_22_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_22_d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "遅刻しちゃうんじゃないかって、はらはらしました",
-   "en": ""
+   "en": "I was so worried you wouldn't make it to school on time."
   },
   {
    "id": "s2_22_14e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ずっと、待ってたの？",
-   "en": ""
+   "en": "Have you been waiting this whole time?"
   },
   {
    "id": "s2_22_18e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_22_1b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_22_1d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、撤収日ですけど……[n]うちのクラスは、女子バスケ部が、来て、[next]一斉にやっちゃうらしいので、私空くんですよ",
-   "en": ""
+   "en": "Today's cleanup day, but... I hear the girls'[n]basketball team is coming to our class[next]to take care of everything in one go, so I'll be free."
   },
   {
    "id": "s2_22_2db",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_22_2fb",
@@ -91,7 +91,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "もし、空いてるなら、私と……",
-   "en": "",
+   "en": "If you are, maybe we could...",
    "same": "s2_3_40a"
   },
   {
@@ -99,14 +99,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "来たよ。　乗ろう",
-   "en": ""
+   "en": "Here it is. Let's get on."
   },
   {
    "id": "s2_22_3ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... yes."
   }
  ]
 }

@@ -5,112 +5,112 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_95_2c",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_95_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "えと……お、おはよう",
-   "en": ""
+   "en": "Um... G-good morning."
   },
   {
    "id": "s1_95_82",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……おはようございます",
-   "en": ""
+   "en": "...Good morning."
   },
   {
    "id": "s1_95_c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのさっ。　昨日は……",
-   "en": ""
+   "en": "H-hey. About yesterday..."
   },
   {
    "id": "s1_95_114",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_95_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日は、ゴメン！",
-   "en": ""
+   "en": "I'm sorry about yesterday!"
   },
   {
    "id": "s1_95_160",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_95_174",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう、変な詮索しないから……",
-   "en": ""
+   "en": "I won't go prying like that again..."
   },
   {
    "id": "s1_95_1c4",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_95_1d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、許して……",
-   "en": ""
+   "en": "So please forgive me..."
   },
   {
    "id": "s1_95_214",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいですけど……",
-   "en": ""
+   "en": "Well, I can forgive you, but..."
   },
   {
    "id": "s1_95_24e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ホント！？",
-   "en": ""
+   "en": "Really?!"
   },
   {
    "id": "s1_95_27a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……条件があります",
-   "en": ""
+   "en": "...On one condition."
   },
   {
    "id": "s1_95_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……条件？",
-   "en": ""
+   "en": "Huh... A condition?"
   },
   {
    "id": "s1_95_2ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　聞いてくれますか？",
-   "en": ""
+   "en": "Yes. Will you hear me out?"
   },
   {
    "id": "s1_95_33a",
@@ -118,112 +118,112 @@
    "box": "sub",
    "jp": "条件って、その……？[n]何かな、桂が赦してくれるなら、出来る限りのことは……",
    "whole": "条件って、その……？　何かな、桂が赦してくれるなら、出来る限りのことは……",
-   "en": ""
+   "en": "A condition? Um... What is it? If you'll[n]forgive me, Katsura, I'll do whatever I can..."
   },
   {
    "id": "s1_95_3e5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_95_407",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_95_427",
    "speaker": "言葉",
    "box": "sub",
    "jp": "って、言ってくれるなら、赦してあげます",
-   "en": ""
+   "en": "If you'll call me that, I'll forgive you."
   },
   {
    "id": "s1_95_48d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ことのは？",
-   "en": ""
+   "en": "Kotonoha?"
   },
   {
    "id": "s1_95_4b9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　桂じゃなくて、言葉",
-   "en": ""
+   "en": "Yes. Kotonoha instead of Katsura."
   },
   {
    "id": "s1_95_507",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん。　わかった。　言葉って呼ぶようにする",
-   "en": ""
+   "en": "Oh... yeah. Okay. I'll call you Kotonoha from now on."
   },
   {
    "id": "s1_95_57f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あと、ひとつ……",
-   "en": ""
+   "en": "And one more thing..."
   },
   {
    "id": "s1_95_5b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何だろう",
-   "en": ""
+   "en": "W-What is it?"
   },
   {
    "id": "s1_95_5e9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くんのことも、誠くんって言っていいですか？",
-   "en": ""
+   "en": "May I call you Makoto-kun instead of Itou-kun, too?"
   },
   {
    "id": "s1_95_65f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　いいよ",
-   "en": ""
+   "en": "Yeah. Sure."
   },
   {
    "id": "s1_95_693",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、赦してあげます",
-   "en": ""
+   "en": "Then I'll forgive you."
   },
   {
    "id": "s1_95_693_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ。　じゃあ、赦してあげます",
-   "en": ""
+   "en": "Hee hee. Then I'll forgive you."
   },
   {
    "id": "s1_95_6e3",
    "speaker": "誠",
    "box": "log",
    "jp": "は、はは……",
-   "en": ""
+   "en": "Ha, ha ha..."
   },
   {
    "id": "s1_95_6fd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、言いかけてたのって、これですよ",
-   "en": ""
+   "en": "This is what I was going to tell you yesterday."
   },
   {
    "id": "s1_95_75f",
    "speaker": "誠",
    "box": "log",
    "jp": "……は？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s1_95_775",
@@ -231,28 +231,28 @@
    "box": "sub",
    "jp": "西園寺さんは、世界って言うのに[n]私は名字なんだなぁって……[next]でも、ちょっぴり恥ずかしいかな……なんて",
    "whole": "西園寺さんは、世界って言うのに、私は名字なんだなぁって……でも、ちょっぴり恥ずかしいかな……なんて",
-   "en": ""
+   "en": "You call Saionji-san Sekai, but you[n]still call me by my last name...[next]But I thought it might be a little embarrassing... that's all."
   },
   {
    "id": "s1_95_866",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうだったのか……",
-   "en": ""
+   "en": "Oh, s-so that's what it was..."
   },
   {
    "id": "s1_95_8aa",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hee hee."
   },
   {
    "id": "s1_95_8c0",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……は……",
-   "en": ""
+   "en": "Ha ha... ha..."
   }
  ]
 }

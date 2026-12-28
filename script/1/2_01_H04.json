@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなわけあるか！",
-   "en": ""
+   "en": "No way!"
   },
   {
    "id": "s1_70_4c",
    "speaker": "世界",
    "box": "log",
    "jp": "わ",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "s1_70_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ごめん",
-   "en": ""
+   "en": "Oh... Sorry."
   },
   {
    "id": "s1_70_8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "怒鳴んなくてもわかってるわよ",
-   "en": ""
+   "en": "You don't have to yell. I know."
   },
   {
    "id": "s1_70_e0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_70_f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほんの冗談なのに",
-   "en": ""
+   "en": "I was just kidding."
   },
   {
    "id": "s1_70_12c",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪かったよ",
-   "en": ""
+   "en": "I'm sorry, okay?"
   },
   {
    "id": "s1_70_158",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

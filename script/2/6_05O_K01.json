@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "困る…",
-   "en": ""
+   "en": "That'd be a problem..."
   },
   {
    "id": "s2_699_34",
    "speaker": "乙女",
    "box": "sub",
    "jp": "困るか……",
-   "en": ""
+   "en": "A problem, huh..."
   },
   {
    "id": "s2_699_62",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_699_74",
    "speaker": "乙女",
    "box": "sub",
    "jp": "じゃ、いつも通り、この時間にする",
-   "en": ""
+   "en": "Then I'll just keep taking this train like usual."
   },
   {
    "id": "s2_699_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_699_f6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私、ずっとこの時間だから",
-   "en": ""
+   "en": "I've always taken this train."
   },
   {
    "id": "s2_699_140",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

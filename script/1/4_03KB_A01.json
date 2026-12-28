@@ -5,104 +5,104 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "こ、こんにちは",
-   "en": ""
+   "en": "H-hi."
   },
   {
    "id": "s1_557_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Hello."
   },
   {
    "id": "s1_557_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、生徒会室に色紙取りに行くんだけど……",
-   "en": ""
+   "en": "I'm headed to the student council[n]room to pick up some colored paper..."
   },
   {
    "id": "s1_557_da",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_557_110",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は？",
-   "en": ""
+   "en": "What about you, Kotonoha?"
   },
   {
    "id": "s1_557_138",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……倉庫にパイプ椅子を取りに……",
-   "en": ""
+   "en": "I'm... going to the storeroom to get some metal chairs..."
   },
   {
    "id": "s1_557_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "折りたたみの？",
-   "en": ""
+   "en": "The folding kind?"
   },
   {
    "id": "s1_557_1ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　お化け屋敷に使うんです",
-   "en": ""
+   "en": "Yes. We're using them for the haunted house."
   },
   {
    "id": "s1_557_224",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh, okay..."
   },
   {
    "id": "s1_557_250",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　後、６脚運ばなくちゃいけないから",
-   "en": ""
+   "en": "Yes. I still have six more to carry over."
   },
   {
    "id": "s1_557_2ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "６脚も？　そんな重いものを……",
-   "en": ""
+   "en": "Six more? But those things are so heavy..."
   },
   {
    "id": "s1_557_30e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、実行委員ですから……",
-   "en": ""
+   "en": "Well, I'm on the festival committee..."
   },
   {
    "id": "s1_557_358",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_557_539.0",
    "box": "choice",
    "jp": "手伝おうか？",
-   "en": "",
+   "en": "Want some help?",
    "dup": "s1_557_539"
   },
   {
    "id": "s1_557_539.1",
    "box": "choice",
    "jp": "頑張れよ",
-   "en": "",
+   "en": "Good luck.",
    "dup": "s1_557_539"
   }
  ]

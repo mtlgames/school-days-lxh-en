@@ -5,27 +5,27 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_362_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_362_5a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "s1_362_184.0",
    "box": "choice",
    "jp": "おはよう！",
-   "en": ""
+   "en": "Good morning!"
   }
  ]
 }

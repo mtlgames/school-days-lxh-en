@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぁ……誠ぉ……",
-   "en": ""
+   "en": "Ah... Makoto..."
   },
   {
    "id": "s2_507_4a",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh!?"
   },
   {
    "id": "s2_507_74",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こんばんわ",
-   "en": ""
+   "en": "Good evening."
   },
   {
    "id": "s2_507_a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "か、桂さん……",
-   "en": ""
+   "en": "K-Katsura-san..."
   },
   {
    "id": "s2_507_d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん、声大きいから、[n]リビングまで響いてましたよ",
-   "en": ""
+   "en": "You're so loud, Saionji-san, I could[n]hear you all the way in the living room."
   },
   {
    "id": "s2_507_15b",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_507_16f",
@@ -48,35 +48,35 @@
    "box": "sub",
    "jp": "私、考えもつきませんでした。[n]西園寺さんが、こんなこと考えてたなんて",
    "whole": "私、考えもつきませんでした。　西園寺さんが、こんなこと考えてたなんて",
-   "en": ""
+   "en": "I never even imagined it, Saionji-san.[n]That this was what you had in mind."
   },
   {
    "id": "s2_507_210",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_507_224",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私に、誠くんとつき合えって勧めておいて、[n]裏ではこっそり誠くんとキスしちゃうんですね",
-   "en": ""
+   "en": "You urged me to date Makoto-kun, and then you[n]sneak off and kiss Makoto-kun behind my back?"
   },
   {
    "id": "s2_507_2e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、すっかり騙されちゃいました",
-   "en": ""
+   "en": "You certainly had me fooled."
   },
   {
    "id": "s2_507_339",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ、どうでしたか？　誠くんのキスの味",
-   "en": ""
+   "en": "Hehe. How did it taste? Makoto-kun's kiss?"
   },
   {
    "id": "s2_507_39f",
@@ -84,84 +84,84 @@
    "box": "sub",
    "jp": "もちろん良かったですよねぇ？[n]私に隠れて、こっそりしてるくらいなんですから",
    "whole": "もちろん良かったですよねぇ？　私に隠れて、こっそりしてるくらいなんですから",
-   "en": ""
+   "en": "It must've been good, right? Good[n]enough to go behind my back for it."
   },
   {
    "id": "s2_507_44c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_507_460",
    "speaker": "誠",
    "box": "sub",
    "jp": "おい。　そんなに世界を責めるなよ",
-   "en": ""
+   "en": "Hey, go easy on Sekai."
   },
   {
    "id": "s2_507_4b8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "You're right."
   },
   {
    "id": "s2_507_4e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_507_50c",
    "speaker": "誠",
    "box": "sub",
    "jp": "大丈夫だから",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s2_507_53c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_507_566",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、誠くんずるいです。西園寺さんばかり……",
-   "en": ""
+   "en": "But it's not fair, Makoto-kun. Saionji-san gets all the kisses..."
   },
   {
    "id": "s2_507_5d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ、わかってるよ。……おいで",
-   "en": ""
+   "en": "Yeah, I know. ...Come here."
   },
   {
    "id": "s2_507_62c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_507_64e",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ。　ど、どうして桂さんまで……ていうか、[n]ど、どうしてここに桂さんが？　え？　えぇ！？",
-   "en": ""
+   "en": "Huh? W-Why Katsura-san, too...? I mean,[n]w-why is Katsura-san here? Huh? What!?"
   },
   {
    "id": "s2_507_719",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_507_741",
@@ -169,49 +169,49 @@
    "box": "sub",
    "jp": "う、うんじゃないよっ。[n]ねえ、誠っ！　どういうこと！？",
    "whole": "う、うんじゃないよっ。　ねえ、誠っ！　どういうこと！？",
-   "en": ""
+   "en": "D-Don't just say \"yeah\"! Hey, Makoto! What's going on!?"
   },
   {
    "id": "s2_507_7c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が、３人でもいいって……",
-   "en": ""
+   "en": "Kotonoha said she'd be okay with the three of us..."
   },
   {
    "id": "s2_507_816",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ！？　何それ！？",
-   "en": ""
+   "en": "What!? What's that supposed to mean!?"
   },
   {
    "id": "s2_507_858",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、いいかなって……",
-   "en": ""
+   "en": "So I figured it'd be okay..."
   },
   {
    "id": "s2_507_8a0",
    "speaker": "世界",
    "box": "sub",
    "jp": "良くないよ！",
-   "en": ""
+   "en": "It's not okay!"
   },
   {
    "id": "s2_507_8d2",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_507_8e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ぉ！？",
-   "en": ""
+   "en": "Makoto!?"
   },
   {
    "id": "s2_507_90e",
@@ -219,42 +219,42 @@
    "box": "sub",
    "jp": "ふふ、すごく温かい……。[n]誠くんの唇って、やわらかいんですね",
    "whole": "ふふ、すごく温かい……。　誠くんの唇って、やわらかいんですね",
-   "en": ""
+   "en": "Hehe, so warm... Your lips are so soft, Makoto-kun."
   },
   {
    "id": "s2_507_99f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私のは……どうですか？",
-   "en": ""
+   "en": "How do mine... feel?"
   },
   {
    "id": "s2_507_9e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_507_a0d",
    "speaker": "誠",
    "box": "sub",
    "jp": "さぁ、世界……",
-   "en": ""
+   "en": "Come on, Sekai..."
   },
   {
    "id": "s2_507_a41",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒にかわいがってあげるから",
-   "en": ""
+   "en": "I'll give you both some love."
   },
   {
    "id": "s2_507_a91",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_507_ab7",
@@ -262,35 +262,35 @@
    "box": "sub",
    "jp": "遠慮することないんですよ。[n]私は、一人だけ抜け駆けする気なんてありませんから",
    "whole": "遠慮することないんですよ。　私は、一人だけ抜け駆けする気なんてありませんから",
-   "en": ""
+   "en": "There's no need to hold back. I have no[n]intention of keeping him all to myself."
   },
   {
    "id": "s2_507_b68",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_507_b7c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さぁ、一緒にかわいがってもらいましょう？",
-   "en": ""
+   "en": "Come on, shall we let him give us some love together?"
   },
   {
    "id": "s2_507_be6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "二人で……",
-   "en": ""
+   "en": "The two of us..."
   },
   {
    "id": "s2_507_c14",
    "speaker": "言葉",
    "box": "sub",
    "jp": "クスクスクス……",
-   "en": ""
+   "en": "Hee hee hee..."
   }
  ]
 }

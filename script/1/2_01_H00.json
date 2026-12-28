@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだよ",
-   "en": ""
+   "en": "W-What is it?"
   },
   {
    "id": "s1_66_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "別に。　仲良くやってるのかなー、と思って",
-   "en": ""
+   "en": "Nothing. Just wondering how you two are getting along."
   },
   {
    "id": "s1_66_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "仲って……",
-   "en": ""
+   "en": "Getting along...?"
   },
   {
    "id": "s1_66_d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そりゃ、まぁ……",
-   "en": ""
+   "en": "Well, I guess..."
   },
   {
    "id": "s1_66_326.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "We're getting along great.",
    "dup": "s1_66_326"
   },
   {
    "id": "s1_66_326.1",
    "box": "choice",
    "jp": "そんなでもないよ",
-   "en": "",
+   "en": "We're not that close.",
    "dup": "s1_66_326"
   }
  ]

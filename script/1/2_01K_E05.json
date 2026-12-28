@@ -46,91 +46,91 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_160_1b5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-Um..."
   },
   {
    "id": "s1_160_1e5",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_160_1f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "手……",
-   "en": ""
+   "en": "My hand..."
   },
   {
    "id": "s1_160_21a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_160_238",
    "speaker": "言葉",
    "box": "sub",
    "jp": "握ってます…",
-   "en": ""
+   "en": "You're holding it..."
   },
   {
    "id": "s1_160_268",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_160_28e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_160_2b6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_160_2c7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……その……",
-   "en": ""
+   "en": "I'm sorry... It's just..."
   },
   {
    "id": "s1_160_30f",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_160_322",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_160_335",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

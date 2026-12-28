@@ -5,7 +5,7 @@
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_113_26",
@@ -68,7 +68,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が、嫌なら……",
-   "en": ""
+   "en": "If this bothers you, Sekai..."
   },
   {
    "id": "s2_113_1dc",
@@ -123,7 +123,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "いっそ、言っちゃおうか……愛し合ってますって……",
-   "en": ""
+   "en": "Maybe I should just tell her... that we're in love..."
   },
   {
    "id": "s2_113_433",
@@ -226,7 +226,7 @@
    "speaker": "世界",
    "box": "log",
    "jp": "してくれたら……内緒にしてあげる……んっ",
-   "en": ""
+   "en": "If you do it for me... I'll keep it a secret... Mmm."
   },
   {
    "id": "s2_113_6b7",
@@ -265,14 +265,14 @@
    "speaker": "ちっちゃい子",
    "box": "sub",
    "jp": "ちゅーだよ。　ちゅー……あっ、ままー",
-   "en": ""
+   "en": "They're kissing! Kissing... Oh, Mommy!"
   },
   {
    "id": "s2_113_83b",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_113_85b",
@@ -376,111 +376,111 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、まだ足りないよね",
-   "en": ""
+   "en": "But you still want more, don't you?"
   },
   {
    "id": "s2_113_c23",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_113_c47",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の顔、そう書いてある",
-   "en": ""
+   "en": "It's written all over your face, Makoto."
   },
   {
    "id": "s2_113_c8d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_113_c9f",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう少し……する？",
-   "en": ""
+   "en": "Wanna do it... a little more?"
   },
   {
    "id": "s2_113_cdd",
    "speaker": "誠",
    "box": "sub",
    "jp": "けど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_113_d05",
    "speaker": "世界",
    "box": "sub",
    "jp": "ここじゃ、人目につくから無理だけど……[n]帰りにうち、寄ってくとか",
-   "en": ""
+   "en": "We can't here. People would see us... But you[n]could stop by my place on the way home."
   },
   {
    "id": "s2_113_d9c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、そうすれば、桂さんのことなんか[n]気にしないでイチャイチャできるよ",
-   "en": ""
+   "en": "See, then we could make out without[n]having to worry about Katsura-san."
   },
   {
    "id": "s2_113_e3f",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、でも……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
    "id": "s2_113_e73",
    "speaker": "世界",
    "box": "sub",
    "jp": "私なら、別に構わないけど……",
-   "en": ""
+   "en": "I wouldn't mind..."
   },
   {
    "id": "s2_113_ec5",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジで……？",
-   "en": ""
+   "en": "Seriously...?"
   },
   {
    "id": "s2_113_ef5",
    "speaker": "世界",
    "box": "sub",
    "jp": "学祭以降、こうして誠とベッタリなんて機会、[n]なかったもんね……",
-   "en": ""
+   "en": "We haven't had a chance to get this close[n]since the festival, have we, Makoto...?"
   },
   {
    "id": "s2_113_f88",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_113_fa8",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が元気でるんなら、[n]もう少し付き合ってあげてもいいよ",
-   "en": ""
+   "en": "If it'll cheer you up, Makoto, I don't mind[n]keeping you company a little longer."
   },
   {
    "id": "s2_113_102b",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_113_17dd.0",
    "box": "choice",
    "jp": "やっぱいいよ",
-   "en": ""
+   "en": "Actually, I'm good."
   }
  ]
 }

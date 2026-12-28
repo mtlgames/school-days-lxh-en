@@ -5,147 +5,147 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……デートの帰り？",
-   "en": ""
+   "en": "...On your way home from your date?"
   },
   {
    "id": "s2_829_4e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_829_70",
    "speaker": "世界",
    "box": "sub",
    "jp": "楽しかった？",
-   "en": ""
+   "en": "Did you have fun?"
   },
   {
    "id": "s2_829_a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_829_c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "さっき、電車で誠も楽しそうに手を振ってたもんね",
-   "en": ""
+   "en": "Makoto looked pretty happy too,[n]waving from the train just now."
   },
   {
    "id": "s2_829_13a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_829_15c",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠と刹那ってお似合いなのかな……",
-   "en": ""
+   "en": "Maybe you and Makoto make a good couple, Setsuna..."
   },
   {
    "id": "s2_829_1b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_829_1e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "私じゃ……誠をつなぎ止められないもんね",
-   "en": ""
+   "en": "I can't... hold on to Makoto, can I?"
   },
   {
    "id": "s2_829_246",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そういうこと言ったら……",
-   "en": ""
+   "en": "If you say that..."
   },
   {
    "id": "s2_829_290",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、転校しちゃうもん……いなくなっちゃうから……",
-   "en": ""
+   "en": "I'm changing schools, after all... I won't be here anymore..."
   },
   {
    "id": "s2_829_30a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_829_334",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、いなくなった後……[n]私の知らない誰かと誠がつき合うぐらいなら……[next]刹那に譲ったほうがいいよね……",
-   "en": ""
+   "en": "So once I'm gone... rather than have[n]Makoto date some girl I don't even know...[next]I should let you have him, Setsuna... right?"
   },
   {
    "id": "s2_829_42b",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_829_43f",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が刹那のこと好きになってくれれば……幸せだよ……",
-   "en": ""
+   "en": "If Makoto falls for you, Setsuna... I'll be happy..."
   },
   {
    "id": "s2_829_4bd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界は、それでいいの？",
-   "en": ""
+   "en": "Are you okay with that, Sekai?"
   },
   {
    "id": "s2_829_503",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ……もう……",
-   "en": ""
+   "en": "Yeah... I am now..."
   },
   {
    "id": "s2_829_541",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_829_555",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が幸せなら、私はもういい……",
-   "en": ""
+   "en": "As long as Makoto's happy, that's enough for me now..."
   },
   {
    "id": "s2_829_5ab",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……じゃあ",
-   "en": ""
+   "en": "...Then..."
   },
   {
    "id": "s2_829_5d9",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_829_5ed",
@@ -153,189 +153,189 @@
    "box": "sub",
    "jp": "私、本当に伊藤とつき合う。[n]伊藤のこと……本気になるから",
    "whole": "私、本当に伊藤とつき合う。　伊藤のこと……本気になるから",
-   "en": ""
+   "en": "I'm going to go out with Itou for real.[n]I'm going to get serious... about Itou."
   },
   {
    "id": "s2_829_676",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_829_698",
    "speaker": "刹那",
    "box": "sub",
    "jp": "この間の写真のときは……[n]まだそういう関係じゃなかったけど",
-   "en": ""
+   "en": "When we took that picture the other[n]day... we weren't together like that yet."
   },
   {
    "id": "s2_829_723",
    "speaker": "世界",
    "box": "sub",
    "jp": "で、でも、メールについてた写真は……",
-   "en": ""
+   "en": "B-but the picture you sent in that text..."
   },
   {
    "id": "s2_829_785",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あれは無理矢理キスして写真撮っただけ……[n]伊藤が、世界を裏切れないって",
-   "en": ""
+   "en": "I just forced a kiss on him and took a picture...[n]Itou said he couldn't betray you, Sekai."
   },
   {
    "id": "s2_829_828",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が……",
-   "en": ""
+   "en": "Makoto said that...?"
   },
   {
    "id": "s2_829_852",
    "speaker": "刹那",
    "box": "sub",
    "jp": "でも、世界がいいって言うなら、本当につき合うから",
-   "en": ""
+   "en": "But if you say it's okay, Sekai, I'll go out with him for real."
   },
   {
    "id": "s2_829_8cc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_829_8e0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤にも、世界がいいって言ってたって伝えるし",
-   "en": ""
+   "en": "And I'll tell Itou you said it was okay, Sekai."
   },
   {
    "id": "s2_829_952",
    "speaker": "世界",
    "box": "sub",
    "jp": "よくない",
-   "en": ""
+   "en": "It's not okay."
   },
   {
    "id": "s2_829_97c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ほら",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s2_829_99e",
    "speaker": "世界",
    "box": "sub",
    "jp": "よくないけど……しょうがないから……いい",
-   "en": ""
+   "en": "It's not okay, but... there's nothing I can do, so... go ahead."
   },
   {
    "id": "s2_829_a08",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界っ！",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s2_829_a32",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ……刹那は、誠のこと好きなんだもん……[n]私には止める権利ない",
-   "en": ""
+   "en": "Go ahead... You love Makoto,[n]Setsuna... I have no right to stop you."
   },
   {
    "id": "s2_829_acd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "本当にいい？",
-   "en": ""
+   "en": "Are you sure?"
   },
   {
    "id": "s2_829_aff",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_829_b29",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、転校の手続きって、いつ？",
-   "en": ""
+   "en": "Sekai, when do you have to fill out the transfer papers?"
   },
   {
    "id": "s2_829_b7f",
    "speaker": "世界",
    "box": "sub",
    "jp": "来週の月曜日",
-   "en": ""
+   "en": "Next Monday."
   },
   {
    "id": "s2_829_bb1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃあ、週末に行く",
-   "en": ""
+   "en": "Then I'll go this weekend."
   },
   {
    "id": "s2_829_bef",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_829_c15",
    "speaker": "刹那",
    "box": "sub",
    "jp": "金曜日の帰り、私……伊藤の家に行くから",
-   "en": ""
+   "en": "On my way home Friday, I'm... going to Itou's place."
   },
   {
    "id": "s2_829_c7b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私の気持ち……伝えるから",
-   "en": ""
+   "en": "I'm going to tell him... how I feel."
   },
   {
    "id": "s2_829_cc5",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_829_cd9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界は、それでいいよね",
-   "en": ""
+   "en": "You're okay with that, right, Sekai?"
   },
   {
    "id": "s2_829_d1f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_829_d49",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、おやすみ",
-   "en": ""
+   "en": "Well, good night."
   },
   {
    "id": "s2_829_d7f",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

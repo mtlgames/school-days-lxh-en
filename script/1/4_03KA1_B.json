@@ -21,27 +21,27 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ",
-   "en": ""
+   "en": "Hey, uh..."
   },
   {
    "id": "s1_508_5a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_508_251.0",
    "box": "choice",
    "jp": "今日はどうしたの？",
-   "en": "",
+   "en": "What's up with you today?",
    "dup": "s1_508_251"
   },
   {
    "id": "s1_508_251.1",
    "box": "choice",
    "jp": "もしかして昨日の？",
-   "en": "",
+   "en": "Is it about yesterday?",
    "dup": "s1_508_251"
   }
  ]

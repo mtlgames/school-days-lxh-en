@@ -5,7 +5,7 @@
    "speaker": "誠の母",
    "box": "sub",
    "jp": "いらっしゃい、世界ちゃん。　あら、そっちの子は……？",
-   "en": ""
+   "en": "Hi, Sekai-chan. Oh, and who's this...?"
   },
   {
    "id": "s2_835_94",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "あ、はい。　この子は刹那っていって[n]私の幼馴染で……",
    "whole": "あ、はい。　この子は刹那っていって、私の幼馴染で……",
-   "en": ""
+   "en": "Oh, right. This is Setsuna. We've been[n]friends since we were little, and..."
   },
   {
    "id": "s2_835_115",
    "speaker": "刹那",
    "box": "sub",
    "jp": "妻です",
-   "en": ""
+   "en": "I'm his wife."
   },
   {
    "id": "s2_835_2e7",

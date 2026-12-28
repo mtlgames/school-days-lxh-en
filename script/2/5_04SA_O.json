@@ -5,41 +5,41 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……あんまり気にしないでね",
-   "en": ""
+   "en": "...Don't let it bother you too much, okay?"
   },
   {
    "id": "s2_221_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_221_82",
    "speaker": "世界",
    "box": "sub",
    "jp": "うちのお母さんのこと",
-   "en": ""
+   "en": "My mom, I mean."
   },
   {
    "id": "s2_221_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_221_252.0",
    "box": "choice",
    "jp": "綺麗な人だね",
-   "en": "",
+   "en": "She's beautiful.",
    "dup": "s2_221_252"
   },
   {
    "id": "s2_221_252.1",
    "box": "choice",
    "jp": "楽しい人だね",
-   "en": "",
+   "en": "She's fun.",
    "dup": "s2_221_252"
   }
  ]

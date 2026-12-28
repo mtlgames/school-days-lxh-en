@@ -96,84 +96,84 @@
    "box": "sub",
    "jp": "ああ。　加藤、どうした？[n]めずらしく３組に来て",
    "whole": "ああ。　加藤、どうした？　めずらしく３組に来て",
-   "en": ""
+   "en": "Oh, Katou. What's up? You hardly ever come to Class 3."
   },
   {
    "id": "s2_354_465",
    "speaker": "乙女",
    "box": "sub",
    "jp": "部活の回覧。　あ、そうだ",
-   "en": ""
+   "en": "Just passing around a club notice. Oh, that reminds me."
   },
   {
    "id": "s2_354_4af",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_354_4cf",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ね……この間、アクアスクエアに行ってなかった？",
-   "en": ""
+   "en": "Hey... Weren't you at Aqua Square the other day?"
   },
   {
    "id": "s2_354_545",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　ああ、行ってたよ",
-   "en": ""
+   "en": "Huh? Oh, yeah, I was."
   },
   {
    "id": "s2_354_589",
    "speaker": "乙女",
    "box": "sub",
    "jp": "でしょ！？　やっぱり",
-   "en": ""
+   "en": "You were, right?! I knew it!"
   },
   {
    "id": "s2_354_5cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What about it?"
   },
   {
    "id": "s2_354_5ef",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私も、同じ日に行ってたのよ",
-   "en": ""
+   "en": "I was there that same day."
   },
   {
    "id": "s2_354_63d",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ。　居たのか？",
-   "en": ""
+   "en": "Huh? You were there?"
   },
   {
    "id": "s2_354_679",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うちの妹が、伊藤らしき姿を見たって言うから",
-   "en": ""
+   "en": "My little sister said she saw[n]someone who looked like you, Itou."
   },
   {
    "id": "s2_354_6e7",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー。　可憐かー。　アイツ、元気？",
-   "en": ""
+   "en": "Oh, Karen! How's she doing?"
   },
   {
    "id": "s2_354_743",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ここ受けるって言って、毎日勉強してるよ",
-   "en": ""
+   "en": "She says she's taking the entrance[n]exam here, so she's studying every day."
   },
   {
    "id": "s2_354_7a9",
@@ -181,14 +181,14 @@
    "box": "sub",
    "jp": "あはは。　アイツも、運動ばっかりで[n]勉強は苦手だしなー",
    "whole": "あはは。　アイツも、運動ばっかりで、勉強は苦手だしなー",
-   "en": ""
+   "en": "Ha ha. She's another one who's all[n]about sports and no good at studying."
   },
   {
    "id": "s2_354_82c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "アイツもって、それじゃ私もみたいじゃない",
-   "en": ""
+   "en": "Another one? You make it sound like I'm like that too."
   },
   {
    "id": "s2_354_896",
@@ -196,105 +196,105 @@
    "box": "sub",
    "jp": "何言ってんだよ。　俺と同じで[n]受験のときは、ヒーヒー言いながら勉強してたろ",
    "whole": "何言ってんだよ。　俺と同じで、受験のときは、ヒーヒー言いながら勉強してたろ",
-   "en": ""
+   "en": "Oh, come on. You had just as hard a time[n]studying for the entrance exams as I did."
   },
   {
    "id": "s2_354_941",
    "speaker": "乙女",
    "box": "sub",
    "jp": "まあね……懐かしいねえ。　一緒に勉強したよね",
-   "en": ""
+   "en": "Well, yeah... That takes me back. We[n]used to study together, didn't we?"
   },
   {
    "id": "s2_354_9b3",
    "speaker": "誠",
    "box": "sub",
    "jp": "みんなでワイワイやるから、能率悪くて",
-   "en": ""
+   "en": "We'd all get together and goof around so[n]much we barely got any studying done."
   },
   {
    "id": "s2_354_a13",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あはは。　ホントにね",
-   "en": ""
+   "en": "Ha ha. We really didn't."
   },
   {
    "id": "s2_354_a55",
    "speaker": "世界",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s2_354_a7f",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……悪い",
-   "en": ""
+   "en": "Oh... Sorry."
   },
   {
    "id": "s2_354_aab",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ごめん。　じゃ、私、向こうだから",
-   "en": ""
+   "en": "Sorry. Well, I'm headed that way."
   },
   {
    "id": "s2_354_b05",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　今度電話する",
-   "en": ""
+   "en": "Okay. I'll give you a call sometime."
   },
   {
    "id": "s2_354_b45",
    "speaker": "乙女",
    "box": "sub",
    "jp": "とか言ってしたことないクセに",
-   "en": ""
+   "en": "You always say that, but you've never once called."
   },
   {
    "id": "s2_354_b97",
    "speaker": "誠",
    "box": "sub",
    "jp": "するって。　んじゃな",
-   "en": ""
+   "en": "I will, I swear. See you."
   },
   {
    "id": "s2_354_bd7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_354_bf9",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……相変わらずだな",
-   "en": ""
+   "en": "Ha ha... She hasn't changed a bit."
   },
   {
    "id": "s2_354_c3d",
    "speaker": "世界",
    "box": "sub",
    "jp": "今の、誰？",
-   "en": ""
+   "en": "Who was that?"
   },
   {
    "id": "s2_354_c6b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　中学のときの同級生で、加藤ってヤツ",
-   "en": ""
+   "en": "Oh, that's Katou. We were in the same class in middle school."
   },
   {
    "id": "s2_354_cd7",
    "speaker": "世界",
    "box": "sub",
    "jp": "加藤……",
-   "en": ""
+   "en": "Katou..."
   },
   {
    "id": "s2_354_d01",
@@ -342,27 +342,27 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "何か、仲いいよね……[n]一緒に、受験勉強したって言ってたし",
-   "en": ""
+   "en": "You two seem pretty close... She said you[n]studied for the entrance exams together, too."
   },
   {
    "id": "s2_354_f27",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_354_1802.0",
    "box": "choice",
    "jp": "仲いいよ",
-   "en": "",
+   "en": "We're pretty close",
    "dup": "s2_354_1802"
   },
   {
    "id": "s2_354_1802.1",
    "box": "choice",
    "jp": "普通",
-   "en": "",
+   "en": "We're just friends",
    "dup": "s2_354_1802"
   }
  ]

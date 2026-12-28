@@ -5,55 +5,55 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "だからさ。　みんなに謝りな？",
-   "en": ""
+   "en": "So come on. Apologize to everyone, okay?"
   },
   {
    "id": "s1_753_62",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うんうん",
-   "en": ""
+   "en": "Yeah, yeah."
   },
   {
    "id": "s1_753_8e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "見栄張って嘘つきました。　ごめんなさいって",
-   "en": ""
+   "en": "Just say, \"I lied to show off. I'm sorry.\""
   },
   {
    "id": "s1_753_fc",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_753_110",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂っ！",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s1_753_136",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_753_1d8.0",
    "box": "choice",
    "jp": "出て行く",
-   "en": "",
+   "en": "Step in",
    "dup": "s1_753_1d8"
   },
   {
    "id": "s1_753_1d8.1",
    "box": "choice",
    "jp": "離れる",
-   "en": "",
+   "en": "Walk away",
    "dup": "s1_753_1d8"
   }
  ]

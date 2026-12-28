@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_477_22",
    "speaker": "",
    "box": "sub",
    "jp": "ぼんやりと……考えていた",
-   "en": ""
+   "en": "I let my thoughts wander..."
   },
   {
    "id": "s1_477_68",
    "speaker": "",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I was..."
   },
   {
    "id": "s1_477_25f.0",
    "box": "choice",
    "jp": "言葉のことが",
-   "en": "",
+   "en": "Thinking about Kotonoha",
    "dup": "s1_477_25f"
   },
   {
    "id": "s1_477_25f.1",
    "box": "choice",
    "jp": "委員会が",
-   "en": "",
+   "en": "Thinking about[n]the committee",
    "dup": "s1_477_25f"
   }
  ]

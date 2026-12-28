@@ -5,98 +5,98 @@
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あら",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s1_284_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "ど、どうも",
-   "en": ""
+   "en": "H-hi."
   },
   {
    "id": "s1_284_62",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界のボーイフレンドくん",
-   "en": ""
+   "en": "So you're Sekai's \"guy friend,\" Itou-kun."
   },
   {
    "id": "s1_284_b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや……",
-   "en": ""
+   "en": "Oh, no..."
   },
   {
    "id": "s1_284_e0",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "彼氏って言うのよね",
-   "en": ""
+   "en": "\"Boyfriend\" is what you kids call it, right?"
   },
   {
    "id": "s1_284_122",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　だから、彼氏じゃ",
-   "en": ""
+   "en": "N-no, like I said, I'm not her boyfriend—"
   },
   {
    "id": "s1_284_172",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "”誠くん”でしょ。　いつも、世界から聞いてるわ",
-   "en": ""
+   "en": "You're \"Makoto-kun,\" right? I hear[n]about you all the time from Sekai."
   },
   {
    "id": "s1_284_1ec",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_284_202",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "確か、入学式のときに[n]せっちゃんをかばってくれた子よね[next]……あれ？　いじめてた子だったかしら？",
-   "en": ""
+   "en": "You're the boy who stood up for Set-chan[n]at the entrance ceremony, right?[next]...Wait. Or were you the one picking on her?"
   },
   {
    "id": "s1_284_2e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "せっ…ちゃん？",
-   "en": ""
+   "en": "Set...chan?"
   },
   {
    "id": "s1_284_31d",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界の幼なじみのせっちゃん",
-   "en": ""
+   "en": "Set-chan. Sekai's childhood friend."
   },
   {
    "id": "s1_284_36f",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって、清浦……？",
-   "en": ""
+   "en": "You mean Kiyoura...?"
   },
   {
    "id": "s1_284_3af",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そう。　清浦刹那ちゃん",
-   "en": ""
+   "en": "That's right. Setsuna Kiyoura-chan."
   },
   {
    "id": "s1_284_3f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー。　そんなこともあったような",
-   "en": ""
+   "en": "Oh, yeah. I kinda remember something like that."
   },
   {
    "id": "s1_284_451",
@@ -104,77 +104,77 @@
    "box": "sub",
    "jp": "せっちゃんと世界は、いつも君のこと話してたから[n]初めて会った気がしないのよね",
    "whole": "せっちゃんと世界は、いつも君のこと話してたから、初めて会った気がしないのよね",
-   "en": ""
+   "en": "Set-chan and Sekai talked about you[n]so much, I feel like we've already met."
   },
   {
    "id": "s1_284_506",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_284_53a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "だってね、世界ったら……",
-   "en": ""
+   "en": "Well, you see, Sekai always..."
   },
   {
    "id": "s1_284_588",
    "speaker": "世界",
    "box": "sub",
    "jp": "おかーさんっ！",
-   "en": ""
+   "en": "Mom!"
   },
   {
    "id": "s1_284_5be",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あら。　世界",
-   "en": ""
+   "en": "Oh, Sekai."
   },
   {
    "id": "s1_284_5f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さんは余計なこと言わないで！",
-   "en": ""
+   "en": "Mom, keep that stuff to yourself!"
   },
   {
    "id": "s1_284_64e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "えー",
-   "en": ""
+   "en": "Aww."
   },
   {
    "id": "s1_284_674",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、誠も部屋に戻って",
-   "en": ""
+   "en": "Come on, Makoto. Back in my room."
   },
   {
    "id": "s1_284_6ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おう",
-   "en": ""
+   "en": "O-okay."
   },
   {
    "id": "s1_284_6e2",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ゆっくりしてってね。　”誠くん”",
-   "en": ""
+   "en": "Make yourself at home, \"Makoto-kun.\""
   },
   {
    "id": "s1_284_6e2_log",
    "speaker": "世界の母",
    "box": "log",
    "jp": "うふふ。　ゆっくりしてってね。　”誠くん”",
-   "en": ""
+   "en": "Hee hee. Make yourself at home, \"Makoto-kun.\""
   }
  ]
 }

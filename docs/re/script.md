@@ -55,3 +55,13 @@ menu plays from script 1, so their position is not used (seen in both games); `3
 ## Message codes
 `%N`, `%C`, `%X`... handled by `0012a0b0` (strips codes, cuts at 64 bytes), which nothing calls: leftover. No `%` codes
 in the script strings.
+
+## Speaker corrections in English
+
+The story reviews found six speaker labels that contradict the dialogue. In s1_23_ddd Kotonoha replies to
+Sekai's reassurance. In s1_193_879 Hikari confronts Itou and Nanami tells Hikari to stop. In s1_288_37b Makoto
+answers Sekai's plea. In s2_590_305 Kokoro answers her mother, as in s2_543_30e. In s2_813_77e Setsuna comments
+on Makoto's room and in s2_813_7de he asks about her previous visit.
+`script_text.SPEAKER_FIX` supplies the speaker for English insertion and chapter reviews.
+The JSON keeps the source speaker for round-trip verification. At s2_108_c3b the Japanese text names Kiyoura
+and Setsuna as childhood friends. They are the same girl. Makoto is asking Sekai whether she grew up with her.

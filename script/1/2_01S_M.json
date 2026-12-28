@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_192_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぁ…おはよ",
-   "en": ""
+   "en": "Ahh... Morning."
   },
   {
    "id": "s1_192_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "眠そうだな",
-   "en": ""
+   "en": "You look sleepy."
   },
   {
    "id": "s1_192_96",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー。　昨日、一昨日のバイトはちょっとキツかったかも",
-   "en": ""
+   "en": "Mmm. I guess those last two shifts took a lot out of me."
   },
   {
    "id": "s1_192_118",
    "speaker": "誠",
    "box": "sub",
    "jp": "だからって、電話ぐらい出ろよな",
-   "en": ""
+   "en": "You could've at least picked up the phone."
   },
   {
    "id": "s1_192_16c",
    "speaker": "世界",
    "box": "sub",
    "jp": "電話くれたんだ。　気づかなかった",
-   "en": ""
+   "en": "Oh, you called? I didn't notice."
   },
   {
    "id": "s1_192_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "着歴ぐらい見ろよな",
-   "en": ""
+   "en": "At least check your missed calls."
   },
   {
    "id": "s1_192_202",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんごめん。　もー、すっごいバイト忙しくって",
-   "en": ""
+   "en": "Sorry, sorry. Work's just been so busy!"
   },
   {
    "id": "s1_192_278",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_192_28a",
@@ -69,14 +69,14 @@
    "box": "sub",
    "jp": "その分、今月はちょっとバイト代入るし[n]冬物のコート狙っちゃおうかなーなんてねえ",
    "whole": "その分、今月はちょっとバイト代入るし、冬物のコート狙っちゃおうかなーなんてねえ",
-   "en": ""
+   "en": "At least I'll make a little extra this month.[n]Maybe I'll go for that winter coat after all."
   },
   {
    "id": "s1_192_33f",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ。　ちょっと聞きたいんだけど",
-   "en": ""
+   "en": "Hey, there's something I wanted to ask you."
   },
   {
    "id": "s1_192_397",
@@ -84,28 +84,28 @@
    "box": "sub",
    "jp": "あー……ん[n]ちょっとバイト疲れで眠いから、またにしてよ",
    "whole": "あー……ん。　ちょっとバイト疲れで眠いから、またにしてよ",
-   "en": ""
+   "en": "Ah... Mmm. I'm still sleepy from working so much. Can it wait?"
   },
   {
    "id": "s1_192_41e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Sure."
   },
   {
    "id": "s1_192_44a",
    "speaker": "世界",
    "box": "sub",
    "jp": "山本が来るまで、寝るぅ～",
-   "en": ""
+   "en": "I'm gonna sleep till Yamamoto gets here..."
   },
   {
    "id": "s1_192_44a_log",
    "speaker": "世界",
    "box": "log",
    "jp": "むにゃむにゃ。　山本が来るまで、寝るぅ～",
-   "en": ""
+   "en": "Mmm, mmm... I'm gonna sleep till Yamamoto gets here..."
   }
  ]
 }

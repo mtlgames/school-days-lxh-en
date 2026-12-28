@@ -5,28 +5,28 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "どう？",
-   "en": ""
+   "en": "How'd I do?"
   },
   {
    "id": "s1_863_36",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……最悪",
-   "en": ""
+   "en": "...Awful."
   },
   {
    "id": "s1_863_60",
    "speaker": "七海",
    "box": "sub",
    "jp": "えーっ？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s1_863_8a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤の引き離しに固執しないで、[n]さっさと追い払えば良かった",
-   "en": ""
+   "en": "We should've just sent them away instead[n]of trying so hard to get Itou away from her."
   },
   {
    "id": "s1_863_115",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "しょうがないじゃん。　こっちの頼みに、[n]グズグズウジウジ悩んでたのは、伊藤だよ。[next]私らがどうこうできた状況じゃなかったって",
    "whole": "しょうがないじゃん。　こっちの頼みに、グズグズウジウジ悩んでたのは、伊藤だよ。　私らがどうこうできた状況じゃなかったって",
-   "en": ""
+   "en": "What could we do? Itou was the one hemming[n]and hawing over what we asked him to do.[next]There wasn't anything we could've done about it."
   },
   {
    "id": "s1_863_232",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

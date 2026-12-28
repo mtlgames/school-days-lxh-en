@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ほーらっ。　誠もこっち向いてよ",
-   "en": ""
+   "en": "Come on, Makoto! Look this way, too!"
   },
   {
    "id": "s2_840_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_840_8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "写真撮ろうよ",
-   "en": ""
+   "en": "Let's take a picture!"
   },
   {
    "id": "s2_840_c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "またかよ",
-   "en": ""
+   "en": "Again?"
   },
   {
    "id": "s2_840_e8",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "いいの。　いっぱいいっぱい撮るんだから[next]そして、いっぱいいっぱい思い出を残すの",
    "whole": "いいの。　いっぱいいっぱい撮るんだから。　そして、いっぱいいっぱい思い出を残すの",
-   "en": ""
+   "en": "Sure! I'm gonna take lots and lots of pictures.[next]Then we'll have lots and lots of memories."
   },
   {
    "id": "s2_840_1b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_840_1da",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　誠っ。　大好きだよ！",
-   "en": ""
+   "en": "Hehe. Makoto! I love you!"
   },
   {
    "id": "s2_840_344",

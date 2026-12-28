@@ -5,98 +5,98 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤……今日、暇？",
-   "en": ""
+   "en": "Itou... Are you free today?"
   },
   {
    "id": "s2_694_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうだろうな……",
-   "en": ""
+   "en": "I'm not sure..."
   },
   {
    "id": "s2_694_86",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私、今日暇なんだ……部活休みだから",
-   "en": ""
+   "en": "I'm free today... We don't have practice."
   },
   {
    "id": "s2_694_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh, yeah...?"
   },
   {
    "id": "s2_694_110",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤の家に、行ってもいいかな……？",
-   "en": ""
+   "en": "Would it be okay if I came over to your place, Itou...?"
   },
   {
    "id": "s2_694_16e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_694_18e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私、中学のころからずっと……[n]伊藤に女の子と思われてなかったと思うんだけど",
-   "en": ""
+   "en": "Ever since middle school... I don't think[n]you've ever really seen me as a girl, Itou."
   },
   {
    "id": "s2_694_239",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと……",
-   "en": ""
+   "en": "That's not..."
   },
   {
    "id": "s2_694_26d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "女の子だから",
-   "en": ""
+   "en": "I'm a girl, too."
   },
   {
    "id": "s2_694_29f",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ…うん",
-   "en": ""
+   "en": "Oh... yeah."
   },
   {
    "id": "s2_694_2c7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そういうこと判って欲しいから……",
-   "en": ""
+   "en": "I want you to understand that..."
   },
   {
    "id": "s2_694_321",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_694_333",
    "speaker": "乙女",
    "box": "sub",
    "jp": "今日、行ってもいいかな？",
-   "en": ""
+   "en": "Can I come over today?"
   },
   {
    "id": "s2_694_37d",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日？",
-   "en": ""
+   "en": "Today?"
   },
   {
    "id": "s2_694_3a1",
@@ -104,42 +104,42 @@
    "box": "sub",
    "jp": "明日からは、また部活忙しいし……そうしたら[n]伊藤はどちらかを選んじゃうような気がするから",
    "whole": "明日からは、また部活忙しいし……そうしたら、伊藤はどちらかを選んじゃうような気がするから",
-   "en": ""
+   "en": "Practice starts up again tomorrow... I get the[n]feeling you'll pick one of them while I'm busy, Itou."
   },
   {
    "id": "s2_694_46a",
    "speaker": "誠",
    "box": "sub",
    "jp": "どちらか？",
-   "en": ""
+   "en": "One of them?"
   },
   {
    "id": "s2_694_496",
    "speaker": "乙女",
    "box": "sub",
    "jp": "西園寺さんか、桂",
-   "en": ""
+   "en": "Saionji-san or Katsura."
   },
   {
    "id": "s2_694_4d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_694_4e2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤は、待って欲しいって……[n]自分で考える時間欲しいって思ってるかもしれないけど",
-   "en": ""
+   "en": "You might want us to wait, Itou... to give you[n]some time to think it over on your own, but..."
   },
   {
    "id": "s2_694_599",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_694_5b9",
@@ -147,14 +147,14 @@
    "box": "sub",
    "jp": "二人とも……ううん[n]私も、多分……待てないんだと思う",
    "whole": "二人とも……ううん。　私も、多分……待てないんだと思う",
-   "en": ""
+   "en": "Neither of them... No, I don't think I can wait, either."
   },
   {
    "id": "s2_694_63c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s2_694_660",
@@ -162,14 +162,14 @@
    "box": "sub",
    "jp": "こんなに不安な気持ちで[n]ずっと待っているなんて、できないんだと思う",
    "whole": "こんなに不安な気持ちで、ずっと待っているなんて、できないんだと思う",
-   "en": ""
+   "en": "I don't think I can just keep waiting,[n]feeling this anxious the whole time."
   },
   {
    "id": "s2_694_6fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_694_729",
@@ -177,49 +177,49 @@
    "box": "sub",
    "jp": "私、伊藤の家のそばの海岸で待ってる[n]中学のとき、みんなで集まってた場所に",
    "whole": "私、伊藤の家のそばの海岸で待ってる。　中学のとき、みんなで集まってた場所に",
-   "en": ""
+   "en": "I'll be at the beach near your place, Itou.[n]Where we all used to hang out in middle school."
   },
   {
    "id": "s2_694_7d4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_694_7e6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤が、もし私のこと好きになれるかもしれないって[n]思ったら……私のこと選んでくれるなら……来て",
-   "en": ""
+   "en": "Itou, if you think you could fall for me... if[n]you're willing to choose me... come see me."
   },
   {
    "id": "s2_694_8b9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_694_8cb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ダメだったら、諦める",
-   "en": ""
+   "en": "If you don't, I'll give up."
   },
   {
    "id": "s2_694_90d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_694_91f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だから……待ってる",
-   "en": ""
+   "en": "So... I'll be waiting."
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あれね",
-   "en": ""
+   "en": "Oh, that."
   },
   {
    "id": "s1_30_10_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　あれね",
-   "en": ""
+   "en": "Ha ha ha. Oh, that."
   },
   {
    "id": "s1_30_40",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_30_68",
@@ -27,28 +27,28 @@
    "box": "sub",
    "jp": "何、深刻そうな顔してんの[next]あ、わかった。　アレでしょ。　何かドロドロな[next]ワイドショー的ヨコレンボってヤツを想像してんでしょ？",
    "whole": "何、深刻そうな顔してんの。　あ、わかった。　アレでしょ。　何かドロドロなワイドショー的ヨコレンボってヤツを想像してんでしょ？",
-   "en": ""
+   "en": "What's with the serious face?[next]Oh, I get it! You're imagining some big, messy...[next]daytime talk show drama where I'm[n]trying to steal you away, aren't you?"
   },
   {
    "id": "s1_30_19e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_30_1c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね、それ誤解だから",
-   "en": ""
+   "en": "Look, you've got it all wrong."
   },
   {
    "id": "s1_30_208",
    "speaker": "誠",
    "box": "sub",
    "jp": "誤解って……？",
-   "en": ""
+   "en": "What do you mean...?"
   },
   {
    "id": "s1_30_23c",
@@ -56,14 +56,14 @@
    "box": "sub",
    "jp": "私が、誠のこと好きとか思ったんでしょ？[next]そりゃ、まあ、友達としては好きだけどね[next]彼氏にしたーい！　とかそーゆー風には思ってないよ",
    "whole": "私が、誠のこと好きとか思ったんでしょ？　そりゃ、まあ、友達としては好きだけどね。　彼氏にしたーい！　とかそーゆー風には思ってないよ",
-   "en": ""
+   "en": "You thought I liked you, didn't you, Makoto?[next]Well, sure, I like you as a friend.[next]But it's not like I'm going, \"I want[n]him to be my boyfriend!\" or anything."
   },
   {
    "id": "s1_30_37c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

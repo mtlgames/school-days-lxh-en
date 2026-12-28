@@ -5,105 +5,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s2_86_42",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もしもし。　桂です",
-   "en": ""
+   "en": "Hello. This is Katsura."
   },
   {
    "id": "s2_86_80",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　どうしたの？",
-   "en": ""
+   "en": "Yeah. What's up?"
   },
   {
    "id": "s2_86_c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……お願いがあって",
-   "en": ""
+   "en": "Um... I have a favor to ask."
   },
   {
    "id": "s2_86_108",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？　相談？　最近休みがちでブランクあるから[n]いい答えが浮かばないかもしれないよ",
-   "en": ""
+   "en": "What is it? Need advice? I've missed a lot[n]of school lately, so I might be a little rusty."
   },
   {
    "id": "s2_86_1bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……相談じゃなくて……お願いなんです",
-   "en": ""
+   "en": "No... It's not advice I need... It's a favor."
   },
   {
    "id": "s2_86_229",
    "speaker": "世界",
    "box": "sub",
    "jp": "お願い……なんだろ？",
-   "en": ""
+   "en": "A favor...? What is it?"
   },
   {
    "id": "s2_86_26b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんに、嫌いって言って下さい",
-   "en": ""
+   "en": "Please tell Makoto-kun you hate him."
   },
   {
    "id": "s2_86_2c1",
    "speaker": "世界",
    "box": "sub",
    "jp": "は……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_86_2eb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのことなんて、何とも思ってないし、[n]好きになられても迷惑だって言って欲しいんですっ！",
-   "en": ""
+   "en": "Tell him you feel nothing for him and it's[n]a nuisance having Makoto-kun like you!"
   },
   {
    "id": "s2_86_3b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょ、ちょっと待ってよ",
-   "en": ""
+   "en": "W-wait a second."
   },
   {
    "id": "s2_86_3fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんが、誠くんに正直に[n]話してくれればいいんですっ",
-   "en": ""
+   "en": "All you have to do is be honest with Makoto-kun, Saionji-san!"
   },
   {
    "id": "s2_86_483",
    "speaker": "世界",
    "box": "sub",
    "jp": "正直って……桂さん、どうしたの？",
-   "en": ""
+   "en": "Be honest...? Katsura-san, what's going on?"
   },
   {
    "id": "s2_86_4dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言って下さい……お願いします！",
-   "en": ""
+   "en": "Please tell him... I'm begging you!"
   },
   {
    "id": "s2_86_533",
    "speaker": "世界",
    "box": "sub",
    "jp": "いきなり、私が誠に、[n]アンタ嫌いって言うのは、ヘンじゃない？",
-   "en": ""
+   "en": "Wouldn't it be weird if I just went up to[n]Makoto and said, \"I hate you\" out of nowhere?"
   },
   {
    "id": "s2_86_5c2",
@@ -111,105 +111,105 @@
    "box": "sub",
    "jp": "ヘンじゃないです。[n]西園寺さん、誠くんのこと好きなんですかっ",
    "whole": "ヘンじゃないです。　西園寺さん、誠くんのこと好きなんですかっ",
-   "en": ""
+   "en": "No, it wouldn't. Saionji-san, do you like Makoto-kun?!"
   },
   {
    "id": "s2_86_653",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、落ち着いてってば",
-   "en": ""
+   "en": "I'm telling you, calm down."
   },
   {
    "id": "s2_86_69d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_6b1",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠と何かあったの？",
-   "en": ""
+   "en": "Did something happen between you and Makoto?"
   },
   {
    "id": "s2_86_6ef",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_703",
    "speaker": "世界",
    "box": "sub",
    "jp": "黙ってちゃ、わかんないよ",
-   "en": ""
+   "en": "I won't know unless you tell me."
   },
   {
    "id": "s2_86_74d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くんが、西園寺さんのことを好きだって",
-   "en": ""
+   "en": "...Makoto-kun said he likes you, Saionji-san."
   },
   {
    "id": "s2_86_7bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……！",
-   "en": ""
+   "en": "What...?!"
   },
   {
    "id": "s2_86_7e9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私とつき合うのは、疲れたって……",
-   "en": ""
+   "en": "He said he's tired of going out with me..."
   },
   {
    "id": "s2_86_843",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_86_869",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……驚いちゃって、何も言えなくて……[n]誠くん、ちょっと疲れてるだけですよね？",
-   "en": ""
+   "en": "I... I was so shocked I couldn't say a word...[n]Makoto-kun's just a little tired, right?"
   },
   {
    "id": "s2_86_91c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、最近誠くんとギクシャクしてたし、[n]それでつい変なこと口走っちゃっただけですよね？",
-   "en": ""
+   "en": "Things have been awkward with Makoto-kun lately,[n]so he just blurted out something silly, right?"
   },
   {
    "id": "s2_86_9db",
    "speaker": "世界",
    "box": "sub",
    "jp": "わからないけど……",
-   "en": ""
+   "en": "I don't know..."
   },
   {
    "id": "s2_86_a19",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが、西園寺さんのこと好きなわけないです！",
-   "en": ""
+   "en": "There's no way Makoto-kun likes you, Saionji-san!"
   },
   {
    "id": "s2_86_a8f",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_aa3",
@@ -217,28 +217,28 @@
    "box": "sub",
    "jp": "西園寺さんだって、そうでしょう？[n]誠くんのこと、好きじゃないですよね？[next]そういう目で見たことないですよね？",
    "whole": "西園寺さんだって、そうでしょう？　誠くんのこと、好きじゃないですよね？　そういう目で見たことないですよね？",
-   "en": ""
+   "en": "You feel the same way, don't you, Saionji-san?[n]You don't like Makoto-kun, do you?[next]You've never thought of him that way, have you?"
   },
   {
    "id": "s2_86_ba2",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_bb6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西…園寺……さん？",
-   "en": ""
+   "en": "Sai...onji...san?"
   },
   {
    "id": "s2_86_bf4",
    "speaker": "世界",
    "box": "sub",
    "jp": "私……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s2_86_c1a",
@@ -261,56 +261,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘……ですよね……？",
-   "en": ""
+   "en": "This can't... be true... can it?"
   },
   {
    "id": "s2_86_c84",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_c98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんも……？",
-   "en": ""
+   "en": "You too, Saionji-san...?"
   },
   {
    "id": "s2_86_cd6",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_cea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのこと……",
-   "en": ""
+   "en": "You like Makoto-kun...?"
   },
   {
    "id": "s2_86_d24",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_86_d38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……そうなんですか？",
-   "en": ""
+   "en": "...Is that it?"
   },
   {
    "id": "s2_86_d7a",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめん",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_86_da8",

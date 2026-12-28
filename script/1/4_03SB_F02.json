@@ -5,90 +5,90 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "I can't."
   },
   {
    "id": "s1_830_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……そうですか",
-   "en": ""
+   "en": "Oh... I see."
   },
   {
    "id": "s1_830_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、クラスの出し物にかかりきりだから",
-   "en": ""
+   "en": "I'll be busy with our class event the whole time."
   },
   {
    "id": "s1_830_ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_830_104",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_830_128",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　そ、それならですね",
-   "en": ""
+   "en": "Oh! W-Well, in that case..."
   },
   {
    "id": "s1_830_176",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_830_196",
    "speaker": "言葉",
    "box": "sub",
    "jp": "後夜祭はどうですか？",
-   "en": ""
+   "en": "How about the after-party?"
   },
   {
    "id": "s1_830_1d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭って、あのキャンプファイヤーみたいに[n]フォークダンス踊るやつだっけ？",
-   "en": ""
+   "en": "The after-party? Is that where we do a[n]folk dance around a campfire or something?"
   },
   {
    "id": "s1_830_281",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　良かったら、一緒に……踊りませんか？",
-   "en": ""
+   "en": "Yes. If you'd like... would you dance with me?"
   },
   {
    "id": "s1_830_2f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_830_567.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure",
    "dup": "s1_830_567"
   },
   {
    "id": "s1_830_567.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "No",
    "dup": "s1_830_567"
   }
  ]

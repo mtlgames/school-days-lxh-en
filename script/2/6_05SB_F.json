@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_745_24",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おはようございますっ！",
-   "en": ""
+   "en": "Good morning!"
   },
   {
    "id": "s2_745_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん。　おはよう",
-   "en": ""
+   "en": "Oh... Yeah. Morning."
   },
   {
    "id": "s2_745_b0",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "すっごい寒い日ですよね。[n]雪が降りそうって、天気予報で言ってました",
    "whole": "すっごい寒い日ですよね。　雪が降りそうって、天気予報で言ってました",
-   "en": ""
+   "en": "It's so cold today, isn't it? The[n]weather forecast said it might snow."
   },
   {
    "id": "s2_745_14d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_745_16f",
@@ -42,42 +42,42 @@
    "box": "sub",
    "jp": "雪が降ったら、すっごくロマンチックですよね！[n]…最高のイブになっちゃうんだろうなあ",
    "whole": "雪が降ったら、すっごくロマンチックですよね！　…最高のイブになっちゃうんだろうなあ",
-   "en": ""
+   "en": "Wouldn't it be so romantic if it snowed?[n]...It'd be the best Christmas Eve ever!"
   },
   {
    "id": "s2_745_22c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, it would."
   },
   {
    "id": "s2_745_256",
    "speaker": "言葉",
    "box": "sub",
    "jp": "雪が降らなくても、最高のイブですけど",
-   "en": ""
+   "en": "Of course, it'll be the best Christmas[n]Eve ever even if it doesn't snow."
   },
   {
    "id": "s2_745_2b8",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_745_2da",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、西園寺さんも、よいクリスマスを！",
-   "en": ""
+   "en": "Well, you have a merry Christmas too, Saionji-san!"
   },
   {
    "id": "s2_745_340",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_462_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s1_462_50",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_462_72",
    "speaker": "",
    "box": "sub",
    "jp": "う……マズい……か？",
-   "en": ""
+   "en": "Uh... Am I in trouble...?"
   },
   {
    "id": "s1_462_b0",
@@ -34,28 +34,28 @@
    "box": "sub",
    "jp": "おーい。　１年の誰か[next]こっちの搬入手伝ってくれない？",
    "whole": "おーい。　１年の誰か、こっちの搬入手伝ってくれない？",
-   "en": ""
+   "en": "Hey! Can one of you first-years[next]give us a hand carrying this stuff in?"
   },
   {
    "id": "s1_462_14a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ！　はーいっ",
-   "en": ""
+   "en": "Oh! I'll do it!"
   },
   {
    "id": "s1_462_182",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_462_1ac",
    "speaker": "刹那",
    "box": "sub",
    "jp": "む。　逃げた……",
-   "en": ""
+   "en": "Hmph. He ran off..."
   }
  ]
 }

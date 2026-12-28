@@ -5,125 +5,125 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_314_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_314_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_314_6c",
    "speaker": "世界",
    "box": "sub",
    "jp": "いつ言うの？",
-   "en": ""
+   "en": "When are you gonna tell her?"
   },
   {
    "id": "s1_314_9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うるさいな。　すぐだよ",
-   "en": ""
+   "en": "G-Get off my back. In a minute."
   },
   {
    "id": "s1_314_ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？　すぐって？",
-   "en": ""
+   "en": "Huh? What's in a minute?"
   },
   {
    "id": "s1_314_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "わわわ。　何でもない",
-   "en": ""
+   "en": "Whoa, whoa, whoa! Nothing!"
   },
   {
    "id": "s1_314_168",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_314_192",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_314_1a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの。　誠くん",
-   "en": ""
+   "en": "U-Um, Makoto-kun?"
   },
   {
    "id": "s1_314_1e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "Wh-What?"
   },
   {
    "id": "s1_314_20a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どう……ですか？",
-   "en": ""
+   "en": "What do you... think?"
   },
   {
    "id": "s1_314_244",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？　どうって……",
-   "en": ""
+   "en": "Huh? What do I think...?"
   },
   {
    "id": "s1_314_284",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_314_298",
    "speaker": "",
    "box": "sub",
    "jp": "な、なんだ？　どうって……どういうことだよ……",
-   "en": ""
+   "en": "Wh-What? What do I think... What's she talking about...?"
   },
   {
    "id": "s1_314_30a",
    "speaker": "",
    "box": "sub",
    "jp": "ええと……そうだな……",
-   "en": ""
+   "en": "Um... Let's see..."
   },
   {
    "id": "s1_314_56a.0",
    "box": "choice",
    "jp": "綺麗だ",
-   "en": "",
+   "en": "You're beautiful.",
    "dup": "s1_314_56a"
   },
   {
    "id": "s1_314_56a.1",
    "box": "choice",
    "jp": "レモネードおいしいね",
-   "en": "",
+   "en": "This lemonade's good.",
    "dup": "s1_314_56a"
   }
  ]

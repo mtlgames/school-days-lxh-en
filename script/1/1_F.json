@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s1_16_30",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、誠？",
-   "en": ""
+   "en": "Oh, Makoto?"
   },
   {
    "id": "s1_16_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_16_7a",
    "speaker": "世界",
    "box": "sub",
    "jp": "聞いて聞いて",
-   "en": ""
+   "en": "Hey, listen to this!"
   },
   {
    "id": "s1_16_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_16_cc",
@@ -41,140 +41,140 @@
    "box": "sub",
    "jp": "明日、桂さんとね[n]お昼一緒に食べようってことになったんだ",
    "whole": "明日、桂さんとね、お昼一緒に食べようってことになったんだ",
-   "en": ""
+   "en": "Katsura-san and I are gonna have lunch together tomorrow!"
   },
   {
    "id": "s1_16_155",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_16_175",
    "speaker": "世界",
    "box": "sub",
    "jp": "いつも二人でお昼食べてる屋上。　あそこ！",
-   "en": ""
+   "en": "You know the roof, where we always[n]eat lunch together? Right there!"
   },
   {
    "id": "s1_16_1df",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　あそこか……いいんじゃないか",
-   "en": ""
+   "en": "Oh, up there... Sounds good to me."
   },
   {
    "id": "s1_16_23f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　気持ちよさそうだし、絶対最高だって",
-   "en": ""
+   "en": "Yeah. It looks so nice up there. It's gonna be great!"
   },
   {
    "id": "s1_16_2ad",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、俺は学食にでも行って…",
-   "en": ""
+   "en": "Guess I'll go eat in the cafeteria or something..."
   },
   {
    "id": "s1_16_2fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ！？　何言ってんの。　誠も来るんだよ",
-   "en": ""
+   "en": "Huh?! What are you talking[n]about? You're coming too, Makoto!"
   },
   {
    "id": "s1_16_367",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_16_387",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんに、三人で食べようって言ってあるから",
-   "en": ""
+   "en": "I already asked Katsura-san if the[n]three of us could eat together."
   },
   {
    "id": "s1_16_3f5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょ、ちょ、ちょっと待って！",
-   "en": ""
+   "en": "W-W-Wait a minute!"
   },
   {
    "id": "s1_16_445",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_16_467",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、一緒に食べるの？",
-   "en": ""
+   "en": "I'm eating with you guys, too?"
   },
   {
    "id": "s1_16_4ab",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_16_4cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂と、世界と？",
-   "en": ""
+   "en": "With Katsura and you, Sekai?"
   },
   {
    "id": "s1_16_501",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうよ",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_16_527",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ダメ",
-   "en": ""
+   "en": "...I can't."
   },
   {
    "id": "s1_16_54f",
    "speaker": "世界",
    "box": "sub",
    "jp": "はいっ！？",
-   "en": ""
+   "en": "Excuse me?!"
   },
   {
    "id": "s1_16_57d",
    "speaker": "誠",
    "box": "sub",
    "jp": "心の準備が出来てない",
-   "en": ""
+   "en": "I'm not ready for this."
   },
   {
    "id": "s1_16_5bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ぉ！",
-   "en": ""
+   "en": "Makoto!"
   },
   {
    "id": "s1_16_5e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "想像するだけで、足がガクガクしてきちゃうから、無理",
-   "en": ""
+   "en": "My knees start shaking just thinking about it. I can't do it."
   },
   {
    "id": "s1_16_65f",
@@ -182,112 +182,112 @@
    "box": "sub",
    "jp": "何言ってんのよ[n]そんなこと言ったら、一生つきあえないでしょ！",
    "whole": "何言ってんのよ。　そんなこと言ったら、一生つきあえないでしょ！",
-   "en": ""
+   "en": "What are you talking about? You'll never[n]get to go out with her at this rate!"
   },
   {
    "id": "s1_16_6f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いい。　一生遠くから眺めてる",
-   "en": ""
+   "en": "...That's fine. I'll just watch her from[n]a distance for the rest of my life."
   },
   {
    "id": "s1_16_74a",
    "speaker": "世界",
    "box": "sub",
    "jp": "冗談でしょ？",
-   "en": ""
+   "en": "You're kidding, right?"
   },
   {
    "id": "s1_16_77c",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや。　本気で",
-   "en": ""
+   "en": "No. I'm serious."
   },
   {
    "id": "s1_16_7b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいから、来なさい",
-   "en": ""
+   "en": "Just show up, okay?"
   },
   {
    "id": "s1_16_7ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "無理無理",
-   "en": ""
+   "en": "No way, no way."
   },
   {
    "id": "s1_16_816",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠！",
-   "en": ""
+   "en": "Makoto!"
   },
   {
    "id": "s1_16_838",
    "speaker": "誠",
    "box": "sub",
    "jp": "無理無理無理無理",
-   "en": ""
+   "en": "No way, no way, no way, no way!"
   },
   {
    "id": "s1_16_870",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_16_884",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界？",
-   "en": ""
+   "en": "...Sekai?"
   },
   {
    "id": "s1_16_8b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "いくじなし！　バカ！　死ね！",
-   "en": ""
+   "en": "You chicken! You idiot! Drop dead!"
   },
   {
    "id": "s1_16_902",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぐ……死ねまで言うか、フツー",
-   "en": ""
+   "en": "Ugh... Did she really have to go as far as \"drop dead\"?"
   },
   {
    "id": "s1_16_952",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……メール",
-   "en": ""
+   "en": "Oh... A text."
   },
   {
    "id": "s1_16_982",
    "speaker": "誠",
    "box": "sub",
    "jp": "さま付けかよ",
-   "en": ""
+   "en": "What's with the -sama?"
   },
   {
    "id": "s1_16_9b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ。　明日、か",
-   "en": ""
+   "en": "Man... Tomorrow, huh?"
   },
   {
    "id": "s1_16_9ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "急すぎだよ",
-   "en": ""
+   "en": "That's way too soon."
   }
  ]
 }

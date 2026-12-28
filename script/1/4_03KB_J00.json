@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……はぁ……",
-   "en": ""
+   "en": "Hah... Hah..."
   },
   {
    "id": "s1_621_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_621_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かに、こっちに……",
-   "en": ""
+   "en": "I could've sworn she came this way..."
   },
   {
    "id": "s1_621_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "向こうの校舎に行ったのかな……？",
-   "en": ""
+   "en": "Maybe she went over to the other building...?"
   }
  ]
 }

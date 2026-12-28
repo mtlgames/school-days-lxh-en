@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "えと……じゅ、授業始まっちゃいますよ",
-   "en": ""
+   "en": "Um... C-class is about to start."
   },
   {
    "id": "s1_54_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……やば",
-   "en": ""
+   "en": "Oh... crap."
   },
   {
    "id": "s1_54_9e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "行きましょう",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_54_d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

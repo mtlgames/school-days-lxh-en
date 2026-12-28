@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "……おはようございます",
-   "en": ""
+   "en": "...Good morning."
   },
   {
    "id": "s1_163_54",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_163_67",
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_163_8d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_163_a0",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "あっ。　今日なんだけど[n]放課後、空いてるかな？　俺っ",
    "whole": "あっ。　今日なんだけど、放課後、空いてるかな？　俺っ",
-   "en": ""
+   "en": "Oh, about today... Are you free after school? I—"
   },
   {
    "id": "s1_163_11d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日、委員会ですから",
-   "en": ""
+   "en": "I have a committee meeting today."
   },
   {
    "id": "s1_163_15d",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……そう",
-   "en": ""
+   "en": "Oh... Okay."
   }
  ]
 }

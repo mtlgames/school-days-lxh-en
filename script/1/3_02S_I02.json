@@ -21,7 +21,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_321_7c",
@@ -29,14 +29,14 @@
    "box": "sub",
    "jp": "……ちょっと、甘過ぎかなーなんて[n]私も思ったんですけど",
    "whole": "……ちょっと、甘過ぎかなーなんて、私も思ったんですけど",
-   "en": ""
+   "en": "...I thought it might be a little too sweet, too."
   },
   {
    "id": "s1_321_101",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_321_115",
@@ -44,28 +44,28 @@
    "box": "sub",
    "jp": "お母さんが、このくらいのほうがいいって言うし[n]私も初めてだったから……",
    "whole": "お母さんが、このくらいのほうがいいって言うし、私も初めてだったから……",
-   "en": ""
+   "en": "But Mom said it was better this sweet,[n]and it was my first time making it, so..."
   },
   {
    "id": "s1_321_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　そ、そっか。　レモネードのこと……[next]あ、あのっ",
-   "en": ""
+   "en": "N-No. Oh, r-right. You meant the lemonade...[next]U-Um, wait!"
   },
   {
    "id": "s1_321_256",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいんです。　また……今度ちゃんと……",
-   "en": ""
+   "en": "It's all right. I'll... get it right next time..."
   },
   {
    "id": "s1_321_2bc",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

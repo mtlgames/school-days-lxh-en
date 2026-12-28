@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁ……",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "s1_392_26",
@@ -13,28 +13,28 @@
    "box": "sub",
    "jp": "また、あくび[next]自分で、この時間には出ようって言った癖に",
    "whole": "また、あくび。　自分で、この時間には出ようって言った癖に",
-   "en": ""
+   "en": "Yawning again?[next]You're the one who said we should leave this early."
   },
   {
    "id": "s1_392_c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー…そんなこと言っても、眠いのは眠い",
-   "en": ""
+   "en": "Mmm... Well, I can't help it if I'm sleepy."
   },
   {
    "id": "s1_392_124",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだよね",
-   "en": ""
+   "en": "Yeah, I guess."
   },
   {
    "id": "s1_392_152",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦には、俺からも何か言っておいたほうがいいのかな",
-   "en": ""
+   "en": "Should I say something to Kiyoura, too?"
   },
   {
    "id": "s1_392_1ce",
@@ -42,98 +42,98 @@
    "box": "sub",
    "jp": "わーっ。　だ、ダメっ[next]私から言ってあるから、大丈夫",
    "whole": "わーっ。　だ、ダメっ。　私から言ってあるから、大丈夫",
-   "en": ""
+   "en": "Whoa! D-Don't![next]I already told her, so it's fine."
   },
   {
    "id": "s1_392_260",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？",
-   "en": ""
+   "en": "You sure?"
   },
   {
    "id": "s1_392_288",
    "speaker": "世界",
    "box": "sub",
    "jp": "誤解されたら困るでしょ",
-   "en": ""
+   "en": "You wouldn't want her getting the wrong idea, would you?"
   },
   {
    "id": "s1_392_2ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "誤解？",
-   "en": ""
+   "en": "The wrong idea?"
   },
   {
    "id": "s1_392_2f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうでなくても、私たちが[n]つき合ってるんじゃないかって疑ってるのに",
-   "en": ""
+   "en": "She already suspects we're dating as it is."
   },
   {
    "id": "s1_392_38d",
    "speaker": "誠",
    "box": "sub",
    "jp": "それ、誤解？",
-   "en": ""
+   "en": "Is she wrong?"
   },
   {
    "id": "s1_392_3bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "…もう、誤解じゃないのかな",
-   "en": ""
+   "en": "...Maybe she's not wrong anymore."
   },
   {
    "id": "s1_392_40b",
    "speaker": "誠",
    "box": "sub",
    "jp": "誤解じゃないだろ",
-   "en": ""
+   "en": "She's not wrong."
   },
   {
    "id": "s1_392_443",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_392_457",
    "speaker": "誠",
    "box": "sub",
    "jp": "…世界？",
-   "en": ""
+   "en": "...Sekai?"
   },
   {
    "id": "s1_392_47f",
    "speaker": "世界",
    "box": "sub",
    "jp": "誤解にしておかないと困るよ",
-   "en": ""
+   "en": "We have to let her think she's wrong."
   },
   {
    "id": "s1_392_4cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s1_392_4f9",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃないと、桂さんが……",
-   "en": ""
+   "en": "Because otherwise, Katsura-san..."
   },
   {
    "id": "s1_392_543",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

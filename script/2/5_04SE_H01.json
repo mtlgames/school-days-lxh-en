@@ -5,119 +5,119 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、七海",
-   "en": ""
+   "en": "Hey, Nanami."
   },
   {
    "id": "s2_363_3e",
    "speaker": "七海",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_363_60",
    "speaker": "世界",
    "box": "sub",
    "jp": "４組の……加藤さんって知ってる？",
-   "en": ""
+   "en": "Do you know... Katou-san in Class 4?"
   },
   {
    "id": "s2_363_ba",
    "speaker": "七海",
    "box": "sub",
    "jp": "知ってるよ。　同じ女バスだし",
-   "en": ""
+   "en": "Yeah. We're both on the girls' basketball team."
   },
   {
    "id": "s2_363_10c",
    "speaker": "世界",
    "box": "sub",
    "jp": "…どんな人？",
-   "en": ""
+   "en": "...What's she like?"
   },
   {
    "id": "s2_363_13e",
    "speaker": "七海",
    "box": "sub",
    "jp": "どんなって、いいやつだよ。　仕切りたがるから[n]４組女子だとまとめ役っぽい子だし……おーい。　乙女",
-   "en": ""
+   "en": "What's she like? She's nice. Likes to take charge, so[n]she kinda leads the girls in Class 4... Hey, Otome!"
   },
   {
    "id": "s2_363_215",
    "speaker": "世界",
    "box": "sub",
    "jp": "わわ。　呼ばなくていいって",
-   "en": ""
+   "en": "W-Wait! You don't have to call her over!"
   },
   {
    "id": "s2_363_263",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_363_285",
    "speaker": "七海",
    "box": "sub",
    "jp": "こいつが、加藤乙女",
-   "en": ""
+   "en": "This is Otome Katou."
   },
   {
    "id": "s2_363_2c3",
    "speaker": "世界",
    "box": "sub",
    "jp": "えと……こんにちわ",
-   "en": ""
+   "en": "Um... Hi."
   },
   {
    "id": "s2_363_301",
    "speaker": "乙女",
    "box": "sub",
    "jp": "こんにちわ……あ、昨日お昼に会ってる子だ",
-   "en": ""
+   "en": "Hi... Oh, you're the girl I met at lunch yesterday."
   },
   {
    "id": "s2_363_36b",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, you met?"
   },
   {
    "id": "s2_363_399",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤と一緒にご飯食べてたよね？",
-   "en": ""
+   "en": "You were eating lunch with Itou, right?"
   },
   {
    "id": "s2_363_3ef",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Yes."
   },
   {
    "id": "s2_363_41d",
    "speaker": "七海",
    "box": "sub",
    "jp": "何？　乙女、伊藤の知り合い？",
-   "en": ""
+   "en": "Wait, Otome, you know Itou?"
   },
   {
    "id": "s2_363_46f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "遊び仲間だったよ",
-   "en": ""
+   "en": "We used to hang out."
   },
   {
    "id": "s2_363_4a9",
    "speaker": "七海",
    "box": "sub",
    "jp": "あー、女バスが忙しくて一緒に遊ばなくなったクチ？",
-   "en": ""
+   "en": "Oh, did you get too busy with basketball[n]to hang out with him anymore?"
   },
   {
    "id": "s2_363_523",
@@ -125,7 +125,7 @@
    "box": "sub",
    "jp": "それもあるけど、中学のころの面子って[n]進学するとなかなか集まれないから",
    "whole": "それもあるけど、中学のころの面子って、進学するとなかなか集まれないから",
-   "en": ""
+   "en": "That's part of it, but it's hard to get the old[n]middle school crowd together once you move on."
   },
   {
    "id": "s2_363_5c8",
@@ -133,14 +133,14 @@
    "box": "sub",
    "jp": "あー。　それある！[next]私も原巳中のときのバレー部の連中と[n]全然連絡取ってないもん",
    "whole": "あー。　それある！　私も原巳中のときのバレー部の連中と全然連絡取ってないもん",
-   "en": ""
+   "en": "Oh, I know what you mean![next]I haven't kept in touch with anyone from my[n]volleyball team at Harami Middle School either."
   },
   {
    "id": "s2_363_68d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "七海は、原巳中で唯一のスポーツ進学じゃない",
-   "en": ""
+   "en": "Nanami, you were the only one at Harami Middle[n]School who got in on sports, weren't you?"
   },
   {
    "id": "s2_363_6fb",
@@ -148,84 +148,84 @@
    "box": "sub",
    "jp": "そんなの、友情に関係ないじゃん[n]あーあ。　寂しいよ。　元チームメイトたちよ……",
    "whole": "そんなの、友情に関係ないじゃん。　あーあ。　寂しいよ。　元チームメイトたちよ……",
-   "en": ""
+   "en": "What's that got to do with friendship?[n]Aw, I miss you guys, my old teammates..."
   },
   {
    "id": "s2_363_7b2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "それより、今日の部活のメニュー聞いた？",
-   "en": ""
+   "en": "Anyway, did you hear what we've[n]got lined up for practice today?"
   },
   {
    "id": "s2_363_818",
    "speaker": "七海",
    "box": "sub",
    "jp": "聞いた聞いた。　アレ何？　鬼過ぎだよー",
-   "en": ""
+   "en": "Yeah, I heard! What's up with that? That's brutal!"
   },
   {
    "id": "s2_363_87e",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s2_363_8a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "見てました",
-   "en": ""
+   "en": "I saw it all."
   },
   {
    "id": "s2_363_8d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_363_900",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さん。　流石、彼女の貫禄って感じでしたね",
-   "en": ""
+   "en": "Katou-san. She certainly had the[n]confidence of a girlfriend, didn't she?"
   },
   {
    "id": "s2_363_972",
    "speaker": "世界",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_363_99c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんとつき合うようになってから、前にもまして[n]明るくなっていて……クラスでも敵うモノなしですよ",
-   "en": ""
+   "en": "She's even perkier since she started dating[n]Makoto-kun... No one in class can touch her."
   },
   {
    "id": "s2_363_a73",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, really..."
   },
   {
    "id": "s2_363_aa9",
    "speaker": "世界",
    "box": "sub",
    "jp": "加藤さん……可愛いよね",
-   "en": ""
+   "en": "Katou-san's... cute, isn't she?"
   },
   {
    "id": "s2_363_aef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……そうですか？",
-   "en": ""
+   "en": "Huh... You think so?"
   },
   {
    "id": "s2_363_b2d",
@@ -233,35 +233,35 @@
    "box": "sub",
    "jp": "うん……バスケやってるからスラっとしてるし[n]誠と横に並ぶと同じくらいかな……[next]お似合いだよね……",
    "whole": "うん……バスケやってるからスラっとしてるし、誠と横に並ぶと同じくらいかな……お似合いだよね……",
-   "en": ""
+   "en": "Yeah... She's tall and slim from playing[n]basketball. About as tall as Makoto, I guess...[next]They look good together, don't they..."
   },
   {
    "id": "s2_363_c16",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないですよ",
-   "en": ""
+   "en": "No, they don't."
   },
   {
    "id": "s2_363_c58",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかな……",
-   "en": ""
+   "en": "You think...?"
   },
   {
    "id": "s2_363_c8a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さんなんて、ダメです",
-   "en": ""
+   "en": "Katou-san's no good for him."
   },
   {
    "id": "s2_363_cd4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_774_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、学祭終わるね……",
-   "en": ""
+   "en": "The festival's almost over..."
   },
   {
    "id": "s1_774_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "マズったな",
-   "en": ""
+   "en": "I messed up."
   },
   {
    "id": "s1_774_aa",
@@ -27,63 +27,63 @@
    "box": "sub",
    "jp": "それじゃ、私戻るね[n]誠は、ゆっくり回ってきていいよ",
    "whole": "それじゃ、私戻るね。　誠は、ゆっくり回ってきていいよ",
-   "en": ""
+   "en": "Well, I'm heading back. Take your time looking around, Makoto."
   },
   {
    "id": "s1_774_129",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？　俺も戻っても……",
-   "en": ""
+   "en": "You sure? I could head back too..."
   },
   {
    "id": "s1_774_175",
    "speaker": "世界",
    "box": "sub",
    "jp": "大丈夫。　あっ。　後夜祭は、つき合ってね",
-   "en": ""
+   "en": "It's fine. Oh! Come to the after-party with me, okay?"
   },
   {
    "id": "s1_774_1df",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭って、フォークダンスだっけ？",
-   "en": ""
+   "en": "The after-party's where they do the folk dance, right?"
   },
   {
    "id": "s1_774_23b",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Right."
   },
   {
    "id": "s1_774_25d",
    "speaker": "誠",
    "box": "sub",
    "jp": "フォークダンスねえ……なんか面倒そう",
-   "en": ""
+   "en": "A folk dance, huh... Sounds like a pain."
   },
   {
    "id": "s1_774_2bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "面倒でも来て",
-   "en": ""
+   "en": "Come anyway."
   },
   {
    "id": "s1_774_2ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "何かあるの？",
-   "en": ""
+   "en": "What's so special about it?"
   },
   {
    "id": "s1_774_31f",
    "speaker": "世界",
    "box": "sub",
    "jp": "後夜祭のフォークダンスは、意味があるんだから",
-   "en": ""
+   "en": "The folk dance at the after-party means something, you know."
   },
   {
    "id": "s1_774_391",
@@ -91,7 +91,7 @@
    "box": "sub",
    "jp": "意味？[next]後夜祭で踊ったカップルは別れないとかそういう？",
    "whole": "意味？　後夜祭で踊ったカップルは別れないとかそういう？",
-   "en": ""
+   "en": "Like what?[next]Couples who dance together at the[n]after-party never break up or something?"
   },
   {
    "id": "s1_774_427",
@@ -99,28 +99,28 @@
    "box": "sub",
    "jp": "それもあるけど[next]後夜祭は、恋人たちのお披露目みたいなものなの",
    "whole": "それもあるけど。　後夜祭は、恋人たちのお披露目みたいなものなの",
-   "en": ""
+   "en": "Well, there's that too.[next]But the after-party's kind of where couples go public."
   },
   {
    "id": "s1_774_4cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "お披露目って……",
-   "en": ""
+   "en": "Go public...?"
   },
   {
    "id": "s1_774_505",
    "speaker": "世界",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_774_52f",
    "speaker": "誠",
    "box": "sub",
    "jp": "学校中に、俺たちがつき合ってるって宣言するってこと？",
-   "en": ""
+   "en": "You mean telling the whole school we're dating?"
   },
   {
    "id": "s1_774_5af",
@@ -128,34 +128,34 @@
    "box": "sub",
    "jp": "したい[next]すごくわがままで身勝手な考えだけど……[n]私の心の中じゃ、まだ誠は……",
    "whole": "したい。　すごくわがままで身勝手な考えだけど……私の心の中じゃ、まだ誠は……",
-   "en": ""
+   "en": "I want to.[next]I know it's really selfish of me... but deep[n]down, Makoto, I still feel like you're..."
   },
   {
    "id": "s1_774_672",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_774_684",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、お願いっ！　私、誠と本当の恋人になりたい",
-   "en": ""
+   "en": "So please! I want us to be a real couple, Makoto."
   },
   {
    "id": "s1_774_be0.0",
    "box": "choice",
    "jp": "わかった",
-   "en": "",
+   "en": "Okay.",
    "dup": "s1_774_be0"
   },
   {
    "id": "s1_774_be0.1",
    "box": "choice",
    "jp": "考えておくよ",
-   "en": "",
+   "en": "I'll think about it.",
    "dup": "s1_774_be0"
   }
  ]

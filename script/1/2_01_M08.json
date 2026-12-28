@@ -5,14 +5,14 @@
    "speaker": "",
    "box": "sub",
    "jp": "やっぱり……別れ話かな……",
-   "en": ""
+   "en": "So... is she going to break up with me after all...?"
   },
   {
    "id": "s1_97_5a",
    "speaker": "",
    "box": "sub",
    "jp": "でも、また電話していいなんて言ってたし……",
-   "en": ""
+   "en": "But she said I could call her again..."
   },
   {
    "id": "s1_97_c4",
@@ -20,49 +20,49 @@
    "box": "sub",
    "jp": "いやいや！　つまりあれだ[n]いいお友達でいましょうっていう……",
    "whole": "いやいや！　つまりあれだ。　いいお友達でいましょうっていう……",
-   "en": ""
+   "en": "No, no! That's what she meant! The[n]whole \"Let's stay good friends\" thing..."
   },
   {
    "id": "s1_97_153",
    "speaker": "言葉",
    "box": "sub",
    "jp": "実は、昨日言いたかったのはですね……",
-   "en": ""
+   "en": "What I wanted to tell you yesterday was..."
   },
   {
    "id": "s1_97_1b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "わー！　わー！　き、聞きたくないっ！",
-   "en": ""
+   "en": "Ahh! Ahh! I-I don't wanna hear it!"
   },
   {
    "id": "s1_97_215",
    "speaker": "言葉",
    "box": "log",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_97_22f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そりゃ、デートじゃ退屈させたかもしれないけど……[n]いきなり、そんな別れ話なんて……っ",
-   "en": ""
+   "en": "Sure, maybe I bored you on our date... but[n]to just break up with me out of nowhere—!"
   },
   {
    "id": "s1_97_2ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……別れ……？",
-   "en": ""
+   "en": "Huh... Break up...?"
   },
   {
    "id": "s1_97_326",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……違う？",
-   "en": ""
+   "en": "Oh... That's not it?"
   },
   {
    "id": "s1_97_356",
@@ -70,105 +70,105 @@
    "box": "sub",
    "jp": "私、ただ……私も西園寺さんみたく[n]伊藤くんのこと名前で呼びたいって",
    "whole": "私、ただ……私も西園寺さんみたく、伊藤くんのこと名前で呼びたいって",
-   "en": ""
+   "en": "I just... I want to call you by your first[n]name too, Itou-kun, like Saionji-san does."
   },
   {
    "id": "s1_97_3f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "名前……？",
-   "en": ""
+   "en": "My first name...?"
   },
   {
    "id": "s1_97_41f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ダメ、ですか？",
-   "en": ""
+   "en": "...Would that be wrong?"
   },
   {
    "id": "s1_97_45d",
    "speaker": "誠",
    "box": "sub",
    "jp": "名前って、つまり、世界みたく、誠って？",
-   "en": ""
+   "en": "You mean you want to call me Makoto, like Sekai does?"
   },
   {
    "id": "s1_97_4c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……な、なんだ。　俺はてっきり……[next]いいよ。　俺も、名前で呼んでいい？",
-   "en": ""
+   "en": "Ha ha... Oh, i-is that all? I was sure you were gonna...[next]Sure. Can I call you by your first name, too?"
   },
   {
    "id": "s1_97_57d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_97_59f",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、名前で呼ぶよ……言葉",
-   "en": ""
+   "en": "Then I'll call you by your first name... Kotonoha."
   },
   {
    "id": "s1_97_5eb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい。　誠くん",
-   "en": ""
+   "en": "Y-Yes. Makoto-kun."
   },
   {
    "id": "s1_97_629",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、君もなくていいよ",
-   "en": ""
+   "en": "Oh, you can drop the -kun, too."
   },
   {
    "id": "s1_97_66d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえ……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "s1_97_69f",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、ついててもいいけど",
-   "en": ""
+   "en": "Well, you can keep it if you want."
   },
   {
    "id": "s1_97_6e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_97_709",
    "speaker": "誠",
    "box": "sub",
    "jp": "誠くんか……なんだか、照れくさいな",
-   "en": ""
+   "en": "Makoto-kun, huh... It's kinda embarrassing."
   },
   {
    "id": "s1_97_709_log",
    "speaker": "誠",
    "box": "log",
    "jp": "誠くんか……なんだか、照れくさいな。　はは……",
-   "en": ""
+   "en": "Makoto-kun, huh... It's kinda embarrassing. Ha ha..."
   },
   {
    "id": "s1_97_771",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hee hee."
   }
  ]
 }

@@ -5,7 +5,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "s1_84_42",
@@ -13,63 +13,63 @@
    "box": "sub",
    "jp": "いいって[next]俺が誤解させることを言ったのが悪いんだし……[next]それに、元々俺が原因だから",
    "whole": "いいって。　俺が誤解させることを言ったのが悪いんだし……それに、元々俺が原因だから",
-   "en": ""
+   "en": "It's okay.[next]It's my fault for saying something[n]that gave you the wrong idea...[next]Besides, I'm the one who caused all this in the first place."
   },
   {
    "id": "s1_84_122",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_84_14c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、いいって",
-   "en": ""
+   "en": "I told you, it's okay."
   },
   {
    "id": "s1_84_184",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thank you."
   },
   {
    "id": "s1_84_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "ところで……",
-   "en": ""
+   "en": "By the way..."
   },
   {
    "id": "s1_84_1ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_84_210",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日も、委員会？",
-   "en": ""
+   "en": "Another committee meeting today?"
   },
   {
    "id": "s1_84_248",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　今日、明日は委員会はないですよ",
-   "en": ""
+   "en": "No. We don't have a meeting today or tomorrow."
   },
   {
    "id": "s1_84_2ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう。　じゃあ……",
-   "en": ""
+   "en": "Oh. Then..."
   }
  ]
 }

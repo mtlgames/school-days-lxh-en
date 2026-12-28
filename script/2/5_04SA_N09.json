@@ -5,133 +5,133 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "おぉっ。　すごいな",
-   "en": ""
+   "en": "Whoa! This is amazing!"
   },
   {
    "id": "s2_220_4e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "流水プールに、ウォータースライダー……[n]色んなプールがいっぱいありますね",
-   "en": ""
+   "en": "A lazy river, a water slide... There[n]are so many different pools here!"
   },
   {
    "id": "s2_220_f5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よーしっ。　どこから行こうか",
-   "en": ""
+   "en": "All right! Where do we start?"
   },
   {
    "id": "s2_220_147",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、ウォータースライダーが",
-   "en": ""
+   "en": "I'd like to try the water slide..."
   },
   {
    "id": "s2_220_195",
    "speaker": "泰介",
    "box": "sub",
    "jp": "それから行こう！",
-   "en": ""
+   "en": "Let's do that first!"
   },
   {
    "id": "s2_220_1cf",
    "speaker": "光",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_1e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、泰介",
-   "en": ""
+   "en": "Hey, Taisuke."
   },
   {
    "id": "s2_220_20d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_220_22f",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、ちょっと言葉と話あるんだけど",
-   "en": ""
+   "en": "I need to talk to Kotonoha for a minute."
   },
   {
    "id": "s2_220_287",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_220_2a9",
    "speaker": "誠",
    "box": "sub",
    "jp": "後から追いつくからさ、黒田と先行っててくれないか？",
-   "en": ""
+   "en": "Could you go on ahead with Kuroda? We'll catch up later."
   },
   {
    "id": "s2_220_325",
    "speaker": "泰介",
    "box": "sub",
    "jp": "西園寺のことか？",
-   "en": ""
+   "en": "Is it about Saionji?"
   },
   {
    "id": "s2_220_35f",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……それもあるけど、色々な",
-   "en": ""
+   "en": "Uh... That too, but there's other stuff."
   },
   {
    "id": "s2_220_3b3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そっか。　じゃ、ゆっくり回ってるから、追いつけよ",
-   "en": ""
+   "en": "Gotcha. Well, we'll take our time, so catch up with us, okay?"
   },
   {
    "id": "s2_220_42d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_220_44d",
    "speaker": "誠",
    "box": "sub",
    "jp": "がんばれ！",
-   "en": ""
+   "en": "Good luck!"
   },
   {
    "id": "s2_220_479",
    "speaker": "光",
    "box": "sub",
    "jp": "う、うん。　ありがと！",
-   "en": ""
+   "en": "Y-Yeah. Thanks!"
   },
   {
    "id": "s2_220_4bd",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_4d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田……って、アイツ黒田っていうんだけどさ",
-   "en": ""
+   "en": "Kuroda... That's her name, by the way. Kuroda."
   },
   {
    "id": "s2_220_53d",
@@ -139,21 +139,21 @@
    "box": "sub",
    "jp": "さっき、澤永さんから紹介されました。[n]澤永さんと同じ中学出身なんですよね",
    "whole": "さっき、澤永さんから紹介されました。　澤永さんと同じ中学出身なんですよね",
-   "en": ""
+   "en": "Sawanaga-san introduced us earlier. She went to[n]the same middle school as Sawanaga-san, right?"
   },
   {
    "id": "s2_220_5e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう。　それで、黒田は泰介のこと[n]ずっと見てて……だから、応援したいと思って",
-   "en": ""
+   "en": "Yeah. And Kuroda's had her eye on Taisuke[n]all this time... so I wanna help her out."
   },
   {
    "id": "s2_220_693",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……そうなんですか",
-   "en": ""
+   "en": "Oh... I see."
   },
   {
    "id": "s2_220_6d5",
@@ -161,77 +161,77 @@
    "box": "sub",
    "jp": "だから、俺らは邪魔しないように[n]追いつくふりして、のんびり休憩してよう。[next]下手に歩き回って、ばったり会うのも困るし",
    "whole": "だから、俺らは邪魔しないように、追いつくふりして、のんびり休憩してよう。　下手に歩き回って、ばったり会うのも困るし",
-   "en": ""
+   "en": "So let's stay out of their way. We'll just pretend[n]we're going to catch up and take it easy.[next]If we wander around too much, we might run right into them."
   },
   {
    "id": "s2_220_7e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "That's true."
   },
   {
    "id": "s2_220_810",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、のんびりビーチサイドで休んでようか",
-   "en": ""
+   "en": "So, wanna go relax over by the beach?"
   },
   {
    "id": "s2_220_878",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_220_89a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は何か飲む？",
-   "en": ""
+   "en": "Want something to drink, Kotonoha?"
   },
   {
    "id": "s2_220_8d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…じゃあ、ジャスミン茶を",
-   "en": ""
+   "en": "...I'll have jasmine tea, then."
   },
   {
    "id": "s2_220_91c",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Got it."
   },
   {
    "id": "s2_220_944",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ……誠くん",
-   "en": ""
+   "en": "Oh... Makoto-kun?"
   },
   {
    "id": "s2_220_97a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_220_99e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嬉しかったです……[n]こうして、二人きりの機会を作ってくれて",
-   "en": ""
+   "en": "I was so happy... that you found[n]a way for us to be alone like this."
   },
   {
    "id": "s2_220_a29",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_220_a4d",
@@ -239,111 +239,111 @@
    "box": "sub",
    "jp": "学祭前からずっと……避けられてるんじゃないかって[n]不安だったんです",
    "whole": "学祭前からずっと……避けられてるんじゃないかって、不安だったんです",
-   "en": ""
+   "en": "Ever since before the festival... I've[n]been worried you might be avoiding me."
   },
   {
    "id": "s2_220_aea",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_afc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私のせいで……[n]誠くんを傷つけちゃったと思っていて……",
-   "en": ""
+   "en": "I thought it was my fault... that I'd hurt you, Makoto-kun..."
   },
   {
    "id": "s2_220_b7f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_b91",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、すごく……嬉しいです",
-   "en": ""
+   "en": "So I'm really... very happy."
   },
   {
    "id": "s2_220_be3",
    "speaker": "誠",
    "box": "sub",
    "jp": "……飲み物、買ってくるよ",
-   "en": ""
+   "en": "...I'll go get our drinks."
   },
   {
    "id": "s2_220_c2b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん",
-   "en": ""
+   "en": "...Makoto-kun?"
   },
   {
    "id": "s2_220_c59",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_220_c79",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは……その……",
-   "en": ""
+   "en": "Makoto-kun... um..."
   },
   {
    "id": "s2_220_cbb",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_ccf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わたしのこと……抱きしめたいですか？",
-   "en": ""
+   "en": "Do you want to... hold me in your arms?"
   },
   {
    "id": "s2_220_d31",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_220_d51",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえ、その……ですから、[n]触れ合ってみたり……キスしてみたり……",
-   "en": ""
+   "en": "N-No, um... I mean, things like...[n]touching each other... or kissing..."
   },
   {
    "id": "s2_220_df0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_220_170c.0",
    "box": "choice",
    "jp": "無理にはしたくない",
-   "en": "",
+   "en": "I don't want to force you.",
    "dup": "s2_220_170c"
   },
   {
    "id": "s2_220_170c.1",
    "box": "choice",
    "jp": "したい",
-   "en": "",
+   "en": "I do.",
    "dup": "s2_220_170c"
   }
  ]

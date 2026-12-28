@@ -6,14 +6,14 @@
    "box": "sub",
    "jp": "今日、ちょっと寝坊しちゃって[n]こんな時間になっちゃったんだけどさ",
    "whole": "今日、ちょっと寝坊しちゃって、こんな時間になっちゃったんだけどさ",
-   "en": ""
+   "en": "I overslept a little today, so that's[n]why I'm getting here so late."
   },
   {
    "id": "s1_269_a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから……",
-   "en": ""
+   "en": "Yeah. So...?"
   },
   {
    "id": "s1_269_e5",
@@ -21,70 +21,70 @@
    "box": "sub",
    "jp": "ややや。　それでね[next]いつもと違う電車に乗ったら、伊藤見かけてさ",
    "whole": "ややや。　それでね。　いつもと違う電車に乗ったら、伊藤見かけてさ",
-   "en": ""
+   "en": "Wait, wait, wait. Listen.[next]I took a different train than usual, and I saw Itou."
   },
   {
    "id": "s1_269_18d",
    "speaker": "世界",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah?"
   },
   {
    "id": "s1_269_1b7",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤、他の組の子と何か訳ありな感じだったよ",
-   "en": ""
+   "en": "It looked like there was something going on[n]between Itou and a girl from another class."
   },
   {
    "id": "s1_269_223",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_269_239",
    "speaker": "光",
    "box": "sub",
    "jp": "ほら、４組のおとなしい感じの子がいるじゃない",
-   "en": ""
+   "en": "You know that quiet girl in Class 4?"
   },
   {
    "id": "s1_269_2a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "…うん。　知ってる",
-   "en": ""
+   "en": "...Yeah. I know her."
   },
   {
    "id": "s1_269_2e7",
    "speaker": "光",
    "box": "sub",
    "jp": "その子とね、すごく気まずそうにしてた",
-   "en": ""
+   "en": "He looked really awkward around her."
   },
   {
    "id": "s1_269_347",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_269_375",
    "speaker": "光",
    "box": "sub",
    "jp": "もしかしてさ、伊藤って、その子にエッチなこととか[next]嫌われるようなことしてたりして！　ヤバいよ",
-   "en": ""
+   "en": "What if Itou did something pervy to her or...[next]something to make her hate him? That's bad!"
   },
   {
    "id": "s1_269_455",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことないと思うけど…",
-   "en": ""
+   "en": "I don't think he'd do that..."
   },
   {
    "id": "s1_269_4a3",
@@ -92,14 +92,14 @@
    "box": "sub",
    "jp": "本当に、見るからに二人とも気まずくて[next]喧嘩したか嫌われたかって感じだったもん",
    "whole": "本当に、見るからに二人とも気まずくて、喧嘩したか嫌われたかって感じだったもん",
-   "en": ""
+   "en": "Seriously, you could tell how awkward[n]they both felt just looking at them.[next]It looked like they'd had a fight or she'd gotten sick of him."
   },
   {
    "id": "s1_269_565",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_269_579",
@@ -107,49 +107,49 @@
    "box": "sub",
    "jp": "アンタの彼氏、外で変なことしてるかも[next]やっぱ、別れたほうがいいって",
    "whole": "アンタの彼氏、外で変なことしてるかも。　やっぱ、別れたほうがいいって",
-   "en": ""
+   "en": "Your boyfriend might be up to[n]something weird behind your back.[next]I'm telling you, you should dump him."
   },
   {
    "id": "s1_269_629",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、彼氏じゃ…",
-   "en": ""
+   "en": "I told you, he's not my boy..."
   },
   {
    "id": "s1_269_667",
    "speaker": "山本",
    "box": "sub",
    "jp": "こら、もうホームルームの時間だぞ",
-   "en": ""
+   "en": "Hey, it's time for homeroom already."
   },
   {
    "id": "s1_269_6c1",
    "speaker": "光",
    "box": "sub",
    "jp": "ヤバ。　山本",
-   "en": ""
+   "en": "Uh-oh. Yamamoto."
   },
   {
    "id": "s1_269_6f1",
    "speaker": "世界",
    "box": "sub",
    "jp": "げ",
-   "en": ""
+   "en": "Ugh."
   },
   {
    "id": "s1_269_70f",
    "speaker": "山本",
    "box": "sub",
    "jp": "早く席につけ",
-   "en": ""
+   "en": "Hurry up and take your seats."
   },
   {
    "id": "s1_269_741",
    "speaker": "光",
    "box": "sub",
    "jp": "はぁ～い",
-   "en": ""
+   "en": "Okaaay."
   }
  ]
 }

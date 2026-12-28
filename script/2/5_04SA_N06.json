@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "謝りたいんだろ",
-   "en": ""
+   "en": "You want to apologize, right?"
   },
   {
    "id": "s2_217_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_217_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う？",
-   "en": ""
+   "en": "Am I wrong?"
   },
   {
    "id": "s2_217_8e",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "はいっ……いえっ。[n]あ……謝りたかったです。　はい。　その通りです",
    "whole": "はいっ……いえっ。　あ……謝りたかったです。　はい。　その通りです",
-   "en": ""
+   "en": "Yes... No! I... I wanted to apologize. Yes. That's exactly right."
   },
   {
    "id": "s2_217_12b",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_217_153",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……遅いな",
-   "en": ""
+   "en": "Kotonoha's... taking a while."
   },
   {
    "id": "s2_493_51",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉、遅いぞ",
-   "en": ""
+   "en": "You're late, Kotonoha."
   },
   {
    "id": "s2_493_81",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_493_bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉？",
-   "en": ""
+   "en": "Kotonoha?"
   },
   {
    "id": "s2_493_df",
@@ -34,63 +34,63 @@
    "box": "sub",
    "jp": "あの……お昼作ってきたんですけど……[next]その……わ、私ドジだから[n]ちょっとひっかけて落としちゃって……",
    "whole": "あの……お昼作ってきたんですけど……その……わ、私ドジだから、ちょっとひっかけて落としちゃって……",
-   "en": ""
+   "en": "Um... I made lunch for us, but...[next]Well... I-I'm so clumsy, I caught my[n]foot on something and dropped it..."
   },
   {
    "id": "s2_493_1d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_493_1f0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "残ったのは……お茶ぐらいしかなくて……",
-   "en": ""
+   "en": "All that's left... is the tea, really..."
   },
   {
    "id": "s2_493_256",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s2_493_27e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_493_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　じゃ、何か買ってこよう",
-   "en": ""
+   "en": "It's okay. I'll go buy us something, then."
   },
   {
    "id": "s2_493_310",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_493_34a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいって",
-   "en": ""
+   "en": "I said it's okay."
   },
   {
    "id": "s2_493_372",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry... I'm sorry..."
   },
   {
    "id": "s2_493_3cc",
@@ -98,35 +98,35 @@
    "box": "sub",
    "jp": "じゃ、俺購買行ってくる。[n]パンは……この時間じゃ選べないか",
    "whole": "じゃ、俺購買行ってくる。　パンは……この時間じゃ選べないか",
-   "en": ""
+   "en": "I'll go to the school store. For bread...[n]Guess there won't be much choice this late."
   },
   {
    "id": "s2_493_457",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何でも……いいです……",
-   "en": ""
+   "en": "Anything's... fine..."
   },
   {
    "id": "s2_493_49d",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_493_4c5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_493_4c5_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "ごめんなさい……っく……ひっく……うぅ……",
-   "en": ""
+   "en": "I'm sorry... Hk... Hic... Ugh..."
   }
  ]
 }

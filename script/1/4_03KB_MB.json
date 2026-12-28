@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Ahh..."
   },
   {
    "id": "s1_647_28",
    "speaker": "誠",
    "box": "sub",
    "jp": "よう",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_647_48",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_647_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "何座り込んでんだよ。　疲れたのか？",
-   "en": ""
+   "en": "What're you doing sitting down here? You tired?"
   },
   {
    "id": "s1_647_ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……ううん",
-   "en": ""
+   "en": "Oh... No."
   },
   {
    "id": "s1_647_fc",
@@ -41,56 +41,56 @@
    "box": "sub",
    "jp": "俺は、もうクタクタ。[next]昼すぎまで泰介が戻ってこないからずーっと厨房だし、[n]引けたら加藤に捕まってほうぼう回っててさ",
    "whole": "俺は、もうクタクタ。　昼すぎまで泰介が戻ってこないからずーっと厨房だし、引けたら加藤に捕まってほうぼう回っててさ",
-   "en": ""
+   "en": "I'm beat.[next]I was stuck in the kitchen till Taisuke got back[n]past noon. Then Katou dragged me all over."
   },
   {
    "id": "s1_647_207",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_647_22d",
    "speaker": "誠",
    "box": "sub",
    "jp": "行こうぜ",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_647_255",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_647_27f",
    "speaker": "誠",
    "box": "sub",
    "jp": "踊るんだろ？",
-   "en": ""
+   "en": "We're gonna dance, right?"
   },
   {
    "id": "s1_647_2af",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_647_2d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭のフォークダンス",
-   "en": ""
+   "en": "The folk dance at the after-party."
   },
   {
    "id": "s1_647_319",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うんっ！",
-   "en": ""
+   "en": "Y-Yeah!"
   }
  ]
 }

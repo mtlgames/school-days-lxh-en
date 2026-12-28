@@ -5,98 +5,98 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "私、出来たから、帰るね",
-   "en": ""
+   "en": "I'm done, so I'm heading home."
   },
   {
    "id": "s1_602_56",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "s1_602_84",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界も、さっさと寝ないと、明日持たないよ？",
-   "en": ""
+   "en": "You'd better get to bed soon too, Sekai,[n]or you won't make it through tomorrow."
   },
   {
    "id": "s1_602_f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_602_114",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ、そうだ",
-   "en": ""
+   "en": "Oh, right."
   },
   {
    "id": "s1_602_142",
    "speaker": "世界",
    "box": "log",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_602_156",
    "speaker": "刹那",
    "box": "sub",
    "jp": "学祭伝統の最後ひとつ",
-   "en": ""
+   "en": "One last festival tradition."
   },
   {
    "id": "s1_602_198",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s1_602_1c6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "後夜祭のフォークダンスがあって、それに誘うんだって",
-   "en": ""
+   "en": "There's a folk dance at the after-party.[n]You're supposed to ask him to dance."
   },
   {
    "id": "s1_602_244",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, really..."
   },
   {
    "id": "s1_602_27a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "後夜祭で一緒に踊れたカップルは[n]その年は別れないって伝説",
-   "en": ""
+   "en": "Legend has it that couples who dance together[n]at the after-party won't break up that year."
   },
   {
    "id": "s1_602_301",
    "speaker": "世界",
    "box": "sub",
    "jp": "その年って限定が、妙にリアリティあるね",
-   "en": ""
+   "en": "That \"that year\" part makes it sound weirdly believable."
   },
   {
    "id": "s1_602_367",
    "speaker": "刹那",
    "box": "sub",
    "jp": "っていうか、焦った急増カップルの[n]救済策かなーって思うけどね",
-   "en": ""
+   "en": "I figure it's a way to help out all the couples[n]who got together in a last-minute panic."
   },
   {
    "id": "s1_602_3f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "フォークダンスかぁ……フォークダンスぐらいなら……",
-   "en": ""
+   "en": "The folk dance, huh... If it's just a folk dance..."
   },
   {
    "id": "s1_602_474",
@@ -119,7 +119,7 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "頑張ってね",
-   "en": ""
+   "en": "Good luck."
   }
  ]
 }

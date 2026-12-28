@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいけど……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
    "id": "s2_185_40",
@@ -13,21 +13,21 @@
    "box": "sub",
    "jp": "あ、あのっ！[n]週末のプールのことなんですけどっ",
    "whole": "あ、あのっ！　週末のプールのことなんですけどっ",
-   "en": ""
+   "en": "U-Um! It's about going to the pool this weekend!"
   },
   {
    "id": "s2_185_b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "プール？",
-   "en": ""
+   "en": "The pool?"
   },
   {
    "id": "s2_185_dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "澤永さんが言ってました",
-   "en": ""
+   "en": "Sawanaga-san told me about it."
   },
   {
    "id": "s2_185_123",
@@ -35,42 +35,42 @@
    "box": "sub",
    "jp": "ああ。　泰介が誘った女の子って[n]言葉だったのか……",
    "whole": "ああ。　泰介が誘った女の子って、言葉だったのか……",
-   "en": ""
+   "en": "Oh. So you were the girl Taisuke invited, Kotonoha..."
   },
   {
    "id": "s2_185_19e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　誠くんが来るって言ってたので",
-   "en": ""
+   "en": "Yes. He said you'd be coming, Makoto-kun, so..."
   },
   {
    "id": "s2_185_200",
    "speaker": "誠",
    "box": "sub",
    "jp": "……そういうことか",
-   "en": ""
+   "en": "...Oh, I get it."
   },
   {
    "id": "s2_185_23c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……誠くん？",
-   "en": ""
+   "en": "U-Um... Makoto-kun?"
   },
   {
    "id": "s2_185_27e",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪いけど……多分、行かないと思う",
-   "en": ""
+   "en": "Sorry, but... I don't think I'm gonna go."
   },
   {
    "id": "s2_185_2d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　どうしてですか？",
-   "en": ""
+   "en": "What? Why not?"
   },
   {
    "id": "s2_185_320",
@@ -78,49 +78,49 @@
    "box": "sub",
    "jp": "実は、他に２人誘ってるんだけど[next]泰介の奴、チケット４枚って言ってたから",
    "whole": "実は、他に２人誘ってるんだけど、泰介の奴、チケット４枚って言ってたから",
-   "en": ""
+   "en": "Well, I invited two other people,[next]and Taisuke said he only had four tickets."
   },
   {
    "id": "s2_185_3d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "チケットがないから行けないんですか",
-   "en": ""
+   "en": "So you can't go because you don't have a ticket?"
   },
   {
    "id": "s2_185_434",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　そもそも、泰介目当ての女の子を[n]そこに連れて行くのが、俺の目的だったから",
-   "en": ""
+   "en": "Yeah. The whole reason I was going was[n]to bring along a girl who's into Taisuke."
   },
   {
    "id": "s2_185_4e9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s2_185_52f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうことだから",
-   "en": ""
+   "en": "So that's how it is."
   },
   {
    "id": "s2_185_56b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　ま、待って下さいっ！",
-   "en": ""
+   "en": "Oh! W-Wait, please!"
   },
   {
    "id": "s2_185_5bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_185_5e1",
@@ -128,14 +128,14 @@
    "box": "sub",
    "jp": "アクアスクエアって[n]榊野ヒルズの中にあるんでしたよね",
    "whole": "アクアスクエアって、榊野ヒルズの中にあるんでしたよね",
-   "en": ""
+   "en": "Aqua Square is in Sakakino Hills, isn't it?"
   },
   {
    "id": "s2_185_662",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_185_682",
@@ -143,84 +143,84 @@
    "box": "sub",
    "jp": "お父さんのコネで、チケット手に入ると思うので[n]大丈夫です",
    "whole": "お父さんのコネで、チケット手に入ると思うので、大丈夫です",
-   "en": ""
+   "en": "I think I can get a ticket through my[n]dad's connections, so it'll be fine."
   },
   {
    "id": "s2_185_70b",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_185_733",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちのお父さん、あそこの不動産会社に[n]勤めてるんです",
-   "en": ""
+   "en": "My dad works for the real estate company there."
   },
   {
    "id": "s2_185_7b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ええっ！？",
-   "en": ""
+   "en": "He does?!"
   },
   {
    "id": "s2_185_7de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "週末なら、今から頼めば間に合うと思うし……[next]全然大丈夫です",
-   "en": ""
+   "en": "If I ask him now, I think he can get it by this weekend...[next]It won't be any trouble at all."
   },
   {
    "id": "s2_185_87c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そう",
-   "en": ""
+   "en": "O-Oh, okay."
   },
   {
    "id": "s2_185_8a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、誠くんも来て下さい",
-   "en": ""
+   "en": "So please come too, Makoto-kun."
   },
   {
    "id": "s2_185_8f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_185_91a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ずっと、お話してないから、寂しいです……",
-   "en": ""
+   "en": "It's been so long since we talked. I've been lonely..."
   },
   {
    "id": "s2_185_984",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_185_9ac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "週末、楽しみにしてます",
-   "en": ""
+   "en": "I'm looking forward to this weekend."
   },
   {
    "id": "s2_185_9f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_511_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん？",
-   "en": ""
+   "en": "Makoto-kun?"
   },
   {
    "id": "s1_511_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉っ",
-   "en": ""
+   "en": "Kotonoha!"
   },
   {
    "id": "s1_511_70",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ひっ",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_511_92",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_511_a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "…いいよ。　もう",
-   "en": ""
+   "en": "...Forget it. Just forget it."
   },
   {
    "id": "s1_511_dc",
@@ -63,7 +63,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   }
  ]
 }

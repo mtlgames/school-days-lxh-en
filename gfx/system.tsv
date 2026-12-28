@@ -1,0 +1,7 @@
+image	x	y	w	h	fill	ink	size	text
+sys/logo.005	32	184	576	40	ffffff	000000	23	This is a work of fiction.
+sys/logo.005	32	224	576	40	ffffff	000000	20	All characters, places and schools are fictional.
+sys/title.000	35	412	570	25	inpaint	ffffff	15	© STACK • School Days Production Committee 2007  © 2007 Interchannel-Holon Inc.
+sv/17	0	0	120	20	001c32	ffffff	16	Sekai Saionji
+sv/18	0	0	120	20	001c32	ffffff	15	Kotonoha Katsura
+sv/22	92	10	206	34	49113c	ffffff	22	Save your game?

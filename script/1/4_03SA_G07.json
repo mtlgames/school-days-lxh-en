@@ -5,27 +5,27 @@
    "speaker": "世界",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_768_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_768_150.0",
    "box": "choice",
    "jp": "その服可愛いよ",
-   "en": "",
+   "en": "That outfit's cute.",
    "dup": "s1_768_150"
   },
   {
    "id": "s1_768_150.1",
    "box": "choice",
    "jp": "サボっちゃおうぜ",
-   "en": "",
+   "en": "Let's goof off.",
    "dup": "s1_768_150"
   }
  ]

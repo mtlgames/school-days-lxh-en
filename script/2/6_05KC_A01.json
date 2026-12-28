@@ -13,35 +13,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよ",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_508_72",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん、来ました？",
-   "en": ""
+   "en": "Is Saionji-san here yet?"
   },
   {
    "id": "s2_508_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_508_e0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり、来ないんでしょうか",
-   "en": ""
+   "en": "Maybe she isn't coming after all."
   },
   {
    "id": "s2_508_132",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうだろうな……",
-   "en": ""
+   "en": "Hard to say..."
   },
   {
    "id": "s2_508_16a",
@@ -49,14 +49,14 @@
    "box": "sub",
    "jp": "来ないなら来ないで[n]私は誠くんを独占できちゃうから、嬉しいですけど",
    "whole": "来ないなら来ないで、私は誠くんを独占できちゃうから、嬉しいですけど",
-   "en": ""
+   "en": "Though if she doesn't come, I'll be happy[n]to have you all to myself, Makoto-kun."
   },
   {
    "id": "s2_508_207",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_508_22b",
@@ -64,14 +64,14 @@
    "box": "sub",
    "jp": "西園寺さんが、嫌って思ってるんだとしたら[n]ちゃんと諦めなきゃダメですよ",
    "whole": "西園寺さんが、嫌って思ってるんだとしたら、ちゃんと諦めなきゃダメですよ",
-   "en": ""
+   "en": "If Saionji-san doesn't want this, you[n]really do have to give up on the idea."
   },
   {
    "id": "s2_508_2d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "…わかってるよ",
-   "en": ""
+   "en": "...I know."
   },
   {
    "id": "s2_508_304",
@@ -94,126 +94,126 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは……私のこと好きですか？",
-   "en": ""
+   "en": "Makoto-kun... do you love me?"
   },
   {
    "id": "s2_508_3ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……ああ……好きだよ",
-   "en": ""
+   "en": "Huh...? Yeah... I love you."
   },
   {
    "id": "s2_508_3f0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誰よりも、一番好きですか",
-   "en": ""
+   "en": "Do you love me more than anyone else?"
   },
   {
    "id": "s2_508_43a",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_508_462",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ……お願いがあります",
-   "en": ""
+   "en": "Then... I have a favor to ask."
   },
   {
    "id": "s2_508_4b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "お願い？",
-   "en": ""
+   "en": "A favor?"
   },
   {
    "id": "s2_508_4d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今だけ……西園寺さんを嫌いな誠くんになって下さい",
-   "en": ""
+   "en": "Just for now... Makoto-kun, please[n]pretend you hate Saionji-san."
   },
   {
    "id": "s2_508_552",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……っ！？",
-   "en": ""
+   "en": "What...!?"
   },
   {
    "id": "s2_508_582",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんなんかより、[n]ずっと私のこと好きっていいながら……[next]抱きしめて欲しいんです",
-   "en": ""
+   "en": "I want you to tell me you love me[n]so much more than Saionji-san...[next]and hold me in your arms as you say it."
   },
   {
    "id": "s2_508_651",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、それは……",
-   "en": ""
+   "en": "Th-That's..."
   },
   {
    "id": "s2_508_685",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私だけ愛されてるって思いながら、[n]抱きしめられてみたいんです……",
-   "en": ""
+   "en": "I want to know what it feels like to be in your[n]arms and think I'm the only one you love..."
   },
   {
    "id": "s2_508_71c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_508_72e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今だけ……今だけでいいですから……",
-   "en": ""
+   "en": "Just for now... That's all I ask..."
   },
   {
    "id": "s2_508_78c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_508_79e",
    "speaker": "誠",
    "box": "sub",
    "jp": "…判ったよ",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s2_508_7ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_508_7f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "今だけだぞ",
-   "en": ""
+   "en": "Just for now, okay?"
   },
   {
    "id": "s2_508_81c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s2_508_842",
@@ -221,63 +221,63 @@
    "box": "sub",
    "jp": "……俺、世界のこと嫌いになったわけじゃないから[n]うまく言えないかもしれないけど",
    "whole": "……俺、世界のこと嫌いになったわけじゃないから、うまく言えないかもしれないけど",
-   "en": ""
+   "en": "...I don't actually hate Sekai, so I don't[n]know how well I can pull this off."
   },
   {
    "id": "s2_508_8f5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいです。　それでも",
-   "en": ""
+   "en": "That's fine. I don't mind."
   },
   {
    "id": "s2_508_937",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Well, then..."
   },
   {
    "id": "s2_508_963",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとう……誠くん……",
-   "en": ""
+   "en": "Thank you... Makoto-kun..."
   },
   {
    "id": "s2_508_9ad",
    "speaker": "世界",
    "box": "sub",
    "jp": "おじゃましまーす……",
-   "en": ""
+   "en": "I'm coming in..."
   },
   {
    "id": "s2_508_9ef",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠？",
-   "en": ""
+   "en": "Makoto?"
   },
   {
    "id": "s2_508_a11",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……？",
-   "en": ""
+   "en": "Katsura-san...?"
   },
   {
    "id": "s2_508_a43",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くんっ",
-   "en": ""
+   "en": "...Makoto-kun!"
   },
   {
    "id": "s2_508_a75",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_508_a9b",
@@ -285,175 +285,175 @@
    "box": "sub",
    "jp": "お願いです……。[n]そのまま、ギュッってしてください……",
    "whole": "お願いです……。　そのまま、ギュッってしてください……",
-   "en": ""
+   "en": "Please... Just hold me tight like this..."
   },
   {
    "id": "s2_508_b20",
    "speaker": "言葉",
    "box": "sub",
    "jp": "壊れてしまうくらい……",
-   "en": ""
+   "en": "So tight I might break..."
   },
   {
    "id": "s2_508_b66",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂……さん？",
-   "en": ""
+   "en": "Katsura...san?"
   },
   {
    "id": "s2_508_b98",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだっ……言葉っ",
-   "en": ""
+   "en": "I love you... Kotonoha!"
   },
   {
    "id": "s2_508_bd4",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界なんかより、ずっと",
-   "en": ""
+   "en": "So much more than Sekai."
   },
   {
    "id": "s2_508_c18",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_508_c3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "やわらかい……それに暖かいよ……",
-   "en": ""
+   "en": "You're so soft... And so warm..."
   },
   {
    "id": "s2_508_c96",
    "speaker": "誠",
    "box": "sub",
    "jp": "このままずっと、こうしていたい",
-   "en": ""
+   "en": "I want to stay like this forever."
   },
   {
    "id": "s2_508_cea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当……っ？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "s2_508_d1c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_508_d44",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界もこうして抱きしめなくちゃならないかと思うと、[n]気がめいってくるよ",
-   "en": ""
+   "en": "Just thinking about having to hold[n]Sekai like this, too, gets me down."
   },
   {
    "id": "s2_508_de5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "クスっ……、どうしてですか？",
-   "en": ""
+   "en": "Hehe... Why is that?"
   },
   {
    "id": "s2_508_e37",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界なんて、ただ同情して相手してるだけなんだから",
-   "en": ""
+   "en": "I only spend time with Sekai because I feel sorry for her."
   },
   {
    "id": "s2_508_eaf",
    "speaker": "誠",
    "box": "sub",
    "jp": "それに……",
-   "en": ""
+   "en": "Besides..."
   },
   {
    "id": "s2_508_edb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに？",
-   "en": ""
+   "en": "Besides?"
   },
   {
    "id": "s2_508_f05",
    "speaker": "誠",
    "box": "sub",
    "jp": "それに、言葉のこのきめ細やかで[n]やわらかい唇に触れたら……[next]もう世界のカサカサした唇なんて……[n]触る気もしないっ",
-   "en": ""
+   "en": "Besides, now that I've touched those[n]soft, smooth lips of yours, Kotonoha...[next]I don't even want to touch Sekai's dry, chapped lips anymore!"
   },
   {
    "id": "s2_508_1007",
    "speaker": "誠",
    "box": "sub",
    "jp": "このままずっと……言葉だけ抱きしめていたいっ",
-   "en": ""
+   "en": "I want to stay like this forever... holding just you, Kotonoha!"
   },
   {
    "id": "s2_508_1077",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あぁ誠くん……もっと強く……",
-   "en": ""
+   "en": "Oh, Makoto-kun... Tighter..."
   },
   {
    "id": "s2_508_10c9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もっともっとギュッってしてくださいっ",
-   "en": ""
+   "en": "Please hold me even tighter!"
   },
   {
    "id": "s2_508_112b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "このまま、私を壊してくださいっ",
-   "en": ""
+   "en": "Please, hold me like this until I break!"
   },
   {
    "id": "s2_508_1181",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界なんて必要ない……[n]言葉さえいれば……俺はっ……",
-   "en": ""
+   "en": "I don't need Sekai... As long as I have you, Kotonoha... I..."
   },
   {
    "id": "s2_508_11fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うんっ……私も……誠くんだけでいいっ",
-   "en": ""
+   "en": "Yes... Me too... You're all I need, Makoto-kun!"
   },
   {
    "id": "s2_508_1260",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉っ……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_508_128c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……このまま、こうしていてください……",
-   "en": ""
+   "en": "Makoto-kun... Please stay like this..."
   },
   {
    "id": "s2_508_12fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   }
  ]
 }

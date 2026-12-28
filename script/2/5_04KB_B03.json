@@ -5,112 +5,112 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "ぶへー",
-   "en": ""
+   "en": "Blegh!"
   },
   {
    "id": "s2_65_43",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What happened?"
   },
   {
    "id": "s2_65_6f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ウォータースライダーで、顔からつっこんで、[n]すげー水飲んだ",
-   "en": ""
+   "en": "I hit the water face-first coming off[n]the slide and swallowed a ton of water."
   },
   {
    "id": "s2_65_6f_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "ウォータースライダーで、顔からつっこんで、すげー水飲んだ。　ぺっぺっ",
-   "en": ""
+   "en": "I hit the water face-first coming off the slide and swallowed a ton of water. Ptooey! Ptooey!"
   },
   {
    "id": "s2_65_106",
    "speaker": "誠",
    "box": "sub",
    "jp": "しょーもない",
-   "en": ""
+   "en": "What a dope."
   },
   {
    "id": "s2_65_136",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あー……そういうわけで、交代な",
-   "en": ""
+   "en": "Ah... So anyway, your turn."
   },
   {
    "id": "s2_65_18c",
    "speaker": "誠",
    "box": "sub",
    "jp": "交代？",
-   "en": ""
+   "en": "My turn?"
   },
   {
    "id": "s2_65_1b0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん、すげーはしゃいでて、[n]俺の体力のほうが続きません。　あとよろしく",
-   "en": ""
+   "en": "Katsura-san's having a blast, but I can't[n]keep up with her anymore. She's all yours."
   },
   {
    "id": "s2_65_257",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ……",
-   "en": ""
+   "en": "Oh, come on..."
   },
   {
    "id": "s2_65_283",
    "speaker": "世界",
    "box": "sub",
    "jp": "行ってきて",
-   "en": ""
+   "en": "Go ahead."
   },
   {
    "id": "s2_65_2b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_65_2d1",
    "speaker": "世界",
    "box": "sub",
    "jp": "行ってきなよ。　私はもう大丈夫",
-   "en": ""
+   "en": "Go on. I'm okay now."
   },
   {
    "id": "s2_65_327",
    "speaker": "世界",
    "box": "sub",
    "jp": "彼女ほっといちゃ駄目だよ",
-   "en": ""
+   "en": "You can't just leave your girlfriend all alone."
   },
   {
    "id": "s2_65_371",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_65_391",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほらっ！",
-   "en": ""
+   "en": "Go on!"
   },
   {
    "id": "s2_65_3bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s2_65_3eb",
@@ -133,42 +133,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "追いついた",
-   "en": ""
+   "en": "Caught up to you."
   },
   {
    "id": "s2_65_469",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　ちょっと休憩です",
-   "en": ""
+   "en": "Hehe. I'm taking a little break."
   },
   {
    "id": "s2_65_4b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、俺も",
-   "en": ""
+   "en": "Then I'll take one too."
   },
   {
    "id": "s2_65_4e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは、まだ全然回ってないんだから、[n]他回って来てもいいんですよ",
-   "en": ""
+   "en": "You've barely seen any of the park yet,[n]Makoto-kun. You can go look around if you like."
   },
   {
    "id": "s2_65_57e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだ。　言葉の隣にいたい",
-   "en": ""
+   "en": "I'm fine. I wanna be here with you, Kotonoha."
   },
   {
    "id": "s2_65_5ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "s2_65_5fc",
@@ -191,27 +191,27 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "…どうかしましたか？",
-   "en": ""
+   "en": "...Is something wrong?"
   },
   {
    "id": "s2_65_664",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_65_c8a.0",
    "box": "choice",
    "jp": "綺麗だなって",
-   "en": "",
+   "en": "Just thinking how[n]beautiful you are.",
    "dup": "s2_65_c8a"
   },
   {
    "id": "s2_65_c8a.1",
    "box": "choice",
    "jp": "言葉のこと……抱きしめたい",
-   "en": "",
+   "en": "Kotonoha... I wanna hold you.",
    "dup": "s2_65_c8a"
   }
  ]

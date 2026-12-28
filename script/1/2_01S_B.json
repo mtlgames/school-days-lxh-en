@@ -21,14 +21,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "誘ったんだけど、パスするって",
-   "en": ""
+   "en": "I asked her, but she said she'd pass."
   },
   {
    "id": "s1_179_d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_179_fc",
@@ -36,28 +36,28 @@
    "box": "sub",
    "jp": "いや。　気を遣ってとかじゃなくて[next]しばらく俺らとばっかり昼一緒だったから[n]清浦たちと友情を取り戻すって",
    "whole": "いや。　気を遣ってとかじゃなくて、しばらく俺らとばっかり昼一緒だったから、清浦たちと友情を取り戻すって",
-   "en": ""
+   "en": "No, it's not that she's trying to give us some time alone.[next]She's only had lunch with us lately, so she's gonna[n]rekindle her friendships with Kiyoura and the others."
   },
   {
    "id": "s1_179_1f1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "清浦さんたちと？",
-   "en": ""
+   "en": "With Kiyoura-san and the others?"
   },
   {
    "id": "s1_179_22b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ。　友情に飽き飽きしたら[n]また誘うから覚悟しとけってさ",
-   "en": ""
+   "en": "Yeah. She said once she's sick of all that[n]friendship, she'll ask us again, so be ready."
   },
   {
    "id": "s1_179_2b0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_179_2da",
@@ -65,28 +65,28 @@
    "box": "sub",
    "jp": "世界のやつ、確かに俺たちと一緒にいすぎて[n]ちょっと清浦たちに誤解されてたっぽいし[next]そういう気持ちも判るんだ",
    "whole": "世界のやつ、確かに俺たちと一緒にいすぎて、ちょっと清浦たちに誤解されてたっぽいし、そういう気持ちも判るんだ",
-   "en": ""
+   "en": "Sekai really has been with us so much, I think[n]Kiyoura and the others got the wrong idea.[next]So I can see why she'd feel that way."
   },
   {
    "id": "s1_179_3d7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "清浦さんって、３組の委員の人ですよね",
-   "en": ""
+   "en": "Kiyoura-san's the class rep for Class 3, isn't she?"
   },
   {
    "id": "s1_179_439",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっ。　清浦と世界って、小さいときから[n]ずーっと一緒で、幼なじみなんだって",
-   "en": ""
+   "en": "Yep. Apparently, Kiyoura and Sekai have been[n]friends since they were little. Always together."
   },
   {
    "id": "s1_179_4e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_179_504",
@@ -94,28 +94,28 @@
    "box": "sub",
    "jp": "甘露寺とか黒田は、ここに入学してからだけど[next]あいつらまるで[n]ずーっと同じ学校だったみたいに仲いいよ",
    "whole": "甘露寺とか黒田は、ここに入学してからだけど、あいつらまるでずーっと同じ学校だったみたいに仲いいよ",
-   "en": ""
+   "en": "She only met Kanroji and Kuroda[n]when we started here, though.[next]But they're so close, you'd think[n]they'd always gone to the same school."
   },
   {
    "id": "s1_179_5ef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは、同じ中学出身の友達っていますか？",
-   "en": ""
+   "en": "Do you have any friends here from[n]your middle school, Makoto-kun?"
   },
   {
    "id": "s1_179_65d",
    "speaker": "誠",
    "box": "sub",
    "jp": "同じ中学出身のヤツ自体、ほとんどいないからなぁ……[next]強いて言えば、加藤ぐらいかな",
-   "en": ""
+   "en": "Hardly anyone from my middle school even goes here...[next]I guess I'd say Katou, if I had to pick someone."
   },
   {
    "id": "s1_179_725",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さん？",
-   "en": ""
+   "en": "Katou-san?"
   },
   {
    "id": "s1_179_753",
@@ -123,14 +123,14 @@
    "box": "sub",
    "jp": "ほら、言葉と同じクラスにいる加藤[next]アイツ、特に仲がいいってほどじゃないけど[n]腐れ縁っていうか、ずーっと同じ学校だから",
    "whole": "ほら、言葉と同じクラスにいる加藤。　アイツ、特に仲がいいってほどじゃないけど、腐れ縁っていうか、ずーっと同じ学校だから",
-   "en": ""
+   "en": "You know, Katou from your class, Kotonoha.[next]We're not especially close, but we're kinda stuck[n]with each other. Always at the same school."
   },
   {
    "id": "s1_179_866",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_179_89c",
@@ -138,21 +138,21 @@
    "box": "sub",
    "jp": "でも、友達っていうか……なんか、言い方悪いけど[n]悪友とかそういう感じかなあ",
    "whole": "でも、友達っていうか……なんか、言い方悪いけど、悪友とかそういう感じかなあ",
-   "en": ""
+   "en": "But I wouldn't really call her a friend... This might[n]sound mean, but she's more of a bad influence."
   },
   {
    "id": "s1_179_947",
    "speaker": "言葉",
    "box": "sub",
    "jp": "悪友ですか",
-   "en": ""
+   "en": "A bad influence?"
   },
   {
    "id": "s1_179_975",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は？　同じ中学出身って、いる？",
-   "en": ""
+   "en": "How about you, Kotonoha? Anyone[n]here from your middle school?"
   },
   {
    "id": "s1_179_9d1",
@@ -160,14 +160,14 @@
    "box": "sub",
    "jp": "あ……私も、そんなに[next]その、西園寺さんのお友達の[n]甘露寺さんなんかは同じ中学ですけど[next]甘露寺さんはスポーツ推薦だったから",
    "whole": "あ……私も、そんなに。　その、西園寺さんのお友達の甘露寺さんなんかは同じ中学ですけど、甘露寺さんはスポーツ推薦だったから",
-   "en": ""
+   "en": "Oh... Not that many for me, either.[next]Um, Saionji-san's friend Kanroji-san[n]went to my middle school, for one...[next]But Kanroji-san got in here on an athletic recommendation."
   },
   {
    "id": "s1_179_afe",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_179_b2a",
@@ -175,70 +175,70 @@
    "box": "sub",
    "jp": "私、いつも図書室で本読んでばっかりで[n]運動部の人はあまりつき合いとかなかったんですよ",
    "whole": "私、いつも図書室で本読んでばっかりで、運動部の人はあまりつき合いとかなかったんですよ",
-   "en": ""
+   "en": "I was always in the library reading, so I[n]hardly knew anyone on the sports teams."
   },
   {
    "id": "s1_179_beb",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふーん。　あ、言葉って、どんな本読んでるの？",
-   "en": ""
+   "en": "Huh. Oh, what kind of books do you read, Kotonoha?"
   },
   {
    "id": "s1_179_c5b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　あ……えーと",
-   "en": ""
+   "en": "Oh! Well... um..."
   },
   {
    "id": "s1_179_c9d",
    "speaker": "誠",
    "box": "sub",
    "jp": "難しい本？",
-   "en": ""
+   "en": "Hard stuff?"
   },
   {
    "id": "s1_179_cc9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないです。　ファンタジーっぽいのとか",
-   "en": ""
+   "en": "No, nothing like that. Things like fantasy."
   },
   {
    "id": "s1_179_d3f",
    "speaker": "誠",
    "box": "sub",
    "jp": "剣とか、ドラゴンとか出てくるヤツ？",
-   "en": ""
+   "en": "The kind with swords and dragons and stuff?"
   },
   {
    "id": "s1_179_d9b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そういうのもありますね",
-   "en": ""
+   "en": "I read some of those, too."
   },
   {
    "id": "s1_179_de1",
    "speaker": "誠",
    "box": "log",
    "jp": "あ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_179_df1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうかしました？",
-   "en": ""
+   "en": "Is something wrong?"
   },
   {
    "id": "s1_179_e2b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういや、もうすぐその手の映画があるんだけど……",
-   "en": ""
+   "en": "Come to think of it, there's a[n]movie like that coming out soon..."
   }
  ]
 }

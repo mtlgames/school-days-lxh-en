@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "s1_365_3a",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_365_4e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？　どうしたの？",
-   "en": ""
+   "en": "Hm? What's wrong?"
   }
  ]
 }

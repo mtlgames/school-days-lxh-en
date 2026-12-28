@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌いにはなれない",
-   "en": ""
+   "en": "I can't bring myself to hate her."
   },
   {
    "id": "s1_361_48",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_361_5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど、俺にとって一番好きなのは世界なんだ",
-   "en": ""
+   "en": "But you're the one I love most, Sekai."
   },
   {
    "id": "s1_361_c8",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_361_dc",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "それだけは誓える[next]信じてくれ",
    "whole": "それだけは誓える。　信じてくれ",
-   "en": ""
+   "en": "That much I can swear to.[next]Please believe me."
   },
   {
    "id": "s1_361_140",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   }
  ]
 }

@@ -21,56 +21,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……どうして？",
-   "en": ""
+   "en": "Makoto-kun... What are you doing here?"
   },
   {
    "id": "s1_549_7a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_8c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さんと一緒に回ってたんじゃ…？",
-   "en": ""
+   "en": "Weren't you going around the festival with Katou-san...?"
   },
   {
    "id": "s1_549_ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_549_10a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "知ってますか？　学祭一緒に回るって……[next]つきあってるってことなんですって",
-   "en": ""
+   "en": "Did you know? They say if you go[n]around the festival together...[next]it means you're dating."
   },
   {
    "id": "s1_549_1c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤とは、そういうんじゃない",
-   "en": ""
+   "en": "It's not like that with Katou."
   },
   {
    "id": "s1_549_214",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わかってますけど……",
-   "en": ""
+   "en": "I know, but..."
   },
   {
    "id": "s1_549_256",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う",
-   "en": ""
+   "en": "It's not."
   },
   {
    "id": "s1_549_276",
@@ -78,70 +78,70 @@
    "box": "sub",
    "jp": "でも、みんなそう思っちゃいますよ",
    "whole": "でも、みんなそう思っちゃいますよ。",
-   "en": ""
+   "en": "But that's what everyone's going to think."
   },
   {
    "id": "s1_549_2d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉も、そう思うのか",
-   "en": ""
+   "en": "Is that what you think too, Kotonoha?"
   },
   {
    "id": "s1_549_312",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_549_33c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_34e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も……一緒に回りたかった……です",
-   "en": ""
+   "en": "I wanted to go around the festival with you... too."
   },
   {
    "id": "s1_549_3ac",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_3be",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと一緒に……いたい……です",
-   "en": ""
+   "en": "I want to... be with you... Makoto-kun."
   },
   {
    "id": "s1_549_418",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_42a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、知ってますか……？",
-   "en": ""
+   "en": "Makoto-kun, did you know...?"
   },
   {
    "id": "s1_549_478",
    "speaker": "誠",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "Know what?"
   },
   {
    "id": "s1_549_49c",
@@ -149,49 +149,49 @@
    "box": "sub",
    "jp": "この学校の伝統で……学祭のときに女の子が[n]好きな男の子を誘う秘密のサインがあるんですよ",
    "whole": "この学校の伝統で……学祭のときに、女の子が好きな男の子を誘う秘密のサインがあるんですよ",
-   "en": ""
+   "en": "It's a tradition here... At the festival, girls[n]use a secret sign to ask out a boy they like."
   },
   {
    "id": "s1_549_561",
    "speaker": "誠",
    "box": "sub",
    "jp": "秘密じゃ、伝統にならないだろ",
-   "en": ""
+   "en": "How can it be a tradition if it's a secret?"
   },
   {
    "id": "s1_549_5b1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "秘密だけど、女の子はみんな知ってるんです",
-   "en": ""
+   "en": "It's a secret, but all the girls know about it."
   },
   {
    "id": "s1_549_61b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_549_647",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きな男の子に……[n]こうやって、手を差し出して……",
-   "en": ""
+   "en": "You hold out your hand... to the boy you like, like this..."
   },
   {
    "id": "s1_549_6c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つきあって下さいって……言って……",
-   "en": ""
+   "en": "And you say... \"Will you go out with me?\"..."
   },
   {
    "id": "s1_549_720",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_732",
@@ -199,98 +199,98 @@
    "box": "sub",
    "jp": "もし、男の子が[n]その子とつきあってもいいって思ったら……[next]その手をとるんです",
    "whole": "もし、男の子が、その子とつきあってもいいって思ったら……その手をとるんです",
-   "en": ""
+   "en": "If the boy thinks he'd like to go out with her...[next]he takes her hand."
   },
   {
    "id": "s1_549_7f3",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_805",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで……っ……[next]奥に二人きりになれるところがあるから……[next]そこで二人は……っ",
-   "en": ""
+   "en": "And then...[next]there's a place in the back where they can be alone...[next]and that's where the two of them..."
   },
   {
    "id": "s1_549_8db",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって……",
-   "en": ""
+   "en": "You mean..."
   },
   {
    "id": "s1_549_90b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私っ……誠くんとなら……ううんっ……[next]誠くんと……本当の……恋人になりたいからっ……",
-   "en": ""
+   "en": "I... if it's with you, Makoto-kun... No...[next]It's because I want us to be... a real couple... Makoto-kun..."
   },
   {
    "id": "s1_549_9dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_549_a05",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから……だから……っ",
-   "en": ""
+   "en": "So... so..."
   },
   {
    "id": "s1_549_a4b",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_a5d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お願い……します",
-   "en": ""
+   "en": "Please... will you?"
   },
   {
    "id": "s1_549_a97",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_549_aa9",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……[next]言葉が好きなんだな",
-   "en": ""
+   "en": "I...[next]I really do love you, Kotonoha."
   },
   {
    "id": "s1_549_b09",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_549_b2f",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだ",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s1_549_b53",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ",
-   "en": ""
+   "en": "Makoto-kun!"
   }
  ]
 }

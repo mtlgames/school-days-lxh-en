@@ -176,21 +176,21 @@
    "box": "sub",
    "jp": "知ってるんだからっ！[n]プールでこっそり会ってキスしたり[next]明け方まで二人でラブラブの[n]長電話したり……浮気してるのっ！",
    "whole": "知ってるんだからっ！　プールでこっそり会ってキスしたり、明け方まで二人でラブラブの長電話したり……浮気してるのっ！",
-   "en": ""
+   "en": "I know what you've been up to! Sneaking off[n]to meet her at the pool and kissing her...[next]Spending hours on the phone getting all[n]lovey-dovey till dawn... You're cheating on me!"
   },
   {
    "id": "s2_358_6f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょ……誤解だって、そんなことしてない",
-   "en": ""
+   "en": "Wait... You've got it all wrong. I didn't do any of that."
   },
   {
    "id": "s2_358_757",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘ばっかり！　知ってるんだからっ！",
-   "en": ""
+   "en": "All you do is lie! I know what you did!"
   },
   {
    "id": "s2_358_7b5",
@@ -255,7 +255,7 @@
    "box": "sub",
    "jp": "しないくせにっ！[next]ホントにしたいって思ってるんなら[n]この場でしてよっ！",
    "whole": "しないくせにっ！　ホントにしたいって思ってるんなら、この場でしてよっ！",
-   "en": ""
+   "en": "You won't even do it![next]If you really want to, then do it right here!"
   },
   {
    "id": "s2_358_b54",
@@ -263,14 +263,14 @@
    "box": "sub",
    "jp": "今ここでなんて、できるわけないだろ[n]周り見ろって、みんな、俺たちのこと見て……",
    "whole": "今ここでなんて、できるわけないだろ。　周り見ろって、みんな、俺たちのこと見て……",
-   "en": ""
+   "en": "How am I supposed to do that right here?[n]Look around. Everyone's watching us..."
   },
   {
    "id": "s2_358_c09",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんとは、よろこんでするくせにっ！",
-   "en": ""
+   "en": "You're happy enough to kiss Katsura-san!"
   },
   {
    "id": "s2_358_c6b",
@@ -278,7 +278,7 @@
    "box": "sub",
    "jp": "加藤さんともしたんでしょっ！[n]私だけ、何もしないのはどうして？",
    "whole": "加藤さんともしたんでしょっ！　私だけ、何もしないのはどうして？",
-   "en": ""
+   "en": "You kissed Katou-san too, didn't you?! Why[n]am I the only one you won't do anything with?"
   },
   {
    "id": "s2_358_d00",

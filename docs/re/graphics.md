@@ -51,3 +51,43 @@ or 640x448). D5: translate all of it.
 
 OCR recall on small or handwritten text is low. The insert phase must also view every still in a scene that has a
 hit (same scene prefix), not just the hit files.
+
+## English redraws, phase 6
+
+`python -X utf8 tools/phase6.py` renders all groups under ignored `gfx/out/` and checks the 741 texture sizes against
+the original images. Use Pillow, NumPy and OpenCV. The generators use the repository font. Sources for the stills
+are in `work/gfx/{bg,sys,sv}` from the survey. `bgdump.py` extracts BG. For SYS use `tim2.py` on the unpacked
+containers, for SV use `tim2.parts` and `tim2.decode` after `disc.unlzss`. Preserve alpha and palette indices on
+insertion, especially in multi-picture files. See `gfx.patch` and `gfx.repack`.
+
+| Group | Generator | Coverage and verification |
+|---|---|---|
+| System | `gfx.render("system")`, `gfx.system_edits` | Both SYS copies and SV, 5 images. `python -X utf8 tools/gfx.py system --pilot` built the pilot. Cold boot title copyright checked at 2× in `work/systemshot.png`. |
+| Cards | `gfx_cards.render()` | 6 episode numbers, 59 title cards and 6 epilogues. The main logo stays per D5. `1_TITLE` has only the logo. `gfx/cards.tsv` follows the actual images. `gfx_cards.menu()` maps the titles into save and ending lists. |
+| Episodes 1–3 | `gfx_early.render()` | 210 stills including 60 extra variants. Check tiny posters and keypad details. Piyo Tako and Hiyo Tori are tentative. |
+| Episode 4 | `gfx_festival.render()` | 253 stills, including 91 extra variants. `4_03sa_D_002A.3` is an eye. Check the festival orders, small event names, Professor Mathers and Yaga Trade against the layered scenes. |
+| Episodes 5–6 and shared | `gfx_late.render()` | 202 stills, including 57 additional variants. OCR false positives were `5_04ka_I00_013_PAN`, `5_04se_b04_001a.2`, `6_05ka_A05_005`, `6_05o_j05_008c.0`. |
+
+The lettering agents checked the intended edit regions offline. Some obscured details were inferred. Inspect
+`4_03kb_I03_017C.*`, `4_03sa_J07B_007A.*`, `4_03kb_I07_004B.0` in the game. Look again for legible text
+in the decorative strokes on `4_03sb_G03_012.0`, `4_03ka1_E06_005` and variants, `4_03kb_B00_001`,
+`4_03kb_B00_019.0`, `4_03sb_L_003`, fine print on `6_05sd_E_001` and distant storefronts. Verify the station
+readings Sutaku Center, Taikyo, Yokozakashita and Shimo-Haramasu. 羽等坂 is Harasaka on the
+[station reference](https://dtman.info/anime-pilgrimage-maps-schooldays-tokyo-kitafuchu-station-nishi-kokubunji-station/).
+These are checks to do at insertion and QA, with no waiver of readable Japanese.
+
+### Movies
+
+Use `python -X utf8 tools/movie_frames.py` for reference sheets. All timings and coordinates need checking at
+the full decoded frame rate in phase 7. Keep existing audio and synchronize to the original movie duration.
+
+- `gfx_credits.render()` generates six black scrolling English strips. Match the two indices per row of
+  `gfx/endings.tsv` by archive index. 821 is in MV, the others in MV2. The ending theme credits change, and
+  the sixth version omits the insert song. Source is the actual staff roll, with readings cross-checked against
+  [the PS2 cast and staff](https://www.mobygames.com/game/217465/school-days-lxh/credits/ps2/).
+  Check the less certain staff readings Yoshiko Mori, Hitoshi Ebisu and Tamotsu Yokokawa.
+- `gfx_opening.render()` draws 21 English plates for both `sdop.sfd` copies and one moving heading for
+  `staffroll_01`. `gfx/opening.tsv` gives approximate seconds and positions. Check the phone prompts, transitions,
+  notebook profiles and romanized comic bubbles frame by frame at insertion. The cards condense small or partly
+  obscured notes. For the opening staff see [the original credits](https://www.mobygames.com/game/33889/school-days/).
+  Preserve the English logo and the existing niceboat joke.

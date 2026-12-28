@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_228_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね。　なんか、わがままで、デタラメだ。　私",
-   "en": ""
+   "en": "I'm sorry. I'm being so selfish. I'm all over the place."
   },
   {
    "id": "s2_228_9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_228_c0",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "ホントに、誠に心配かけたくなければ[n]素知らぬ顔でプール行って、光の応援だけして[next]誠と桂さんに近づかなければいいだけなのにね",
    "whole": "ホントに、誠に心配かけたくなければ、素知らぬ顔でプール行って、光の応援だけして、誠と桂さんに近づかなければいいだけなのにね",
-   "en": ""
+   "en": "If I really didn't want to worry you, Makoto, I'd[n]just go to the pool, act fine, cheer Hikari on...[next]and stay away from you and Katsura-san, Makoto."
   },
   {
    "id": "s2_228_1df",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_228_203",
    "speaker": "世界",
    "box": "sub",
    "jp": "だけど、二人の仲のいいところ見たくないから……",
-   "en": ""
+   "en": "But I don't want to see you two getting along so well..."
   },
   {
    "id": "s2_228_279",
@@ -64,7 +64,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いや。　俺のほうこそ",
-   "en": ""
+   "en": "No, I'm the one who should be sorry."
   },
   {
    "id": "s2_228_2fd",
@@ -72,42 +72,42 @@
    "box": "sub",
    "jp": "あはは。　しめっぽい話だよねー。[n]こうなるの嫌だから引きこもってたのに[next]うちのお母さんは、もーっ！",
    "whole": "あはは。　しめっぽい話だよねー。　こうなるの嫌だから引きこもってたのに、うちのお母さんは、もーっ！",
-   "en": ""
+   "en": "Ahaha. This got pretty gloomy, huh? I holed[n]up in my room to avoid this very thing.[next]Ugh, that mom of mine!"
   },
   {
    "id": "s2_228_3ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のお母さんには、すげえ感謝だな",
-   "en": ""
+   "en": "I'm really grateful to your mom, Sekai."
   },
   {
    "id": "s2_228_448",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうこと言うー？",
-   "en": ""
+   "en": "How can you say that?"
   },
   {
    "id": "s2_228_48a",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　ごめん",
-   "en": ""
+   "en": "Haha. Sorry."
   },
   {
    "id": "s2_228_4be",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、誠",
-   "en": ""
+   "en": "Hey, Makoto."
   },
   {
    "id": "s2_228_4e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_228_508",
@@ -115,7 +115,7 @@
    "box": "sub",
    "jp": "良かったら、あがっていかない？[n]お茶、まだ手もつけて無かったでしょ",
    "whole": "良かったら、あがっていかない？　お茶、まだ手もつけて無かったでしょ",
-   "en": ""
+   "en": "Would you like to come in? You hadn't[n]even touched your tea yet, had you?"
   }
  ]
 }

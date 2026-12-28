@@ -5,140 +5,140 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_706_36",
    "speaker": "言葉",
    "box": "sub",
    "jp": "澤永さん……",
-   "en": ""
+   "en": "Sawanaga-san..."
   },
   {
    "id": "s2_706_68",
    "speaker": "泰介",
    "box": "sub",
    "jp": "これから、お出かけ？",
-   "en": ""
+   "en": "Heading out somewhere?"
   },
   {
    "id": "s2_706_aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えと……誠くんの家です",
-   "en": ""
+   "en": "Um... I'm going to Makoto-kun's house."
   },
   {
    "id": "s2_706_f0",
    "speaker": "光",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_706_118",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんに……今日行くって言ってあるんです",
-   "en": ""
+   "en": "I told Makoto-kun... I'd be coming over today."
   },
   {
    "id": "s2_706_182",
    "speaker": "光",
    "box": "sub",
    "jp": "そ、それっ！　伊藤はいいって言ってるの？",
-   "en": ""
+   "en": "W-Wait! Did Itou say that was okay?"
   },
   {
    "id": "s2_706_1ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_706_20c",
    "speaker": "光",
    "box": "sub",
    "jp": "嘘！",
-   "en": ""
+   "en": "You're lying!"
   },
   {
    "id": "s2_706_22c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうして嘘なんですか",
-   "en": ""
+   "en": "Why would you say I'm lying?"
   },
   {
    "id": "s2_706_26e",
    "speaker": "光",
    "box": "sub",
    "jp": "だって、伊藤は世界のところに行ってるのよ",
-   "en": ""
+   "en": "Because Itou's gone over to Sekai's!"
   },
   {
    "id": "s2_706_2d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_706_2f8",
    "speaker": "光",
    "box": "sub",
    "jp": "アンタなんか、相手にしてないんだからっ！",
-   "en": ""
+   "en": "He doesn't want anything to do with you!"
   },
   {
    "id": "s2_706_360",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ちょ、ちょっと落ち着けっ！　光っ",
-   "en": ""
+   "en": "H-Hey, calm down, Hikari!"
   },
   {
    "id": "s2_706_3ba",
    "speaker": "光",
    "box": "sub",
    "jp": "ふ～っ",
-   "en": ""
+   "en": "Hmph!"
   },
   {
    "id": "s2_706_3de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……ホントですか？",
-   "en": ""
+   "en": "Um... Is that true?"
   },
   {
    "id": "s2_706_424",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_706_446",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのこと……西園寺さんのところに行ってるって",
-   "en": ""
+   "en": "About Makoto-kun... Is he over at Saionji-san's?"
   },
   {
    "id": "s2_706_4c0",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_706_4d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当……なんですね",
-   "en": ""
+   "en": "So it is... true."
   },
   {
    "id": "s2_706_512",
@@ -146,21 +146,21 @@
    "box": "sub",
    "jp": "いや、西園寺が一方的に約束してたから[n]本当かどうかはわからない",
    "whole": "いや、西園寺が一方的に約束してたから、本当かどうかはわからない",
-   "en": ""
+   "en": "Well, Saionji made those plans all on her[n]own, so I don't know if he actually went."
   },
   {
    "id": "s2_706_5a7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "でも、誠のやつ、すごい悩んでたから……[n]俺には、わからないよ",
-   "en": ""
+   "en": "But Makoto was really torn up about it... I just don't know."
   },
   {
    "id": "s2_706_636",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_706_65c",
@@ -168,28 +168,28 @@
    "box": "sub",
    "jp": "桂さんが、誠と約束してるなら[n]西園寺のところには行かないだろうけど",
    "whole": "桂さんが、誠と約束してるなら、西園寺のところには行かないだろうけど",
-   "en": ""
+   "en": "If you and Makoto have plans, Katsura-san,[n]I doubt he'd go over to Saionji's."
   },
   {
    "id": "s2_706_6f9",
    "speaker": "光",
    "box": "sub",
    "jp": "ホントに約束してるの？",
-   "en": ""
+   "en": "Do you really have plans?"
   },
   {
    "id": "s2_706_73d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……多分",
-   "en": ""
+   "en": "...I think so."
   },
   {
    "id": "s2_706_767",
    "speaker": "光",
    "box": "sub",
    "jp": "多分？",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_706_78b",
@@ -197,35 +197,35 @@
    "box": "sub",
    "jp": "私も……行きますって言っただけで[n]誠くんが応じてくれたかは……",
    "whole": "私も……行きますって言っただけで、誠くんが応じてくれたかは……",
-   "en": ""
+   "en": "I did the same thing... I just told him I was[n]coming over. As for whether Makoto-kun agreed..."
   },
   {
    "id": "s2_706_820",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s2_706_846",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_706_868",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠が、桂さんのことを本当に好きなら……[n]誠はきっと来るよ",
-   "en": ""
+   "en": "If Makoto really likes you,[n]Katsura-san... I'm sure he'll show up."
   },
   {
    "id": "s2_706_8ef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s2_706_919",
@@ -233,77 +233,77 @@
    "box": "sub",
    "jp": "だけど、もし来なかったら[n]誠のことは諦めてやってくれないか",
    "whole": "だけど、もし来なかったら、誠のことは諦めてやってくれないか",
-   "en": ""
+   "en": "But if he doesn't show up, could[n]you please give up on Makoto?"
   },
   {
    "id": "s2_706_9a6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s2_706_9cc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠が、真剣に悩んで選んだ結論を[n]尊重してあげて欲しいんだ",
-   "en": ""
+   "en": "Makoto's been agonizing over this. I want[n]you to respect whatever he decides."
   },
   {
    "id": "s2_706_a53",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_706_a67",
    "speaker": "泰介",
    "box": "sub",
    "jp": "頼む",
-   "en": ""
+   "en": "Please."
   },
   {
    "id": "s2_706_a89",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s2_706_ab3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、俺ら行くけど……[n]誠が桂さんを選ぶことを祈ってるから",
-   "en": ""
+   "en": "Well, we gotta go... I'll be hoping[n]Makoto picks you, Katsura-san."
   },
   {
    "id": "s2_706_b3e",
    "speaker": "光",
    "box": "sub",
    "jp": "私は祈ってない！",
-   "en": ""
+   "en": "Well, I won't!"
   },
   {
    "id": "s2_706_b76",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いいから、行くぞ",
-   "en": ""
+   "en": "All right already. Let's go."
   },
   {
    "id": "s2_706_bb0",
    "speaker": "光",
    "box": "sub",
    "jp": "あ……待ってよ！",
-   "en": ""
+   "en": "Hey... Wait up!"
   },
   {
    "id": "s2_706_be8",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

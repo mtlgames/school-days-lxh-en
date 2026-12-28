@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……もう時間か。　そろそろ教室に戻ろう",
-   "en": ""
+   "en": "Oh... Is it that late already? We'd better get back to class."
   },
   {
    "id": "s1_52_78",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_52_9a",
@@ -20,69 +20,69 @@
    "box": "sub",
    "jp": "教室に戻ったら、世界に一言言ってやらないと[next]桂も、世界に会ったら言ってやってよ",
    "whole": "教室に戻ったら、世界に一言言ってやらないと。　桂も、世界に会ったら言ってやってよ",
-   "en": ""
+   "en": "I'm gonna give Sekai a piece of[n]my mind when I get back to class.[next]Katsura, you tell Sekai off too if you see her."
   },
   {
    "id": "s1_52_162",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……伊藤くん",
-   "en": ""
+   "en": "...Itou-kun."
   },
   {
    "id": "s1_52_194",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_52_1b4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_52_1de",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_52_1fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こ……",
-   "en": ""
+   "en": "Ko..."
   },
   {
    "id": "s1_52_224",
    "speaker": "誠",
    "box": "sub",
    "jp": "こ？",
-   "en": ""
+   "en": "Ko?"
   },
   {
    "id": "s1_52_244",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり、いいです",
-   "en": ""
+   "en": "Actually, never mind."
   },
   {
    "id": "s1_52_282",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……？",
-   "en": ""
+   "en": "Hm...?"
   },
   {
    "id": "s1_52_7a1.0",
    "box": "choice",
    "jp": "言ってよ",
-   "en": ""
+   "en": "Come on, tell me."
   }
  ]
 }

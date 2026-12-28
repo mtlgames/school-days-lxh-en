@@ -5,98 +5,98 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_185_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_185_62",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_185_84",
    "speaker": "世界",
    "box": "sub",
    "jp": "その話は後で",
-   "en": ""
+   "en": "We'll talk about that later."
   },
   {
    "id": "s1_185_b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん…",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s1_185_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_185_10c",
    "speaker": "世界",
    "box": "sub",
    "jp": "何でもないって",
-   "en": ""
+   "en": "It's nothing, really."
   },
   {
    "id": "s1_185_142",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふーん",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s1_185_166",
    "speaker": "世界",
    "box": "sub",
    "jp": "それより、どうだった？",
-   "en": ""
+   "en": "Anyway, how'd it go?"
   },
   {
    "id": "s1_185_1ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_185_1d0",
    "speaker": "世界",
    "box": "sub",
    "jp": "デート。　昨日、行ったんでしょ",
-   "en": ""
+   "en": "Your date. You went yesterday, right?"
   },
   {
    "id": "s1_185_226",
    "speaker": "誠",
    "box": "sub",
    "jp": "デートっていうか、映画観に行っただけだって",
-   "en": ""
+   "en": "I wouldn't call it a date. We just went to see a movie."
   },
   {
    "id": "s1_185_292",
    "speaker": "世界",
    "box": "sub",
    "jp": "十分、デートじゃん",
-   "en": ""
+   "en": "That totally counts as a date."
   },
   {
    "id": "s1_185_2d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_185_2f8",
@@ -104,35 +104,35 @@
    "box": "sub",
    "jp": "昨日の晩、桂さんからメール貰ったよ[next]デートは大変だったけど、楽しかったって[next]あついね！",
    "whole": "昨日の晩、桂さんからメール貰ったよ。　デートは大変だったけど、楽しかったって。　あついね！",
-   "en": ""
+   "en": "Katsura-san texted me last night.[next]She said the date was a lot to handle, but she had fun.[next]Things are heating up!"
   },
   {
    "id": "s1_185_3e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "大変だった……か",
-   "en": ""
+   "en": "A lot to handle... huh?"
   },
   {
    "id": "s1_185_41e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？　何かあった？",
-   "en": ""
+   "en": "Hm? Did something happen?"
   },
   {
    "id": "s1_185_45c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん。　いや、別に",
-   "en": ""
+   "en": "Hm? No, nothing."
   },
   {
    "id": "s1_185_494",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう？　桂さんと、うまくいかないことがあったとか",
-   "en": ""
+   "en": "Really? Nothing went wrong between[n]you and Katsura-san or anything?"
   },
   {
    "id": "s1_185_50e",
@@ -140,77 +140,77 @@
    "box": "sub",
    "jp": "そっ、そんなことないって。　全然ＯＫ[next]とーっても楽しいデートでした",
    "whole": "そっ、そんなことないって。　全然ＯＫ。　とーっても楽しいデートでした",
-   "en": ""
+   "en": "N-no, nothing like that! Everything was fine.[next]We had a really, really fun date."
   },
   {
    "id": "s1_185_5be",
    "speaker": "世界",
    "box": "sub",
    "jp": "おおー",
-   "en": ""
+   "en": "Ooh!"
   },
   {
    "id": "s1_185_5e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "映画観て、飯食って、楽しく話して",
-   "en": ""
+   "en": "We saw a movie, got something[n]to eat, had a great time talking..."
   },
   {
    "id": "s1_185_63c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ひゅーひゅー。　すごいねえ",
-   "en": ""
+   "en": "Woo-hoo! Look at you!"
   },
   {
    "id": "s1_185_68a",
    "speaker": "誠",
    "box": "sub",
    "jp": "て…手だって、握って、ちゃんとデートっぽく過ごしたさ",
-   "en": ""
+   "en": "We... we even held hands. We did[n]all the stuff you'd do on a date."
   },
   {
    "id": "s1_185_70a",
    "speaker": "世界",
    "box": "sub",
    "jp": "やるじゃん",
-   "en": ""
+   "en": "Nice going!"
   },
   {
    "id": "s1_185_738",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま、まあな",
-   "en": ""
+   "en": "W-well, yeah."
   },
   {
    "id": "s1_185_764",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちゅーは？",
-   "en": ""
+   "en": "What about a kiss?"
   },
   {
    "id": "s1_185_792",
    "speaker": "誠",
    "box": "sub",
    "jp": "するか！　バカ！",
-   "en": ""
+   "en": "Of course we didn't, you idiot!"
   },
   {
    "id": "s1_185_7ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっかそっか。　心配するほどじゃなかったか",
-   "en": ""
+   "en": "Okay, okay. Guess I didn't need to worry so much."
   },
   {
    "id": "s1_185_838",
    "speaker": "誠",
    "box": "sub",
    "jp": "当たり前だ",
-   "en": ""
+   "en": "Of course you didn't."
   },
   {
    "id": "s1_185_864",
@@ -218,28 +218,28 @@
    "box": "sub",
    "jp": "実を言うとねー。桂さんが[n]誠は積極的すぎて少し戸惑ってるって言ってたから[next]無理矢理エッチなことでもしたのかなーなんて[next]心配したんだけど",
    "whole": "実を言うとねー。　桂さんが、誠は積極的すぎて少し戸惑ってるって言ってたから、無理矢理エッチなことでもしたのかなーなんて心配したんだけど",
-   "en": ""
+   "en": "Well, to be honest... Katsura-san said she's a little[n]confused because you're coming on too strong, Makoto.[next]So I wondered if you'd done something[n]dirty to her against her will...[next]I was worried."
   },
   {
    "id": "s1_185_9ad",
    "speaker": "誠",
    "box": "sub",
    "jp": "してねーよ！",
-   "en": ""
+   "en": "I didn't do anything!"
   },
   {
    "id": "s1_185_9dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってるって。　誠はそういうヤツじゃないもんね",
-   "en": ""
+   "en": "I know, I know. You're not that kind of guy, Makoto."
   },
   {
    "id": "s1_185_a53",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_185_a7b",
@@ -247,21 +247,21 @@
    "box": "sub",
    "jp": "デートもうまくいって、仲良きようで何より[n]これからも頑張りたまえよ。　チミたち",
    "whole": "デートもうまくいって、仲良きようで何より。　これからも頑張りたまえよ。　チミたち",
-   "en": ""
+   "en": "Glad the date went well and you're getting[n]along. Keep up the good work, you two!"
   },
   {
    "id": "s1_185_b32",
    "speaker": "誠",
    "box": "sub",
    "jp": "うるさい",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s1_185_b5a",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   }
  ]
 }

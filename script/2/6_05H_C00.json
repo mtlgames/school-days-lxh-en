@@ -5,217 +5,217 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "まもなく特急電車が通過いたします。黄色い線の内側までおさがり下さい",
-   "en": ""
+   "en": "A limited express train will be passing through shortly. Please stand behind the yellow line."
   },
   {
    "id": "s2_386_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "──じゃあ行ってみる、今度？",
-   "en": ""
+   "en": "—So, wanna try going there sometime?"
   },
   {
    "id": "s2_386_b8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でもテレビで紹介されちゃったから、[n]すごい行列ですよ絶対",
-   "en": ""
+   "en": "But now that it's been on TV, I'm sure there'll be a huge line."
   },
   {
    "id": "s2_386_13f",
    "speaker": "誠",
    "box": "sub",
    "jp": "どれくらい並ぶ？　三十分？",
-   "en": ""
+   "en": "How long a wait are we talking? Half an hour?"
   },
   {
    "id": "s2_386_18b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "たぶん一時間以上は……",
-   "en": ""
+   "en": "Probably an hour or more..."
   },
   {
    "id": "s2_386_1d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ、ケーキ食うだけで一時間……",
-   "en": ""
+   "en": "Whoa, an hour just for a slice of cake..."
   },
   {
    "id": "s2_386_229",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌……ですか、やっぱり？",
-   "en": ""
+   "en": "You'd... rather not, wouldn't you?"
   },
   {
    "id": "s2_386_273",
    "speaker": "誠",
    "box": "sub",
    "jp": "う～ん、まぁ一人で並ぶわけじゃないし……[n]いいよ、別に",
-   "en": ""
+   "en": "Hmm, well, it's not like I'll be[n]waiting in line alone... I don't mind."
   },
   {
    "id": "s2_386_2f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やった",
-   "en": ""
+   "en": "Yay!"
   },
   {
    "id": "s2_386_31a",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、いつにする？　明日にでも行って……",
-   "en": ""
+   "en": "So, when do you wanna go? We could go tomorrow..."
   },
   {
    "id": "s2_386_382",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今からっていうの……は？",
-   "en": ""
+   "en": "How about... right now?"
   },
   {
    "id": "s2_386_3cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "行きたい？",
-   "en": ""
+   "en": "You wanna go?"
   },
   {
    "id": "s2_386_3f8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s2_386_41e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく……女の子って、[n]ケーキ食べないと死んじゃう生き物なの？",
-   "en": ""
+   "en": "Geez... Are girls the kind of creatures[n]that'll die if they don't get their cake?"
   },
   {
    "id": "s2_386_4af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですよ～。水と空気がなくたって、[n]スイーツさえあればオッケーなんです！",
-   "en": ""
+   "en": "That's right! We don't even need air[n]or water as long as we have sweets!"
   },
   {
    "id": "s2_386_55a",
    "speaker": "誠",
    "box": "sub",
    "jp": "宇宙人だな。　まるで",
-   "en": ""
+   "en": "You're like an alien or something."
   },
   {
    "id": "s2_386_59a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい、スイーツ星から来ました",
-   "en": ""
+   "en": "Yes, I'm from the planet Sweets."
   },
   {
    "id": "s2_386_5ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ～、そこまで言われちゃ３時間でも並ばないとな",
-   "en": ""
+   "en": "Man, now that you've told me that, I'll have[n]to wait in line even if it takes three hours."
   },
   {
    "id": "s2_386_664",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふふ、作戦成功です",
-   "en": ""
+   "en": "Hehehe. My plan worked."
   },
   {
    "id": "s2_386_6a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "了解、了解。判りました。[n]３時間でも、５時間でも……",
-   "en": ""
+   "en": "Okay, okay. I get it. Three hours, five hours..."
   },
   {
    "id": "s2_386_723",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ん？",
-   "en": ""
+   "en": "...Hm?"
   },
   {
    "id": "s2_386_74b",
    "speaker": "誠",
    "box": "log",
    "jp": "……ッ！？",
-   "en": ""
+   "en": "...?!"
   },
   {
    "id": "s2_386_763",
    "speaker": "世界",
    "box": "log",
    "jp": "ッ！？",
-   "en": ""
+   "en": "?!"
   },
   {
    "id": "s2_386_779",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃッ！！",
-   "en": ""
+   "en": "Aah!!"
   },
   {
    "id": "s2_386_7a7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぐ……",
-   "en": ""
+   "en": "Gh..."
   },
   {
    "id": "s2_386_7cb",
    "speaker": "世界",
    "box": "sub",
    "jp": "う……ッ！？",
-   "en": ""
+   "en": "Ugh...?!"
   },
   {
    "id": "s2_386_7fd",
    "speaker": "言葉",
    "box": "log",
    "jp": "うぅっ……",
-   "en": ""
+   "en": "Unh..."
   },
   {
    "id": "s2_386_817",
    "speaker": "誠",
    "box": "log",
    "jp": "くっ……",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "s2_386_82d",
    "speaker": "世界",
    "box": "log",
    "jp": "うぅっ……",
-   "en": ""
+   "en": "Unh..."
   },
   {
    "id": "s2_386_847",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_386_86d",
    "speaker": "誠",
    "box": "log",
    "jp": "あっ……ああっ……",
-   "en": ""
+   "en": "Ah... Aah..."
   },
   {
    "id": "s2_386_a50",

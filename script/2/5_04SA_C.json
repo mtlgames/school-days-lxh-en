@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_146_38",
    "speaker": "光",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_146_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "なぁ。　どうだった？",
-   "en": ""
+   "en": "Hey, how'd it go?"
   },
   {
    "id": "s2_146_a0",
    "speaker": "光",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_146_c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田",
-   "en": ""
+   "en": "Kuroda."
   },
   {
    "id": "s2_146_e0",
    "speaker": "光",
    "box": "sub",
    "jp": "……話しかけないで",
-   "en": ""
+   "en": "...Don't talk to me."
   },
   {
    "id": "s2_146_11c",
@@ -48,21 +48,21 @@
    "box": "sub",
    "jp": "何言ってんだよ[n]頼んだ件、どうなったか教えてくれって",
    "whole": "何言ってんだよ。　頼んだ件、どうなったか教えてくれって",
-   "en": ""
+   "en": "What are you talking about? Just tell me how[n]it went with that thing I asked you to do."
   },
   {
    "id": "s2_146_19d",
    "speaker": "光",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_146_1bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "おい。　泰介をさ……",
-   "en": ""
+   "en": "Hey, about Taisuke..."
   },
   {
    "id": "s2_146_1fd",
@@ -70,35 +70,35 @@
    "box": "sub",
    "jp": "って、そうやってどうしてお前は[n]人目につくとこで話しかけるんじゃー！",
    "whole": "って、そうやってどうしてお前は、人目につくとこで話しかけるんじゃー！",
-   "en": ""
+   "en": "Why do you have to come up and talk to[n]me where everyone can see us like that?!"
   },
   {
    "id": "s2_146_29c",
    "speaker": "誠",
    "box": "sub",
    "jp": "痛た……",
-   "en": ""
+   "en": "Ow, ow..."
   },
   {
    "id": "s2_146_2c4",
    "speaker": "光",
    "box": "sub",
    "jp": "はっ。　…と、とにかく、後で話すから",
-   "en": ""
+   "en": "Ah! ...A-Anyway, I'll talk to you later."
   },
   {
    "id": "s2_146_324",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　変なやつ",
-   "en": ""
+   "en": "What's her deal? What a weirdo."
   },
   {
    "id": "s2_146_360",
    "speaker": "光",
    "box": "sub",
    "jp": "く……",
-   "en": ""
+   "en": "Grr..."
   }
  ]
 }

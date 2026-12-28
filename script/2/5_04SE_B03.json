@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そういや、加藤に電話するって言ったっけ",
-   "en": ""
+   "en": "Oh, yeah. Didn't I tell Katou I'd call her?"
   },
   {
    "id": "s2_339_74",
    "speaker": "誠",
    "box": "sub",
    "jp": "かけてみるか……",
-   "en": ""
+   "en": "Guess I'll give her a call..."
   },
   {
    "id": "s2_339_ac",
    "speaker": "乙女",
    "box": "sub",
    "jp": "はいっ！　加藤ですっ！",
-   "en": ""
+   "en": "Hello! Katou speaking!"
   },
   {
    "id": "s2_339_f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "おーっす",
-   "en": ""
+   "en": "Heeey."
   },
   {
    "id": "s2_339_11a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え……？　伊藤っ！？",
-   "en": ""
+   "en": "Huh...? Itou!?"
   },
   {
    "id": "s2_339_15c",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_339_17c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何で！？",
-   "en": ""
+   "en": "How come!?"
   },
   {
    "id": "s2_339_1a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼に言ったろ。　電話するって",
-   "en": ""
+   "en": "I told you at lunch, remember? I said I'd call."
   },
   {
    "id": "s2_339_1f6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうだけど……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
    "id": "s2_339_22c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　忙しかったか？",
-   "en": ""
+   "en": "Oh. Were you busy?"
   },
   {
    "id": "s2_339_270",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？　いや……",
-   "en": ""
+   "en": "Huh? No..."
   },
   {
    "id": "s2_339_2a6",
@@ -83,21 +83,21 @@
    "box": "sub",
    "jp": "実を言うと、暇をもてあましてたから[n]電話しただけで、特に用事ないんだ[next]何か用事あるなら、別にいいから",
    "whole": "実を言うと、暇をもてあましてたから、電話しただけで、特に用事ないんだ。　何か用事あるなら、別にいいから",
-   "en": ""
+   "en": "To tell you the truth, I just called 'cause[n]I was bored. Nothing in particular.[next]If you've got something to do, it's fine."
   },
   {
    "id": "s2_339_399",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ううん。　特にないけど",
-   "en": ""
+   "en": "No, I've got nothing much going on."
   },
   {
    "id": "s2_339_3df",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   }
  ]
 }

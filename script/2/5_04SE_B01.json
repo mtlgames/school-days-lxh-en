@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "電話、来ねーなー……",
-   "en": ""
+   "en": "Still no call..."
   },
   {
    "id": "s2_337_50",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……世界のやつ、寝ちゃったかな",
-   "en": ""
+   "en": "*Sigh*... I wonder if Sekai fell asleep."
   },
   {
    "id": "s2_337_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉との話だから、疲れたとは思うけど……",
-   "en": ""
+   "en": "I guess talking to Kotonoha must've worn her out..."
   },
   {
    "id": "s2_337_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……暇だー……",
-   "en": ""
+   "en": "Ahh... I'm so bored..."
   },
   {
    "id": "s2_337_1db.0",
    "box": "choice",
    "jp": "世界に電話する",
-   "en": "",
+   "en": "Call Sekai",
    "dup": "s2_337_1db"
   },
   {
    "id": "s2_337_1db.1",
    "box": "choice",
    "jp": "加藤に電話する",
-   "en": "",
+   "en": "Call Katou",
    "dup": "s2_337_1db"
   }
  ]

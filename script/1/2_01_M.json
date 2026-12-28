@@ -5,41 +5,41 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "何落ち込んでんの？",
-   "en": ""
+   "en": "What are you so down about?"
   },
   {
    "id": "s1_88_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……落ち込んでないよ",
-   "en": ""
+   "en": "Nothing... I'm not down."
   },
   {
    "id": "s1_88_96",
    "speaker": "世界",
    "box": "sub",
    "jp": "落ち込んでる顔してるもん",
-   "en": ""
+   "en": "You sure look it."
   },
   {
    "id": "s1_88_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "落ち込んでなんか……いや……",
-   "en": ""
+   "en": "I'm not down or anything... Well..."
   },
   {
    "id": "s1_88_3c0.0",
    "box": "choice",
    "jp": "世界には関係ない",
-   "en": "",
+   "en": "It's none of your[n]business, Sekai.",
    "dup": "s1_88_3c0"
   },
   {
    "id": "s1_88_3c0.1",
    "box": "choice",
    "jp": "他のヤツにも言われたな",
-   "en": "",
+   "en": "Someone else said that, too.",
    "dup": "s1_88_3c0"
   }
  ]

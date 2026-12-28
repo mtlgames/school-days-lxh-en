@@ -5,49 +5,49 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_453_47",
    "speaker": "七海",
    "box": "sub",
    "jp": "おはようっ！",
-   "en": ""
+   "en": "Good morning!"
   },
   {
    "id": "s2_453_79",
    "speaker": "光",
    "box": "sub",
    "jp": "世界、おはよ",
-   "en": ""
+   "en": "Morning, Sekai."
   },
   {
    "id": "s2_453_a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　今日もいい天気だね",
-   "en": ""
+   "en": "Hehe. Another beautiful day, huh?"
   },
   {
    "id": "s2_453_fb",
    "speaker": "七海",
    "box": "sub",
    "jp": "天気だけじゃないんじゃない？　その上機嫌は",
-   "en": ""
+   "en": "I bet there's more to that good[n]mood of yours than the weather."
   },
   {
    "id": "s2_453_169",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……何よう",
-   "en": ""
+   "en": "Huh...? What's that supposed to mean?"
   },
   {
    "id": "s2_453_19b",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤と、うまく行ってるんでしょ",
-   "en": ""
+   "en": "Things are going well with Itou, right?"
   },
   {
    "id": "s2_453_1f1",
@@ -55,42 +55,42 @@
    "box": "sub",
    "jp": "まだわかんないよ……段々[n]前みたく仲良くなってきたかなって感じはしてるけど。[next]前みたく一緒にご飯食べるには[n]ほど遠いかなって気もして……",
    "whole": "まだわかんないよ……段々、前みたく仲良くなってきたかなって感じはしてるけど。　前みたく一緒にご飯食べるには、ほど遠いかなって気もして……",
-   "en": ""
+   "en": "I don't know yet... I do feel like we're slowly[n]getting close again, like we used to be.[next]But I feel like we're still a long way[n]from eating together like we used to..."
   },
   {
    "id": "s2_453_32b",
    "speaker": "光",
    "box": "sub",
    "jp": "ま。　外敵のほうは、私らにまかせてよ",
-   "en": ""
+   "en": "Well, you can leave the competition to us."
   },
   {
    "id": "s2_453_38b",
    "speaker": "世界",
    "box": "sub",
    "jp": "外敵？",
-   "en": ""
+   "en": "The competition?"
   },
   {
    "id": "s2_453_3b1",
    "speaker": "七海",
    "box": "sub",
    "jp": "あはは。　なんでもない",
-   "en": ""
+   "en": "Ahaha. Never mind."
   },
   {
    "id": "s2_453_3f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ。　甘露寺っ",
-   "en": ""
+   "en": "Hey! Kanroji!"
   },
   {
    "id": "s2_453_433",
    "speaker": "七海",
    "box": "sub",
    "jp": "おー。　伊藤、早かったね",
-   "en": ""
+   "en": "Oh, hey, Itou. You're back early."
   },
   {
    "id": "s2_453_47d",
@@ -98,98 +98,98 @@
    "box": "sub",
    "jp": "早いも何もないって。[n]山本、何も知らないって言ってたぞ",
    "whole": "早いも何もないって。　山本、何も知らないって言ってたぞ",
-   "en": ""
+   "en": "What do you mean, early? Yamamoto[n]said he didn't know anything about it."
   },
   {
    "id": "s2_453_500",
    "speaker": "七海",
    "box": "sub",
    "jp": "あれ？　おかしいなぁ",
-   "en": ""
+   "en": "Huh? That's weird."
   },
   {
    "id": "s2_453_542",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふざけんなよ。　いい恥かいた",
-   "en": ""
+   "en": "Quit screwing around. You made me look like an idiot."
   },
   {
    "id": "s2_453_592",
    "speaker": "七海",
    "box": "sub",
    "jp": "まぁまぁ。　ほら、学食の回数券あげる",
-   "en": ""
+   "en": "Easy, easy. Here, I'll give you some[n]of my cafeteria meal tickets."
   },
   {
    "id": "s2_453_5f4",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……ああ。　いいのか？",
-   "en": ""
+   "en": "Huh...? Oh. You sure?"
   },
   {
    "id": "s2_453_640",
    "speaker": "七海",
    "box": "sub",
    "jp": "お詫びに。　受け取って",
-   "en": ""
+   "en": "To say I'm sorry. Go on, take 'em."
   },
   {
    "id": "s2_453_686",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんか、買収されたような気もするけど……悪いな",
-   "en": ""
+   "en": "I kinda feel like I'm being bribed here, but... thanks."
   },
   {
    "id": "s2_453_6fa",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいってこと。　スパゲティとＡ定食１枚ずつあげる",
-   "en": ""
+   "en": "No problem. I'll give you one for[n]spaghetti and one for set meal A."
   },
   {
    "id": "s2_453_774",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪いよ。　１つでいい",
-   "en": ""
+   "en": "That's too much. One's fine."
   },
   {
    "id": "s2_453_7b4",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいから。　２つあげるから、世界とでも行ってきてよ",
-   "en": ""
+   "en": "Just take 'em. I'm giving you two, so why[n]don't you go with Sekai or something?"
   },
   {
    "id": "s2_453_832",
    "speaker": "光",
    "box": "sub",
    "jp": "そうそう。　世界も、行きなよ",
-   "en": ""
+   "en": "Yeah, Sekai, you should go, too."
   },
   {
    "id": "s2_453_882",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうする？",
-   "en": ""
+   "en": "What do you wanna do?"
   },
   {
    "id": "s2_453_8ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "七海のおごりかぁ……行っちゃおうか",
-   "en": ""
+   "en": "Lunch on Nanami, huh...? Wanna go for it?"
   },
   {
    "id": "s2_453_90c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だな",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

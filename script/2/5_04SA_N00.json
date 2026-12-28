@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつっ！",
-   "en": ""
+   "en": "That girl!"
   },
   {
    "id": "s2_211_3c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……誠？",
-   "en": ""
+   "en": "...Makoto?"
   },
   {
    "id": "s2_211_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "わ、悪いっ！　俺も急用思い出したっ！！",
-   "en": ""
+   "en": "S-Sorry! I just remembered I've[n]got something urgent to do, too!"
   },
   {
    "id": "s2_211_ca",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えぇ？　今来たばっかりだぞ？",
-   "en": ""
+   "en": "What? You just got here!"
   },
   {
    "id": "s2_211_11c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだけど、すっごく大事な用事を思い出したんだよ",
-   "en": ""
+   "en": "I know, but I just remembered I've[n]got something really important to do."
   },
   {
    "id": "s2_211_19c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "折角プールに来たんだから、そんなの忘れておけよ",
-   "en": ""
+   "en": "You came all the way to the pool. Just forget about it."
   },
   {
    "id": "s2_211_212",
@@ -48,14 +48,14 @@
    "box": "sub",
    "jp": "駄目なんだ。[n]どうしても行かなくちゃいけない用事があって…",
    "whole": "駄目なんだ。　どうしても行かなくちゃいけない用事があって…",
-   "en": ""
+   "en": "I can't. It's something I absolutely have to go do..."
   },
   {
    "id": "s2_211_29d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何だよ。　用事って",
-   "en": ""
+   "en": "What is it you gotta do, anyway?"
   },
   {
    "id": "s2_211_2db",
@@ -63,7 +63,7 @@
    "box": "sub",
    "jp": "その……う、うん。[next]母さんに言いつけられてた大事な用事なんだっ！[n]家庭のことだから詳しくは話せないんだけど……",
    "whole": "その……う、うん。　母さんに言いつけられてた大事な用事なんだっ！　家庭のことだから詳しくは話せないんだけど……",
-   "en": ""
+   "en": "Well... uh, yeah.[next]Mom told me to do something important![n]It's a family thing, so I can't go into detail..."
   },
   {
    "id": "s2_211_3e0",
@@ -71,35 +71,35 @@
    "box": "sub",
    "jp": "と、とにかくごめんっ[n]そ、そういうことだから……じゃっ",
    "whole": "と、とにかくごめんっ。　そ、そういうことだから……じゃっ",
-   "en": ""
+   "en": "A-Anyway, sorry! S-So that's the deal... See ya!"
   },
   {
    "id": "s2_211_465",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_211_48b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "家族の用事ねえ……やっぱ、妹のことかな",
-   "en": ""
+   "en": "Family stuff, huh...? Guess it's his little sister again."
   },
   {
    "id": "s2_211_4f1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうでしょうか",
-   "en": ""
+   "en": "Do you think so?"
   },
   {
    "id": "s2_211_527",
    "speaker": "光",
    "box": "sub",
    "jp": "……二人していなくなってどうすんのよぅ",
-   "en": ""
+   "en": "...What am I supposed to do with both of you gone?"
   }
  ]
 }

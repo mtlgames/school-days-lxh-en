@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……うまかった",
-   "en": ""
+   "en": "...That was good."
   },
   {
    "id": "s1_404_10_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……うまかった",
-   "en": ""
+   "en": "Ahh... That was good."
   },
   {
    "id": "s1_404_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　お茶",
-   "en": ""
+   "en": "Here. Your tea."
   },
   {
    "id": "s1_404_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ほうじ茶",
-   "en": ""
+   "en": "Oh... Hojicha."
   },
   {
    "id": "s1_404_ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌いですか？",
-   "en": ""
+   "en": "Don't you like it?"
   },
   {
    "id": "s1_404_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "逆。　好きなんだ。　ほうじ茶",
-   "en": ""
+   "en": "Just the opposite. I love hojicha."
   },
   {
    "id": "s1_404_130",
@@ -48,56 +48,56 @@
    "box": "sub",
    "jp": "良かった。　お母さんが[n]今日はこれにしろって勧めてくれたんですけど[next]いつも紅茶だったから[n]ほうじ茶はどうかなって、不安だったんですよ",
    "whole": "良かった。　お母さんが、今日はこれにしろって勧めてくれたんですけど、いつも紅茶だったから、ほうじ茶はどうかなって、不安だったんですよ",
-   "en": ""
+   "en": "I'm glad. Mom suggested I bring this today,[next]but we always have black tea, so I was[n]worried you might not like hojicha."
   },
   {
    "id": "s1_404_262",
    "speaker": "誠",
    "box": "sub",
    "jp": "紅茶も好きなんだけどね",
-   "en": ""
+   "en": "I like black tea, too, though."
   },
   {
    "id": "s1_404_2a6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　お代わりどうですか？",
-   "en": ""
+   "en": "Oh. Would you like some more?"
   },
   {
    "id": "s1_404_2f4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ。　うん",
-   "en": ""
+   "en": "Oh. Yeah."
   },
   {
    "id": "s1_404_320",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい。　どうぞ",
-   "en": ""
+   "en": "...Here you go."
   },
   {
    "id": "s1_404_35e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_404_38a",
    "speaker": "誠",
    "box": "sub",
    "jp": "……明日かあ",
-   "en": ""
+   "en": "...Tomorrow, huh?"
   },
   {
    "id": "s1_404_3ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "楽しみですか？",
-   "en": ""
+   "en": "Are you looking forward to it?"
   },
   {
    "id": "s1_404_3f0",
@@ -105,28 +105,28 @@
    "box": "sub",
    "jp": "楽しみっていうか……あ、楽しみなんだけど[next]なんていうか……緊張するね",
    "whole": "楽しみっていうか……あ、楽しみなんだけど。　なんていうか……緊張するね",
-   "en": ""
+   "en": "Looking forward to it...? Well, yeah, I am, but...[next]How do I put it...? I'm nervous."
   },
   {
    "id": "s1_404_4a4",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_404_4ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉の家って、どんな感じなんだろ？",
-   "en": ""
+   "en": "I wonder what your house is like, Kotonoha."
   },
   {
    "id": "s1_404_516",
    "speaker": "言葉",
    "box": "sub",
    "jp": "普通の一軒家ですよ",
-   "en": ""
+   "en": "It's just an ordinary house."
   },
   {
    "id": "s1_404_554",
@@ -134,14 +134,14 @@
    "box": "sub",
    "jp": "そうか[next]うちは、マンションだから、一軒家って憧れる",
    "whole": "そうか。　うちは、マンションだから、一軒家って憧れる",
-   "en": ""
+   "en": "Yeah?[next]We live in an apartment, so I've[n]always wanted to live in a house."
   },
   {
    "id": "s1_404_5e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_404_616",
@@ -149,49 +149,49 @@
    "box": "sub",
    "jp": "まあ、うちは母さんと二人暮らしだから[n]狭いマンションでも平気なんだけどさ",
    "whole": "まあ、うちは母さんと二人暮らしだから、狭いマンションでも平気なんだけどさ",
-   "en": ""
+   "en": "Well, it's just me and my mom, so[n]we do fine in a little apartment."
   },
   {
    "id": "s1_404_6bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんと二人暮らしなんですか",
-   "en": ""
+   "en": "It's just you and your mother?"
   },
   {
    "id": "s1_404_713",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ？　言ってなかったっけ？　うちは母子家庭",
-   "en": ""
+   "en": "Huh? Didn't I tell you? My mom's a single mom."
   },
   {
    "id": "s1_404_783",
    "speaker": "言葉",
    "box": "sub",
    "jp": "知りませんでした……すみません",
-   "en": ""
+   "en": "I didn't know... I'm sorry."
   },
   {
    "id": "s1_404_7d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな気にするようなことじゃ。　結構いるって",
-   "en": ""
+   "en": "It's no big deal. Lots of kids have single moms."
   },
   {
    "id": "s1_404_7d9_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは。　そんな気にするようなことじゃ。　結構いるって",
-   "en": ""
+   "en": "Haha. It's no big deal. Lots of kids have single moms."
   },
   {
    "id": "s1_404_851",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_404_87b",
@@ -199,14 +199,14 @@
    "box": "sub",
    "jp": "それに、離婚してるって言っても[n]父さんに引き取られた妹は、毎月会いに来てる[next]俺も望めばいつでも父さんに会いにはいけるし[next]まあ、行かないけど",
    "whole": "それに、離婚してるって言っても、父さんに引き取られた妹は、毎月会いに来てる。　俺も望めばいつでも父さんに会いにはいけるし。　まあ、行かないけど",
-   "en": ""
+   "en": "Besides, even though they're divorced, my little[n]sister lives with Dad and visits every month.[next]And I can go see Dad whenever I want.[next]Well, I never do, though."
   },
   {
    "id": "s1_404_9ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか……[next]あ。　妹さんがいるんですね",
-   "en": ""
+   "en": "I see...[next]Oh. You have a little sister!"
   },
   {
    "id": "s1_404_a54",
@@ -214,105 +214,105 @@
    "box": "sub",
    "jp": "まだ、ちっちゃいんだけどね[next]止って言うんだけど、すごい俺になついてて[next]母さんが仕事で時間調整出来ない月でも[n]遊びに来るんだぜ",
    "whole": "まだ、ちっちゃいんだけどね。　止って言うんだけど、すごい俺になついてて、母さんが仕事で時間調整出来ない月でも、遊びに来るんだぜ",
-   "en": ""
+   "en": "She's still pretty little.[next]Her name's Itaru, and she's really attached to me.[next]She even comes over in months when[n]Mom can't rearrange her work schedule."
   },
   {
    "id": "s1_404_b89",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うわあ。　いいですね",
-   "en": ""
+   "en": "Wow. That sounds so nice."
   },
   {
    "id": "s1_404_bcb",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰るときは、いつも俺と離れたくない～って[n]泣くから、大変なんだ",
-   "en": ""
+   "en": "It's always a whole ordeal when she goes[n]home. She cries, \"I don't wanna leave you!\""
   },
   {
    "id": "s1_404_c5c",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_404_c72",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は？　兄弟いる？",
-   "en": ""
+   "en": "How about you, Kotonoha? Any brothers or sisters?"
   },
   {
    "id": "s1_404_cb2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちも、妹だけですよ。　心って言うんです",
-   "en": ""
+   "en": "Just a little sister, too. Her name's Kokoro."
   },
   {
    "id": "s1_404_d1c",
    "speaker": "誠",
    "box": "sub",
    "jp": "妹さんの名前が、心？",
-   "en": ""
+   "en": "Your little sister's name is Kokoro?"
   },
   {
    "id": "s1_404_d5c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_404_d7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉と心か……[next]言葉の両親の思いが込められた名前なのかなあ",
-   "en": ""
+   "en": "Kotonoha and Kokoro, huh...[next]I wonder if your parents put their[n]hopes for you two into those names."
   },
   {
    "id": "s1_404_e1a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうかもしれないです",
-   "en": ""
+   "en": "Maybe they did have something in mind."
   },
   {
    "id": "s1_404_e5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は、２人姉妹か……妹さん、可愛い？",
-   "en": ""
+   "en": "So it's just you two girls, Kotonoha...[n]Is your little sister cute?"
   },
   {
    "id": "s1_404_ec0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "生意気で、いつも私のことからかってばっかりです",
-   "en": ""
+   "en": "She's a little smart-mouth. All she ever does is tease me."
   },
   {
    "id": "s1_404_f36",
    "speaker": "誠",
    "box": "sub",
    "jp": "からかう？",
-   "en": ""
+   "en": "Tease you?"
   },
   {
    "id": "s1_404_f62",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちのお母さんと一緒に、その……誠くんのこと……",
-   "en": ""
+   "en": "She and my mom tease me about... well... you, Makoto-kun..."
   },
   {
    "id": "s1_404_fdc",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺のこと？",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "s1_404_1008",
@@ -320,42 +320,42 @@
    "box": "sub",
    "jp": "私、男の子とつき合うの始めてだし……[next]お母さんに相談したら[n]お母さんが、心にも話して、二人で……",
    "whole": "私、男の子とつき合うの始めてだし……お母さんに相談したら、お母さんが、心にも話して、二人で……",
-   "en": ""
+   "en": "I've never had a boyfriend before, so...[next]I asked Mom for advice, and she told[n]Kokoro, too, and then the two of them..."
   },
   {
    "id": "s1_404_10f1",
    "speaker": "誠",
    "box": "log",
    "jp": "はは",
-   "en": ""
+   "en": "Haha."
   },
   {
    "id": "s1_404_1103",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日も、変なこと言ってませんでした？",
-   "en": ""
+   "en": "She didn't say anything strange yesterday, did she?"
   },
   {
    "id": "s1_404_1165",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……俺のことは、根ほり葉ほり聞かれたけど",
-   "en": ""
+   "en": "No... She did ask me all kinds of[n]questions about myself, though."
   },
   {
    "id": "s1_404_11d5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり……",
-   "en": ""
+   "en": "I knew it..."
   },
   {
    "id": "s1_404_1207",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかしたの？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "s1_404_123b",
@@ -363,14 +363,14 @@
    "box": "sub",
    "jp": "今朝、家を出るときに[next]含み笑いで今日の飲み物はコレでばっちり！[n]って言うんですよ",
    "whole": "今朝、家を出るときに、含み笑いで今日の飲み物はコレでばっちり！　って言うんですよ",
-   "en": ""
+   "en": "This morning, when I was leaving the house,[next]she had this little grin and said, \"I've[n]got just the drink for you today!\""
   },
   {
    "id": "s1_404_1306",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ほうじ茶？",
-   "en": ""
+   "en": "Oh... The hojicha?"
   },
   {
    "id": "s1_404_133e",
@@ -378,35 +378,35 @@
    "box": "sub",
    "jp": "そうです。　何か変だなー…とは思ってたんですけど[next]昨日お母さんが電話で聞いてたんですよね",
    "whole": "そうです。　何か変だなー…とは思ってたんですけど、昨日お母さんが電話で聞いてたんですよね",
-   "en": ""
+   "en": "Yes. I did think something was a little odd...[next]Mom asked you about it on the phone yesterday, didn't she?"
   },
   {
    "id": "s1_404_141a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういえば、ほうじ茶好きって言ったなあ",
-   "en": ""
+   "en": "Come to think of it, I did tell her I liked hojicha."
   },
   {
    "id": "s1_404_147e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり。　お母さんたら……",
-   "en": ""
+   "en": "I knew it. Honestly, Mom..."
   },
   {
    "id": "s1_404_14d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、良かれと思ってしてることだし。　嬉しいよ",
-   "en": ""
+   "en": "Well, she meant well. I'm glad she did it."
   },
   {
    "id": "s1_404_1544",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですけど……",
-   "en": ""
+   "en": "I know, but..."
   },
   {
    "id": "s1_404_1586",
@@ -429,49 +429,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……誠くん？",
-   "en": ""
+   "en": "Um... Makoto-kun?"
   },
   {
    "id": "s1_404_15e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_404_1610",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……あのですね……",
-   "en": ""
+   "en": "U-Um... You see..."
   },
   {
    "id": "s1_404_165e",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……俺……",
-   "en": ""
+   "en": "Kotonoha... I..."
   },
   {
    "id": "s1_404_1692",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_404_16a6",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_404_16ba",
    "speaker": "言葉",
    "box": "log",
    "jp": "はっ……はぁ……はぁ……",
-   "en": ""
+   "en": "Ah... Hah... Hah..."
   },
   {
    "id": "s1_404_16e2",
@@ -518,7 +518,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ、怖くて……",
-   "en": ""
+   "en": "I'm still scared..."
   },
   {
    "id": "s1_404_17a0",
@@ -549,42 +549,42 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、委員会があるから、一緒に帰れないけど[next]……明日待ってますから",
-   "en": ""
+   "en": "I have a committee meeting today,[n]so I can't walk home with you, but...[next]...I'll be waiting for you tomorrow."
   },
   {
    "id": "s1_404_18a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_404_18c8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "また、明日……",
-   "en": ""
+   "en": "See you tomorrow..."
   },
   {
    "id": "s1_404_18fe",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_404_1910",
    "speaker": "誠",
    "box": "sub",
    "jp": "……何やってんだ。　俺",
-   "en": ""
+   "en": "...What am I doing?"
   },
   {
    "id": "s1_404_1954",
    "speaker": "",
    "box": "sub",
    "jp": "世界が去って、１週間が過ぎていた",
-   "en": ""
+   "en": "A week had gone by since Sekai left."
   },
   {
    "id": "s1_404_19aa",
@@ -592,34 +592,34 @@
    "box": "sub",
    "jp": "俺は、言葉とつき合い始めた……[next]といっても、先週一度映画に行っただけで[next]その後は、毎日の昼飯と、寝る前の電話だけ",
    "whole": "俺は、言葉とつき合い始めた……といっても、先週一度映画に行っただけで、その後は、毎日の昼飯と、寝る前の電話だけ",
-   "en": ""
+   "en": "Kotonoha and I had started going out...[next]Though all we'd done was go to the movies once last week.[next]Since then, it's just been lunch together[n]every day and a phone call before bed."
   },
   {
    "id": "s1_404_1ac2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと触っただけで……ああだもんな",
-   "en": ""
+   "en": "All I did was touch her a little... and that's how she reacts."
   },
   {
    "id": "s1_404_1b22",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_404_365d.0",
    "box": "choice",
    "jp": "これなら世界のほうが…",
-   "en": "",
+   "en": "If it's gonna be like this,[n]maybe Sekai would've been...",
    "dup": "s1_404_365d"
   },
   {
    "id": "s1_404_365d.1",
    "box": "choice",
    "jp": "明日の言葉の家で…",
-   "en": "",
+   "en": "Tomorrow at[n]Kotonoha's house...",
    "dup": "s1_404_365d"
   }
  ]

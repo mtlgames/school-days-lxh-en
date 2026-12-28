@@ -5,91 +5,91 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ。　校舎の外れのほうって、こんなに静かなんですね",
-   "en": ""
+   "en": "Wow. It's so quiet down at this end of the school."
   },
   {
    "id": "s1_276_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　資料室が並んでるから、人が殆ど来ないんだ",
-   "en": ""
+   "en": "Yeah. It's all reference rooms down[n]here, so hardly anyone comes by."
   },
   {
    "id": "s1_276_10a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_276_12c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_276_13e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そういえば、お昼って[n]誠くん、何か用事あったんですか？[next]私、来ないから一人で食べちゃいましたよ",
-   "en": ""
+   "en": "By the way, Makoto-kun, did you[n]have something to do at lunch?[next]You didn't show up, so I ended up eating by myself."
   },
   {
    "id": "s1_276_13e_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "そういえば、お昼って、誠くん、何か用事あったんですか？　私、来ないから一人で食べちゃいましたよ。　うふふ",
-   "en": ""
+   "en": "By the way, Makoto-kun, did you have something to do at lunch? You didn't show up, so I ended up eating by myself. Hehe."
   },
   {
    "id": "s1_276_22f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_276_241",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……誠くん？",
-   "en": ""
+   "en": "Um... Makoto-kun?"
   },
   {
    "id": "s1_276_27b",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_276_2a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……あのっ……誠くんっ！？",
-   "en": ""
+   "en": "Oh... Um... Makoto-kun?!"
   },
   {
    "id": "s1_276_2f5",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉っ……す、す……好き……だっ！",
-   "en": ""
+   "en": "Kotonoha... I... I... love... you!"
   },
   {
    "id": "s1_276_351",
    "speaker": "言葉",
    "box": "log",
    "jp": "やっ……ちょっ……ちょっとっ！！",
-   "en": ""
+   "en": "No... W-wait... Wait a minute!!"
   },
   {
    "id": "s1_276_381",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃあぁっ！！",
-   "en": ""
+   "en": "Aaah!!"
   }
  ]
 }

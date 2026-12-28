@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "なぁ……これじゃ",
-   "en": ""
+   "en": "Hey... Doesn't this mean..."
   },
   {
    "id": "s2_809_48",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん。　失敗",
-   "en": ""
+   "en": "Yeah. We failed."
   },
   {
    "id": "s2_809_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_809_9e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤、もっと世界に好かれてると思ってたのに",
-   "en": ""
+   "en": "I thought Sekai liked you more than that, Itou."
   },
   {
    "id": "s2_809_10c",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何言ってんだよ",
-   "en": ""
+   "en": "Wh-What are you talking about?"
   },
   {
    "id": "s2_809_148",
    "speaker": "刹那",
    "box": "sub",
    "jp": "はぁ……ここまでしても駄目じゃ、世界はもう……",
-   "en": ""
+   "en": "*sigh*... If even that didn't work, then Sekai's already..."
   },
   {
    "id": "s2_809_1be",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、でも。　もうちょっとだったんじゃないか？",
-   "en": ""
+   "en": "B-But we were pretty close, weren't we?"
   },
   {
    "id": "s2_809_22e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "You think?"
   },
   {
    "id": "s2_809_254",
@@ -62,14 +62,14 @@
    "box": "sub",
    "jp": "もうちょっとで、世界も考え直したかもしれないって……[n]だから、もっと……",
    "whole": "もうちょっとで、世界も考え直したかもしれないって……　だから、もっと……",
-   "en": ""
+   "en": "I mean, a little more and Sekai might've changed[n]her mind... So maybe we should go further..."
   },
   {
    "id": "s2_809_2fb",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もっと……って……？",
-   "en": ""
+   "en": "Further... how...?"
   },
   {
    "id": "s2_809_33d",
@@ -77,28 +77,28 @@
    "box": "sub",
    "jp": "いや……キスだけじゃダメだったんじゃないかって……[n]だから……",
    "whole": "いや……キスだけじゃダメだったんじゃないかって……　だから……",
-   "en": ""
+   "en": "Well... I was thinking maybe just kissing wasn't enough... So..."
   },
   {
    "id": "s2_809_3d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤、女の子なら誰でもいいんだ",
-   "en": ""
+   "en": "...Any girl will do for you, huh, Itou?"
   },
   {
    "id": "s2_809_42e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ばっ！　ち、違うって！",
-   "en": ""
+   "en": "Wha—! N-No, that's not it!"
   },
   {
    "id": "s2_809_472",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうだか",
-   "en": ""
+   "en": "I wonder."
   },
   {
    "id": "s2_809_49c",
@@ -106,14 +106,14 @@
    "box": "sub",
    "jp": "ほ、本当だって。[n]清浦のこと、本当に可愛いと思うしっ！[next]あっ。　他の子にそういうこと[n]言ってたりなんてしないよ。　清浦だから……",
    "whole": "ほ、本当だって。　清浦のこと、本当に可愛いと思うしっ！　あっ。　他の子にそういうこと言ってたりなんてしないよ。　清浦だから……",
-   "en": ""
+   "en": "I-I'm serious. I really do think you're cute, Kiyoura![next]Oh, I don't go around saying that to other[n]girls. It's just 'cause it's you, Kiyoura..."
   },
   {
    "id": "s2_809_5c2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……世界は？",
-   "en": ""
+   "en": "...What about Sekai?"
   },
   {
    "id": "s2_809_5f4",
@@ -121,42 +121,42 @@
    "box": "sub",
    "jp": "せ……世界は好きだよ。[n]だから、清浦の計画に乗ったんだろ",
    "whole": "せ……世界は好きだよ。　だから、清浦の計画に乗ったんだろ",
-   "en": ""
+   "en": "S-Sekai... I do like her. That's why I[n]went along with your plan, Kiyoura."
   },
   {
    "id": "s2_809_67b",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_809_68f",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ。　その疑わしい目は",
-   "en": ""
+   "en": "What's with that look? You don't believe me?"
   },
   {
    "id": "s2_809_6df",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……甲斐性なし",
-   "en": ""
+   "en": "...You're hopeless."
   },
   {
    "id": "s2_809_715",
    "speaker": "誠",
    "box": "sub",
    "jp": "しっ、失礼なヤツだな！",
-   "en": ""
+   "en": "H-Hey, that's rude!"
   },
   {
    "id": "s2_809_759",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

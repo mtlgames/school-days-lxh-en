@@ -5,41 +5,41 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おっす",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_57_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "……おっす",
-   "en": ""
+   "en": "...Hey."
   },
   {
    "id": "s1_57_62",
    "speaker": "世界",
    "box": "sub",
    "jp": "どお？　二人きりのラブラブランチは？",
-   "en": ""
+   "en": "So? How was your lovey-dovey lunch for two?"
   },
   {
    "id": "s1_57_c4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_57_2fc.0",
    "box": "choice",
    "jp": "楽しかったよ",
-   "en": "",
+   "en": "It was fun.",
    "dup": "s1_57_2fc"
   },
   {
    "id": "s1_57_2fc.1",
    "box": "choice",
    "jp": "明日は世界も来いよ",
-   "en": "",
+   "en": "Come with us[n]tomorrow, Sekai.",
    "dup": "s1_57_2fc"
   }
  ]

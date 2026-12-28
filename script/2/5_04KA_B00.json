@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s2_3_34",
    "speaker": "誠",
    "box": "sub",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_3_6c",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "えーっ。　そうなの！？　あはは",
-   "en": ""
+   "en": "What? Really!? Ahaha!"
   },
   {
    "id": "s2_3_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s2_3_e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "母さん、電話の声はもう少し、小さく……",
-   "en": ""
+   "en": "Mom, could you keep it down a[n]little when you're on the phone...?"
   },
   {
    "id": "s2_3_14c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こんばんわ",
-   "en": ""
+   "en": "Good evening."
   },
   {
    "id": "s2_3_17a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……！？",
-   "en": ""
+   "en": "Kotonoha...!?"
   },
   {
    "id": "s2_3_1aa",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "お前が寝てるって言ったら、[n]起きるまで待つっていうから、[next]待ってる間に、たっぷり話を聞いちゃったよ",
-   "en": ""
+   "en": "When I told her you were asleep,[n]she said she'd wait till you woke up.[next]So I got to hear all about you while we waited."
   },
   {
    "id": "s2_3_297",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　来ちゃいました",
-   "en": ""
+   "en": "Hehe. I came over."
   },
   {
    "id": "s2_3_2e1",
@@ -69,42 +69,42 @@
    "box": "sub",
    "jp": "今朝、約束したんでしょ？[n]覚えてなきゃ、駄目じゃない",
    "whole": "今朝、約束したんでしょ？　覚えてなきゃ、駄目じゃない",
-   "en": ""
+   "en": "You made plans with her this morning, didn't[n]you? You can't just forget about them."
   },
   {
    "id": "s2_3_364",
    "speaker": "誠",
    "box": "sub",
    "jp": "今朝……？",
-   "en": ""
+   "en": "This morning...?"
   },
   {
    "id": "s2_3_390",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、今日はお暇ですか？",
-   "en": ""
+   "en": "Makoto-kun, are you free today?"
   },
   {
    "id": "s2_3_3de",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかな？",
-   "en": ""
+   "en": "I'm not sure."
   },
   {
    "id": "s2_3_40a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もし、空いてるなら、私と……",
-   "en": ""
+   "en": "If you are, maybe we could..."
   },
   {
    "id": "s2_3_45c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_3_480",
@@ -112,35 +112,35 @@
    "box": "sub",
    "jp": "知らないうちに、息子ってのは成長するもんだね。[n]こんな可愛い彼女連れてくるなんて、母さん嬉しいよ",
    "whole": "知らないうちに、息子ってのは成長するもんだね。　こんな可愛い彼女連れてくるなんて、母さん嬉しいよ",
-   "en": ""
+   "en": "Sons grow up before you know it. I'm so happy[n]you brought home such a cute girlfriend."
   },
   {
    "id": "s2_3_55b",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_3_583",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "さてと、出ます",
-   "en": ""
+   "en": "Well, I'm heading out."
   },
   {
    "id": "s2_3_5bb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　いってらっしゃい",
-   "en": ""
+   "en": "All right. Have a good evening."
   },
   {
    "id": "s2_3_605",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "誠のこと、よろしくお願いしますね",
-   "en": ""
+   "en": "Take good care of Makoto for me, okay?"
   },
   {
    "id": "s2_3_661",
@@ -163,98 +163,98 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのお母さんって、看護婦さんなんですね",
-   "en": ""
+   "en": "So your mom's a nurse, Makoto-kun."
   },
   {
    "id": "s2_3_719",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_3_73d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふっ。　ちょっと緊張しましたけど……[n]いい人で良かったです",
-   "en": ""
+   "en": "Hehe. I was a little nervous, but... I'm glad she's so nice."
   },
   {
    "id": "s2_3_7cc",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_3_7de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　誠くんのお母さんなんだから、[n]いい人なのは当たり前ですよね",
-   "en": ""
+   "en": "Oh. Of course she's nice. She's your mother, Makoto-kun."
   },
   {
    "id": "s2_3_875",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_3_895",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん？",
-   "en": ""
+   "en": "...Makoto-kun?"
   },
   {
    "id": "s2_3_8c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰ってくれないか？",
-   "en": ""
+   "en": "Could you go home?"
   },
   {
    "id": "s2_3_903",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_3_925",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう……やめよう",
-   "en": ""
+   "en": "Let's just... stop this."
   },
   {
    "id": "s2_3_95d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_3_97f",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日は、つい……しちゃったけど、[n]本当はすべきじゃなかった",
-   "en": ""
+   "en": "Yesterday, I got carried away and...[n]we did it, but I really shouldn't have."
   },
   {
    "id": "s2_3_a08",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないです。　嬉しかったです",
-   "en": ""
+   "en": "That's not true. It made me happy."
   },
   {
    "id": "s2_3_a6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど、俺は、世界のことが好……",
-   "en": ""
+   "en": "But I... Sekai's the one I lo—"
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s1_176_26",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠……くん",
-   "en": ""
+   "en": "Makoto... kun."
   },
   {
    "id": "s1_176_54",
@@ -35,21 +35,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "良かった。　来ないかもって、心配した……[next]い、いや。　来るのは信じてたんだけど[n]なんて言うか……",
-   "en": ""
+   "en": "Thank goodness. I was worried you might not come...[next]N-No, I knew you'd come. It's just, how do I put it..."
   },
   {
    "id": "s1_176_7c_log",
    "speaker": "誠",
    "box": "log",
    "jp": "良かった。　来ないかもって、心配した……い、いや。　来るのは信じてたんだけど、なんて言うか……はは",
-   "en": ""
+   "en": "Thank goodness. I was worried you might not come... N-No, I knew you'd come. It's just, how do I put it... Haha."
   },
   {
    "id": "s1_176_167",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_176_189",
@@ -57,76 +57,76 @@
    "box": "sub",
    "jp": "あ、あのさ。　安心して[n]ホント、もう手を握ったりとか……[next]言葉に触れるようなことはしないし[n]嫌がることは、もう絶対にしないって約束する",
    "whole": "あ、あのさ。　安心して。　ホント、もう手を握ったりとか……言葉に触れるようなことはしないし。　嫌がることは、もう絶対にしないって約束する",
-   "en": ""
+   "en": "U-Um, listen. You don't have to worry. I[n]really won't hold your hand anymore or...[next]I won't touch you, Kotonoha. I promise I'll[n]never do anything you don't want me to again."
   },
   {
    "id": "s1_176_2bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_176_2e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s1_176_30d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……言葉？",
-   "en": ""
+   "en": "...Kotonoha?"
   },
   {
    "id": "s1_176_339",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s1_176_361",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_176_389",
    "speaker": "言葉",
    "box": "sub",
    "jp": "彼女だから……",
-   "en": ""
+   "en": "Because I'm your girlfriend..."
   },
   {
    "id": "s1_176_3bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_176_3df",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、誠くんの彼女だから……",
-   "en": ""
+   "en": "Because I'm your girlfriend, Makoto-kun..."
   },
   {
    "id": "s1_176_42d",
    "speaker": "世界",
    "box": "sub",
    "jp": "良かったじゃん",
-   "en": ""
+   "en": "Hey, that's great."
   },
   {
    "id": "s1_176_f89",
    "box": "title",
    "jp": "2話｢二人の距離｣",
-   "en": ""
+   "en": "Episode 2: The Distance Between Us"
   }
  ]
 }

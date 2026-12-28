@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "告白のときもそうだったけどさ",
-   "en": ""
+   "en": "It was the same when I told her how I felt."
   },
   {
    "id": "s1_172_5e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_172_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、世界なしじゃ、ホント何もできないかも",
-   "en": ""
+   "en": "Maybe I really can't do anything without you, Sekai."
   },
   {
    "id": "s1_172_e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかもねえ",
-   "en": ""
+   "en": "Maybe you can't."
   },
   {
    "id": "s1_172_e4_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　そうかもねえ",
-   "en": ""
+   "en": "Hahaha. Maybe you can't."
   }
  ]
 }

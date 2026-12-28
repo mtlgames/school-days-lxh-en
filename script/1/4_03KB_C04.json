@@ -5,14 +5,14 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "ねえ、どこから回る？",
-   "en": ""
+   "en": "Hey, where do you wanna go first?"
   },
   {
    "id": "s1_573_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "s1_573_82",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "伊藤と一緒にどこか行くのって[n]いつぐらいぶりだっけ[next]中学のときはみんなでどっか行ったりしたよね",
    "whole": "伊藤と一緒にどこか行くのって、いつぐらいぶりだっけ。　中学のときはみんなでどっか行ったりしたよね",
-   "en": ""
+   "en": "How long's it been since you and[n]I went anywhere together, Itou?[next]We used to all go places together in middle school, remember?"
   },
   {
    "id": "s1_573_16b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよな……[next]中学のときの連中とはすっかり会わなくなったよな",
-   "en": ""
+   "en": "Yeah...[next]I never see any of the guys from middle school anymore."
   },
   {
    "id": "s1_573_20f",
@@ -35,49 +35,49 @@
    "box": "sub",
    "jp": "うーん。　学校離れちゃうと[n]しょうがないのかな……[next]そうだ[n]女バスが占いやってるんだけど、そっちいかない？",
    "whole": "うーん。　学校離れちゃうと、しょうがないのかな……そうだ。　女バスが占いやってるんだけど、そっちいかない？",
-   "en": ""
+   "en": "Hmm. I guess that's what happens[n]when you go to different schools...[next]Oh, hey! The girls' basketball[n]team's telling fortunes. Wanna go?"
   },
   {
    "id": "s1_573_30d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……あ",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "s1_573_331",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_573_359",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_573_37f",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　ちょっと用事思い出した",
-   "en": ""
+   "en": "Sorry. I just remembered something I've gotta do."
   },
   {
    "id": "s1_573_3d3",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ちょ……っ！？",
-   "en": ""
+   "en": "Wait—!?"
   },
   {
    "id": "s1_573_409",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤……？",
-   "en": ""
+   "en": "Itou...?"
   }
  ]
 }

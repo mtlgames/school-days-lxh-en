@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_462_32",
@@ -13,42 +13,42 @@
    "box": "sub",
    "jp": "何固まってるのよ。[n]母さんにバレたのか、そんなにショック？",
    "whole": "何固まってるのよ。　母さんにバレたのか、そんなにショック？",
-   "en": ""
+   "en": "Why'd you freeze up? Is it that much[n]of a shock that your mom found out?"
   },
   {
    "id": "s2_462_c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　そんなとこ",
-   "en": ""
+   "en": "Y-Yeah. Something like that."
   },
   {
    "id": "s2_462_105",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "リビング通してるから、行きなさい",
-   "en": ""
+   "en": "I showed her into the living room. Go on."
   },
   {
    "id": "s2_462_161",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、すぐ帰るから、送っていくよ",
-   "en": ""
+   "en": "No, she's leaving soon, so I'll walk her home."
   },
   {
    "id": "s2_462_1b9",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "ゆっくりしてっていいのよ……[next]っていっても、向こうの親御さんも[n]門限心配してらっしゃるかもしれないのよね",
-   "en": ""
+   "en": "She's welcome to stay a while...[next]Then again, her parents might be worried[n]about her getting home by curfew."
   },
   {
    "id": "s2_462_2b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

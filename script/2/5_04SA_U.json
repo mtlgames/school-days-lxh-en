@@ -5,63 +5,63 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "来ないね",
-   "en": ""
+   "en": "She's still not here."
   },
   {
    "id": "s2_240_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か手間取ってるのかな",
-   "en": ""
+   "en": "Wonder if something's holding her up."
   },
   {
    "id": "s2_240_7e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん……そうなのかな",
-   "en": ""
+   "en": "Hmm... Maybe."
   },
   {
    "id": "s2_240_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "先食ってる？",
-   "en": ""
+   "en": "Wanna go ahead and eat?"
   },
   {
    "id": "s2_240_f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　待ってる",
-   "en": ""
+   "en": "No, I'll wait."
   },
   {
    "id": "s2_240_132",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_240_156",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、お腹空いたんだったら、先食べてもいいよ",
-   "en": ""
+   "en": "Makoto, if you're hungry, you can go ahead and eat."
   },
   {
    "id": "s2_240_1c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、そっちは大丈夫だけど……ちょっと眠い",
-   "en": ""
+   "en": "Nah, I'm fine on that front... Just a little sleepy."
   },
   {
    "id": "s2_240_230",
    "speaker": "世界",
    "box": "sub",
    "jp": "寝てないの？",
-   "en": ""
+   "en": "Haven't you been sleeping?"
   },
   {
    "id": "s2_240_262",
@@ -69,7 +69,7 @@
    "box": "sub",
    "jp": "そういう訳じゃないけど、プールの後に[n]妹と更に遊びに行ったりして[next]この土日は、全然休めなかったんだよ……ふぁ",
    "whole": "そういう訳じゃないけど、プールの後に妹と更に遊びに行ったりして、この土日は、全然休めなかったんだよ……ふぁ",
-   "en": ""
+   "en": "I have, but after the pool, I went out[n]to play with my little sister, too...[next]I didn't get any rest all weekend... *yawn*"
   },
   {
    "id": "s2_240_361",
@@ -77,168 +77,168 @@
    "box": "sub",
    "jp": "じゃ、桂さんが来るまで寝てていいよ。[n]来たら、起こしてあげるし",
    "whole": "じゃ、桂さんが来るまで寝てていいよ。　来たら、起こしてあげるし",
-   "en": ""
+   "en": "Then take a nap till Katsura-san gets[n]here. I'll wake you up when she comes."
   },
   {
    "id": "s2_240_3f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？　じゃ、そうさせて貰おうかな",
-   "en": ""
+   "en": "You sure? Maybe I'll take you up on that."
   },
   {
    "id": "s2_240_456",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Okay, then..."
   },
   {
    "id": "s2_240_484",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_240_4a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Here."
   },
   {
    "id": "s2_240_4c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい……って、世界？",
-   "en": ""
+   "en": "Here...? Sekai?"
   },
   {
    "id": "s2_240_506",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、ここに頭乗せる",
-   "en": ""
+   "en": "Come on, put your head right here."
   },
   {
    "id": "s2_240_548",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "O-Okay."
   },
   {
    "id": "s2_240_570",
    "speaker": "世界",
    "box": "sub",
    "jp": "おやすみなさい",
-   "en": ""
+   "en": "Sweet dreams."
   },
   {
    "id": "s2_240_5a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おやすみ……",
-   "en": ""
+   "en": "G-Good night..."
   },
   {
    "id": "s2_240_5de",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_240_604",
    "speaker": "誠",
    "box": "sub",
    "jp": "……緊張するな",
-   "en": ""
+   "en": "...I'm kinda nervous."
   },
   {
    "id": "s2_240_638",
    "speaker": "世界",
    "box": "sub",
    "jp": "緊張したら、眠れないでしょ",
-   "en": ""
+   "en": "You won't get to sleep if you're nervous."
   },
   {
    "id": "s2_240_686",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな",
-   "en": ""
+   "en": "Yeah, you're right."
   },
   {
    "id": "s2_240_6ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "リラックス",
-   "en": ""
+   "en": "Relax."
   },
   {
    "id": "s2_240_6dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_240_704",
    "speaker": "世界",
    "box": "sub",
    "jp": "してきた？",
-   "en": ""
+   "en": "Feeling more relaxed?"
   },
   {
    "id": "s2_240_732",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……なんか、本当に……",
-   "en": ""
+   "en": "Yeah... I'm actually starting to..."
   },
   {
    "id": "s2_240_77e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_240_7a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界って……いっしょにいると……[n]落ち着く……んだよ……な……",
-   "en": ""
+   "en": "Sekai... When I'm with you... I just feel... so... relaxed..."
   },
   {
    "id": "s2_240_831",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_240_845",
    "speaker": "誠",
    "box": "log",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_240_863",
    "speaker": "世界",
    "box": "sub",
    "jp": "わ……",
-   "en": ""
+   "en": "Whoa..."
   },
   {
    "id": "s2_240_889",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなに疲れてたんだ……",
-   "en": ""
+   "en": "You were that tired, huh..."
   },
   {
    "id": "s2_240_8d3",
@@ -269,41 +269,41 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_240_935",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s2_240_949",
    "speaker": "世界",
    "box": "log",
    "jp": "は……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_240_95f",
    "speaker": "誠",
    "box": "log",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_240_97d",
    "speaker": "世界",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s2_240_ec0",
    "box": "title",
    "jp": "5話｢ないしょのキス｣",
-   "en": ""
+   "en": "Episode 5: A Secret Kiss"
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "七海",
-   "en": ""
+   "en": "Nanami."
   },
   {
    "id": "s2_366_32",
    "speaker": "七海",
    "box": "sub",
    "jp": "乙女",
-   "en": ""
+   "en": "Otome."
   },
   {
    "id": "s2_366_54",
@@ -20,63 +20,63 @@
    "box": "sub",
    "jp": "あのさ……昼休み終わったくらいからみんな私のほう見て[n]ひそひそ話してるんだけど……何か知ってる？",
    "whole": "あのさ……昼休み終わったくらいからみんな私のほう見て、ひそひそ話してるんだけど……何か知ってる？",
-   "en": ""
+   "en": "Hey... Everyone's been staring at me and[n]whispering since lunch ended. Know what's up?"
   },
   {
    "id": "s2_366_12d",
    "speaker": "七海",
    "box": "sub",
    "jp": "うあ……やっぱり",
-   "en": ""
+   "en": "Oh, man... I knew it."
   },
   {
    "id": "s2_366_167",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何々？　知ってるの？",
-   "en": ""
+   "en": "What? What is it? You know something?"
   },
   {
    "id": "s2_366_1a9",
    "speaker": "七海",
    "box": "sub",
    "jp": "あのさ。　実は、私の友達……[n]ほら、体育の後話しかけた西園寺世界っていたじゃん",
-   "en": ""
+   "en": "Well, see, my friend... You know Sekai[n]Saionji, the girl you talked to after gym?"
   },
   {
    "id": "s2_366_25c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_366_27e",
    "speaker": "七海",
    "box": "sub",
    "jp": "あの子、伊藤とつき合ってんだけど",
-   "en": ""
+   "en": "She's dating Itou."
   },
   {
    "id": "s2_366_2d8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_366_302",
    "speaker": "七海",
    "box": "sub",
    "jp": "あ、初耳？",
-   "en": ""
+   "en": "Oh, you didn't know?"
   },
   {
    "id": "s2_366_330",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うん……仲いいなーとは思ってたけど",
-   "en": ""
+   "en": "N-no... I did think they seemed pretty close, though."
   },
   {
    "id": "s2_366_396",
@@ -84,14 +84,14 @@
    "box": "sub",
    "jp": "ま、それで、何か空回りしちゃって[n]伊藤が他の子と浮気してるって、勘違いしたらしくてねー",
    "whole": "ま、それで、何か空回りしちゃって、伊藤が他の子と浮気してるって、勘違いしたらしくてねー",
-   "en": ""
+   "en": "Well, somehow things got all mixed up, and she[n]got the wrong idea that Itou was cheating on her."
   },
   {
    "id": "s2_366_45b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_366_47d",
@@ -99,84 +99,84 @@
    "box": "sub",
    "jp": "で……ぶっちゃけて言うと[n]世界が伊藤の浮気相手だと思いこんでるのがアンタ",
    "whole": "で……ぶっちゃけて言うと、世界が伊藤の浮気相手だと思いこんでるのがアンタ",
-   "en": ""
+   "en": "And... to put it bluntly, Sekai thinks[n]you're the one Itou's cheating on her with."
   },
   {
    "id": "s2_366_526",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何ぃーっ！！？",
-   "en": ""
+   "en": "Whaaat?!"
   },
   {
    "id": "s2_366_55c",
    "speaker": "七海",
    "box": "sub",
    "jp": "心当たりある？",
-   "en": ""
+   "en": "Any idea why?"
   },
   {
    "id": "s2_366_592",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あるわけないでしょ！",
-   "en": ""
+   "en": "Of course not!"
   },
   {
    "id": "s2_366_5d4",
    "speaker": "七海",
    "box": "sub",
    "jp": "だよねー……だけど、それをみんな見てる前で[n]ぶちかましちゃってさー。　あっという間に広まってんの",
-   "en": ""
+   "en": "Figured... But she let it fly in front of[n]everyone, so now it's all over school."
   },
   {
    "id": "s2_366_6ab",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何で、そんなことに……",
-   "en": ""
+   "en": "How'd that even happen...?"
   },
   {
    "id": "s2_366_6f1",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタだけじゃなく、アンタのクラスの桂も[n]伊藤の浮気相手に数えられてたけどね",
-   "en": ""
+   "en": "And it wasn't just you. Katsura from your[n]class made the list of Itou's other girls, too."
   },
   {
    "id": "s2_366_7a0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂が？",
-   "en": ""
+   "en": "Katsura did?"
   },
   {
    "id": "s2_366_7c6",
    "speaker": "七海",
    "box": "sub",
    "jp": "ま。　あいつ、フェロモン全開だし、そっちは[n]世界が桂を見て何か誤解しただけだと思うんだけど",
-   "en": ""
+   "en": "Well, she oozes sex appeal. I bet Sekai took[n]one look at Katsura and got the wrong idea."
   },
   {
    "id": "s2_366_891",
    "speaker": "乙女",
    "box": "sub",
    "jp": "こっちだって誤解だよ！",
-   "en": ""
+   "en": "She's got the wrong idea about me, too!"
   },
   {
    "id": "s2_366_8d7",
    "speaker": "七海",
    "box": "sub",
    "jp": "乙女はさ…誤解？",
-   "en": ""
+   "en": "About you, Otome... Is she wrong?"
   },
   {
    "id": "s2_366_911",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_366_933",
@@ -184,42 +184,42 @@
    "box": "sub",
    "jp": "噂だと、キスしたとか[n]一夜を過ごしたとか色々言われてるんだけど",
    "whole": "噂だと、キスしたとか、一夜を過ごしたとか色々言われてるんだけど",
-   "en": ""
+   "en": "People are saying all kinds of stuff. You[n]two kissed, you spent the night together..."
   },
   {
    "id": "s2_366_9c8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "してないっ！　全然そんなことしてないっ！",
-   "en": ""
+   "en": "We didn't! We never did anything like that!"
   },
   {
    "id": "s2_366_a32",
    "speaker": "七海",
    "box": "sub",
    "jp": "そう…",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_366_a58",
    "speaker": "乙女",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "Wh-what?"
   },
   {
    "id": "s2_366_a82",
    "speaker": "七海",
    "box": "sub",
    "jp": "んー……昼に、伊藤の話したじゃん",
-   "en": ""
+   "en": "Hmm... Remember how we talked about Itou at lunch?"
   },
   {
    "id": "s2_366_adc",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_366_afe",
@@ -227,21 +227,21 @@
    "box": "sub",
    "jp": "もしかして、乙女って伊藤のこと好き？[n]なーんて思ったから",
    "whole": "もしかして、乙女って伊藤のこと好き？　なーんて思ったから",
-   "en": ""
+   "en": "It kinda got me wondering if maybe you liked Itou, Otome."
   },
   {
    "id": "s2_366_b87",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_366_bad",
    "speaker": "七海",
    "box": "sub",
    "jp": "やっぱりか",
-   "en": ""
+   "en": "I knew it."
   },
   {
    "id": "s2_366_bdb",
@@ -249,21 +249,21 @@
    "box": "sub",
    "jp": "といっても一方的な片思いだから！[n]伊藤……そういうことになると、全然ニブいから",
    "whole": "といっても一方的な片思いだから！　伊藤……そういうことになると、全然ニブいから",
-   "en": ""
+   "en": "But it's totally one-sided! Itou's...[n]completely clueless about that sort of thing."
   },
   {
    "id": "s2_366_c90",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうだろうね……",
-   "en": ""
+   "en": "Yeah, I bet..."
   },
   {
    "id": "s2_366_cca",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_366_cf4",
@@ -271,63 +271,63 @@
    "box": "sub",
    "jp": "ま……私は世界の友達でもあるので[n]けしかけたりもできないけど",
    "whole": "ま……私は世界の友達でもあるので、けしかけたりもできないけど",
-   "en": ""
+   "en": "Well... I'm Sekai's friend, too, so I[n]can't exactly tell you to go for it."
   },
   {
    "id": "s2_366_d85",
    "speaker": "乙女",
    "box": "sub",
    "jp": "けしかけなくていいし",
-   "en": ""
+   "en": "I don't need you to."
   },
   {
    "id": "s2_366_dc7",
    "speaker": "七海",
    "box": "sub",
    "jp": "でも、乙女も伊藤とお似合いだと思うよ",
-   "en": ""
+   "en": "But I think you and Itou would look good together too, Otome."
   },
   {
    "id": "s2_366_e29",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s2_366_e57",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界が振られたら、応援してあげる",
-   "en": ""
+   "en": "If Sekai gets dumped, I'll root for you."
   },
   {
    "id": "s2_366_eb1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ、ありがと……",
-   "en": ""
+   "en": "Th-thanks..."
   },
   {
    "id": "s2_366_eeb",
    "speaker": "七海",
    "box": "sub",
    "jp": "よっしゃ。　じゃー、部活行きますか！",
-   "en": ""
+   "en": "All right! Ready to head to practice?"
   },
   {
    "id": "s2_366_f4d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_366_f6f",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

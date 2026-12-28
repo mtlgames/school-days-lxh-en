@@ -21,28 +21,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだよ",
-   "en": ""
+   "en": "W-What is it?"
   },
   {
    "id": "s2_653_90",
    "speaker": "光",
    "box": "sub",
    "jp": "世界、今日休むって",
-   "en": ""
+   "en": "Sekai says she's staying home today."
   },
   {
    "id": "s2_653_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "……そうか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s2_653_f8",
    "speaker": "光",
    "box": "sub",
    "jp": "アンタねえ！",
-   "en": ""
+   "en": "Oh, come on!"
   },
   {
    "id": "s2_653_128",
@@ -65,14 +65,14 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、具合悪いんだって",
-   "en": ""
+   "en": "Sekai says she's not feeling well."
   },
   {
    "id": "s2_653_1b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "She isn't?"
   },
   {
    "id": "s2_653_1dc",
@@ -80,55 +80,55 @@
    "box": "sub",
    "jp": "今日は、世界のお母さん出張でいないから[n]心細いって言ってた",
    "whole": "今日は、世界のお母さん出張でいないから、心細いって言ってた",
-   "en": ""
+   "en": "Sekai's mom's away on business today.[n]She said she's a little scared being alone."
   },
   {
    "id": "s2_653_269",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_653_291",
    "speaker": "刹那",
    "box": "sub",
    "jp": "お見舞い",
-   "en": ""
+   "en": "Go see her."
   },
   {
    "id": "s2_653_2bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_653_2db",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行ってくれる？",
-   "en": ""
+   "en": "Will you?"
   },
   {
    "id": "s2_653_311",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_653_85f.0",
    "box": "choice",
    "jp": "行く",
-   "en": "",
+   "en": "I'll go.",
    "dup": "s2_653_85f"
   },
   {
    "id": "s2_653_85f.1",
    "box": "choice",
    "jp": "行けない",
-   "en": "",
+   "en": "I can't go.",
    "dup": "s2_653_85f"
   }
  ]

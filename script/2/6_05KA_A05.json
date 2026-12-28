@@ -5,119 +5,119 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "駄目だっ",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s2_407_3e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s2_407_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_407_88",
    "speaker": "言葉",
    "box": "sub",
    "jp": "痛ぁい……",
-   "en": ""
+   "en": "Ow..."
   },
   {
    "id": "s2_407_b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "……帰ってくれ",
-   "en": ""
+   "en": "...Go home."
   },
   {
    "id": "s2_407_ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_407_118",
    "speaker": "誠",
    "box": "sub",
    "jp": "頼む……",
-   "en": ""
+   "en": "Please..."
   },
   {
    "id": "s2_407_140",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_407_154",
    "speaker": "誠",
    "box": "sub",
    "jp": "頼むから……",
-   "en": ""
+   "en": "I'm begging you..."
   },
   {
    "id": "s2_407_184",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わかりました",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s2_407_1b6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_407_1c8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、疲れてるみたいだし……今日は帰ります",
-   "en": ""
+   "en": "You seem tired, Makoto-kun... so I'll go home for today."
   },
   {
    "id": "s2_407_23a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_407_25a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その代わり、明日は、お昼一緒に食べましょうね",
-   "en": ""
+   "en": "But let's have lunch together[n]tomorrow to make up for it, okay?"
   },
   {
    "id": "s2_407_2cc",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_407_2de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おやすみなさい",
-   "en": ""
+   "en": "Good night."
   },
   {
    "id": "s2_407_314",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

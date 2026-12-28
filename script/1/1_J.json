@@ -5,7 +5,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "やったねえ！",
-   "en": ""
+   "en": "You did it!"
   },
   {
    "id": "s1_22_42",
@@ -13,42 +13,42 @@
    "box": "sub",
    "jp": "ああ。　今日は、委員会があるから[n]終わってから少しだけなんだけど",
    "whole": "ああ。　今日は、委員会があるから、終わってから少しだけなんだけど",
-   "en": ""
+   "en": "Yeah. She's got a committee meeting today,[n]so we'll only have a little time afterward."
   },
   {
    "id": "s1_22_d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいんじゃない？　初デートに長時間は、誠には無理",
-   "en": ""
+   "en": "That's good, isn't it? You couldn't[n]handle a long first date, Makoto."
   },
   {
    "id": "s1_22_153",
    "speaker": "誠",
    "box": "sub",
    "jp": "言うなぁ……まあ、そうかもしれない",
-   "en": ""
+   "en": "Ouch... Well, you might be right."
   },
   {
    "id": "s1_22_1af",
    "speaker": "世界",
    "box": "sub",
    "jp": "放課後、ここで待ちあわせ？",
-   "en": ""
+   "en": "Meeting her here after school?"
   },
   {
    "id": "s1_22_1fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、ホームで待ち合わせ",
-   "en": ""
+   "en": "No, we're meeting on the platform."
   },
   {
    "id": "s1_22_245",
    "speaker": "世界",
    "box": "sub",
    "jp": "おめでとー！　デートっぽいじゃん",
-   "en": ""
+   "en": "Congrats! Sounds like a real date!"
   },
   {
    "id": "s1_22_29f",
@@ -56,63 +56,63 @@
    "box": "sub",
    "jp": "ま、楽勝……といいたいところだけど[next]メールで放課後はダメって先に連絡しててくれたろ？[next]アレ、すっごく助かった",
    "whole": "ま、楽勝……といいたいところだけど、メールで放課後はダメって先に連絡しててくれたろ？　アレ、すっごく助かった",
-   "en": ""
+   "en": "Well, it was a piece of cake... is what I'd like to say, but...[next]You texted her ahead of time to say[n]you were busy after school, right?[next]That was a huge help."
   },
   {
    "id": "s1_22_3b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "まーね",
-   "en": ""
+   "en": "Well, yeah."
   },
   {
    "id": "s1_22_3d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱ、俺は世界がいなくちゃダメだ",
-   "en": ""
+   "en": "I really am hopeless without you, Sekai."
   },
   {
    "id": "s1_22_435",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、デートまで付き添えとか[n]言いかねないね。　そんなんじゃ",
-   "en": ""
+   "en": "At this rate, you'll be asking me[n]to come along on your date, too."
   },
   {
    "id": "s1_22_435_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　もう、デートまで付き添えとか言いかねないね。　そんなんじゃ",
-   "en": ""
+   "en": "Ahaha! At this rate, you'll be asking me to come along on your date, too."
   },
   {
    "id": "s1_22_4ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？　付き添ってくれる？",
-   "en": ""
+   "en": "Huh?! You'll come with me?"
   },
   {
    "id": "s1_22_51e",
    "speaker": "世界",
    "box": "sub",
    "jp": "バカ！",
-   "en": ""
+   "en": "Idiot!"
   },
   {
    "id": "s1_22_544",
    "speaker": "誠",
    "box": "sub",
    "jp": "冗談冗談。　大丈夫だって",
-   "en": ""
+   "en": "Kidding, kidding. I'll be fine."
   },
   {
    "id": "s1_22_58c",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう",
-   "en": ""
+   "en": "Oh, honestly."
   }
  ]
 }

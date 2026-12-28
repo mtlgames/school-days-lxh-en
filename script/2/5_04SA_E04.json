@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしたんだ。　それ？",
-   "en": ""
+   "en": "Where'd you get those?"
   },
   {
    "id": "s2_153_54",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "姉ちゃんが、彼氏と行く予定だったのが[n]彼氏の都合で駄目になったのを貰ってきた",
    "whole": "姉ちゃんが、彼氏と行く予定だったのが、彼氏の都合で駄目になったのを貰ってきた",
-   "en": ""
+   "en": "My sister gave 'em to me. She was gonna go[n]with her boyfriend, but he couldn't make it."
   },
   {
    "id": "s2_153_105",
    "speaker": "誠",
    "box": "sub",
    "jp": "彼氏と行く予定なら、２枚で十分だろ",
-   "en": ""
+   "en": "If she was going with her boyfriend, wouldn't two be enough?"
   },
   {
    "id": "s2_153_161",
@@ -28,14 +28,14 @@
    "box": "sub",
    "jp": "上の階のホテルに泊まって[n]２日間、プール三昧のつもりだったらしい",
    "whole": "上の階のホテルに泊まって、２日間、プール三昧のつもりだったらしい",
-   "en": ""
+   "en": "Looks like they were gonna stay at the hotel[n]upstairs and spend two whole days at the pool."
   },
   {
    "id": "s2_153_1fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "２日間ねえ……[n]お前の姉ちゃん、確か体育の先生だっけ？",
-   "en": ""
+   "en": "Two whole days, huh... Your sister's a gym teacher, right?"
   },
   {
    "id": "s2_153_27b",
@@ -43,7 +43,7 @@
    "box": "sub",
    "jp": "ああ。　うちの姉ちゃんなら[n]２日どころか、１週間だって泳ぎ続けるぜ",
    "whole": "ああ。　うちの姉ちゃんなら、２日どころか、１週間だって泳ぎ続けるぜ",
-   "en": ""
+   "en": "Yeah. Two days is nothing for my sister.[n]She could swim for a week straight!"
   },
   {
    "id": "s2_153_318",
@@ -51,56 +51,56 @@
    "box": "sub",
    "jp": "って、彼氏と一緒なんだろ。[n]プールの前に、彼氏にベッタリで泳ぐ暇もないだろうに",
    "whole": "って、彼氏と一緒なんだろ。　プールの前に、彼氏にベッタリで泳ぐ暇もないだろうに",
-   "en": ""
+   "en": "With her boyfriend there? She'd be all over[n]him. When would she find time to swim?"
   },
   {
    "id": "s2_153_3cb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ね……姉ちゃんはそんなことしないっ！",
-   "en": ""
+   "en": "M-My sister wouldn't do that!"
   },
   {
    "id": "s2_153_42d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？",
-   "en": ""
+   "en": "You sure?"
   },
   {
    "id": "s2_153_455",
    "speaker": "泰介",
    "box": "sub",
    "jp": "す、するけど……そういうのは想像したくないっ！",
-   "en": ""
+   "en": "W-Well, she would... but I don't wanna picture it!"
   },
   {
    "id": "s2_153_4cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだろうな",
-   "en": ""
+   "en": "I bet."
   },
   {
    "id": "s2_153_4fb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はー……落ち込むからそういうこと言うな",
-   "en": ""
+   "en": "Man... Don't say stuff like that. It gets me down."
   },
   {
    "id": "s2_153_561",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介って、本当にシスコンだな",
-   "en": ""
+   "en": "You really do have a thing for your sister, Taisuke."
   },
   {
    "id": "s2_153_5b1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "シスコンじゃないっ！　姉思いと言え",
-   "en": ""
+   "en": "I do not! Say I care about my sister!"
   },
   {
    "id": "s2_153_60f",
@@ -108,63 +108,63 @@
    "box": "sub",
    "jp": "はいはい。[n]それで、そのチケットをどうするって？",
    "whole": "はいはい。　それで、そのチケットをどうするって？",
-   "en": ""
+   "en": "Yeah, yeah. So what are you gonna do with those tickets?"
   },
   {
    "id": "s2_153_686",
    "speaker": "泰介",
    "box": "sub",
    "jp": "決まってるだろ。　俺とお前が行くんだよ",
-   "en": ""
+   "en": "What do you think? You and me, we're going!"
   },
   {
    "id": "s2_153_6ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "……泰介。　俺は、そういう趣味はない",
-   "en": ""
+   "en": "...Taisuke. I'm not into that sort of thing."
   },
   {
    "id": "s2_153_74c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_153_76e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、泳がないぞ",
-   "en": ""
+   "en": "I'm not going swimming."
   },
   {
    "id": "s2_153_7a6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そういうなよ",
-   "en": ""
+   "en": "Aw, come on."
   },
   {
    "id": "s2_153_7d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌だ",
-   "en": ""
+   "en": "No way."
   },
   {
    "id": "s2_153_7f8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何でだよ？　お前泳げないとか？",
-   "en": ""
+   "en": "Why not? What, you can't swim or something?"
   },
   {
    "id": "s2_153_84e",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前の姉ちゃんがキャンセルした[n]ホテルのベッドでお前と泳ぐ気はないっ！",
-   "en": ""
+   "en": "I'm not swimming with you in the bed in[n]that hotel room your sister canceled!"
   },
   {
    "id": "s2_153_8ef",
@@ -172,35 +172,35 @@
    "box": "sub",
    "jp": "ホテルのほうは[n]とっくの昔にキャンセルしてるって！！",
    "whole": "ホテルのほうは、とっくの昔にキャンセルしてるって！！",
-   "en": ""
+   "en": "I told you, she canceled the hotel ages ago!!"
   },
   {
    "id": "s2_153_970",
    "speaker": "誠",
    "box": "sub",
    "jp": "…そうか。　それは良かった",
-   "en": ""
+   "en": "...Oh. That's a relief."
   },
   {
    "id": "s2_153_9bc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_153_9de",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、冗談だよ",
-   "en": ""
+   "en": "Hey, I'm kidding."
   },
   {
    "id": "s2_153_a12",
    "speaker": "泰介",
    "box": "sub",
    "jp": "まあいい。　それで、残った２枚が問題なんだが……",
-   "en": ""
+   "en": "Whatever. So the problem is the other two tickets..."
   },
   {
    "id": "s2_153_a8c",
@@ -208,49 +208,49 @@
    "box": "sub",
    "jp": "任せろ。[n]駅前の金券ショップに寄って換金しといてやるよ",
    "whole": "任せろ。　駅前の金券ショップに寄って換金しといてやるよ",
-   "en": ""
+   "en": "Leave it to me. I'll stop by the ticket shop[n]by the station and cash 'em in for you."
   },
   {
    "id": "s2_153_b0f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "するなっ！",
-   "en": ""
+   "en": "Don't you dare!"
   },
   {
    "id": "s2_153_b3d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちぇ",
-   "en": ""
+   "en": "Tch."
   },
   {
    "id": "s2_153_b5d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "とにかくだ……[n]その２枚で行く相手を誠に見繕って欲しいんだよ",
-   "en": ""
+   "en": "Anyway... Makoto, I want you to pick out a[n]couple of girls to come with us on those tickets."
   },
   {
    "id": "s2_153_bec",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと言われても……",
-   "en": ""
+   "en": "That's easy for you to say..."
   },
   {
    "id": "s2_153_c34",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あっ！　先に言っとくが、彼氏持ちは駄目だからな！",
-   "en": ""
+   "en": "Oh! And let me say this up front. No girls with boyfriends!"
   },
   {
    "id": "s2_153_cae",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの知るか",
-   "en": ""
+   "en": "How should I know who's got a boyfriend?"
   },
   {
    "id": "s2_153_ce2",
@@ -258,91 +258,91 @@
    "box": "sub",
    "jp": "お前と、西園寺は途中で消えていいから。[n]そして、俺はその子と……むはははっ",
    "whole": "お前と、西園寺は途中で消えていいから。　そして、俺はその子と……むはははっ",
-   "en": ""
+   "en": "You and Saionji can take off partway through.[n]Then me and the other girl can... Mwahahaha!"
   },
   {
    "id": "s2_153_d8f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s2_153_dbb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "どうだっ？",
-   "en": ""
+   "en": "What do you say?"
   },
   {
    "id": "s2_153_de9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと、当たってはみる",
-   "en": ""
+   "en": "I'll ask around a little."
   },
   {
    "id": "s2_153_e32",
    "speaker": "泰介",
    "box": "sub",
    "jp": "マジで？　よしっ！　期待してるからなっ！",
-   "en": ""
+   "en": "Seriously? All right! I'm counting on you!"
   },
   {
    "id": "s2_153_e9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "偶然だけど……ちょうどいいか",
-   "en": ""
+   "en": "What a coincidence... This might work out just right."
   },
   {
    "id": "s2_153_eec",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_153_efe",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ホントに来るのかな",
-   "en": ""
+   "en": "...I wonder if she's really coming."
   },
   {
    "id": "s2_153_f42",
    "speaker": "七海",
    "box": "sub",
    "jp": "あっ。　世界！",
-   "en": ""
+   "en": "Oh! Sekai!"
   },
   {
    "id": "s2_153_f78",
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよ…",
-   "en": ""
+   "en": "Morning..."
   },
   {
    "id": "s2_153_f78_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへ。　おはよ…",
-   "en": ""
+   "en": "Hehe. Morning..."
   },
   {
    "id": "s2_153_faa",
    "speaker": "七海",
    "box": "sub",
    "jp": "もう来れるようになったんだ。　大丈夫だったの？",
-   "en": ""
+   "en": "You're well enough to come back already! Are you okay?"
   },
   {
    "id": "s2_153_1020",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　うん",
-   "en": ""
+   "en": "Oh. Yeah."
   },
   {
    "id": "s2_153_104e",
@@ -350,14 +350,14 @@
    "box": "sub",
    "jp": "普段、病気とかしなさそうな世界だから[n]心配したんだよー",
    "whole": "普段、病気とかしなさそうな世界だから、心配したんだよー",
-   "en": ""
+   "en": "You never seem to get sick, Sekai. I was worried about you!"
   },
   {
    "id": "s2_153_10d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　ごめんね",
-   "en": ""
+   "en": "Yeah. Sorry about that."
   },
   {
    "id": "s2_153_110d",
@@ -365,63 +365,63 @@
    "box": "sub",
    "jp": "いいのいいのっ。　ほら、座って。[n]しばらく来てないうちに、色々あったんだからさっ。[next]その辺をじーっくり聞かせてあげるっ",
    "whole": "いいのいいのっ。　ほら、座って。　しばらく来てないうちに、色々あったんだからさっ。　その辺をじーっくり聞かせてあげるっ",
-   "en": ""
+   "en": "Don't worry about it! Here, sit down. A[n]lot's happened while you've been gone.[next]I'll fill you in on every last detail!"
   },
   {
    "id": "s2_153_1224",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_153_1246",
    "speaker": "光",
    "box": "sub",
    "jp": "世界っ！",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s2_153_126e",
    "speaker": "世界",
    "box": "sub",
    "jp": "光、昨日ありがと",
-   "en": ""
+   "en": "Hikari, thanks for yesterday."
   },
   {
    "id": "s2_153_12a8",
    "speaker": "光",
    "box": "sub",
    "jp": "ううんっ。　それより…",
-   "en": ""
+   "en": "Oh, sure! Anyway..."
   },
   {
    "id": "s2_153_12ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかってる",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_153_131a",
    "speaker": "七海",
    "box": "sub",
    "jp": "何、昨日どうかしたの？",
-   "en": ""
+   "en": "What happened yesterday?"
   },
   {
    "id": "s2_153_1360",
    "speaker": "光",
    "box": "sub",
    "jp": "友情厚い光ちゃんが、お見舞いに",
-   "en": ""
+   "en": "Hikari-chan went to see how she was[n]doing, like the good friend she is."
   },
   {
    "id": "s2_153_13b4",
    "speaker": "七海",
    "box": "sub",
    "jp": "うわ。　誘えよー",
-   "en": ""
+   "en": "Hey! You should've invited me!"
   },
   {
    "id": "s2_153_13ee",
@@ -429,7 +429,7 @@
    "box": "sub",
    "jp": "七海も来たら、お見舞いのケーキ[n]全部なくなっちゃう",
    "whole": "七海も来たら、お見舞いのケーキ、全部なくなっちゃう",
-   "en": ""
+   "en": "If you'd come too, Nanami, you'd have[n]eaten all the cake I brought Sekai."
   },
   {
    "id": "s2_153_1469",
@@ -437,42 +437,42 @@
    "box": "sub",
    "jp": "ええっ。　ケーキもあったんだ。　なおさらじゃん。[n]光んちのケーキ、最高だよね……",
    "whole": "ええっ。　ケーキもあったんだ。　なおさらじゃん。　光んちのケーキ、最高だよね……",
-   "en": ""
+   "en": "What?! There was cake, too? All the more reason[n]to invite me! Your family's cakes are the best..."
   },
   {
    "id": "s2_153_1522",
    "speaker": "光",
    "box": "sub",
    "jp": "あはは。　じゃ、ケーキは今度持ってくるってば",
-   "en": ""
+   "en": "Ahaha. Okay, okay, I'll bring you some cake next time."
   },
   {
    "id": "s2_153_1592",
    "speaker": "七海",
    "box": "sub",
    "jp": "やったぁ！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s2_153_15c0",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s2_153_15e6",
    "speaker": "七海",
    "box": "sub",
    "jp": "ほらっ。　世界、ここ座って！",
-   "en": ""
+   "en": "Here, Sekai! Sit right here!"
   },
   {
    "id": "s2_153_1638",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがと",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s2_153_1662",
@@ -480,21 +480,21 @@
    "box": "sub",
    "jp": "まず、学祭のときに……あっ。[n]学祭のときも休んでたよね？",
    "whole": "まず、学祭のときに……あっ。　学祭のときも休んでたよね？",
-   "en": ""
+   "en": "Okay, first, at the festival... Oh. You[n]were out for the festival too, right?"
   },
   {
    "id": "s2_153_16eb",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_153_170d",
    "speaker": "七海",
    "box": "sub",
    "jp": "学祭のとき、彼がね……",
-   "en": ""
+   "en": "Well, at the festival, my boyfriend..."
   },
   {
    "id": "s2_153_1753",
@@ -533,56 +533,56 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "おっ。　誠、弁当？",
-   "en": ""
+   "en": "Oh, hey. You brought lunch, Makoto?"
   },
   {
    "id": "s2_153_17db",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　朝のうちにコンビニで買っといた",
-   "en": ""
+   "en": "Yeah. I picked it up at the convenience store this morning."
   },
   {
    "id": "s2_153_183f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "珍しいな",
-   "en": ""
+   "en": "That's a first."
   },
   {
    "id": "s2_153_1869",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな",
-   "en": ""
+   "en": "Yeah, I guess."
   },
   {
    "id": "s2_153_188d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "で、どうだ？",
-   "en": ""
+   "en": "So, how's it going?"
   },
   {
    "id": "s2_153_18bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "How's what going?"
   },
   {
    "id": "s2_153_18e3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "プールの件だよっ！",
-   "en": ""
+   "en": "The pool thing!"
   },
   {
    "id": "s2_153_1921",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　まだ考え中",
-   "en": ""
+   "en": "Oh. Still thinking about it."
   },
   {
    "id": "s2_153_195d",
@@ -590,91 +590,91 @@
    "box": "sub",
    "jp": "チケットは、週末までなんだ。[n]チャンスは一度きりなんだからな。　頼むぞ",
    "whole": "チケットは、週末までなんだ。　チャンスは一度きりなんだからな。　頼むぞ",
-   "en": ""
+   "en": "The tickets are only good through this weekend.[n]We've only got one shot at this. I'm counting on you!"
   },
   {
    "id": "s2_153_1a02",
    "speaker": "誠",
    "box": "sub",
    "jp": "って言われてもな",
-   "en": ""
+   "en": "Yeah, well, even if you say that..."
   },
   {
    "id": "s2_153_1a3a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_153_1a4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "まぁ……食うか",
-   "en": ""
+   "en": "Well... Guess I'll eat."
   },
   {
    "id": "s2_153_1a80",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま……",
-   "en": ""
+   "en": "Ma..."
   },
   {
    "id": "s2_153_1aa6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_153_1ac6",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_153_1ae4",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　久しぶり",
-   "en": ""
+   "en": "Hey. Long time no see."
   },
   {
    "id": "s2_153_1b1c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_153_1b3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に飯食うか？",
-   "en": ""
+   "en": "Wanna have lunch together?"
   },
   {
    "id": "s2_153_1b76",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_153_1ba0",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日は、学食？",
-   "en": ""
+   "en": "You eating at the cafeteria today?"
   },
   {
    "id": "s2_153_1bd4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　お母さんがお弁当作ってくれてる",
-   "en": ""
+   "en": "No. My mom packed me a lunch."
   },
   {
    "id": "s2_153_1c3e",
@@ -682,48 +682,48 @@
    "box": "sub",
    "jp": "じゃ、一緒に食おうぜ。[n]甘露寺たちとは、朝さんざん喋ってただろ",
    "whole": "じゃ、一緒に食おうぜ。　甘露寺たちとは、朝さんざん喋ってただろ",
-   "en": ""
+   "en": "Then let's eat together. You talked plenty with[n]Kanroji and the others this morning, right?"
   },
   {
    "id": "s2_153_1cd1",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　でも……",
-   "en": ""
+   "en": "Yeah. But..."
   },
   {
    "id": "s2_153_1d0b",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_153_1d2f",
    "speaker": "世界",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_153_1d51",
    "speaker": "誠",
    "box": "sub",
    "jp": "黙るなって。　俺、先に食っちゃうよ？",
-   "en": ""
+   "en": "Don't go quiet on me. I'm gonna start without you, you know?"
   },
   {
    "id": "s2_153_1db1",
    "speaker": "世界",
    "box": "sub",
    "jp": "……桂さんと、食べるんじゃないの？",
-   "en": ""
+   "en": "...Aren't you eating with Katsura-san?"
   },
   {
    "id": "s2_153_3684.0",
    "box": "choice",
    "jp": "食べない",
-   "en": ""
+   "en": "No, I'm not."
   }
  ]
 }

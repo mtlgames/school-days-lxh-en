@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "よし",
-   "en": ""
+   "en": "All right!"
   },
   {
    "id": "s1_76_30",
    "speaker": "世界",
    "box": "sub",
    "jp": "気合い入ってるね",
-   "en": ""
+   "en": "You're all fired up."
   },
   {
    "id": "s1_76_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_76_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "迷っててもしょうがない。　直接桂に聞いてみる",
-   "en": ""
+   "en": "No point sitting around wondering.[n]I'll just ask Katsura myself."
   },
   {
    "id": "s1_76_fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんがどうかしたの？",
-   "en": ""
+   "en": "Is something up with Katsura-san?"
   },
   {
    "id": "s1_76_140",
@@ -41,21 +41,21 @@
    "box": "sub",
    "jp": "元気なさそうっていうか[n]何か言いたそうだったんで、気になってるんだよ",
    "whole": "元気なさそうっていうか、何か言いたそうだったんで、気になってるんだよ",
-   "en": ""
+   "en": "She seemed kind of down, or... like she wanted[n]to say something. It's been bugging me."
   },
   {
    "id": "s1_76_1df",
    "speaker": "世界",
    "box": "sub",
    "jp": "昨日のデートが不満だったりして",
-   "en": ""
+   "en": "Maybe she wasn't too happy with yesterday's date."
   },
   {
    "id": "s1_76_235",
    "speaker": "誠",
    "box": "sub",
    "jp": "げー……そ、そうなのかな",
-   "en": ""
+   "en": "Oh, man... Y-you think so?"
   },
   {
    "id": "s1_76_27d",
@@ -63,42 +63,42 @@
    "box": "sub",
    "jp": "うそうそ[next]昨日、桂さんからメール来てたけど[n]すごく喜んでたもん",
    "whole": "うそうそ。　昨日、桂さんからメール来てたけど、すごく喜んでたもん",
-   "en": ""
+   "en": "Kidding, kidding.[next]Katsura-san texted me yesterday, and she was really happy."
   },
   {
    "id": "s1_76_326",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか",
-   "en": ""
+   "en": "Oh, r-really?"
   },
   {
    "id": "s1_76_352",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから、がんばれ",
-   "en": ""
+   "en": "Yeah. So go get 'em!"
   },
   {
    "id": "s1_76_39c",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　がんばってくるぜ！",
-   "en": ""
+   "en": "Yeah! I'll give it my best shot!"
   },
   {
    "id": "s1_76_3e8",
    "speaker": "光",
    "box": "sub",
    "jp": "世界。　帰りに、ピュアバーガー寄っていこ",
-   "en": ""
+   "en": "Sekai, let's stop by Pure Burger on the way home."
   },
   {
    "id": "s1_76_450",
    "speaker": "世界",
    "box": "sub",
    "jp": "あー……うん",
-   "en": ""
+   "en": "Uh... sure."
   }
  ]
 }

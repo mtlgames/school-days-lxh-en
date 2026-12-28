@@ -6,420 +6,420 @@
    "box": "sub",
    "jp": "次っ！[next]サンドイッチと紅茶のセット３つ！[n]アップルパイとコーヒー２つっ！",
    "whole": "次っ！　サンドイッチと紅茶のセット３つ！　アップルパイとコーヒー２つっ！",
-   "en": ""
+   "en": "Next order![next]Three sandwich and tea sets! Two apple pies with coffee!"
   },
   {
    "id": "s1_717_cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "おうっ！　まず、サンドイッチ３つぅっ！",
-   "en": ""
+   "en": "Got it! Three sandwiches coming up first!"
   },
   {
    "id": "s1_717_12f",
    "speaker": "世界",
    "box": "sub",
    "jp": "はーいっ",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "s1_717_159",
    "speaker": "誠",
    "box": "sub",
    "jp": "次はアップルパイ切って……",
-   "en": ""
+   "en": "Now to slice the apple pie..."
   },
   {
    "id": "s1_717_1a5",
    "speaker": "七海",
    "box": "sub",
    "jp": "すごいね",
-   "en": ""
+   "en": "Wow."
   },
   {
    "id": "s1_717_1cf",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_717_1f3",
    "speaker": "七海",
    "box": "sub",
    "jp": "息ぴったり",
-   "en": ""
+   "en": "You two are perfectly in sync."
   },
   {
    "id": "s1_717_221",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな",
-   "en": ""
+   "en": "Yeah, pretty much."
   },
   {
    "id": "s1_717_245",
    "speaker": "七海",
    "box": "sub",
    "jp": "ラブラブ？",
-   "en": ""
+   "en": "Head over heels?"
   },
   {
    "id": "s1_717_273",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっせーよ。　甘露寺も仕事しろっ",
-   "en": ""
+   "en": "Shut up. Get to work, Kanroji!"
   },
   {
    "id": "s1_717_2cb",
    "speaker": "七海",
    "box": "sub",
    "jp": "私、これから女バスの出し物でぇ～す",
-   "en": ""
+   "en": "I've gotta go do the girls' basketball team's event now!"
   },
   {
    "id": "s1_717_329",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘つけ。　女バスは午前だけだろ",
-   "en": ""
+   "en": "Yeah, right. That was only this morning."
   },
   {
    "id": "s1_717_37d",
    "speaker": "七海",
    "box": "sub",
    "jp": "何だ。　知ってたの？",
-   "en": ""
+   "en": "Oh, you knew?"
   },
   {
    "id": "s1_717_3bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな。　ほら、手伝えって",
-   "en": ""
+   "en": "Yeah. Come on, give me a hand."
   },
   {
    "id": "s1_717_40b",
    "speaker": "七海",
    "box": "log",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s1_717_421",
    "speaker": "誠",
    "box": "sub",
    "jp": "笑ってごまかすな",
-   "en": ""
+   "en": "Don't try to laugh your way out of it."
   },
   {
    "id": "s1_717_459",
    "speaker": "世界",
    "box": "sub",
    "jp": "七海ーっ。　彼氏、迎えに来てるよ",
-   "en": ""
+   "en": "Nanami! Your boyfriend's here to pick you up!"
   },
   {
    "id": "s1_717_4b3",
    "speaker": "七海",
    "box": "sub",
    "jp": "あちゃ",
-   "en": ""
+   "en": "Oops."
   },
   {
    "id": "s1_717_4d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、サボってデートかよ",
-   "en": ""
+   "en": "Wait, you're skipping out on work for a date?"
   },
   {
    "id": "s1_717_521",
    "speaker": "七海",
    "box": "sub",
    "jp": "後で手伝うから！　んじゃねえ",
-   "en": ""
+   "en": "I'll help out later! See ya!"
   },
   {
    "id": "s1_717_573",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ！",
-   "en": ""
+   "en": "Hey!"
   },
   {
    "id": "s1_717_59b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく……",
-   "en": ""
+   "en": "Jeez..."
   },
   {
    "id": "s1_717_5c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま。　いいんじゃない？　今日ぐらい",
-   "en": ""
+   "en": "Well, why not let her? Just for today."
   },
   {
    "id": "s1_717_625",
    "speaker": "誠",
    "box": "sub",
    "jp": "サボり多いし、そんなに余裕ないんだけどな",
-   "en": ""
+   "en": "So many people are slacking off[n]already, we can barely keep up."
   },
   {
    "id": "s1_717_68d",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、その分一緒にいられるよ",
-   "en": ""
+   "en": "But that means we get to spend more time together."
   },
   {
    "id": "s1_717_6df",
    "speaker": "誠",
    "box": "sub",
    "jp": "こんな慌ただしい状況を一緒にいるというのか…",
-   "en": ""
+   "en": "You call running around like crazy spending time together...?"
   },
   {
    "id": "s1_717_74f",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s1_717_765",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_717_787",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　悪い。　すぐアップルパイ出す！",
-   "en": ""
+   "en": "Oh, sorry! I'll get that apple pie right out!"
   },
   {
    "id": "s1_717_7eb",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃなくて",
-   "en": ""
+   "en": "That's not it."
   },
   {
    "id": "s1_717_819",
    "speaker": "誠",
    "box": "sub",
    "jp": "なくて？",
-   "en": ""
+   "en": "It's not?"
   },
   {
    "id": "s1_717_841",
    "speaker": "刹那",
    "box": "sub",
    "jp": "休憩行ってきていい",
-   "en": ""
+   "en": "You can go take a break."
   },
   {
    "id": "s1_717_87f",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジでか？　でも、まだ交代は……",
-   "en": ""
+   "en": "Seriously? But it's not time to switch yet..."
   },
   {
    "id": "s1_717_8d7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そろそろ澤永が来るから",
-   "en": ""
+   "en": "Sawanaga should be here soon."
   },
   {
    "id": "s1_717_91d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか。　じゃ、ちょっと休憩するか",
-   "en": ""
+   "en": "Oh, okay. Guess I'll take a little break, then."
   },
   {
    "id": "s1_717_979",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界も",
-   "en": ""
+   "en": "You too, Sekai."
   },
   {
    "id": "s1_717_9a0",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ！？　私も？",
-   "en": ""
+   "en": "Huh?! Me too?"
   },
   {
    "id": "s1_717_9da",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ここは、私と光もいるし、この後、勝さんたちも来るから",
-   "en": ""
+   "en": "Hikari and I are here, and Katsu-san[n]and the others will be here soon."
   },
   {
    "id": "s1_717_a5c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……じゃ、甘えちゃおうかな",
-   "en": ""
+   "en": "Oh... Well, maybe I'll take you up on that."
   },
   {
    "id": "s1_717_ab2",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界も一緒に行くか？",
-   "en": ""
+   "en": "Wanna come along too, Sekai?"
   },
   {
    "id": "s1_717_af2",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_717_b14",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あっ。　世界",
-   "en": ""
+   "en": "Oh, Sekai."
   },
   {
    "id": "s1_717_b46",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？　刹那",
-   "en": ""
+   "en": "What is it, Setsuna?"
   },
   {
    "id": "s1_717_b74",
    "speaker": "誠",
    "box": "sub",
    "jp": "先出てるな",
-   "en": ""
+   "en": "I'll head out first."
   },
   {
    "id": "s1_717_ba0",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　すぐ行く",
-   "en": ""
+   "en": "Okay. I'll be right there."
   },
   {
    "id": "s1_717_bda",
    "speaker": "世界",
    "box": "sub",
    "jp": "さて、それじゃ、空いたお皿片づけて、[n]受け持ち分のオーダー処理したら、休憩貰うね！",
-   "en": ""
+   "en": "Well, I'll clear the empty plates, finish[n]up my orders, and then take my break!"
   },
   {
    "id": "s1_717_c95",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのね……",
-   "en": ""
+   "en": "Listen..."
   },
   {
    "id": "s1_717_cc3",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ゆっくり回ってきてもいいよ",
-   "en": ""
+   "en": "Take your time looking around."
   },
   {
    "id": "s1_717_d11",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_717_d27",
    "speaker": "刹那",
    "box": "sub",
    "jp": "こっちは大丈夫",
-   "en": ""
+   "en": "We'll be fine here."
   },
   {
    "id": "s1_717_d5d",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_717_d8b",
    "speaker": "光",
    "box": "sub",
    "jp": "ラブラブですのう",
-   "en": ""
+   "en": "Aren't they just lovebirds?"
   },
   {
    "id": "s1_717_dc3",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……世話の焼ける",
-   "en": ""
+   "en": "...She's a handful."
   },
   {
    "id": "s1_717_dfd",
    "speaker": "光",
    "box": "sub",
    "jp": "刹那、ホント世界の面倒見るの好きだよね",
-   "en": ""
+   "en": "You really do love taking care of Sekai, don't you, Setsuna?"
   },
   {
    "id": "s1_717_e61",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_717_e83",
    "speaker": "光",
    "box": "sub",
    "jp": "見た目は、世界が刹那の面倒[n]をみるように見えるのにねえ。　不思議不思議",
-   "en": ""
+   "en": "You'd think Sekai would be the one taking[n]care of you, Setsuna. Funny how that works."
   },
   {
    "id": "s1_717_f24",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……でも、伊藤が世界のこと[n]見てくれれば、もう大丈夫だから",
-   "en": ""
+   "en": "Yeah... But if Itou looks after Sekai,[n]I won't have to worry anymore."
   },
   {
    "id": "s1_717_fb7",
    "speaker": "光",
    "box": "sub",
    "jp": "うんうん。　刹那も子離れの時期よのう",
-   "en": ""
+   "en": "Uh-huh. Time to let your little girl grow up, Setsuna."
   },
   {
    "id": "s1_717_1017",
    "speaker": "刹那",
    "box": "sub",
    "jp": "バカ言ってないで、世界の分も頑張る",
-   "en": ""
+   "en": "Quit talking nonsense. We've got[n]Sekai's share of the work to do, too."
   },
   {
    "id": "s1_717_1075",
    "speaker": "光",
    "box": "sub",
    "jp": "はーい",
-   "en": ""
+   "en": "Okaaay."
   }
  ]
 }

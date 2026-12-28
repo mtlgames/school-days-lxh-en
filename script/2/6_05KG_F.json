@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あーっ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s2_538_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "s2_538_62",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、飲み物忘れてきた",
-   "en": ""
+   "en": "I forgot my drink."
   },
   {
    "id": "s2_538_a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "レモネードで良ければ、差し上げますけど",
-   "en": ""
+   "en": "If lemonade's all right, you can have some of mine."
   },
   {
    "id": "s2_538_10a",
    "speaker": "世界",
    "box": "sub",
    "jp": "い、いや……甘くないのがいいかな？",
-   "en": ""
+   "en": "N-No... I think I'd like something that isn't sweet?"
   },
   {
    "id": "s2_538_168",
@@ -41,133 +41,133 @@
    "box": "sub",
    "jp": "何、贅沢言ってんだよ。[n]前に、お前も言葉のレモネードうまいって言ってたろ？",
    "whole": "何、贅沢言ってんだよ。　前に、お前も言葉のレモネードうまいって言ってたろ？",
-   "en": ""
+   "en": "What's with you being so picky? You said you[n]liked Kotonoha's lemonade too, remember?"
   },
   {
    "id": "s2_538_213",
    "speaker": "世界",
    "box": "sub",
    "jp": "で、でも、今日は甘くないのが飲みたいの。　お茶とか",
-   "en": ""
+   "en": "B-But today I want something that isn't sweet. Like tea."
   },
   {
    "id": "s2_538_291",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_538_2c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、桂さん。　ちょっとつき合ってくれない？",
-   "en": ""
+   "en": "Hey, Katsura-san. Mind coming with me for a minute?"
   },
   {
    "id": "s2_538_339",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_538_35f",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　俺が買いに行こうか？",
-   "en": ""
+   "en": "What? Want me to go buy you a drink?"
   },
   {
    "id": "s2_538_3b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの。　桂さん、いいでしょ？",
-   "en": ""
+   "en": "That's okay. You'll come, won't you, Katsura-san?"
   },
   {
    "id": "s2_538_409",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s2_538_433",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、屋上で待ってて",
-   "en": ""
+   "en": "Makoto, wait for us on the roof."
   },
   {
    "id": "s2_538_475",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_538_49d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、行きましょうか",
-   "en": ""
+   "en": "Shall we go, then?"
   },
   {
    "id": "s2_538_4df",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_538_4f3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん？",
-   "en": ""
+   "en": "Saionji-san?"
   },
   {
    "id": "s2_538_525",
    "speaker": "世界",
    "box": "sub",
    "jp": "何があったの？",
-   "en": ""
+   "en": "What happened?"
   },
   {
    "id": "s2_538_55b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_538_57d",
    "speaker": "世界",
    "box": "sub",
    "jp": "泰介とつき合ったと思えば、急に誠に近づいたりして",
-   "en": ""
+   "en": "One minute you're dating Taisuke, and[n]the next you're getting close to Makoto."
   },
   {
    "id": "s2_538_5f7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何も……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s2_538_621",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘つかないで",
-   "en": ""
+   "en": "Don't lie to me."
   },
   {
    "id": "s2_538_653",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントですよ",
-   "en": ""
+   "en": "It's true."
   },
   {
    "id": "s2_538_685",
@@ -175,7 +175,7 @@
    "box": "sub",
    "jp": "誠に、何かしようっていうの？[n]やめてくれる？　そういう事……",
    "whole": "誠に、何かしようっていうの？　やめてくれる？　そういう事……",
-   "en": ""
+   "en": "Are you planning to make a move on Makoto?[n]Could you knock it off? Doing things like that..."
   },
   {
    "id": "s2_538_716",
@@ -183,28 +183,28 @@
    "box": "sub",
    "jp": "やだな……誠くんに、最初に何かしたのは[n]西園寺さんじゃないですか",
    "whole": "やだな……誠くんに、最初に何かしたのは、西園寺さんじゃないですか",
-   "en": ""
+   "en": "Oh, come on... You made the first move[n]on Makoto-kun, didn't you, Saionji-san?"
   },
   {
    "id": "s2_538_7af",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_538_7d9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私がつき合ってるの知ってて、誠くんを誘惑して",
-   "en": ""
+   "en": "You seduced Makoto-kun even[n]though you knew I was dating him."
   },
   {
    "id": "s2_538_84b",
    "speaker": "世界",
    "box": "sub",
    "jp": "ち、違う……",
-   "en": ""
+   "en": "N-No, I didn't..."
   },
   {
    "id": "s2_538_87d",
@@ -212,14 +212,14 @@
    "box": "sub",
    "jp": "私が、手を握るのも恥ずかしいって相談してるの聞いて[n]思いついたんですか？",
    "whole": "私が、手を握るのも恥ずかしいって相談してるの聞いて、思いついたんですか？",
-   "en": ""
+   "en": "Did you get the idea when I came to you for advice[n]because I was too shy even to hold his hand?"
   },
   {
    "id": "s2_538_926",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_538_93a",
@@ -227,63 +227,63 @@
    "box": "sub",
    "jp": "誠くんが、西園寺さんの色仕掛けに騙されたから[n]今があるんじゃないですか",
    "whole": "誠くんが、西園寺さんの色仕掛けに騙されたから、今があるんじゃないですか",
-   "en": ""
+   "en": "We're only here now because Makoto-kun fell[n]for your little seduction act, Saionji-san."
   },
   {
    "id": "s2_538_9df",
    "speaker": "世界",
    "box": "sub",
    "jp": "色仕掛けなんて、そんな……！",
-   "en": ""
+   "en": "Seduction? I never...!"
   },
   {
    "id": "s2_538_a31",
    "speaker": "言葉",
    "box": "sub",
    "jp": "屋上で、キスしてたじゃないですか",
-   "en": ""
+   "en": "You were kissing him on the roof, weren't you?"
   },
   {
    "id": "s2_538_a8b",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_538_a9f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私が見たとき、キスして、うっとりしてましたよね",
-   "en": ""
+   "en": "When I saw you kissing him, you looked like you were in heaven."
   },
   {
    "id": "s2_538_b15",
    "speaker": "世界",
    "box": "sub",
    "jp": "言わないでよ……",
-   "en": ""
+   "en": "Don't say it..."
   },
   {
    "id": "s2_538_b4f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、これでも西園寺さんに追いつこうと[n]色々頑張ってみたので[next]キスされると、どんな気持ちかも[n]判るようになりましたよ。",
-   "en": ""
+   "en": "Believe it or not, I've tried all sorts of[n]things to catch up with you, Saionji-san.[next]So now I know what it feels like to be kissed, too."
   },
   {
    "id": "s2_538_b4f_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "私、これでも西園寺さんに追いつこうと、色々頑張ってみたので、キスされると、どう気持ちいいかも判るようになりましたよ。　あれって……",
-   "en": ""
+   "en": "Believe it or not, I've tried all sorts of things to catch up with you, Saionji-san. So now I know how good it feels to be kissed, too. It's..."
   },
   {
    "id": "s2_538_c6f",
    "speaker": "世界",
    "box": "sub",
    "jp": "言わないでよっ！",
-   "en": ""
+   "en": "Don't say it!"
   },
   {
    "id": "s2_538_ca9",
@@ -291,42 +291,42 @@
    "box": "sub",
    "jp": "じゃ、いいません。[next]私だって、自分の彼氏が取られた光景なんて[n]思い出したくないです",
    "whole": "じゃ、いいません。　私だって、自分の彼氏が取られた光景なんて思い出したくないです",
-   "en": ""
+   "en": "All right, I won't.[next]I don't want to think back on the moment[n]my boyfriend was stolen from me, either."
   },
   {
    "id": "s2_538_d76",
    "speaker": "世界",
    "box": "sub",
    "jp": "取られた……って……",
-   "en": ""
+   "en": "Stolen... from you...?"
   },
   {
    "id": "s2_538_db8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうそう。　どうして、誠くんに近づくか、でしたよね[n]……私、素直になることにしたんです",
-   "en": ""
+   "en": "Oh, right. You asked why I'm getting close[n]to Makoto-kun... I've decided to be honest."
   },
   {
    "id": "s2_538_e7b",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_538_ea5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって、今もずっと誠くんが好きですから",
-   "en": ""
+   "en": "Because I still love Makoto-kun. I always have."
   },
   {
    "id": "s2_538_f0b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_538_f31",
@@ -334,56 +334,56 @@
    "box": "sub",
    "jp": "西園寺さんは、今[n]誠くんの彼女のつもりかもしれませんけど",
    "whole": "西園寺さんは、今、誠くんの彼女のつもりかもしれませんけど",
-   "en": ""
+   "en": "You may think you're Makoto-kun's[n]girlfriend now, Saionji-san, but..."
   },
   {
    "id": "s2_538_fba",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_538_fce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、負けませんから",
-   "en": ""
+   "en": "I'm not going to lose to you."
   },
   {
    "id": "s2_538_100c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_538_1020",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……甘くないお茶。　買いに行きます？",
-   "en": ""
+   "en": "...Unsweetened tea. Shall we go buy some?"
   },
   {
    "id": "s2_538_1082",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_538_10a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、先に戻りますから、ゆっくり買いに行って下さい",
-   "en": ""
+   "en": "I'll head back first, so take your time getting your tea."
   },
   {
    "id": "s2_538_1122",
    "speaker": "世界",
    "box": "sub",
    "jp": "なっ！？",
-   "en": ""
+   "en": "Wha—!?"
   },
   {
    "id": "s2_538_114c",
@@ -391,35 +391,35 @@
    "box": "sub",
    "jp": "購買から屋上までの往復時間ぐらい[n]ハンデ下さいね……私、ブランク長いですから",
    "whole": "購買から屋上までの往復時間ぐらい、ハンデ下さいね……私、ブランク長いですから",
-   "en": ""
+   "en": "Give me a head start while you go to the school[n]store and back... It's been so long for me."
   },
   {
    "id": "s2_538_11fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "……戻る",
-   "en": ""
+   "en": "...I'm going back."
   },
   {
    "id": "s2_538_1227",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お茶は？",
-   "en": ""
+   "en": "What about your tea?"
   },
   {
    "id": "s2_538_1251",
    "speaker": "世界",
    "box": "sub",
    "jp": "いりません！",
-   "en": ""
+   "en": "I don't want any!"
   },
   {
    "id": "s2_538_1283",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "榊野町なんてどうかな",
-   "en": ""
+   "en": "How about Sakakino Town?"
   },
   {
    "id": "s1_20_50",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　いいんじゃない？",
-   "en": ""
+   "en": "Yeah. Sounds good, doesn't it?"
   },
   {
    "id": "s1_20_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "振られるかもしれないけど……やれるだけやってみる",
-   "en": ""
+   "en": "She might turn me down, but... I'll give it my best shot."
   },
   {
    "id": "s1_20_112",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_20_126",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "うまくいくかいかないかはともかく[next]世界にはありがとうって言いたかったんだ[next]それに、世界には先に言わないといけない気がして……",
    "whole": "うまくいくかいかないかはともかく、世界にはありがとうって言いたかったんだ。　それに、世界には先に言わないといけない気がして……",
-   "en": ""
+   "en": "Whether it works out or not,[next]I wanted to thank you, Sekai.[next]Besides, I felt like I should tell you first, Sekai..."
   },
   {
    "id": "s1_20_25c",
    "speaker": "世界",
    "box": "sub",
    "jp": "……誠",
-   "en": ""
+   "en": "...Makoto."
   },
   {
    "id": "s1_20_282",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_20_2a2",
@@ -71,28 +71,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠なら、大丈夫だよ",
-   "en": ""
+   "en": "You'll do fine, Makoto."
   },
   {
    "id": "s1_20_320",
    "speaker": "誠",
    "box": "sub",
    "jp": "さんきゅ",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_20_348",
    "speaker": "世界",
    "box": "sub",
    "jp": "頑張ってね",
-   "en": ""
+   "en": "Good luck."
   },
   {
    "id": "s1_20_376",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

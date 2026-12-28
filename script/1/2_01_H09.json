@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……もうそんな時間？",
-   "en": ""
+   "en": "Oh... Is it that late already?"
   },
   {
    "id": "s1_75_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "だな。　教室に戻ろうぜ",
-   "en": ""
+   "en": "Yeah. Let's head back to class."
   },
   {
    "id": "s1_75_9a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s1_75_c8",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

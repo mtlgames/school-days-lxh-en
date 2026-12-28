@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_856_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介には、世界といちゃつけ！　なんて言われたけど……",
-   "en": ""
+   "en": "Taisuke told me to go make out with Sekai, but..."
   },
   {
    "id": "s1_856_a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "その世界も見つからないしな",
-   "en": ""
+   "en": "I can't even find Sekai."
   },
   {
    "id": "s1_856_f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしたものかな……",
-   "en": ""
+   "en": "What should I do...?"
   },
   {
    "id": "s1_856_3d0.0",
    "box": "choice",
    "jp": "世界を探す",
-   "en": ""
+   "en": "Look for Sekai"
   }
  ]
 }

@@ -5,7 +5,7 @@
    "speaker": "みなみ",
    "box": "sub",
    "jp": "桂っ！　日誌はどこに出せばいいのよ",
-   "en": ""
+   "en": "Katsura! Where am I supposed to turn in the class journal?"
   },
   {
    "id": "s2_733_70",
@@ -13,28 +13,28 @@
    "box": "sub",
    "jp": "あっ。　ご、ごめんなさいっ！[n]それは、浅野先生のところに",
    "whole": "あっ。　ご、ごめんなさいっ！　それは、浅野先生のところに",
-   "en": ""
+   "en": "Oh! I-I'm sorry! You give it to Asano-sensei."
   },
   {
    "id": "s2_733_f9",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "面倒くさい。　桂が、持って行きなさいよ",
-   "en": ""
+   "en": "What a pain. You take it, Katsura."
   },
   {
    "id": "s2_733_161",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　はい。　いいですよ",
-   "en": ""
+   "en": "Oh. Sure, I'd be happy to."
   },
   {
    "id": "s2_733_1ab",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "え……いいの？",
-   "en": ""
+   "en": "Huh... You would?"
   },
   {
    "id": "s2_733_1e3",
@@ -42,42 +42,42 @@
    "box": "sub",
    "jp": "お昼空いたので、全然大丈夫です。[n]じゃ、行ってきますね",
    "whole": "お昼空いたので、全然大丈夫です。　じゃ、行ってきますね",
-   "en": ""
+   "en": "My lunch break freed up, so it's no[n]trouble at all. I'll go take it over now."
   },
   {
    "id": "s2_733_268",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "何、あいつ？",
-   "en": ""
+   "en": "What's with her?"
   },
   {
    "id": "s2_733_29c",
    "speaker": "夏美",
    "box": "sub",
    "jp": "最近、妙に明るいよね",
-   "en": ""
+   "en": "She's been weirdly cheerful lately, hasn't she?"
   },
   {
    "id": "s2_733_2de",
    "speaker": "来実",
    "box": "sub",
    "jp": "男……かな？",
-   "en": ""
+   "en": "Maybe... it's a guy?"
   },
   {
    "id": "s2_733_310",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "まさか",
-   "en": ""
+   "en": "No way."
   },
   {
    "id": "s2_733_338",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   }
  ]
 }

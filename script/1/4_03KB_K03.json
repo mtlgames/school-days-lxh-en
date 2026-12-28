@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_625_2c",
    "speaker": "七海",
    "box": "sub",
    "jp": "何だ。　伊藤じゃない。　どうかしたの？",
-   "en": ""
+   "en": "Oh, it's you, Itou. Something wrong?"
   },
   {
    "id": "s1_625_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s1_625_ba",
@@ -27,55 +27,55 @@
    "box": "sub",
    "jp": "ちょうど良かった。　これから[n]伊藤呼ぼうと思ってたのよね",
    "whole": "ちょうど良かった。　これから、伊藤呼ぼうと思ってたのよね",
-   "en": ""
+   "en": "Perfect timing. I was just about to go get you, Itou."
   },
   {
    "id": "s1_625_143",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺を？",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "s1_625_167",
    "speaker": "七海",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_625_189",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……あのさ。　伊藤",
-   "en": ""
+   "en": "Oh... Hey, Itou."
   },
   {
    "id": "s1_625_1cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_625_1eb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤、今空いてる？",
-   "en": ""
+   "en": "Itou, are you free right now?"
   },
   {
    "id": "s1_625_5c4.0",
    "box": "choice",
    "jp": "空いてる",
-   "en": "",
+   "en": "I'm free",
    "dup": "s1_625_5c4"
   },
   {
    "id": "s1_625_5c4.1",
    "box": "choice",
    "jp": "空いてない",
-   "en": "",
+   "en": "I'm busy",
    "dup": "s1_625_5c4"
   }
  ]

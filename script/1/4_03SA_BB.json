@@ -5,48 +5,48 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ねっ。　誠っ！",
-   "en": ""
+   "en": "Hey, Makoto!"
   },
   {
    "id": "s1_726_46",
    "speaker": "誠",
    "box": "sub",
    "jp": "おぉっ",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "s1_726_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "どう？",
-   "en": ""
+   "en": "How do I look?"
   },
   {
    "id": "s1_726_6a_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　どう？",
-   "en": ""
+   "en": "Hehe. How do I look?"
   },
   {
    "id": "s1_726_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうって……そりゃ",
-   "en": ""
+   "en": "How do you look? Well..."
   },
   {
    "id": "s1_726_172.0",
    "box": "choice",
    "jp": "お姫様？",
-   "en": "",
+   "en": "A princess?",
    "dup": "s1_726_172"
   },
   {
    "id": "s1_726_172.1",
    "box": "choice",
    "jp": "まあまあだな",
-   "en": "",
+   "en": "You look okay.",
    "dup": "s1_726_172"
   }
  ]

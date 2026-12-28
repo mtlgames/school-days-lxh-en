@@ -5,21 +5,21 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s1_83_36",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……はい",
-   "en": ""
+   "en": "Oh... yes?"
   },
   {
    "id": "s1_83_68",
    "speaker": "刹那",
    "box": "sub",
    "jp": "委員会。　もうみんな集まってる",
-   "en": ""
+   "en": "The committee meeting. Everyone's already there."
   },
   {
    "id": "s1_83_be",
@@ -27,7 +27,7 @@
    "box": "sub",
    "jp": "えぇっ。　あ、はいっ。　すぐ行きます！[next]伊藤くん、それじゃ……",
    "whole": "えぇっ。　あ、はいっ。　すぐ行きます！　伊藤くん、それじゃ……",
-   "en": ""
+   "en": "What?! Oh, right! I'll be right there![next]Itou-kun, I'll see you..."
   },
   {
    "id": "s1_83_166",
@@ -50,42 +50,42 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤って",
-   "en": ""
+   "en": "...Honestly, Itou."
   },
   {
    "id": "s1_83_1f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだよ",
-   "en": ""
+   "en": "W-what?"
   },
   {
    "id": "s1_83_228",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界がいながら、別の女の子に……[next]世界に告げ口してやろ",
-   "en": ""
+   "en": "You've got Sekai, and here you are with another girl...[next]I'm telling Sekai."
   },
   {
    "id": "s1_83_2be",
    "speaker": "誠",
    "box": "sub",
    "jp": "ばっ！　誤解だっての",
-   "en": ""
+   "en": "You id— You've got it all wrong!"
   },
   {
    "id": "s1_83_2fe",
    "speaker": "刹那",
    "box": "log",
    "jp": "ふ",
-   "en": ""
+   "en": "Heh."
   },
   {
    "id": "s1_83_310",
    "speaker": "誠",
    "box": "log",
    "jp": "ぐ……",
-   "en": ""
+   "en": "Ugh..."
   }
  ]
 }

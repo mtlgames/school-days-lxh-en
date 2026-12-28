@@ -5,28 +5,28 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "答えられないの？",
-   "en": ""
+   "en": "You can't answer me?"
   },
   {
    "id": "s2_440_60",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_440_72",
    "speaker": "七海",
    "box": "sub",
    "jp": "答えられないことが、そのまま答えってことよね",
-   "en": ""
+   "en": "I guess that tells me all I need to know, huh?"
   },
   {
    "id": "s2_440_e4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……言うか",
-   "en": ""
+   "en": "You're right... I'll tell her."
   },
   {
    "id": "s1_298_4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_298_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……言いにくい",
-   "en": ""
+   "en": "Man... This is gonna be hard to say."
   },
   {
    "id": "s1_298_aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだよね……[next]ねえ？",
-   "en": ""
+   "en": "Yeah, I know...[next]Hey?"
   },
   {
    "id": "s1_298_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s1_298_120",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も、一緒に言うよ",
-   "en": ""
+   "en": "I'll tell her with you."
   },
   {
    "id": "s1_298_15e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_298_17e",
@@ -55,21 +55,21 @@
    "box": "sub",
    "jp": "私が桂さんを紹介しなければ[n]こんなことにならなかったんだもん",
    "whole": "私が桂さんを紹介しなければ、こんなことにならなかったんだもん",
-   "en": ""
+   "en": "None of this would've happened if I[n]hadn't introduced you to Katsura-san."
   },
   {
    "id": "s1_298_20f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_298_221",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねっ。　いいでしょ？",
-   "en": ""
+   "en": "Come on. That's okay, right?"
   }
  ]
 }

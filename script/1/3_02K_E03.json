@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_208_24",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_208_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_208_66",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日も、屋上で桂さんとお昼？",
-   "en": ""
+   "en": "Having lunch on the roof with Katsura-san again today?"
   },
   {
    "id": "s1_208_b8",
@@ -34,112 +34,112 @@
    "box": "sub",
    "jp": "ああ[next]世界も来るか？",
    "whole": "ああ。　世界も来るか？",
-   "en": ""
+   "en": "Yeah.[next]You wanna come too, Sekai?"
   },
   {
    "id": "s1_208_10c",
    "speaker": "世界",
    "box": "sub",
    "jp": "パス",
-   "en": ""
+   "en": "I'll pass."
   },
   {
    "id": "s1_208_10c_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　パス",
-   "en": ""
+   "en": "Haha. I'll pass."
   },
   {
    "id": "s1_208_138",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_208_15c",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんと仲良くしてる？",
-   "en": ""
+   "en": "You and Katsura-san getting along?"
   },
   {
    "id": "s1_208_1a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　してるよ",
-   "en": ""
+   "en": "Y-yeah. We are."
   },
   {
    "id": "s1_208_1e2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっかそっか",
-   "en": ""
+   "en": "Oh, good, good."
   },
   {
    "id": "s1_208_214",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ。　もう",
-   "en": ""
+   "en": "Oh, come on. What's that about?"
   },
   {
    "id": "s1_208_24c",
    "speaker": "世界",
    "box": "sub",
    "jp": "いやー、焦ってえっちなことでもして[next]嫌われてるんじゃないかなんて、心配してたよ",
-   "en": ""
+   "en": "Well, I was worried you might've gotten[n]impatient and tried something naughty,[next]and that she might hate you for it."
   },
   {
    "id": "s1_208_24c_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　いやー、焦ってえっちなことでもして、嫌われてるんじゃないかなんて、心配してたよ",
-   "en": ""
+   "en": "Haha. Well, I was worried you might've gotten impatient and tried something naughty, and that she might hate you for it."
   },
   {
    "id": "s1_208_31e",
    "speaker": "誠",
    "box": "log",
    "jp": "！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_208_32e",
    "speaker": "世界",
    "box": "sub",
    "jp": "なんてねー。　誠に限って……",
-   "en": ""
+   "en": "Just kidding! You'd never do that, Makoto..."
   },
   {
    "id": "s1_208_380",
    "speaker": "誠",
    "box": "sub",
    "jp": "っせーよ！",
-   "en": ""
+   "en": "Shut up!"
   },
   {
    "id": "s1_208_3ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま……誠？",
-   "en": ""
+   "en": "Ma... Makoto?"
   },
   {
    "id": "s1_208_3da",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_208_3ee",
    "speaker": "世界",
    "box": "sub",
    "jp": "ち、ちょっと、外行こ",
-   "en": ""
+   "en": "H-hey, let's go outside for a minute."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　考え込むようなこと？",
-   "en": ""
+   "en": "What? You have to think that hard about it?"
   },
   {
    "id": "s1_69_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……。　いや、ぼーっとしちゃったよ",
-   "en": ""
+   "en": "Oh... No, I just spaced out."
   },
   {
    "id": "s1_69_c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よそれぇ",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "s1_69_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うるさい",
-   "en": ""
+   "en": "Sh-Shut up."
   },
   {
    "id": "s1_69_120",
@@ -34,13 +34,13 @@
    "box": "sub",
    "jp": "ホントは、仲良くなくて[n]つい考え込んだんじゃないのぉ？",
    "whole": "ホントは、仲良くなくて、つい考え込んだんじゃないのぉ？",
-   "en": ""
+   "en": "Or did you have to think about it 'cause[n]you two aren't really getting along?"
   },
   {
    "id": "s1_69_434.0",
    "box": "choice",
    "jp": "そんなわけあるか！",
-   "en": ""
+   "en": "No way!"
   }
  ]
 }

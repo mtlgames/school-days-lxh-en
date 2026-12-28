@@ -6,7 +6,7 @@
    "box": "sub",
    "jp": "嘘だ……甘露寺さん[n]中学のときから、いじわるだったし……[next]今回だって、私のこと傷つけたいって思って[n]勝手な妄想して……",
    "whole": "嘘だ……甘露寺さん、中学のときから、いじわるだったし……今回だって、私のこと傷つけたいって思って、勝手な妄想して……",
-   "en": ""
+   "en": "She's lying... Kanroji-san's been[n]mean to me since middle school...[next]She just wants to hurt me again, so[n]she's dreamed up this whole thing..."
   },
   {
    "id": "s2_306_124",
@@ -14,14 +14,14 @@
    "box": "sub",
    "jp": "お昼に私と西園寺さんが話ししてるの見て[n]即席で嘘をでっちあげたに決まってるんだから",
    "whole": "お昼に私と西園寺さんが話ししてるの見て、即席で嘘をでっちあげたに決まってるんだから",
-   "en": ""
+   "en": "She must've seen me talking to Saionji-san[n]at lunch and made it all up on the spot."
   },
   {
    "id": "s2_306_1e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが、西園寺さんと[n]そんな関係だなんてあるわけない……[next]私にだって、たった一度キスしただけの誠くんが……",
-   "en": ""
+   "en": "There's no way Makoto-kun and[n]Saionji-san are doing things like that...[next]Makoto-kun's only ever kissed me once..."
   },
   {
    "id": "s2_306_2e0",
@@ -29,77 +29,77 @@
    "box": "sub",
    "jp": "違う。　誠くんは、そんな人じゃないっ[n]誠くんは、いつだって紳士で、いやらしいことなんて……",
    "whole": "違う。　誠くんは、そんな人じゃないっ。　誠くんは、いつだって紳士で、いやらしいことなんて……",
-   "en": ""
+   "en": "No. Makoto-kun isn't like that! Makoto-kun's[n]always a gentleman. He'd never do anything dirty..."
   },
   {
    "id": "s2_306_3af",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠っ……",
-   "en": ""
+   "en": "Makoto...!"
   },
   {
    "id": "s2_306_3d9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何で……",
-   "en": ""
+   "en": "Why...?"
   },
   {
    "id": "s2_306_403",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……もっとキツく……抱きしめて……",
-   "en": ""
+   "en": "Makoto... Hold me... tighter..."
   },
   {
    "id": "s2_306_465",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん……本当に……？",
-   "en": ""
+   "en": "Saionji-san... It's true...?"
   },
   {
    "id": "s2_306_4b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……好きだよ……誠ぉ",
-   "en": ""
+   "en": "Makoto... I love you... Makoto..."
   },
   {
    "id": "s2_306_4f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺もだよ……。",
-   "en": ""
+   "en": "I love you, too..."
   },
   {
    "id": "s2_306_52d",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰よりも……世界のことが……",
-   "en": ""
+   "en": "More than anyone... Sekai..."
   },
   {
    "id": "s2_306_57d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……[next]どうして……",
-   "en": ""
+   "en": "Makoto-kun...[next]Why...?"
   },
   {
    "id": "s2_306_5d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……[next]誠ぉ……",
-   "en": ""
+   "en": "Makoto...[next]Makoto..."
   },
   {
    "id": "s2_306_621",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……っ",
-   "en": ""
+   "en": "Makoto-kun...!"
   }
  ]
 }

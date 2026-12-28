@@ -5,55 +5,55 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_354_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　夜遅くに",
-   "en": ""
+   "en": "Sorry for coming by so late."
   },
   {
    "id": "s1_354_60",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_354_74",
    "speaker": "誠",
    "box": "sub",
    "jp": "……俺さ",
-   "en": ""
+   "en": "...You know, I..."
   },
   {
    "id": "s1_354_9c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_354_be",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_354_1ca.0",
    "box": "choice",
    "jp": "世界のこと……",
-   "en": "",
+   "en": "About you, Sekai...",
    "dup": "s1_354_1ca"
   },
   {
    "id": "s1_354_1ca.1",
    "box": "choice",
    "jp": "言葉のこと……",
-   "en": "",
+   "en": "About Kotonoha...",
    "dup": "s1_354_1ca"
   }
  ]

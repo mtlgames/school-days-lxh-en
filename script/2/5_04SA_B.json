@@ -5,42 +5,42 @@
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界？　今日も休み？",
-   "en": ""
+   "en": "Sekai? Staying home again today?"
   },
   {
    "id": "s2_143_56",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_143_80",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "こんなに休んで、出席日数大丈夫なの？",
-   "en": ""
+   "en": "Can you afford to miss this many days of school?"
   },
   {
    "id": "s2_143_e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかんないけど……多分",
-   "en": ""
+   "en": "I don't know... Probably."
   },
   {
    "id": "s2_143_12c",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "しょうがないわねえ。　明日こそ、学校行きなさいよ",
-   "en": ""
+   "en": "Oh, all right. You'd better go to school tomorrow, though."
   },
   {
    "id": "s2_143_1aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_143_1d4",
@@ -48,63 +48,63 @@
    "box": "sub",
    "jp": "じゃあ、お母さん出るけど[n]ご飯ちゃんと食べるのよ",
    "whole": "じゃあ、お母さん出るけど、ご飯ちゃんと食べるのよ",
-   "en": ""
+   "en": "Well, I'm heading out. Make sure you eat, okay?"
   },
   {
    "id": "s2_143_251",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_143_27b",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……",
-   "en": ""
+   "en": "Setsuna..."
   },
   {
    "id": "s2_143_2a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那がいないと……私、ひとりぼっちなんだよ……",
-   "en": ""
+   "en": "Without you, Setsuna... I'm all alone..."
   },
   {
    "id": "s2_143_31b",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……",
-   "en": ""
+   "en": "Setsuna..."
   },
   {
    "id": "s2_143_345",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……今日も、サボっちゃったな",
-   "en": ""
+   "en": "Haah... I skipped school again today."
   },
   {
    "id": "s2_143_39f",
    "speaker": "光",
    "box": "sub",
    "jp": "こんにちわーっ！",
-   "en": ""
+   "en": "Hello!"
   },
   {
    "id": "s2_143_3d7",
    "speaker": "光",
    "box": "sub",
    "jp": "えへへ。　あっ、これ差し入れね",
-   "en": ""
+   "en": "Hehe. Oh, here. I brought you something."
   },
   {
    "id": "s2_143_42b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、ありがとう",
-   "en": ""
+   "en": "Oh, thanks."
   },
   {
    "id": "s2_143_461",
@@ -112,28 +112,28 @@
    "box": "sub",
    "jp": "っていっても、うちからケーキ[n]持ってきただけなんだけど。[next]秋の味覚、マロンケーキっ！[n]モンブランとはちょっと違うのよーん",
    "whole": "っていっても、うちからケーキ持ってきただけなんだけど。　秋の味覚、マロンケーキっ！　モンブランとはちょっと違うのよーん",
-   "en": ""
+   "en": "It's just some cake I brought from home, though.[next]A taste of fall! Chestnut cake! It's[n]a little different from a Mont Blanc."
   },
   {
    "id": "s2_143_577",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s2_143_5a9",
    "speaker": "光",
    "box": "sub",
    "jp": "んー。　ちょっと相談ごとなんだけど……[n]そういえば、初めてだね。　世界のうちに来たの",
-   "en": ""
+   "en": "Well, I need some advice... Come to think of[n]it, this is my first time at your place, Sekai."
   },
   {
    "id": "s2_143_666",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_143_688",
@@ -141,14 +141,14 @@
    "box": "sub",
    "jp": "うちには、何度か来てるのにね。[n]ほら、七海がうちのケーキ好きじゃない？[next]みんなで押しかけてきてみんなでケーキ食べたりして",
    "whole": "うちには、何度か来てるのにね。　ほら、七海がうちのケーキ好きじゃない？　みんなで押しかけてきてみんなでケーキ食べたりして",
-   "en": ""
+   "en": "You've been to my place a few times, though.[n]You know how Nanami loves our cakes?[next]You'd all come piling in and we'd have cake together."
   },
   {
    "id": "s2_143_7a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　そうだね",
-   "en": ""
+   "en": "Ahaha. That's right."
   },
   {
    "id": "s2_143_7df",
@@ -156,28 +156,28 @@
    "box": "sub",
    "jp": "…お邪魔だったかなあ？[n]休んでるから、気がひけたんだけど……ほら、刹那がね",
    "whole": "…お邪魔だったかなあ？　休んでるから、気がひけたんだけど……ほら、刹那がね",
-   "en": ""
+   "en": "...Is this a bad time? I felt a little bad coming[n]over while you were out of school... But Setsuna..."
   },
   {
    "id": "s2_143_88a",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那が？　何か言ってたの？",
-   "en": ""
+   "en": "Setsuna? Did she say something?"
   },
   {
    "id": "s2_143_8d8",
    "speaker": "光",
    "box": "sub",
    "jp": "転校前に刹那に相談したら、世界に頼めって",
-   "en": ""
+   "en": "I asked Setsuna for advice before she[n]transferred, and she said to ask you, Sekai."
   },
   {
    "id": "s2_143_940",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那が……",
-   "en": ""
+   "en": "Setsuna did...?"
   },
   {
    "id": "s2_143_96e",
@@ -185,28 +185,28 @@
    "box": "sub",
    "jp": "世界、携帯の電源切ってるじゃない？[next]電話に出たくないような気分なんだろうなー[n]とは思ったんだ",
    "whole": "世界、携帯の電源切ってるじゃない？　電話に出たくないような気分なんだろうなーとは思ったんだ",
-   "en": ""
+   "en": "You've got your phone turned off, right, Sekai?[next]I figured you probably weren't in the mood to take any calls."
   },
   {
    "id": "s2_143_a4d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_143_a77",
    "speaker": "光",
    "box": "sub",
    "jp": "ホントは、出てくるまで[n]待つのがいいんだろうけど……",
-   "en": ""
+   "en": "I probably should've waited till you came back to school, but..."
   },
   {
    "id": "s2_143_af4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　実は、お母さんに[n]もうずいぶん学校に行けって言われてるし、[next]明日にも行かないとマズいかなー…[n]なんて、思ってたとこ",
-   "en": ""
+   "en": "No, it's okay. Mom's been telling me to go[n]back to school for a while now, actually.[next]I was just thinking I'd better go back tomorrow..."
   },
   {
    "id": "s2_143_c10",
@@ -214,14 +214,14 @@
    "box": "sub",
    "jp": "あ……そうなんだ。　うん。　そうだよ。[n]来ないと駄目だよ。　みんな心配してるよー",
    "whole": "あ……そうなんだ。　うん。　そうだよ。　来ないと駄目だよ。　みんな心配してるよー",
-   "en": ""
+   "en": "Oh... Really? Yeah. That's right. You've gotta[n]come back. Everyone's worried about you!"
   },
   {
    "id": "s2_143_cc7",
    "speaker": "世界",
    "box": "sub",
    "jp": "はは。　……うん",
-   "en": ""
+   "en": "Haha. ...Yeah."
   },
   {
    "id": "s2_143_d01",
@@ -229,35 +229,35 @@
    "box": "sub",
    "jp": "なんで引きこもってたかは聞いていい？[n]まあ、だいたい判るんだけど",
    "whole": "なんで引きこもってたかは聞いていい？　まあ、だいたい判るんだけど",
-   "en": ""
+   "en": "Can I ask why you've been holed up at[n]home? I can pretty much guess, though."
   },
   {
    "id": "s2_143_d98",
    "speaker": "世界",
    "box": "sub",
    "jp": "想像の通りなので",
-   "en": ""
+   "en": "It's just what you'd think."
   },
   {
    "id": "s2_143_dd2",
    "speaker": "光",
    "box": "sub",
    "jp": "世界、刹那にべったりだったもんね……[n]刹那、ちっこい割に仕切屋だったよね",
-   "en": ""
+   "en": "You were glued to Setsuna, Sekai... Setsuna[n]sure liked to take charge for someone so tiny."
   },
   {
    "id": "s2_143_e77",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_143_ea1",
    "speaker": "光",
    "box": "sub",
    "jp": "それでね。　相談なんだけど……",
-   "en": ""
+   "en": "So, about that advice I wanted..."
   }
  ]
 }

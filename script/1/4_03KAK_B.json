@@ -5,28 +5,28 @@
    "speaker": "夏美",
    "box": "sub",
    "jp": "あっ。　乙女。　あれって",
-   "en": ""
+   "en": "Oh! Otome. Isn't that..."
   },
   {
    "id": "s1_546_5a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_546_80",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_546_a4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何してんの？",
-   "en": ""
+   "en": "What are you up to?"
   },
   {
    "id": "s1_546_d6",
@@ -34,77 +34,77 @@
    "box": "sub",
    "jp": "別に。　今、クラスの当番終わったとこだから[n]どうしようか考えてたんだよ",
    "whole": "別に。　今、クラスの当番終わったとこだから、どうしようか考えてたんだよ",
-   "en": ""
+   "en": "Nothing much. I just finished my shift for[n]our class, so I was wondering what to do."
   },
   {
    "id": "s1_546_179",
    "speaker": "乙女",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_546_19b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "乙女",
-   "en": ""
+   "en": "Otome."
   },
   {
    "id": "s1_546_1bd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "な、何よ",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s1_546_1e7",
    "speaker": "夏美",
    "box": "sub",
    "jp": "チャンス",
-   "en": ""
+   "en": "Here's your chance."
   },
   {
    "id": "s1_546_211",
    "speaker": "乙女",
    "box": "sub",
    "jp": "な、何がよっ！",
-   "en": ""
+   "en": "M-My chance to do what?!"
   },
   {
    "id": "s1_546_247",
    "speaker": "夏美",
    "box": "sub",
    "jp": "言っていい？",
-   "en": ""
+   "en": "Can I tell him?"
   },
   {
    "id": "s1_546_279",
    "speaker": "乙女",
    "box": "sub",
    "jp": "禁止っ！",
-   "en": ""
+   "en": "Don't you dare!"
   },
   {
    "id": "s1_546_2a3",
    "speaker": "夏美",
    "box": "sub",
    "jp": "じゃ、言っちゃいなよ",
-   "en": ""
+   "en": "Then go on, tell him yourself."
   },
   {
    "id": "s1_546_2e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だ？　俺に文句でもあんのかよ",
-   "en": ""
+   "en": "What? You got a problem with me or something?"
   },
   {
    "id": "s1_546_339",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え……いやっ",
-   "en": ""
+   "en": "Huh...? No!"
   },
   {
    "id": "s1_546_36b",
@@ -112,63 +112,63 @@
    "box": "sub",
    "jp": "４組女子に嫌われるような覚えはないぞ[n]接点ないからな",
    "whole": "４組女子に嫌われるような覚えはないぞ。　接点ないからな",
-   "en": ""
+   "en": "I haven't done anything to make the girls in[n]Class 4 hate me. I hardly ever see you guys."
   },
   {
    "id": "s1_546_3ec",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうじゃないって",
-   "en": ""
+   "en": "That's not it!"
   },
   {
    "id": "s1_546_426",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、何だよ",
-   "en": ""
+   "en": "Then what is it?"
   },
   {
    "id": "s1_546_456",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あの……さ",
-   "en": ""
+   "en": "Um... you know..."
   },
   {
    "id": "s1_546_484",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_546_4a4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "なんと！　偶然にも私も暇なんだけど！",
-   "en": ""
+   "en": "Guess what! I just happen to be free, too!"
   },
   {
    "id": "s1_546_506",
    "speaker": "誠",
    "box": "sub",
    "jp": "みたいだな",
-   "en": ""
+   "en": "Looks that way."
   },
   {
    "id": "s1_546_532",
    "speaker": "乙女",
    "box": "sub",
    "jp": "一緒に回らない？",
-   "en": ""
+   "en": "Wanna go around together?"
   },
   {
    "id": "s1_546_56c",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　女子に混じって行くの疲れるし",
-   "en": ""
+   "en": "I'll pass. It's tiring being the only guy in a bunch of girls."
   },
   {
    "id": "s1_546_5d0",
@@ -176,21 +176,21 @@
    "box": "sub",
    "jp": "あっ。　私たち、これから用事あるから[n]一緒じゃないよ",
    "whole": "あっ。　私たち、これから用事あるから、一緒じゃないよ",
-   "en": ""
+   "en": "Oh, we've got stuff to do now, so we won't be coming along."
   },
   {
    "id": "s1_546_651",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "えっ。　そうなの？",
-   "en": ""
+   "en": "Huh? We do?"
   },
   {
    "id": "s1_546_691",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ぎゃ！",
-   "en": ""
+   "en": "Yow!"
   },
   {
    "id": "s1_546_6b9",
@@ -198,21 +198,21 @@
    "box": "sub",
    "jp": "クラスの出し物の当番があるからさ[next]ねっ、みなみ？",
    "whole": "クラスの出し物の当番があるからさ。　ねっ、みなみ？",
-   "en": ""
+   "en": "We've got a shift at our class event.[next]Right, Minami?"
   },
   {
    "id": "s1_546_747",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか？",
-   "en": ""
+   "en": "You do?"
   },
   {
    "id": "s1_546_777",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s1_546_7ab",
@@ -220,14 +220,14 @@
    "box": "sub",
    "jp": "４組は、クラスの出し物[n]みんな協力してやってるんだな",
    "whole": "４組は、クラスの出し物、みんな協力してやってるんだな",
-   "en": ""
+   "en": "So everyone in Class 4's pitching in on your class event, huh?"
   },
   {
    "id": "s1_546_82a",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そうよ",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_546_850",
@@ -235,84 +235,84 @@
    "box": "sub",
    "jp": "クラスばらばらで[n]好き勝手やってるって聞いてたけど……",
    "whole": "クラスばらばらで、好き勝手やってるって聞いてたけど……",
-   "en": ""
+   "en": "I heard your class was all split up and[n]everyone was off doing their own thing..."
   },
   {
    "id": "s1_546_8d3",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんなことないって！",
-   "en": ""
+   "en": "That's not true!"
   },
   {
    "id": "s1_546_915",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　じゃあ、加藤だけ暇なのか",
-   "en": ""
+   "en": "Oh, okay. So you're the only one who's free, Katou?"
   },
   {
    "id": "s1_546_971",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そういうことになるかな",
-   "en": ""
+   "en": "I guess that'd be me."
   },
   {
    "id": "s1_546_9b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "昔みたくぱーっと騒ぎながら、回るか",
-   "en": ""
+   "en": "Wanna go raise a little hell together like we used to?"
   },
   {
    "id": "s1_546_a13",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_546_a35",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、行こうぜ",
-   "en": ""
+   "en": "All right, let's go."
   },
   {
    "id": "s1_546_a69",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_546_a8f",
    "speaker": "夏美",
    "box": "sub",
    "jp": "頑張って",
-   "en": ""
+   "en": "Good luck."
   },
   {
    "id": "s1_546_ab9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ありがと",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_546_ae3",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_546_b0f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何でもないっ。　すぐ行くよ",
-   "en": ""
+   "en": "Nothing! I'll be right there."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_76_3d",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら",
-   "en": ""
+   "en": "Come on."
   },
   {
    "id": "s2_76_5f",
    "speaker": "誠",
    "box": "sub",
    "jp": "すみません。　もう許して下さい",
-   "en": ""
+   "en": "I'm sorry. Please forgive me already."
   },
   {
    "id": "s2_76_5f_log",
    "speaker": "誠",
    "box": "log",
    "jp": "うぅ……すみません。　もう許して下さい",
-   "en": ""
+   "en": "Ugh... I'm sorry. Please forgive me already."
   },
   {
    "id": "s2_76_bb",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "え……あっ。　あははは。[n]もーっ。　しょうがないな。　許してあげる",
    "whole": "え……あっ。　あははは。　もーっ。　しょうがないな。　許してあげる",
-   "en": ""
+   "en": "Huh... Oh! Ahahaha! Geez, what am[n]I gonna do with you? I forgive you."
   },
   {
    "id": "s2_76_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとうございます……",
-   "en": ""
+   "en": "Thank you..."
   }
  ]
 }

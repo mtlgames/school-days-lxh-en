@@ -5,42 +5,42 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "……じゃあ、解散",
-   "en": ""
+   "en": "...Well, let's call it a day."
   },
   {
    "id": "s2_209_4a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_209_74",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃあね",
-   "en": ""
+   "en": "See you."
   },
   {
    "id": "s2_209_9c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s2_209_c6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s2_209_f0",
    "speaker": "光",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   }
  ]
 }

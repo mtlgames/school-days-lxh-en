@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_585_22",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "あ！　いや！[next]あのさ、俺は、別にお前の彼女が誰かなんて[n]詮索するつもりじゃないんだって",
    "whole": "あ！　いや！　あのさ、俺は、別にお前の彼女が誰かなんて詮索するつもりじゃないんだって",
-   "en": ""
+   "en": "Oh! No![next]Look, I'm not trying to pry into[n]who your girlfriend is or anything."
   },
   {
    "id": "s1_585_f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_585_11f",
@@ -28,14 +28,14 @@
    "box": "sub",
    "jp": "ま、内緒にしたいつきあいってあるしな[next]そういうのわかるよ",
    "whole": "ま、内緒にしたいつきあいってあるしな。　そういうのわかるよ",
-   "en": ""
+   "en": "Well, sometimes you wanna keep it a[n]secret when you're dating someone.[next]I get that."
   },
   {
    "id": "s1_585_1bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いや……",
-   "en": ""
+   "en": "Oh... No..."
   },
   {
    "id": "s1_585_1f1",
@@ -43,14 +43,14 @@
    "box": "sub",
    "jp": "俺の姉ちゃんもさ、他に彼女がいる男と[n]つきあっててさ[next]当然誰にも内緒なんだぜ",
    "whole": "俺の姉ちゃんもさ、他に彼女がいる男とつきあっててさ、当然誰にも内緒なんだぜ",
-   "en": ""
+   "en": "My big sister's going out with a[n]guy who already has a girlfriend.[next]Of course, she's keeping it a secret from everyone."
   },
   {
    "id": "s1_585_2b2",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_585_2c4",
@@ -58,14 +58,14 @@
    "box": "sub",
    "jp": "だけど、姉ちゃん幸せそうだしな……[next]俺にはよくわからないけど[n]俺は見守るしかないってのはわかる",
    "whole": "だけど、姉ちゃん幸せそうだしな……俺にはよくわからないけど、俺は見守るしかないってのはわかる",
-   "en": ""
+   "en": "But she seems happy...[next]I don't really get it, but I know all I can do is look out for her."
   },
   {
    "id": "s1_585_3a9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_585_3bb",
@@ -73,14 +73,14 @@
    "box": "sub",
    "jp": "お前が、どういう事情にしても[n]何も言わなくていい",
    "whole": "お前が、どういう事情にしても、何も言わなくていい",
-   "en": ""
+   "en": "Whatever you've got going on, you[n]don't have to tell me anything."
   },
   {
    "id": "s1_585_434",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_585_45c",
@@ -88,14 +88,14 @@
    "box": "sub",
    "jp": "ただ、俺は西園寺を誘うのに[n]お前に気兼ねしてたから",
    "whole": "ただ、俺は西園寺を誘うのに、お前に気兼ねしてたから",
-   "en": ""
+   "en": "It's just, I felt kinda bad about[n]asking Saionji out because of you."
   },
   {
    "id": "s1_585_4d9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_585_4eb",
@@ -103,48 +103,48 @@
    "box": "sub",
    "jp": "でも、西園寺とつきあってないって分かったら[n]明日はちゃんと勇気出して誘えそうな気がしたからさ",
    "whole": "でも、西園寺とつきあってないって分かったら、明日はちゃんと勇気出して誘えそうな気がしたからさ",
-   "en": ""
+   "en": "I figured if I knew you weren't dating Saionji,[n]I'd have the guts to ask her out tomorrow."
   },
   {
    "id": "s1_585_5bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_585_5e4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ごめんな。　変な電話して",
-   "en": ""
+   "en": "Sorry for calling you up like this. Kinda weird, huh?"
   },
   {
    "id": "s1_585_62e",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "s1_585_65e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "まあ、明日を見ててくれ。　ダメでも笑うなよ？",
-   "en": ""
+   "en": "Well, just watch me tomorrow. Don't[n]laugh if she turns me down, okay?"
   },
   {
    "id": "s1_585_6d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_585_8c1.0",
    "box": "choice",
    "jp": "待てよ",
-   "en": ""
+   "en": "Wait."
   }
  ]
 }

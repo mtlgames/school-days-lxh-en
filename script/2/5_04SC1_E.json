@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_329_36",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　あの……誠くん",
-   "en": ""
+   "en": "Hehe. Um... Makoto-kun?"
   },
   {
    "id": "s2_329_80",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah?"
   },
   {
    "id": "s2_329_a8",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "朝、どうしたんですか？[n]原増駅で待ってたんですけど、ずっと来ないから……",
    "whole": "朝、どうしたんですか？　原増駅で待ってたんですけど、ずっと来ないから……",
-   "en": ""
+   "en": "What happened this morning? I waited at[n]Haramasu Station, but you never came..."
   },
   {
    "id": "s2_329_151",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日は、世界の家に……",
-   "en": ""
+   "en": "Last night, I was at Sekai's..."
   },
   {
    "id": "s2_329_195",
@@ -42,63 +42,63 @@
    "box": "sub",
    "jp": "待ちすぎて、遅刻しちゃいましたよ[n]ちょっとですけど……",
    "whole": "待ちすぎて、遅刻しちゃいましたよ。　ちょっとですけど……",
-   "en": ""
+   "en": "I waited so long I was late for school. Just a little, though..."
   },
   {
    "id": "s2_329_21c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉、話があるんだ。　聞いてくれ",
-   "en": ""
+   "en": "Kotonoha, I have something to tell you. Hear me out."
   },
   {
    "id": "s2_329_274",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も、話があるんです。　屋上に行きませんか",
-   "en": ""
+   "en": "I have something to tell you, too. Shall we go up to the roof?"
   },
   {
    "id": "s2_329_2e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった。　じゃ、世界も",
-   "en": ""
+   "en": "Okay. Sekai, you come too."
   },
   {
    "id": "s2_329_32a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_329_34c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　二人きりで話があるんです",
-   "en": ""
+   "en": "No. I need to talk to you alone."
   },
   {
    "id": "s2_329_3a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、それは……",
-   "en": ""
+   "en": "Well, that's..."
   },
   {
    "id": "s2_329_3de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと二人きりで話がしたいんです",
-   "en": ""
+   "en": "I want to talk to you alone, Makoto-kun."
   },
   {
    "id": "s2_329_43c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_329_44e",
@@ -106,56 +106,56 @@
    "box": "sub",
    "jp": "私、誠くんの彼女だから……[n]二人きりになりたいんです……[next]……ダメですか",
    "whole": "私、誠くんの彼女だから……二人きりになりたいんです……ダメですか",
-   "en": ""
+   "en": "I'm your girlfriend, Makoto-kun...[n]I want to be alone with you...[next]...Is that too much to ask?"
   },
   {
    "id": "s2_329_501",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_329_525",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_329_54b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂ーっ",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s2_329_571",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……加藤さん",
-   "en": ""
+   "en": "Oh... Katou-san."
   },
   {
    "id": "s2_329_5a7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "職員室から呼び出し。　遅刻届出せって",
-   "en": ""
+   "en": "They want you in the faculty room.[n]You need to turn in a tardy slip."
   },
   {
    "id": "s2_329_609",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……でも……",
-   "en": ""
+   "en": "Oh... But..."
   },
   {
    "id": "s2_329_63f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何してんの。　さっさと行きなよ",
-   "en": ""
+   "en": "What are you waiting for? Get going."
   },
   {
    "id": "s2_329_695",
@@ -178,42 +178,42 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "ん？　どうかした？",
-   "en": ""
+   "en": "Hm? Something wrong?"
   },
   {
    "id": "s2_329_70f",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　何でもない",
-   "en": ""
+   "en": "N-No. It's nothing."
   },
   {
    "id": "s2_329_753",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_329_775",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤が４組で良かったって、思ったってことだよ",
-   "en": ""
+   "en": "I was just thinking I'm glad you're in Class 4, Katou."
   },
   {
    "id": "s2_329_7e5",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何それ",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "s2_329_80b",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　だから、何でもないことだって言ったろ",
-   "en": ""
+   "en": "Haha. See? I told you it was nothing."
   },
   {
    "id": "s2_329_87b",
@@ -221,63 +221,63 @@
    "box": "sub",
    "jp": "また、はぐらかしてるなぁ……あ、そうだ[n]井伊が、クラス会やりたいって行ってたけど[next]やるとしたら、行く？",
    "whole": "また、はぐらかしてるなぁ……あ、そうだ。　井伊が、クラス会やりたいって行ってたけど、やるとしたら、行く？",
-   "en": ""
+   "en": "You're dodging the question again... Oh,[n]right. Ii said we should have a class reunion.[next]Would you go if we had one?"
   },
   {
    "id": "s2_329_974",
    "speaker": "誠",
    "box": "sub",
    "jp": "いつ頃？",
-   "en": ""
+   "en": "When?"
   },
   {
    "id": "s2_329_99c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "んー……あの口ぶりだと、来月くらいかなあ",
-   "en": ""
+   "en": "Hmm... From the sound of it, probably next month."
   },
   {
    "id": "s2_329_a06",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　急すぎだろ。　パス",
-   "en": ""
+   "en": "Whoa. That's way too short notice. I'll pass."
   },
   {
    "id": "s2_329_a52",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そっか……じゃ、私もパスしよっ",
-   "en": ""
+   "en": "Oh... Then I'll pass, too!"
   },
   {
    "id": "s2_329_aa8",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ。　お前は井伊と仲良かったんだし、行けよ",
-   "en": ""
+   "en": "What? You and Ii were good friends. You should go."
   },
   {
    "id": "s2_329_b20",
    "speaker": "乙女",
    "box": "sub",
    "jp": "いいの。　伊藤が行かないんなら、行かない",
-   "en": ""
+   "en": "It's fine. If you're not going, Itou, I'm not going."
   },
   {
    "id": "s2_329_b8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだそれ。　わけわからん",
-   "en": ""
+   "en": "What's that about? I don't get it."
   },
   {
    "id": "s2_329_bd6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   }
  ]
 }

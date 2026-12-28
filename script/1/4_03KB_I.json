@@ -5,21 +5,21 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "朝の準備はこのぐらいとして……交代時間になったら、[n]次の人が戻ってきて、ちゃんと交代するようにして下さい",
-   "en": ""
+   "en": "That's it for morning prep... When it's your[n]shift, please be back on time to take over."
   },
   {
    "id": "s1_609_f7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それでは、よろしくお願いします",
-   "en": ""
+   "en": "All right. I'm counting on you."
   },
   {
    "id": "s1_609_14d",
    "speaker": "誠",
    "box": "sub",
    "jp": "おい。　泰介",
-   "en": ""
+   "en": "Hey, Taisuke."
   }
  ]
 }

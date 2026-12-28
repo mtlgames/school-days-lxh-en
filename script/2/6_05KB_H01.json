@@ -5,84 +5,84 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぅ……ちょっとビビった",
-   "en": ""
+   "en": "Whew... That kinda scared me."
   },
   {
    "id": "s2_482_65",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……カッコ良かったです",
-   "en": ""
+   "en": "Makoto-kun... You were so cool."
   },
   {
    "id": "s2_482_b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　まあ、知り合いいたし、大丈夫かなって",
-   "en": ""
+   "en": "Ha ha. Well, I knew someone there, so I figured it'd be okay."
   },
   {
    "id": "s2_482_127",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに……私のこと、彼女って",
-   "en": ""
+   "en": "And... you called me your girlfriend."
   },
   {
    "id": "s2_482_179",
    "speaker": "誠",
    "box": "sub",
    "jp": "早かったかな",
-   "en": ""
+   "en": "Was it too soon for that?"
   },
   {
    "id": "s2_482_1a9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_482_1cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ、友達？",
-   "en": ""
+   "en": "Are we still just friends?"
   },
   {
    "id": "s2_482_1fb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ううん。　私も……彼女でいたいです",
-   "en": ""
+   "en": "No. I want that, too... I want to be your girlfriend."
   },
   {
    "id": "s2_482_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_482_279",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_482_297",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_482_2a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめ……ごめんなさい……[n]私……知らなくて……その……",
-   "en": ""
+   "en": "I'm sor... I'm sorry... I... I didn't know... Um..."
   },
   {
    "id": "s2_482_32c",
@@ -90,14 +90,14 @@
    "box": "sub",
    "jp": "ごめんっ！　私が勝手にやったことで[n]世界は知らなかったのっ！　だからっ",
    "whole": "ごめんっ！　私が勝手にやったことで、世界は知らなかったのっ！　だからっ",
-   "en": ""
+   "en": "I'm sorry! I did it on my own! Sekai[n]didn't know anything about it! So—"
   },
   {
    "id": "s2_482_3d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "知らないわけないだろっ！　あんな……",
-   "en": ""
+   "en": "There's no way she didn't know! After all that..."
   },
   {
    "id": "s2_482_431",
@@ -120,63 +120,63 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう、いいですから",
-   "en": ""
+   "en": "Please, that's enough."
   },
   {
    "id": "s2_482_4b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "…そうか",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s2_482_4e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_482_51b",
    "speaker": "誠",
    "box": "sub",
    "jp": "く……",
-   "en": ""
+   "en": "Gh..."
   },
   {
    "id": "s2_482_53f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん……",
-   "en": ""
+   "en": "Saionji-san..."
   },
   {
    "id": "s2_482_575",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉、行こう",
-   "en": ""
+   "en": "Kotonoha, let's go."
   },
   {
    "id": "s2_482_5a5",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_482_5b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉っ！",
-   "en": ""
+   "en": "Kotonoha!"
   },
   {
    "id": "s2_482_5e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Yes."
   }
  ]
 }

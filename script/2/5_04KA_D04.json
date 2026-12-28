@@ -5,91 +5,91 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ、いいですよ、誠くん",
-   "en": ""
+   "en": "Hehe, it's all right, Makoto-kun."
   },
   {
    "id": "s2_17_5a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんを……感じます……",
-   "en": ""
+   "en": "I can feel you... Makoto-kun..."
   },
   {
    "id": "s2_17_a4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_17_b6",
    "speaker": "アナウンス",
    "box": "sub",
    "jp": "原巳浜～…原巳浜～……",
-   "en": ""
+   "en": "Haramihama... Haramihama..."
   },
   {
    "id": "s2_17_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "……あ",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "s2_17_126",
    "speaker": "言葉",
    "box": "sub",
    "jp": "残念です……時間ですね",
-   "en": ""
+   "en": "What a shame... It's time."
   },
   {
    "id": "s2_17_16c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、まだまだ足りませんか？",
-   "en": ""
+   "en": "Makoto-kun, was that nowhere near enough for you?"
   },
   {
    "id": "s2_17_1c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと……",
-   "en": ""
+   "en": "That's not..."
   },
   {
    "id": "s2_17_1f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな顔してます",
-   "en": ""
+   "en": "That's what your face says."
   },
   {
    "id": "s2_17_230",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_17_242",
    "speaker": "言葉",
    "box": "sub",
    "jp": "続きは、また明日ですね",
-   "en": ""
+   "en": "We'll pick up where we left off tomorrow, then."
   },
   {
    "id": "s2_17_288",
    "speaker": "言葉",
    "box": "sub",
    "jp": "また明日",
-   "en": ""
+   "en": "See you tomorrow."
   },
   {
    "id": "s2_17_2b2",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

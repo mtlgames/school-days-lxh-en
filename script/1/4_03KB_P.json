@@ -5,56 +5,56 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_669_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界",
-   "en": ""
+   "en": "...Sekai."
   },
   {
    "id": "s1_669_56",
    "speaker": "世界",
    "box": "sub",
    "jp": "帰るの？",
-   "en": ""
+   "en": "Heading home?"
   },
   {
    "id": "s1_669_80",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_669_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ……今、後夜祭やってるんだけど",
-   "en": ""
+   "en": "Hey, um... The after-party's going on right now."
   },
   {
    "id": "s1_669_f4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_669_106",
    "speaker": "世界",
    "box": "sub",
    "jp": "良かったら、ちょっと寄ってかない？",
-   "en": ""
+   "en": "Wanna stop by for a bit?"
   },
   {
    "id": "s1_669_164",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、俺は……",
-   "en": ""
+   "en": "Nah, I..."
   },
   {
    "id": "s1_669_198",
@@ -62,63 +62,63 @@
    "box": "sub",
    "jp": "そんなにかかんないよ。[n]もう最後のフォークダンスの真っ最中だし",
    "whole": "そんなにかかんないよ。　もう最後のフォークダンスの真っ最中だし",
-   "en": ""
+   "en": "It won't take long. They're already[n]halfway through the last folk dance."
   },
   {
    "id": "s1_669_22d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_669_23f",
    "speaker": "世界",
    "box": "sub",
    "jp": "ていうか……踊ろうよ。　一緒に",
-   "en": ""
+   "en": "What I mean is... let's dance. Together."
   },
   {
    "id": "s1_669_295",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_669_2bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日だけ……学祭だけ……私につきあってよ",
-   "en": ""
+   "en": "Just for today... Just for the festival... Be my date, okay?"
   },
   {
    "id": "s1_669_327",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_669_34f",
    "speaker": "世界",
    "box": "sub",
    "jp": "お願いっ！",
-   "en": ""
+   "en": "Please!"
   },
   {
    "id": "s1_669_37d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_669_38f",
    "speaker": "世界",
    "box": "sub",
    "jp": "踊って。　私と",
-   "en": ""
+   "en": "Dance. With me."
   },
   {
    "id": "s1_669_3c5",
@@ -141,14 +141,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s1_669_40f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うんっ！",
-   "en": ""
+   "en": "Yeah!"
   }
  ]
 }

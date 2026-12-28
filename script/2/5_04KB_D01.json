@@ -5,105 +5,105 @@
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s2_81_26",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、疲れてますか？",
-   "en": ""
+   "en": "Are you tired, Makoto-kun?"
   },
   {
    "id": "s2_81_6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "疲れ……か。　そうかもしれない",
-   "en": ""
+   "en": "Tired, huh...? Yeah, maybe I am."
   },
   {
    "id": "s2_81_c0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、プールでいっぱい遊んだし……",
-   "en": ""
+   "en": "We did spend all day playing in the pool..."
   },
   {
    "id": "s2_81_122",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃなくて……",
-   "en": ""
+   "en": "That's not what I mean..."
   },
   {
    "id": "s2_81_15e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "s2_81_184",
    "speaker": "誠",
    "box": "sub",
    "jp": "精一杯、仲良くなれるように、[n]頑張ってきたつもりだけど……ちょっと疲れた",
-   "en": ""
+   "en": "I thought I'd been trying as hard as I could[n]to get closer to you... but I'm getting tired."
   },
   {
    "id": "s2_81_229",
    "speaker": "言葉",
    "box": "sub",
    "jp": "な……何言ってるんですか？",
-   "en": ""
+   "en": "Wh... What are you saying?"
   },
   {
    "id": "s2_81_277",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_81_289",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん？",
-   "en": ""
+   "en": "...Makoto-kun?"
   },
   {
    "id": "s2_81_2bb",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_81_2cd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠……くん？",
-   "en": ""
+   "en": "Makoto... kun?"
   },
   {
    "id": "s2_81_2ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "……俺、世界のこと好きなのかも",
-   "en": ""
+   "en": "...I think I might like Sekai."
   },
   {
    "id": "s2_81_353",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_81_375",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

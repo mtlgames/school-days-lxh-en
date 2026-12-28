@@ -5,84 +5,84 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_749_3a",
    "speaker": "世界",
    "box": "sub",
    "jp": "振られちゃった……",
-   "en": ""
+   "en": "He turned me down..."
   },
   {
    "id": "s2_749_78",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_749_8c",
    "speaker": "世界",
    "box": "sub",
    "jp": "あは……っく……うぅ……",
-   "en": ""
+   "en": "Ahaha... Hic... Ugh..."
   },
   {
    "id": "s2_749_d6",
    "speaker": "七海",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_749_f8",
    "speaker": "世界",
    "box": "sub",
    "jp": "うぅ……ひっく……うぅ……うっ……",
-   "en": ""
+   "en": "Ugh... Hic... Ugh... Ah..."
   },
   {
    "id": "s2_749_156",
    "speaker": "七海",
    "box": "sub",
    "jp": "ねえ、世界",
-   "en": ""
+   "en": "Hey, Sekai."
   },
   {
    "id": "s2_749_184",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm...?"
   },
   {
    "id": "s2_749_1aa",
    "speaker": "七海",
    "box": "sub",
    "jp": "一緒に、クリスマスしよっか",
-   "en": ""
+   "en": "How about we spend Christmas together?"
   },
   {
    "id": "s2_749_1f8",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_749_21e",
    "speaker": "七海",
    "box": "sub",
    "jp": "私も、もう一人くらい増えても平気だから",
-   "en": ""
+   "en": "I don't mind having one more person along."
   },
   {
    "id": "s2_749_284",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん……でも……",
-   "en": ""
+   "en": "Mm... But..."
   },
   {
    "id": "s2_749_2ba",
@@ -90,35 +90,35 @@
    "box": "sub",
    "jp": "ほら[next]もしかして世界が先輩の妹さんと意気投合してくれたら[n]私も先輩と二人きりになれるかもしれないしっ！",
    "whole": "ほら、もしかして世界が先輩の妹さんと意気投合してくれたら、私も先輩と二人きりになれるかもしれないしっ！",
-   "en": ""
+   "en": "See?[next]If you hit it off with Senpai's little sister,[n]Sekai, I might get Senpai all to myself!"
   },
   {
    "id": "s2_749_3b1",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_749_3c5",
    "speaker": "七海",
    "box": "sub",
    "jp": "だから……ねっ？",
-   "en": ""
+   "en": "So... please?"
   },
   {
    "id": "s2_749_3ff",
    "speaker": "世界",
    "box": "sub",
    "jp": "…もぉ",
-   "en": ""
+   "en": "...Oh, come on."
   },
   {
    "id": "s2_749_425",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_749_447",
@@ -126,49 +126,49 @@
    "box": "sub",
    "jp": "七海は、人使いあらいねえ。[n]こんな落ち込んでる私に、そういう役振るかなあ。　普通",
    "whole": "七海は、人使いあらいねえ。　こんな落ち込んでる私に、そういう役振るかなあ。　普通",
-   "en": ""
+   "en": "You sure work me hard, Nanami. Who'd[n]ask me to do that when I'm this down?"
   },
   {
    "id": "s2_749_500",
    "speaker": "七海",
    "box": "sub",
    "jp": "あはは。　頼まれてよ",
-   "en": ""
+   "en": "Ahaha. Do me a favor, okay?"
   },
   {
    "id": "s2_749_542",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがないなぁ……",
-   "en": ""
+   "en": "Oh, all right..."
   },
   {
    "id": "s2_749_584",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_749_5a6",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_749_5ba",
    "speaker": "七海",
    "box": "sub",
    "jp": "それじゃ、行こう",
-   "en": ""
+   "en": "Well, let's go."
   },
   {
    "id": "s2_749_5f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

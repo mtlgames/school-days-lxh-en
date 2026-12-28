@@ -35,6 +35,9 @@ MAX_SCRIPT = 0x8080  # bytes the game has for an unpacked script (docs/re/debug.
 MAX_LOG = 254  # bytes of a backlog slot, NUL included; src/text.asm cuts what is longer
 SAME = 8  # characters: a first or last line this long is the same line wherever it is said again
 NOISE = re.compile(r"[\s　、。…！？]")
+# Source labels contradict the conversation here (docs/re/script.md). Apply only to English.
+SPEAKER_FIX = {"s1_23_ddd": "言葉", "s1_193_879": "光", "s1_288_37b": "誠",
+               "s2_590_305": "心", "s2_813_77e": "刹那", "s2_813_7de": "誠"}
 
 
 def originals():
@@ -199,7 +202,9 @@ def apply(prefix, x, text, names, joiner=" "):
                 if new is not None:
                     edits.append((a, a + len(encode(s)), encode(new)))
             continue
-        speaker, whole = names.get(parts[0][4][0], parts[0][4][0]), parts[0][4][-1]
+        original = parts[0][4][0]
+        speaker = names.get(SPEAKER_FIX.get(ident, original), names.get(original, original))
+        whole = parts[0][4][-1]
         shown = pages(parts)
         if ident in text:
             new, log = text[ident]

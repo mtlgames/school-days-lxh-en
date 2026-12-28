@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "おはようございますっ！",
-   "en": ""
+   "en": "Good morning!"
   },
   {
    "id": "s2_238_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_238_7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　ちょっと探しちゃいました",
-   "en": ""
+   "en": "Hehe. I had to look around for you a bit."
   },
   {
    "id": "s2_238_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "待ってたの？",
-   "en": ""
+   "en": "Were you waiting for me?"
   },
   {
    "id": "s2_238_10c",
@@ -34,70 +34,70 @@
    "box": "sub",
    "jp": "ちょっとだけです。[n]誠くん、来る時間わからなかったし……[next]思いついたの、夜中だったから",
    "whole": "ちょっとだけです。　誠くん、来る時間わからなかったし……思いついたの、夜中だったから",
-   "en": ""
+   "en": "Just a little while. I didn't know what[n]time you'd get here, Makoto-kun...[next]I didn't think of it until the middle of the night."
   },
   {
    "id": "s2_238_1e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "思いついた？",
-   "en": ""
+   "en": "Think of what?"
   },
   {
    "id": "s2_238_211",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あのですね……忙しかったら……いいんですけど",
-   "en": ""
+   "en": "Well... If you're busy... that's all right."
   },
   {
    "id": "s2_238_283",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_238_2a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お昼。　久々に、ご一緒しませんか？",
-   "en": ""
+   "en": "Lunch. Would you like to eat together? It's been a while."
   },
   {
    "id": "s2_238_301",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_238_325",
    "speaker": "言葉",
    "box": "sub",
    "jp": "二人だけじゃなくて……昨日の人たちも一緒で",
-   "en": ""
+   "en": "Not just the two of us... Everyone from yesterday, too."
   },
   {
    "id": "s2_238_393",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介たち？",
-   "en": ""
+   "en": "Taisuke and the others?"
   },
   {
    "id": "s2_238_3bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　いいですか？",
-   "en": ""
+   "en": "Yes. Would that be all right?"
   },
   {
    "id": "s2_238_401",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_238_429",
@@ -105,14 +105,14 @@
    "box": "sub",
    "jp": "えへへ。　良かったです。[n]みんなで飲めるように、大きな水筒持って来たんですよ",
    "whole": "えへへ。　良かったです。　みんなで飲めるように、大きな水筒持って来たんですよ",
-   "en": ""
+   "en": "Hehe. I'm glad. I brought a big thermos[n]so there'd be enough for everyone."
   },
   {
    "id": "s2_238_4da",
    "speaker": "誠",
    "box": "sub",
    "jp": "紅茶？",
-   "en": ""
+   "en": "Black tea?"
   },
   {
    "id": "s2_238_4fe",
@@ -120,28 +120,28 @@
    "box": "sub",
    "jp": "はい。　温かいのです。[n]……今日は、いつもと違って、すごく暖かいですけど",
    "whole": "はい。　温かいのです。　……今日は、いつもと違って、すごく暖かいですけど",
-   "en": ""
+   "en": "Yes, it's hot... Though it's unusually warm out today."
   },
   {
    "id": "s2_238_5a7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ここのところ、ずっと冷え込んでたよね",
-   "en": ""
+   "en": "It's been pretty cold lately, hasn't it?"
   },
   {
    "id": "s2_238_607",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、暖かいと、屋上で食べやすいです",
-   "en": ""
+   "en": "Still, it's easier to eat up on the roof when it's warm."
   },
   {
    "id": "s2_238_669",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, it is."
   }
  ]
 }

@@ -5,77 +5,77 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "仲直りしたんだ？",
-   "en": ""
+   "en": "So you two made up?"
   },
   {
    "id": "s1_141_4a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_141_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんと",
-   "en": ""
+   "en": "You and Katsura-san."
   },
   {
    "id": "s1_141_94",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_141_b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "良かったね",
-   "en": ""
+   "en": "I'm glad."
   },
   {
    "id": "s1_141_e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のおかげだよ",
-   "en": ""
+   "en": "It's all thanks to you, Sekai."
   },
   {
    "id": "s1_141_11a",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、何もしてないよ",
-   "en": ""
+   "en": "I didn't do anything."
   },
   {
    "id": "s1_141_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "色々バタバタしたけど……[next]世界がいて、初めて言葉と[n]気持ちが通じ合えた気がするからさ",
-   "en": ""
+   "en": "Things got pretty hectic, but...[next]thanks to you, Sekai, I feel like Kotonoha[n]and I finally get how the other feels."
   },
   {
    "id": "s1_141_225",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　言葉だって。　呼び捨てだ。　やらしー",
-   "en": ""
+   "en": "Ooh, \"Kotonoha\"! No -san or anything! You dirty boy!"
   },
   {
    "id": "s1_141_293",
    "speaker": "誠",
    "box": "sub",
    "jp": "やらしくない",
-   "en": ""
+   "en": "There's nothing dirty about it."
   },
   {
    "id": "s1_141_2c3",
    "speaker": "世界",
    "box": "sub",
    "jp": "やらしー",
-   "en": ""
+   "en": "Dirty boy!"
   },
   {
    "id": "s1_141_2ed",
@@ -83,35 +83,35 @@
    "box": "sub",
    "jp": "そ、そんなこと言ったら[n]世界だって、俺のこと呼び捨てだろ",
    "whole": "そ、そんなこと言ったら、世界だって、俺のこと呼び捨てだろ",
-   "en": ""
+   "en": "W-Well, if you're gonna say that,[n]Sekai, you just call me Makoto, too!"
   },
   {
    "id": "s1_141_374",
    "speaker": "世界",
    "box": "sub",
    "jp": "私はいいの",
-   "en": ""
+   "en": "It's okay when I do it."
   },
   {
    "id": "s1_141_3a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよそれ",
-   "en": ""
+   "en": "How's that fair?"
   },
   {
    "id": "s1_141_3d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま。　良かったよ。　ホント",
-   "en": ""
+   "en": "Well, I'm happy for you. I really am."
   },
   {
    "id": "s1_141_420",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s1_141_454",
@@ -119,35 +119,35 @@
    "box": "sub",
    "jp": "ふふん。　感謝したまえ[next]あ、そうだ",
    "whole": "ふふん。　感謝したまえ。　あ、そうだ",
-   "en": ""
+   "en": "Heh heh. You should be grateful.[next]Oh, right!"
   },
   {
    "id": "s1_141_4c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_141_4e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんな二人に、プレゼントなり",
-   "en": ""
+   "en": "And now, a present for you two!"
   },
   {
    "id": "s1_141_538",
    "speaker": "誠",
    "box": "sub",
    "jp": "プレゼント？",
-   "en": ""
+   "en": "A present?"
   },
   {
    "id": "s1_141_568",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep!"
   }
  ]
 }

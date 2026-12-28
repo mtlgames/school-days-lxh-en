@@ -6,28 +6,28 @@
    "box": "sub",
    "jp": "なんだかね、誠と桂さんが[n]あんまりうまくいったもんだから[next]ちょっとからかってみたくなっちゃって[next]…ついあんなことしちゃった",
    "whole": "なんだかね、誠と桂さんがあんまりうまくいったもんだから、ちょっとからかってみたくなっちゃって。　…ついあんなことしちゃった",
-   "en": ""
+   "en": "It's just, things went so well between[n]you and Katsura-san, Makoto...[next]I kinda felt like teasing you a little.[next]...And I just went and did it."
   },
   {
    "id": "s1_31_141",
    "speaker": "誠",
    "box": "sub",
    "jp": "から……かって？",
-   "en": ""
+   "en": "Teasing... me?"
   },
   {
    "id": "s1_31_179",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ。　ごめんねー。　びっくりした？",
-   "en": ""
+   "en": "Yep. Sorry about that! Did I surprise you?"
   },
   {
    "id": "s1_31_1db",
    "speaker": "誠",
    "box": "sub",
    "jp": "し、したよ",
-   "en": ""
+   "en": "Y-Yeah, you did."
   },
   {
    "id": "s1_31_207",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "別に、誠のこと桂さんから奪っちゃおうとか[next]変なこと考えてるわけじゃないから安心して[next]桂さんといちゃいちゃラブラブしてよね",
    "whole": "別に、誠のこと桂さんから奪っちゃおうとか、変なこと考えてるわけじゃないから安心して、桂さんといちゃいちゃラブラブしてよね",
-   "en": ""
+   "en": "I'm not planning to steal you[n]away from Katsura-san, Makoto...[next]or anything crazy like that, so relax.[next]Go get all lovey-dovey with Katsura-san, okay?"
   },
   {
    "id": "s1_31_335",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_31_35d",
@@ -50,63 +50,63 @@
    "box": "sub",
    "jp": "そうそう。　昨日のデート[n]うまくいったみたいじゃない？",
    "whole": "そうそう。　昨日のデート、うまくいったみたいじゃない？",
-   "en": ""
+   "en": "Oh, right! Sounds like your date[n]went pretty well yesterday, huh?"
   },
   {
    "id": "s1_31_3e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂から聞いたのか？",
-   "en": ""
+   "en": "Did Katsura tell you?"
   },
   {
    "id": "s1_31_41e",
    "speaker": "世界",
    "box": "sub",
    "jp": "メールでね",
-   "en": ""
+   "en": "She texted me."
   },
   {
    "id": "s1_31_44c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_31_474",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、俺……",
-   "en": ""
+   "en": "But I..."
   },
   {
    "id": "s1_31_4a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、私なしでも大丈夫だね",
-   "en": ""
+   "en": "You'll be fine without me now, huh?"
   },
   {
    "id": "s1_31_4f2",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s1_31_506",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん泣かしたら、私が許さないからね",
-   "en": ""
+   "en": "If you make Katsura-san cry, I'll never forgive you."
   },
   {
    "id": "s1_31_568",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

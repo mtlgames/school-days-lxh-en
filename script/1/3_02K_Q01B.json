@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さんに、何か言われた？",
-   "en": ""
+   "en": "Did Mom say anything to you?"
   },
   {
    "id": "s1_285_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_285_86",
    "speaker": "世界",
    "box": "sub",
    "jp": "うちのお母さん、変なことばっかり言うから[n]気にしないでね",
-   "en": ""
+   "en": "My mom's always saying weird stuff, so[n]don't pay any attention to her, okay?"
   },
   {
    "id": "s1_285_10d",
    "speaker": "誠",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_285_131",
    "speaker": "世界",
    "box": "sub",
    "jp": "さて、と。　それじゃ、続き……する？",
-   "en": ""
+   "en": "Well, then. Wanna... pick up where we left off?"
   }
  ]
 }

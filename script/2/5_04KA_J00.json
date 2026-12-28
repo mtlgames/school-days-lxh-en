@@ -21,63 +21,63 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_54_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "なぁ……今日、世界の家に遊びに行っていいか",
-   "en": ""
+   "en": "Hey... Can I come hang out at your place today, Sekai?"
   },
   {
    "id": "s2_54_c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "だめ",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_54_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく、機嫌直せって",
-   "en": ""
+   "en": "Oh, come on. Quit being mad at me."
   },
   {
    "id": "s2_54_124",
    "speaker": "世界",
    "box": "sub",
    "jp": "何のこと",
-   "en": ""
+   "en": "What are you talking about?"
   },
   {
    "id": "s2_54_14e",
    "speaker": "誠",
    "box": "sub",
    "jp": "何のことって……お前、怒ってるだろ",
-   "en": ""
+   "en": "What do you mean...? You're mad at me, aren't you?"
   },
   {
    "id": "s2_54_1aa",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_54_1be",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼のことなら、謝るし……あと、後夜祭のことも",
-   "en": ""
+   "en": "If it's about lunch, I'm sorry... Oh, and about the dance, too."
   },
   {
    "id": "s2_54_22e",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうやって、ついでみたく謝らないで",
-   "en": ""
+   "en": "Don't just tack that on like it's an afterthought."
   },
   {
    "id": "s2_54_28c",
@@ -100,147 +100,147 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "何？　また、あんたらケンカしてんの？",
-   "en": ""
+   "en": "What? Are you two fighting again?"
   },
   {
    "id": "s2_54_314",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっせーよ",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s2_54_340",
    "speaker": "七海",
    "box": "sub",
    "jp": "はいはい。　馬に蹴られないように、[n]私ゃさっさと女バスの打ち上げ行ってきまーす",
-   "en": ""
+   "en": "Okay, okay. I'll leave you lovebirds to it.[n]I'm off to the girls' basketball team party!"
   },
   {
    "id": "s2_54_3f3",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ。　七海",
-   "en": ""
+   "en": "Oh, Nanami!"
   },
   {
    "id": "s2_54_425",
    "speaker": "七海",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_54_447",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も行きたいなー。　打ち上げ",
-   "en": ""
+   "en": "I kinda wanna go to the party, too."
   },
   {
    "id": "s2_54_499",
    "speaker": "七海",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_54_4bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "クラスの出てないから、なーんか寂しくて",
-   "en": ""
+   "en": "I missed our class party, so I'm feeling kinda left out."
   },
   {
    "id": "s2_54_521",
    "speaker": "七海",
    "box": "sub",
    "jp": "そっか。　じゃ、いいよ",
-   "en": ""
+   "en": "Oh, okay. Sure, come along."
   },
   {
    "id": "s2_54_567",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがと",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s2_54_591",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おい",
-   "en": ""
+   "en": "H-hey!"
   },
   {
    "id": "s2_54_5b9",
    "speaker": "世界",
    "box": "sub",
    "jp": "用事できたから",
-   "en": ""
+   "en": "I've got plans now."
   },
   {
    "id": "s2_54_5ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘露寺",
-   "en": ""
+   "en": "Kanroji."
   },
   {
    "id": "s2_54_613",
    "speaker": "七海",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_54_635",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、行っちゃ駄目か。　その打ち上げ",
-   "en": ""
+   "en": "Can't I come, too? To the party, I mean."
   },
   {
    "id": "s2_54_695",
    "speaker": "七海",
    "box": "sub",
    "jp": "女バスの？",
-   "en": ""
+   "en": "The girls' basketball team party?"
   },
   {
    "id": "s2_54_6c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_54_6e3",
    "speaker": "七海",
    "box": "sub",
    "jp": "あはは。　無理無理。　男子禁制だから",
-   "en": ""
+   "en": "Ahaha! No way, no way. No boys allowed."
   },
   {
    "id": "s2_54_745",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s2_54_745_log",
    "speaker": "誠",
    "box": "log",
    "jp": "うっ……そうなのか",
-   "en": ""
+   "en": "Ugh... Oh, really?"
   },
   {
    "id": "s2_54_779",
    "speaker": "七海",
    "box": "sub",
    "jp": "女だけで騒いじゃうのさ。　んじゃ、世界行こっか",
-   "en": ""
+   "en": "It's just us girls cutting loose. Well, ready to go, Sekai?"
   },
   {
    "id": "s2_54_7ef",

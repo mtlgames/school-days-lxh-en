@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s2_708_3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_708_66",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　おはようございます",
-   "en": ""
+   "en": "Hehe. Good morning."
   },
   {
    "id": "s2_708_b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわっ……えっ？",
-   "en": ""
+   "en": "Whoa... Huh?"
   },
   {
    "id": "s2_708_f0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "暖かいです。　えへへ",
-   "en": ""
+   "en": "You're so warm. Hehe."
   },
   {
    "id": "s2_708_132",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……あの？　人前なんだから、ちょっと……",
-   "en": ""
+   "en": "Uh... Hey, could you...? People are watching..."
   },
   {
    "id": "s2_708_19e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "恋人同士なんだから、当然です",
-   "en": ""
+   "en": "We're a couple. It's perfectly natural."
   },
   {
    "id": "s2_708_1f0",
@@ -70,21 +70,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ。　な、何？",
-   "en": ""
+   "en": "Huh? W-What is it?"
   },
   {
    "id": "s2_708_260",
    "speaker": "言葉",
    "box": "sub",
    "jp": "放課後、空いてますか？",
-   "en": ""
+   "en": "Are you free after school?"
   },
   {
    "id": "s2_708_2a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……ああ",
-   "en": ""
+   "en": "Huh...? Yeah."
   },
   {
    "id": "s2_708_2d6",
@@ -92,28 +92,28 @@
    "box": "sub",
    "jp": "お昼は、委員会があるんですけど[n]放課後は私も空いてるんです",
    "whole": "お昼は、委員会があるんですけど、放課後は私も空いてるんです",
-   "en": ""
+   "en": "I have a committee meeting at[n]lunch, but I'm free after school, too."
   },
   {
    "id": "s2_708_363",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s2_708_383",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つき合って下さい",
-   "en": ""
+   "en": "Please come with me."
   },
   {
    "id": "s2_708_3bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   }
  ]
 }

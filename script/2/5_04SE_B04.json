@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_340_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ？　加藤？　なんだ、めずらしい……",
-   "en": ""
+   "en": "Huh? Katou? Now that's a surprise..."
   },
   {
    "id": "s2_340_86",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい。　伊藤",
-   "en": ""
+   "en": "Hello, Itou here."
   },
   {
    "id": "s2_340_b6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えと……加藤ですけど",
-   "en": ""
+   "en": "Um... It's Katou."
   },
   {
    "id": "s2_340_f8",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "ああ。　めずらしいな[n]加藤から電話なんて。　何？",
    "whole": "ああ。　めずらしいな。　加藤から電話なんて。　何？",
-   "en": ""
+   "en": "Oh. It's pretty rare for you to call me, Katou. What's up?"
   },
   {
    "id": "s2_340_171",
@@ -42,28 +42,28 @@
    "box": "sub",
    "jp": "えっ……いや、別に用事ってわけじゃないんだけど[n]今日お昼に電話するって言ってたでしょ",
    "whole": "えっ……いや、別に用事ってわけじゃないんだけど、今日お昼に電話するって言ってたでしょ",
-   "en": ""
+   "en": "Huh...? Well, it's nothing really. You[n]said at lunch today you'd call, right?"
   },
   {
    "id": "s2_340_232",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういえば、そうだっけ",
-   "en": ""
+   "en": "Oh, yeah. I guess I did."
   },
   {
    "id": "s2_340_276",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だったら、こっちからかけてもいいのかなーって",
-   "en": ""
+   "en": "So I thought maybe it'd be okay if I called you first."
   },
   {
    "id": "s2_340_2e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか…",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_340_310",
@@ -71,28 +71,28 @@
    "box": "sub",
    "jp": "あっ。　迷惑だったら、いい[n]暇で電話しただけだから",
    "whole": "あっ。　迷惑だったら、いい。　暇で電話しただけだから",
-   "en": ""
+   "en": "Oh! If it's a bad time, don't worry about[n]it. I just called 'cause I was bored."
   },
   {
    "id": "s2_340_38f",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや。　俺も暇で暇でしょうがなかったところ",
-   "en": ""
+   "en": "Nah. I was just sitting here bored out of my mind, too."
   },
   {
    "id": "s2_340_3fb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "良かった",
-   "en": ""
+   "en": "Oh, good."
   },
   {
    "id": "s2_340_425",
    "speaker": "誠",
    "box": "sub",
    "jp": "丁度良かったよ。　はは",
-   "en": ""
+   "en": "Perfect timing. Haha."
   }
  ]
 }

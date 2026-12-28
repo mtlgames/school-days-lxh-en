@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_435_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま、いいか。　進展したい、だけで",
-   "en": ""
+   "en": "Oh, well. I'll leave it at \"I want to take things further.\""
   },
   {
    "id": "s1_435_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "送信、っと",
-   "en": ""
+   "en": "And... send."
   },
   {
    "id": "s1_435_a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "しかし、進展の速度はすごくゆっくりなんだろうな……",
-   "en": ""
+   "en": "Still, I bet things are gonna move really slowly..."
   },
   {
    "id": "s1_435_a6_log",
    "speaker": "誠",
    "box": "log",
    "jp": "しかし、進展の速度はすごくゆっくりなんだろうな……はぁ",
-   "en": ""
+   "en": "Still, I bet things are gonna move really slowly... Hah."
   },
   {
    "id": "s1_435_126",
    "speaker": "誠",
    "box": "sub",
    "jp": "寝るか……",
-   "en": ""
+   "en": "Guess I'll go to bed..."
   }
  ]
 }

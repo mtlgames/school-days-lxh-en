@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "どこ回る",
-   "en": ""
+   "en": "Where do you wanna go?"
   },
   {
    "id": "s1_869_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "回るって言っても……[n]もう結構押してるから、そんなに出し物無いよね",
-   "en": ""
+   "en": "Well... It's getting pretty late. There[n]can't be much left to see, can there?"
   },
   {
    "id": "s1_869_d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_869_103",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_869_129",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　どっか、落ち着けるところでいいんじゃないか",
-   "en": ""
+   "en": "Well, how about somewhere we can just relax?"
   },
   {
    "id": "s1_869_1a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "落ち着けるところね……あ。　そうだ",
-   "en": ""
+   "en": "Somewhere we can relax... Oh, I know!"
   },
   {
    "id": "s1_869_1ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　どっかあったか？",
-   "en": ""
+   "en": "Hmm? You know a place?"
   },
   {
    "id": "s1_869_243",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_869_265",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこ？",
-   "en": ""
+   "en": "Where?"
   },
   {
    "id": "s1_869_289",
    "speaker": "世界",
    "box": "sub",
    "jp": "んふふ。　いつものところ",
-   "en": ""
+   "en": "Hehe. Our usual spot."
   }
  ]
 }

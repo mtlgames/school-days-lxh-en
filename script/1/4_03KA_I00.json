@@ -6,35 +6,35 @@
    "box": "sub",
    "jp": "では、学年ごとに別れて[next]１年生はポスター作成と、プリントの仕分け作業[next]２年生は折りたたみ椅子と長机の移動をお願いします",
    "whole": "では、学年ごとに別れて、１年生はポスター作成と、プリントの仕分け作業。　２年生は折りたたみ椅子と長机の移動をお願いします",
-   "en": ""
+   "en": "Now, please split up by grade.[next]First-years, please make the posters and sort the handouts.[next]Second-years, please move the folding chairs and long tables."
   },
   {
    "id": "s1_459_142",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ダル",
-   "en": ""
+   "en": "...What a pain."
   },
   {
    "id": "s1_459_142_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……ダル",
-   "en": ""
+   "en": "Sigh... What a pain."
   },
   {
    "id": "s1_459_16e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ダルくてもやる",
-   "en": ""
+   "en": "Pain or not, you're doing it."
   },
   {
    "id": "s1_459_1a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるって",
-   "en": ""
+   "en": "I know, I know."
   },
   {
    "id": "s1_459_1d8",
@@ -57,14 +57,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "プリントの仕分け、一緒にやりませんか？",
-   "en": ""
+   "en": "Would you like to sort the handouts with me?"
   },
   {
    "id": "s1_459_284",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……ああ",
-   "en": ""
+   "en": "Hmm... Sure."
   },
   {
    "id": "s1_459_2b0",
@@ -87,21 +87,21 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "ハケ持って",
-   "en": ""
+   "en": "Grab a brush."
   },
   {
    "id": "s1_459_32c",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_459_34c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それで、このポスター塗る",
-   "en": ""
+   "en": "Use it to paint this poster."
   },
   {
    "id": "s1_459_396",
@@ -109,55 +109,55 @@
    "box": "sub",
    "jp": "ちょ、ちょっと待てよ[next]プリントとポスターは同時にできないだろ",
    "whole": "ちょ、ちょっと待てよ。　プリントとポスターは同時にできないだろ",
-   "en": ""
+   "en": "H-Hold on a second.[next]I can't sort handouts and paint posters at the same time."
   },
   {
    "id": "s1_459_43a",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_459_44e",
    "speaker": "誠",
    "box": "sub",
    "jp": "何、ムキになってんだよ",
-   "en": ""
+   "en": "What are you getting so worked up about?"
   },
   {
    "id": "s1_459_492",
    "speaker": "刹那",
    "box": "sub",
    "jp": "別に",
-   "en": ""
+   "en": "I'm not."
   },
   {
    "id": "s1_459_4b4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん？",
-   "en": ""
+   "en": "Makoto-kun?"
   },
   {
    "id": "s1_459_4de",
    "speaker": "誠",
    "box": "log",
    "jp": "あー……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_459_7f0.0",
    "box": "choice",
    "jp": "言葉を手伝う",
-   "en": "",
+   "en": "Help Kotonoha",
    "dup": "s1_459_7f0"
   },
   {
    "id": "s1_459_7f0.1",
    "box": "choice",
    "jp": "刹那を手伝う",
-   "en": "",
+   "en": "Help Setsuna",
    "dup": "s1_459_7f0"
   }
  ]

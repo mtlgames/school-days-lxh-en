@@ -22,14 +22,14 @@
    "box": "sub",
    "jp": "なっ……俺は、しょうがないだろう。[next]不動産開発っていうのは、[n]いつも地方を行ったり来たりでな……",
    "whole": "なっ……俺は、しょうがないだろう。　不動産開発っていうのは、いつも地方を行ったり来たりでな……",
-   "en": ""
+   "en": "Wha... I can't help it, can I?[next]When you work in real estate development,[n]you're always traveling all over the country..."
   },
   {
    "id": "s2_97_1d5",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "はいはい。　私だって、[n]海外出張ばっかりなんだから、しょうがないでしょ",
-   "en": ""
+   "en": "Yes, yes. I'm always going overseas on[n]business, too. I can't help that, can I?"
   },
   {
    "id": "s2_97_27c",
@@ -37,14 +37,14 @@
    "box": "sub",
    "jp": "う、うむ……まあ、なんだ。[next]仕事ばっかりで家を空けてる俺たちに、[n]子供たちは何の文句も言わないでくれているのがな",
    "whole": "う、うむ……まあ、なんだ。　仕事ばっかりで家を空けてる俺たちに、子供たちは何の文句も言わないでくれているのがな",
-   "en": ""
+   "en": "Y-yes... Well, it's just...[next]We're away from home all the time with work,[n]and the girls never say a word of complaint."
   },
   {
    "id": "s2_97_389",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そうですね。　二人とも、私たちなんかいなくても[n]立派に育ちそうですよ",
-   "en": ""
+   "en": "That's true. I think they'll both grow[n]up just fine even without us around."
   },
   {
    "id": "s2_97_42c",
@@ -67,7 +67,7 @@
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "む……あいつか",
-   "en": ""
+   "en": "Hmm... That guy, huh?"
   },
   {
    "id": "s2_97_55f",
@@ -283,14 +283,14 @@
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "……あ、あのな。　言葉。[n]これを友達みんなで……",
-   "en": ""
+   "en": "...L-listen, Kotonoha. You and all[n]your friends could use these to..."
   },
   {
    "id": "s2_97_ea1_log",
    "speaker": "言葉の父",
    "box": "log",
    "jp": "ぐぐ……あ、あのな。　言葉。　これを友達みんなで……",
-   "en": ""
+   "en": "Grr... L-listen, Kotonoha. You and all your friends could use these to..."
   }
  ]
 }

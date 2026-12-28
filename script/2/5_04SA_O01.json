@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "楽しい人だね",
-   "en": ""
+   "en": "She's fun."
   },
   {
    "id": "s2_223_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "うるさくて、バカなだけ",
-   "en": ""
+   "en": "She's just loud and stupid."
   },
   {
    "id": "s2_223_86",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "ああいう明るくて楽しい人がお母さんだから[n]世界もイイ奴になったんだな",
    "whole": "ああいう明るくて楽しい人がお母さんだから、世界もイイ奴になったんだな",
-   "en": ""
+   "en": "With such a cheerful, fun mom, no wonder you[n]turned out to be such a good person, Sekai."
   },
   {
    "id": "s2_223_125",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　イイ奴って",
-   "en": ""
+   "en": "What's that supposed to mean, \"a good person\"?"
   },
   {
    "id": "s2_223_163",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "明るくて、楽しくて……[n]それでいて、みんなの幸せばっかり願って[next]自分のことになると尻込みしちゃうやつ",
    "whole": "明るくて、楽しくて……それでいて、みんなの幸せばっかり願って、自分のことになると尻込みしちゃうやつ",
-   "en": ""
+   "en": "You're cheerful and fun... and you're always[n]wishing for everyone else to be happy...[next]but when it comes to your own happiness, you get cold feet."
   },
   {
    "id": "s2_223_252",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

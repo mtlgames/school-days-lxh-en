@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_700_22",
    "speaker": "乙女",
    "box": "sub",
    "jp": "嫌？",
-   "en": ""
+   "en": "Does it bother you?"
   },
   {
    "id": "s2_700_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "Not really..."
   },
   {
    "id": "s2_700_6c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "良かった",
-   "en": ""
+   "en": "I'm glad."
   },
   {
    "id": "s2_700_96",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

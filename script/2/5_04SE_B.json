@@ -5,28 +5,28 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "ったくよぉ……[n]人の目の前で、彼女口説き落とすかぁ。　普通",
-   "en": ""
+   "en": "Jeez... What kind of guy sweeps my[n]girlfriend off her feet right in front of me?"
   },
   {
    "id": "s2_335_9b",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪いっ！",
-   "en": ""
+   "en": "Sorry!"
   },
   {
    "id": "s2_335_c3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、トラウマだよ。　明日あたり、死んでるかも",
-   "en": ""
+   "en": "I'm scarred for life. I might be dead by tomorrow."
   },
   {
    "id": "s2_335_135",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おいっ。　やな冗談よせよ",
-   "en": ""
+   "en": "H-Hey! Don't joke about stuff like that."
   },
   {
    "id": "s2_335_185",
@@ -34,42 +34,42 @@
    "box": "sub",
    "jp": "あぁ……最愛の彼女に振られたら[n]もう生きる望みもない……",
    "whole": "あぁ……最愛の彼女に振られたら、もう生きる望みもない……",
-   "en": ""
+   "en": "Ah... Now that the love of my life dumped[n]me, I've got nothing left to live for..."
   },
   {
    "id": "s2_335_20e",
    "speaker": "誠",
    "box": "sub",
    "jp": "うあ……マジごめんっ！",
-   "en": ""
+   "en": "Oh, man... I'm really sorry!"
   },
   {
    "id": "s2_335_252",
    "speaker": "泰介",
    "box": "sub",
    "jp": "とまあ、落ち込んでばかりもいられないか",
-   "en": ""
+   "en": "Well, I guess I can't sit around moping forever."
   },
   {
    "id": "s2_335_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "…許してくれるのか？",
-   "en": ""
+   "en": "...You forgive me?"
   },
   {
    "id": "s2_335_2f8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "つーか、元々お前らつき合ってたんだろ？",
-   "en": ""
+   "en": "I mean, weren't you two going out to begin with?"
   },
   {
    "id": "s2_335_35e",
    "speaker": "誠",
    "box": "sub",
    "jp": "つき合ってたわけじゃない",
-   "en": ""
+   "en": "We weren't exactly going out."
   },
   {
    "id": "s2_335_3a6",
@@ -77,14 +77,14 @@
    "box": "sub",
    "jp": "そうなのか？　俺も含めて[n]みんなお前と西園寺がつき合ってると思ってたぞ",
    "whole": "そうなのか？　俺も含めて、みんなお前と西園寺がつき合ってると思ってたぞ",
-   "en": ""
+   "en": "Really? Everyone thought you and[n]Saionji were going out. Me included."
   },
   {
    "id": "s2_335_44b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_335_477",
@@ -92,14 +92,14 @@
    "box": "sub",
    "jp": "だから、お前が来たときも[n]正直言えば、やっと来たかって思ったよ",
    "whole": "だから、お前が来たときも、正直言えば、やっと来たかって思ったよ",
-   "en": ""
+   "en": "So when you showed up, honestly, I[n]was thinking, \"Took you long enough.\""
   },
   {
    "id": "s2_335_50c",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_335_534",
@@ -107,126 +107,126 @@
    "box": "sub",
    "jp": "西園寺、俺とつき合ってるのに、話してても上の空だし[n]視線はお前のほう追ってるし……[next]お前のこと好きなの見え見えだったからな",
    "whole": "西園寺、俺とつき合ってるのに、話してても上の空だし、視線はお前のほう追ってるし……お前のこと好きなの見え見えだったからな",
-   "en": ""
+   "en": "Saionji was dating me, but she'd space out when[n]we talked, and her eyes kept following you...[next]It was pretty obvious she liked you."
   },
   {
    "id": "s2_335_651",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_335_67d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "けっ。　照れてんじゃねーよ",
-   "en": ""
+   "en": "Tch. Quit blushing, will you?"
   },
   {
    "id": "s2_335_6cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ…",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_335_6ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、キャッチ",
-   "en": ""
+   "en": "Oh, I've got another call."
   },
   {
    "id": "s2_335_71f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "切るか？",
-   "en": ""
+   "en": "Want me to hang up?"
   },
   {
    "id": "s2_335_749",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_335_76d",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……いい",
-   "en": ""
+   "en": "Nah... It's fine."
   },
   {
    "id": "s2_335_79d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうか？　誰からだよ",
-   "en": ""
+   "en": "You sure? Who's calling?"
   },
   {
    "id": "s2_335_7df",
    "speaker": "誠",
    "box": "sub",
    "jp": "まぁ……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_335_807",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何だよ。　彼女かぁ？",
-   "en": ""
+   "en": "What, is it your girlfriend?"
   },
   {
    "id": "s2_335_849",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   },
   {
    "id": "s2_335_871",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ま、とにかく、俺は[n]姉ちゃん一筋に生きていくってことでよ",
-   "en": ""
+   "en": "Well, anyway, from now on, my big sister's the only girl for me."
   },
   {
    "id": "s2_335_8f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "あーあ。　いじけてんな",
-   "en": ""
+   "en": "Oh, man. You're really sulking, huh?"
   },
   {
    "id": "s2_335_93c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いじけさせたのは、お前！",
-   "en": ""
+   "en": "And whose fault is that? Yours!"
   },
   {
    "id": "s2_335_986",
    "speaker": "誠",
    "box": "sub",
    "jp": "わ、悪い……",
-   "en": ""
+   "en": "S-Sorry..."
   },
   {
    "id": "s2_335_9b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前、誰か紹介しろよ",
-   "en": ""
+   "en": "You gotta set me up with someone."
   },
   {
    "id": "s2_335_9f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_335_a18",
@@ -234,7 +234,7 @@
    "box": "sub",
    "jp": "西園寺の交友関係で[n]可愛い女の子がいたら紹介しろって言ってんの",
    "whole": "西園寺の交友関係で、可愛い女の子がいたら紹介しろって言ってんの",
-   "en": ""
+   "en": "I'm saying if Saionji's got any cute friends, introduce me."
   },
   {
    "id": "s2_335_aad",
@@ -242,42 +242,42 @@
    "box": "sub",
    "jp": "世界の友達ねえ……甘露寺…は、確か彼氏いたな[n]清浦…は、ちびっこだしな。　後は……そうか",
    "whole": "世界の友達ねえ……甘露寺…は、確か彼氏いたな。　清浦…は、ちびっこだしな。　後は……そうか",
-   "en": ""
+   "en": "Sekai's friends, huh... Kanroji's got a boyfriend,[n]I think. Kiyoura's tiny. Who else... Oh!"
   },
   {
    "id": "s2_335_b76",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ん？　誰かいたか",
-   "en": ""
+   "en": "Hmm? Think of someone?"
   },
   {
    "id": "s2_335_bb0",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田だな",
-   "en": ""
+   "en": "Kuroda."
   },
   {
    "id": "s2_335_bd8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_335_bfa",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田光。　同じクラスの",
-   "en": ""
+   "en": "Hikari Kuroda. She's in our class."
   },
   {
    "id": "s2_335_c3e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よりによって、黒田かよ",
-   "en": ""
+   "en": "Of all people, Kuroda?"
   },
   {
    "id": "s2_335_c84",
@@ -285,7 +285,7 @@
    "box": "sub",
    "jp": "なんで？　嫌いか？[n]クラスの中じゃ、結構可愛いほうだろ？",
    "whole": "なんで？　嫌いか？　クラスの中じゃ、結構可愛いほうだろ？",
-   "en": ""
+   "en": "Why? You don't like her? She's one of[n]the cuter girls in our class, isn't she?"
   },
   {
    "id": "s2_335_d0b",
@@ -293,77 +293,77 @@
    "box": "sub",
    "jp": "そうか？　俺、中学のとき[n]３年間アイツと同じクラスだったから[next]可愛いとか可愛くないって…[n]もうそういう感覚自体ないんだよな",
    "whole": "そうか？　俺、中学のとき３年間アイツと同じクラスだったから、可愛いとか可愛くないって…もうそういう感覚自体ないんだよな",
-   "en": ""
+   "en": "Is she? I was in the same class as[n]her all three years of middle school.[next]Whether she's cute or not... I don't[n]even think of her that way anymore."
   },
   {
    "id": "s2_335_e25",
    "speaker": "誠",
    "box": "sub",
    "jp": "夫婦みたいなもんか……",
-   "en": ""
+   "en": "Like an old married couple, huh..."
   },
   {
    "id": "s2_335_e69",
    "speaker": "泰介",
    "box": "sub",
    "jp": "違うっ！",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s2_335_e93",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、黒田に、そう伝えておく",
-   "en": ""
+   "en": "Well, I'll be sure to tell Kuroda that."
   },
   {
    "id": "s2_335_ee3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "や・め・ろ！",
-   "en": ""
+   "en": "Don't. You. Dare!"
   },
   {
    "id": "s2_335_f15",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　黒田も、ＯＫしてくれるかもしれないぞ",
-   "en": ""
+   "en": "What? Kuroda might just say yes."
   },
   {
    "id": "s2_335_f89",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何をだよ",
-   "en": ""
+   "en": "To what?"
   },
   {
    "id": "s2_335_fb3",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介の妻になることを",
-   "en": ""
+   "en": "To being your wife, Taisuke."
   },
   {
    "id": "s2_335_ff3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いきなり、気が早すぎるわっ！",
-   "en": ""
+   "en": "Whoa, you're getting way ahead of yourself!"
   },
   {
    "id": "s2_335_1045",
    "speaker": "誠",
    "box": "sub",
    "jp": "いちいち贅沢なヤツだな",
-   "en": ""
+   "en": "Man, you're picky about everything."
   },
   {
    "id": "s2_335_1089",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ったく……傷心ものなめんなよ",
-   "en": ""
+   "en": "Jeez... Don't mess with a guy who's nursing a broken heart."
   },
   {
    "id": "s2_335_10db",
@@ -371,28 +371,28 @@
    "box": "sub",
    "jp": "はいはい……ところで[n]もう２時回ってるけど、寝なくていいのか？",
    "whole": "はいはい……ところで、もう２時回ってるけど、寝なくていいのか？",
-   "en": ""
+   "en": "Yeah, yeah... By the way, it's past two.[n]Don't you need to get some sleep?"
   },
   {
    "id": "s2_335_116e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うるさいっ！　お前が可愛い女の子を[n]紹介してくれると約束するまで寝ないっ！",
-   "en": ""
+   "en": "Shut up! I'm not going to sleep till you[n]promise to set me up with a cute girl!"
   },
   {
    "id": "s2_335_1219",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、黒田……",
-   "en": ""
+   "en": "Like I said, Kuroda..."
   },
   {
    "id": "s2_335_1251",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うがー！！",
-   "en": ""
+   "en": "Aaaargh!!"
   }
  ]
 }

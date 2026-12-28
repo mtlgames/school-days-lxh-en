@@ -5,35 +5,35 @@
    "speaker": "光",
    "box": "sub",
    "jp": "あーっ！　世界っ",
-   "en": ""
+   "en": "Ah! Sekai!"
   },
   {
    "id": "s1_722_48",
    "speaker": "世界",
    "box": "sub",
    "jp": "おつかれさまー",
-   "en": ""
+   "en": "Hey, everyone!"
   },
   {
    "id": "s1_722_48_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　おつかれさまー",
-   "en": ""
+   "en": "Hehe. Hey, everyone!"
   },
   {
    "id": "s1_722_88",
    "speaker": "光",
    "box": "sub",
    "jp": "すぐ入れるっ？",
-   "en": ""
+   "en": "Can you start right away?"
   },
   {
    "id": "s1_722_bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうかしたの？",
-   "en": ""
+   "en": "Is something wrong?"
   },
   {
    "id": "s1_722_f2",
@@ -41,63 +41,63 @@
    "box": "sub",
    "jp": "七海が、彼氏と一緒にどっか行って[n]人手が全然足りないの",
    "whole": "七海が、彼氏と一緒にどっか行って、人手が全然足りないの",
-   "en": ""
+   "en": "Nanami went off somewhere with her[n]boyfriend, and we're really shorthanded."
   },
   {
    "id": "s1_722_175",
    "speaker": "世界",
    "box": "sub",
    "jp": "判った。　任せて",
-   "en": ""
+   "en": "Got it. Leave it to me."
   },
   {
    "id": "s1_722_1af",
    "speaker": "光",
    "box": "sub",
    "jp": "お願いっ！",
-   "en": ""
+   "en": "Please!"
   },
   {
    "id": "s1_722_1db",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も手伝う？",
-   "en": ""
+   "en": "Want me to help, too?"
   },
   {
    "id": "s1_722_20b",
    "speaker": "光",
    "box": "sub",
    "jp": "厨房は、大丈夫",
-   "en": ""
+   "en": "We're fine in the kitchen."
   },
   {
    "id": "s1_722_23f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Oh, okay..."
   },
   {
    "id": "s1_722_26b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……なんだ？",
-   "en": ""
+   "en": "Hmm... What's that?"
   },
   {
    "id": "s1_722_29f",
    "speaker": "光",
    "box": "sub",
    "jp": "さあ",
-   "en": ""
+   "en": "Beats me."
   },
   {
    "id": "s1_722_2bf",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと見に行ってくる",
-   "en": ""
+   "en": "I'll go take a look."
   }
  ]
 }

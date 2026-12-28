@@ -21,27 +21,27 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　ああ",
-   "en": ""
+   "en": "Hm? Oh, yeah."
   },
   {
    "id": "s1_850_90",
    "speaker": "言葉",
    "box": "sub",
    "jp": "行きたいところ……",
-   "en": ""
+   "en": "Somewhere you'd like to go..."
   },
   {
    "id": "s1_850_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　そうだね",
-   "en": ""
+   "en": "Oh, right. Let's see."
   },
   {
    "id": "s1_850_283.0",
    "box": "choice",
    "jp": "言葉は？",
-   "en": ""
+   "en": "How about you, Kotonoha?"
   }
  ]
 }

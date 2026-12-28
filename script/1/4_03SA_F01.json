@@ -5,7 +5,7 @@
    "speaker": "女子Ａ",
    "box": "sub",
    "jp": "ねぇ、ホントに来ると思う？",
-   "en": ""
+   "en": "Hey, do you think he'll really come?"
   },
   {
    "id": "s1_751_60",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "どうかなあ。　来ると来るで面白いけど[n]来ないほうが面白そうだよね",
    "whole": "どうかなあ。　来ると来るで面白いけど、来ないほうが面白そうだよね",
-   "en": ""
+   "en": "Who knows? It'd be funny if he did, but[n]I bet it'd be even funnier if he didn't."
   },
   {
    "id": "s1_751_fb",
    "speaker": "女子Ｃ",
    "box": "sub",
    "jp": "言えてる。　あの子、なんか男に[n]媚びてるっぽい感じだし、いいきみって気がするー",
-   "en": ""
+   "en": "Seriously. She kinda sucks up to[n]guys, so I feel like it serves her right."
   },
   {
    "id": "s1_751_1b0",
@@ -28,42 +28,42 @@
    "box": "sub",
    "jp": "うちのクラスの男子も、桂可愛いとか言ってたし[n]どこがー！？　って感じなんだよね",
    "whole": "うちのクラスの男子も、桂可愛いとか言ってたし、どこがー！？　って感じなんだよね",
-   "en": ""
+   "en": "Even the guys in our class were saying Katsura's[n]cute. I'm like, what do you see in her?!"
   },
   {
    "id": "s1_751_267",
    "speaker": "女子Ｃ",
    "box": "sub",
    "jp": "うんうん",
-   "en": ""
+   "en": "Yeah, totally."
   },
   {
    "id": "s1_751_293",
    "speaker": "女子Ｄ",
    "box": "sub",
    "jp": "何？　どうしたの？",
-   "en": ""
+   "en": "What? What's going on?"
   },
   {
    "id": "s1_751_2d3",
    "speaker": "女子Ｂ",
    "box": "sub",
    "jp": "４組の子らが、モメてんだけどー",
-   "en": ""
+   "en": "Some girls in Class 4 are having a fight."
   },
   {
    "id": "s1_751_32b",
    "speaker": "女子Ａ",
    "box": "sub",
    "jp": "ほら、４組の桂っているじゃん",
-   "en": ""
+   "en": "You know that girl Katsura in Class 4?"
   },
   {
    "id": "s1_751_37f",
    "speaker": "女子Ｄ",
    "box": "sub",
    "jp": "知ってる。　あの子、どうしたの？",
-   "en": ""
+   "en": "Yeah. What about her?"
   },
   {
    "id": "s1_751_3db",
@@ -71,42 +71,42 @@
    "box": "sub",
    "jp": "何か、他の女子たちに、彼氏がいるとか見栄張っちゃって[n]だったら呼んでみろって言われてんの",
    "whole": "何か、他の女子たちに、彼氏がいるとか見栄張っちゃって、だったら呼んでみろって言われてんの",
-   "en": ""
+   "en": "She was bragging to the other girls about having[n]a boyfriend, so they told her to get him over here."
   },
   {
    "id": "s1_751_4a6",
    "speaker": "女子Ｃ",
    "box": "sub",
    "jp": "学祭で、オトコ来ないとなると、言い訳できないっしょ",
-   "en": ""
+   "en": "If her guy doesn't show up for the[n]festival, she's got no excuse, right?"
   },
   {
    "id": "s1_751_526",
    "speaker": "女子Ｄ",
    "box": "sub",
    "jp": "それ、マジ言えるー",
-   "en": ""
+   "en": "Oh, totally."
   },
   {
    "id": "s1_751_566",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_751_57a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "だからぁー……いつ来るのかって聞いてんのよ？",
-   "en": ""
+   "en": "I'm asking you... when's he coming?"
   },
   {
    "id": "s1_751_5ee",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_751_602",
@@ -114,56 +114,56 @@
    "box": "sub",
    "jp": "いつ来るかわかんなかったら[n]あたしらが学祭回れないでしょ",
    "whole": "いつ来るかわかんなかったら、あたしらが学祭回れないでしょ",
-   "en": ""
+   "en": "How are we supposed to go enjoy the[n]festival if we don't know when he's coming?"
   },
   {
    "id": "s1_751_68b",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_751_69f",
    "speaker": "来実",
    "box": "sub",
    "jp": "私らいない間に来ました、とか嘘つく気じゃない？",
-   "en": ""
+   "en": "I bet she's gonna lie and say he came while we were gone."
   },
   {
    "id": "s1_751_715",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うわ。　それ最低",
-   "en": ""
+   "en": "Wow. That's low."
   },
   {
    "id": "s1_751_74f",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そういうつもりだったの！？",
-   "en": ""
+   "en": "Is that what you were planning?!"
   },
   {
    "id": "s1_751_79f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうじゃ……ないです",
-   "en": ""
+   "en": "That's... not it."
   },
   {
    "id": "s1_751_7e1",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "じゃあ、どういうつもりよっ！",
-   "en": ""
+   "en": "Then what are you up to?!"
   },
   {
    "id": "s1_751_835",
    "speaker": "言葉",
    "box": "sub",
    "jp": "多分……忙しいんです",
-   "en": ""
+   "en": "He's probably... busy."
   },
   {
    "id": "s1_751_877",
@@ -171,14 +171,14 @@
    "box": "sub",
    "jp": "そんなはずないでしょ[next]もうあと１時間ぐらいで、学祭終わるよ？[next]こんな時間までずーっと忙しいわけないじゃない",
    "whole": "そんなはずないでしょ。　もうあと１時間ぐらいで、学祭終わるよ？　こんな時間までずーっと忙しいわけないじゃない",
-   "en": ""
+   "en": "No way.[next]The festival's over in like an hour, you know?[next]There's no way he's been busy this whole time."
   },
   {
    "id": "s1_751_98b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "用事……あるんです……",
-   "en": ""
+   "en": "He has... something to do..."
   },
   {
    "id": "s1_751_9d1",
@@ -186,7 +186,7 @@
    "box": "sub",
    "jp": "もしかして、こいつ、呼んでないのに[n]呼んだって嘘ついてんじゃないの？",
    "whole": "もしかして、こいつ、呼んでないのに、呼んだって嘘ついてんじゃないの？",
-   "en": ""
+   "en": "Hey, what if she's lying about asking[n]him to come in the first place?"
   },
   {
    "id": "s1_751_a72",
@@ -194,105 +194,105 @@
    "box": "sub",
    "jp": "うわ。　そこまでさかのぼる？[next]私らに呼ぶって言っといて[n]誘ってなかったら、許さないからね",
    "whole": "うわ。　そこまでさかのぼる？　私らに呼ぶって言っといて誘ってなかったら、許さないからね",
-   "en": ""
+   "en": "Wow. The lie goes back that far?[next]If you told us you'd ask him and you[n]didn't, you're not getting away with it."
   },
   {
    "id": "s1_751_b4d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "呼んだんです……呼んだけど……[n]きっと……何か用事あるんです",
-   "en": ""
+   "en": "I did ask him... I did, but... I'm sure... he has something to do."
   },
   {
    "id": "s1_751_bdc",
    "speaker": "来実",
    "box": "sub",
    "jp": "何かって、何よぅ",
-   "en": ""
+   "en": "Something like what?"
   },
   {
    "id": "s1_751_c16",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それは……わかりませんけど",
-   "en": ""
+   "en": "Well... I don't know."
   },
   {
    "id": "s1_751_c64",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あーもうっ。　こいつ、マジむかつく！",
-   "en": ""
+   "en": "Oh, come on! She's seriously pissing me off!"
   },
   {
    "id": "s1_751_cc8",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_751_cdc",
    "speaker": "乙女",
    "box": "sub",
    "jp": "…ねえ、桂",
-   "en": ""
+   "en": "...Hey, Katsura."
   },
   {
    "id": "s1_751_d0a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_751_d34",
    "speaker": "乙女",
    "box": "sub",
    "jp": "もう、この辺でいいでしょ",
-   "en": ""
+   "en": "Don't you think it's time to call it quits?"
   },
   {
    "id": "s1_751_d7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何がですか？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "s1_751_db0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "認めちゃいなよ。　伊藤とつき合ってなんていないって",
-   "en": ""
+   "en": "Just admit it. You're not dating Itou."
   },
   {
    "id": "s1_751_e2e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "っ！？",
-   "en": ""
+   "en": "!?"
   },
   {
    "id": "s1_751_e54",
    "speaker": "乙女",
    "box": "sub",
    "jp": "いい加減、みんなも気づいてるよね",
-   "en": ""
+   "en": "You've all figured it out by now, right?"
   },
   {
    "id": "s1_751_eae",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "まあね",
-   "en": ""
+   "en": "Pretty much."
   },
   {
    "id": "s1_751_ed6",
    "speaker": "夏美",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

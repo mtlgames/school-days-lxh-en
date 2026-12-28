@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_419_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこにかけてるんだ？",
-   "en": ""
+   "en": "Who are you calling?"
   },
   {
    "id": "s1_419_62",
    "speaker": "刹那",
    "box": "sub",
    "jp": "電話じゃなくて、メール",
-   "en": ""
+   "en": "I'm texting, not calling."
   },
   {
    "id": "s1_419_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこにメール……？",
-   "en": ""
+   "en": "Who are you texting...?"
   },
   {
    "id": "s1_419_e4",
@@ -49,7 +49,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "さ、さあ。　俺も食うかなー……",
-   "en": ""
+   "en": "W-Well, guess I'll dig in, too..."
   }
  ]
 }

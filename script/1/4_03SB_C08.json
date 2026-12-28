@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "I can't."
   },
   {
    "id": "s1_820_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_820_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "苦手なんだ。　そういうの",
-   "en": ""
+   "en": "I'm no good at that kind of thing."
   },
   {
    "id": "s1_820_a6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_820_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ゴメン",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_820_100",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "It's all right..."
   }
  ]
 }

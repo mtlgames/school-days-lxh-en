@@ -5,56 +5,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日……",
-   "en": ""
+   "en": "Today..."
   },
   {
    "id": "s2_691_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_691_5a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちに、来て欲しいです",
-   "en": ""
+   "en": "I'd like you to come over to my house."
   },
   {
    "id": "s2_691_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉の家……",
-   "en": ""
+   "en": "Your place, Kotonoha...?"
   },
   {
    "id": "s2_691_d0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日、誰もいませんから……",
-   "en": ""
+   "en": "No one's home today, so..."
   },
   {
    "id": "s2_691_11e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_691_130",
    "speaker": "言葉",
    "box": "sub",
    "jp": "来て欲しいです",
-   "en": ""
+   "en": "I'd like you to come over."
   },
   {
    "id": "s2_691_166",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   }
  ]
 }

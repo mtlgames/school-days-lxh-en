@@ -5,76 +5,76 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_316_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごちそうさま",
-   "en": ""
+   "en": "Thanks for the meal."
   },
   {
    "id": "s1_316_54",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう食べないんですか？",
-   "en": ""
+   "en": "You're done eating already?"
   },
   {
    "id": "s1_316_9a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　あんまりお腹空いてないし",
-   "en": ""
+   "en": "Yeah. I'm not all that hungry."
   },
   {
    "id": "s1_316_f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s1_316_122",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、私教室、戻るね",
-   "en": ""
+   "en": "Well, I'm heading back to class."
   },
   {
    "id": "s1_316_164",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ、食べ始めたばっかりだろ",
-   "en": ""
+   "en": "But we just started eating."
   },
   {
    "id": "s1_316_1b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから、二人で食べてて",
-   "en": ""
+   "en": "Yeah. So you two go ahead and finish up."
   },
   {
    "id": "s1_316_20a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_316_3f8.0",
    "box": "choice",
    "jp": "俺も戻るよ",
-   "en": "",
+   "en": "I'll head back, too.",
    "dup": "s1_316_3f8"
   },
   {
    "id": "s1_316_3f8.1",
    "box": "choice",
    "jp": "じゃあ、みんな戻るか",
-   "en": "",
+   "en": "Let's all head back, then.",
    "dup": "s1_316_3f8"
   }
  ]

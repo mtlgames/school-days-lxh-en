@@ -21,28 +21,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……来てくれたんですか",
-   "en": ""
+   "en": "Makoto-kun... You came?"
   },
   {
    "id": "s1_798_9a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_798_ac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "良かった……誠くんが来てくれただけで嬉しいです",
-   "en": ""
+   "en": "Thank goodness... I'm happy just[n]knowing you came, Makoto-kun."
   },
   {
    "id": "s1_798_122",
    "speaker": "言葉",
    "box": "sub",
    "jp": "朝、うちのクラスの人たちが、私と誠くんが[n]つき合ってるなら、証拠見せろなんて言うんですよ",
-   "en": ""
+   "en": "This morning, my classmates told me to[n]prove I was going out with you, Makoto-kun."
   },
   {
    "id": "s1_798_1e9",
@@ -50,14 +50,14 @@
    "box": "sub",
    "jp": "それで、誠くんが忙しいの判ってたのに[n]つい……無理言って[next]どうしても来て欲しいなんて頼んじゃいました",
    "whole": "それで、誠くんが忙しいの判ってたのに、つい……無理言って、どうしても来て欲しいなんて頼んじゃいました",
-   "en": ""
+   "en": "I knew you were busy, Makoto-kun, but I[n]went ahead and... asked too much of you.[next]I told you I wanted you to come no matter what."
   },
   {
    "id": "s1_798_2dc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから……来てくれて嬉しいです",
-   "en": ""
+   "en": "So... I'm glad you came."
   },
   {
    "id": "s1_798_332",
@@ -65,7 +65,7 @@
    "box": "sub",
    "jp": "みんな帰っちゃいましたけど……[n]誰に信じて貰えなくてもいいですよね[next]私たちだけ、判っていれば……",
    "whole": "みんな帰っちゃいましたけど……誰に信じて貰えなくてもいいですよね。　私たちだけ、判っていれば……",
-   "en": ""
+   "en": "Everyone's gone home already... But it's[n]all right if no one believes us, isn't it?[next]As long as the two of us know..."
   },
   {
    "id": "s1_798_41d",
@@ -73,49 +73,49 @@
    "box": "sub",
    "jp": "二人だけが、お互いを信じてさえいれば[n]誰に何を言われたって……平気です",
    "whole": "二人だけが、お互いを信じてさえいれば、誰に何を言われたって……平気です",
-   "en": ""
+   "en": "As long as we believe in each other,[n]I don't mind... what anyone says."
   },
   {
    "id": "s1_798_4c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "平気なんです……",
-   "en": ""
+   "en": "I really don't..."
   },
   {
    "id": "s1_798_4fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_798_524",
    "speaker": "言葉",
    "box": "sub",
    "jp": "知ってますか？　学祭一緒に回るって……[n]つきあってるってことなんですって",
-   "en": ""
+   "en": "Did you know? They say if you go around the[n]festival together... it means you're dating."
   },
   {
    "id": "s1_798_5cb",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_798_5dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは、西園寺さんと回りましたか……？",
-   "en": ""
+   "en": "Did you go around with Saionji-san, Makoto-kun...?"
   },
   {
    "id": "s1_798_647",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_798_667",
@@ -123,28 +123,28 @@
    "box": "sub",
    "jp": "誤解されちゃいますよ[n]西園寺さんとつき合ってるんじゃないかって",
    "whole": "誤解されちゃいますよ。　西園寺さんとつき合ってるんじゃないかって",
-   "en": ""
+   "en": "People will get the wrong idea. They'll[n]think you're going out with Saionji-san."
   },
   {
    "id": "s1_798_6fe",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_798_710",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……誠くんの彼女です",
-   "en": ""
+   "en": "I'm... your girlfriend, Makoto-kun."
   },
   {
    "id": "s1_798_75a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_798_76c",
@@ -152,28 +152,28 @@
    "box": "sub",
    "jp": "彼女の私が至らないから……彼氏は、他の女の子と",
    "whole": "彼女の私が至らないから……彼氏は、他の女の子と……",
-   "en": ""
+   "en": "I'm not a good enough girlfriend... so my[n]boyfriend goes off with another girl..."
   },
   {
    "id": "s1_798_7e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん、綺麗だし……つい[n]目移りしちゃう気持ちも理解できるかなー……なんて",
-   "en": ""
+   "en": "Saionji-san is pretty... I suppose I can see[n]how she might catch your eye... or something."
   },
   {
    "id": "s1_798_899",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こう見えて、ちょっと浮気には寛容ですからっ……[n]１回ぐらい……許してあげます",
-   "en": ""
+   "en": "Believe it or not, I'm pretty forgiving about[n]cheating... I'll forgive you... just this once."
   },
   {
    "id": "s1_798_948",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって、私……男の子とつき合ったの[n]誠くんが初めてだから、何もかもが怖くて……",
-   "en": ""
+   "en": "It's just... you're the first boy I've ever dated,[n]Makoto-kun, so everything scared me..."
   },
   {
    "id": "s1_798_9fb",
@@ -181,35 +181,35 @@
    "box": "sub",
    "jp": "それで……誠くんの気持ちを[n]傷つけちゃったと思うから……",
    "whole": "それで……誠くんの気持ちを、傷つけちゃったと思うから……",
-   "en": ""
+   "en": "And... I think I hurt your feelings, Makoto-kun..."
   },
   {
    "id": "s1_798_a84",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。ちょっと言い訳ぽいですけど……[n]それで……今からでも、挽回して……",
-   "en": ""
+   "en": "Hehe. I know that sounds a little like an excuse...[n]But... maybe I can still make it up to you..."
   },
   {
    "id": "s1_798_b2f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで……また……好きだよって[n]言ってもらっ……もらって……",
-   "en": ""
+   "en": "And then... maybe you'll tell me... tell me you love me... again..."
   },
   {
    "id": "s1_798_bbe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……っ……誠くんと……",
-   "en": ""
+   "en": "I... Makoto-kun, I..."
   },
   {
    "id": "s1_798_c0c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一緒に……いたいです",
-   "en": ""
+   "en": "I want to... be with you."
   },
   {
    "id": "s1_798_c4e",
@@ -240,14 +240,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "この学校の伝統で……学祭のときに女の子が[n]好きな男の子を誘う秘密のサインがあるんですよ",
-   "en": ""
+   "en": "It's a school tradition... At the festival, girls[n]use a secret sign to ask out a boy they like."
   },
   {
    "id": "s1_798_cd6_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "この学校の伝統で……学祭のときに、女の子が好きな男を誘う秘密のサインがあるんですよ",
-   "en": ""
+   "en": "It's a school tradition... At the festival, girls use a secret sign to ask out a guy they like."
   },
   {
    "id": "s1_798_d97",
@@ -318,21 +318,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで……っ……奥に二人きりになれるところが[n]あるから……そこで二人は……っ",
-   "en": ""
+   "en": "And then... there's a place in the back where[n]they can be alone... and there, the two of them..."
   },
   {
    "id": "s1_798_10d7",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって……",
-   "en": ""
+   "en": "You mean..."
   },
   {
    "id": "s1_798_1107",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私っ……誠くんとなら……ううんっ……誠くんと……[n]本当の恋人に……なりたいからっ……",
-   "en": ""
+   "en": "I... if it's you, Makoto-kun... No... I want[n]us to be... a real couple, Makoto-kun..."
   },
   {
    "id": "s1_798_11c6",

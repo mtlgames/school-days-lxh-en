@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……はぁっ",
-   "en": ""
+   "en": "Hah... Hah!"
   },
   {
    "id": "s1_885_2c",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_885_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぅ……お待たせ",
-   "en": ""
+   "en": "Whew... Sorry to keep you waiting."
   },
   {
    "id": "s1_885_7a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いえっ。　でも、どうして……？",
-   "en": ""
+   "en": "N-no, it's fine! But how did you...?"
   },
   {
    "id": "s1_885_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼に回れなかったから、[n]ここに来てるんじゃないかと思って",
-   "en": ""
+   "en": "We didn't get to look around together during[n]the day, so I thought you might be here."
   },
   {
    "id": "s1_885_15d",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_885_173",
    "speaker": "誠",
    "box": "sub",
    "jp": "さあ、踊りに行こう",
-   "en": ""
+   "en": "Come on, let's go dance."
   },
   {
    "id": "s1_885_1af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ！",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s1_885_8b7",
    "box": "title",
    "jp": "4話｢想いは同じに｣",
-   "en": ""
+   "en": "Episode 4: We Feel the Same"
   }
  ]
 }

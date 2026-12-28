@@ -5,49 +5,49 @@
    "speaker": "光",
    "box": "sub",
    "jp": "あっ。　世界！　おはよー！",
-   "en": ""
+   "en": "Oh, Sekai! Morning!"
   },
   {
    "id": "s2_672_5c",
    "speaker": "七海",
    "box": "sub",
    "jp": "具合良くなったんだ。　良かった",
-   "en": ""
+   "en": "You're feeling better! I'm glad."
   },
   {
    "id": "s2_672_b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "心配かけて、ゴメン",
-   "en": ""
+   "en": "Sorry I made you worry."
   },
   {
    "id": "s2_672_f0",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいって！",
-   "en": ""
+   "en": "Don't worry about it!"
   },
   {
    "id": "s2_672_11e",
    "speaker": "誠",
    "box": "sub",
    "jp": "らしく頑張る……か",
-   "en": ""
+   "en": "Be yourself and give it your best... huh?"
   },
   {
    "id": "s2_672_15a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、どうなんだろう……",
-   "en": ""
+   "en": "What about me, though...?"
   },
   {
    "id": "s2_672_1a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "自分らしくいられてるのかな……[n]俺の本当の気持ちは……",
-   "en": ""
+   "en": "Am I being myself...? How do I really feel...?"
   },
   {
    "id": "s2_672_223",
@@ -70,49 +70,49 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "来てるぞ",
-   "en": ""
+   "en": "She's here."
   },
   {
    "id": "s2_672_28b",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_672_2af",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……",
-   "en": ""
+   "en": "Katsura-san..."
   },
   {
    "id": "s2_672_2dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　お昼、行きましょう",
-   "en": ""
+   "en": "Makoto-kun, let's go have lunch."
   },
   {
    "id": "s2_672_32f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_672_341",
    "speaker": "世界",
    "box": "sub",
    "jp": "待って",
-   "en": ""
+   "en": "Wait."
   },
   {
    "id": "s2_672_367",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_672_38b",
@@ -135,91 +135,91 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "人のクラスに入って来ないで",
-   "en": ""
+   "en": "Don't just walk into our classroom."
   },
   {
    "id": "s2_672_421",
    "speaker": "言葉",
    "box": "sub",
    "jp": "すみません。　すぐ出て行きますから……[n]誠くん、行きましょう",
-   "en": ""
+   "en": "I'm sorry. I'll be right out... Makoto-kun, let's go."
   },
   {
    "id": "s2_672_4b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_672_4d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん。　やめてくれる？",
-   "en": ""
+   "en": "Katsura-san, would you cut it out?"
   },
   {
    "id": "s2_672_51e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何がですか？",
-   "en": ""
+   "en": "Cut what out?"
   },
   {
    "id": "s2_672_550",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうやって……誠を連れ出そうとするの",
-   "en": ""
+   "en": "Trying to take Makoto away like that..."
   },
   {
    "id": "s2_672_5b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしてですか？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_672_5ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が嫌がってるから",
-   "en": ""
+   "en": "Because Makoto doesn't want to go."
   },
   {
    "id": "s2_672_62a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌がってないですよね？",
-   "en": ""
+   "en": "You don't mind going, do you?"
   },
   {
    "id": "s2_672_670",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_672_682",
    "speaker": "世界",
    "box": "sub",
    "jp": "嫌がってるの",
-   "en": ""
+   "en": "He does mind."
   },
   {
    "id": "s2_672_6b4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないです",
-   "en": ""
+   "en": "No, he doesn't."
   },
   {
    "id": "s2_672_6f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、私と食べるから",
-   "en": ""
+   "en": "Makoto's eating with me."
   },
   {
    "id": "s2_672_734",
@@ -227,69 +227,69 @@
    "box": "sub",
    "jp": "西園寺さんこそ、そうやって勝手に決めつけて[n]誠くんを困らせるの、やめませんか？",
    "whole": "西園寺さんこそ、そうやって勝手に決めつけて、誠くんを困らせるの、やめませんか？",
-   "en": ""
+   "en": "Saionji-san, could you stop putting Makoto-kun[n]on the spot by deciding for him like that?"
   },
   {
    "id": "s2_672_7e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "決めつけてるのは、桂さんでしょう",
-   "en": ""
+   "en": "You're the one deciding for him, Katsura-san."
   },
   {
    "id": "s2_672_843",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうでしょう？",
-   "en": ""
+   "en": "Am I?"
   },
   {
    "id": "s2_672_879",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_672_89d",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_672_8bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah?"
   },
   {
    "id": "s2_672_8e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どっちと……食べます？　お昼",
-   "en": ""
+   "en": "Which of us... would you like to have lunch with?"
   },
   {
    "id": "s2_672_935",
    "speaker": "誠",
    "box": "sub",
    "jp": "どっちって……",
-   "en": ""
+   "en": "Which of you...?"
   },
   {
    "id": "s2_672_139e.0",
    "box": "choice",
    "jp": "世界",
-   "en": "",
+   "en": "Sekai",
    "dup": "s2_672_139e"
   },
   {
    "id": "s2_672_139e.1",
    "box": "choice",
    "jp": "言葉",
-   "en": "",
+   "en": "Kotonoha",
    "dup": "s2_672_139e"
   }
  ]

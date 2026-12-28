@@ -5,34 +5,34 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_329_25",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_329_39",
    "speaker": "誠",
    "box": "sub",
    "jp": "疑り深いなぁ…",
-   "en": ""
+   "en": "You really don't trust me, do you...?"
   },
   {
    "id": "s1_329_355.0",
    "box": "choice",
    "jp": "世界を好きだよ",
-   "en": "",
+   "en": "I like you, Sekai.",
    "dup": "s1_329_355"
   },
   {
    "id": "s1_329_355.1",
    "box": "choice",
    "jp": "世界のほうが好きだから",
-   "en": "",
+   "en": "Because I like you more, Sekai.",
    "dup": "s1_329_355"
   }
  ]

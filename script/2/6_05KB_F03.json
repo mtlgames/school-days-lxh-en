@@ -5,28 +5,28 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤って、昨日のテレビ見た？",
-   "en": ""
+   "en": "Hey, Itou, did you watch TV last night?"
   },
   {
    "id": "s2_472_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日のテレビって、何か面白いのやってたっけ",
-   "en": ""
+   "en": "Last night? Was there anything good on?"
   },
   {
    "id": "s2_472_ce",
    "speaker": "七海",
    "box": "sub",
    "jp": "やってたわよ",
-   "en": ""
+   "en": "There sure was."
   },
   {
    "id": "s2_472_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "どんな？",
-   "en": ""
+   "en": "Like what?"
   }
  ]
 }

@@ -5,42 +5,42 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっと……次にマッシュポテトは……",
-   "en": ""
+   "en": "Um... Next, for the mashed potatoes..."
   },
   {
    "id": "s2_450_7b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s2_450_7b_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "きゃっ……あふっ、けふっ",
-   "en": ""
+   "en": "Eek... Oof! Cough!"
   },
   {
    "id": "s2_450_b3",
    "speaker": "心",
    "box": "sub",
    "jp": "お姉ちゃん、キッチンで何してるの？",
-   "en": ""
+   "en": "What's Big Sis doing in the kitchen?"
   },
   {
    "id": "s2_450_10f",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "明日のお弁当作るんだって",
-   "en": ""
+   "en": "She says she's making lunch for tomorrow."
   },
   {
    "id": "s2_450_15d",
    "speaker": "心",
    "box": "sub",
    "jp": "お母さん、手伝わなくていいの？",
-   "en": ""
+   "en": "Mom, don't you need to help her?"
   },
   {
    "id": "s2_450_1b1",
@@ -48,14 +48,14 @@
    "box": "sub",
    "jp": "言葉が、全部自分で作るから[n]お母さんの助力はいらないって言うのよ",
    "whole": "言葉が、全部自分で作るから、お母さんの助力はいらないって言うのよ",
-   "en": ""
+   "en": "Kotonoha says she's making it all by[n]herself and she doesn't need my help."
   },
   {
    "id": "s2_450_24e",
    "speaker": "心",
    "box": "sub",
    "jp": "あーあ。　嫌われたんだ。　お母さん",
-   "en": ""
+   "en": "Aw, she doesn't like you anymore, Mom."
   },
   {
    "id": "s2_450_2aa",
@@ -63,35 +63,35 @@
    "box": "sub",
    "jp": "そうなのよー。[next]言葉ったら、彼のこと聞いても教えてくれないし[n]連れてきなさいって言っても……",
    "whole": "そうなのよー。　言葉ったら、彼のこと聞いても教えてくれないし、連れてきなさいって言っても……",
-   "en": ""
+   "en": "I know![next]Kotonoha won't tell me a thing about her[n]boyfriend, and when I tell her to bring him over..."
   },
   {
    "id": "s2_450_391",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃー！",
-   "en": ""
+   "en": "Aaah!"
   },
   {
    "id": "s2_450_3bb",
    "speaker": "心",
    "box": "sub",
    "jp": "…ホントに、大丈夫？",
-   "en": ""
+   "en": "...Is she really gonna be okay?"
   },
   {
    "id": "s2_450_3fb",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "無事を祈ろうね",
-   "en": ""
+   "en": "Let's pray she makes it through in one piece."
   },
   {
    "id": "s2_450_435",
    "speaker": "心",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   }
  ]
 }

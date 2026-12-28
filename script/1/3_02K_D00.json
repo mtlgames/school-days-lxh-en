@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のうちって……",
-   "en": ""
+   "en": "So, Sekai, your place is..."
   },
   {
    "id": "s1_203_4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　模手原坂下だから、次",
-   "en": ""
+   "en": "Yeah. I get off at Motehara-Sakashita, so it's the next stop."
   },
   {
    "id": "s1_203_9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そっか……緊張するな",
-   "en": ""
+   "en": "O-oh, right... I'm getting nervous."
   },
   {
    "id": "s1_203_e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "何言ってんの",
-   "en": ""
+   "en": "What are you talking about?"
   },
   {
    "id": "s1_203_118",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

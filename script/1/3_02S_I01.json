@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "綺麗だ",
-   "en": ""
+   "en": "You're beautiful."
   },
   {
    "id": "s1_320_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_320_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日はなんだか……言葉が綺麗に見える！",
-   "en": ""
+   "en": "There's something about you today,[n]Kotonoha... You look beautiful!"
   },
   {
    "id": "s1_320_c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、ありがとう……ございます……",
-   "en": ""
+   "en": "Th-Thank you... very much..."
   },
   {
    "id": "s1_320_11c",
    "speaker": "誠",
    "box": "log",
    "jp": "もしゅもしゅ……んぐんぐ……ごくごく……",
-   "en": ""
+   "en": "Munch, munch... Mmph, mmph... Gulp, gulp..."
   },
   {
    "id": "s1_320_152",
@@ -41,56 +41,56 @@
    "box": "sub",
    "jp": "うーっ。　レモネード飲み過ぎたかな……[next]ちょっとトイレ",
    "whole": "うーっ。　レモネード飲み過ぎたかな……。　ちょっとトイレ",
-   "en": ""
+   "en": "Ooh... I think I drank too much lemonade...[next]Gotta go to the bathroom."
   },
   {
    "id": "s1_320_1ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_320_214",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_320_236",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さっきの……聞いてました？",
-   "en": ""
+   "en": "Did you hear... what he said earlier?"
   },
   {
    "id": "s1_320_284",
    "speaker": "世界",
    "box": "sub",
    "jp": "さっき？",
-   "en": ""
+   "en": "Earlier?"
   },
   {
    "id": "s1_320_2ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが、綺麗だって",
-   "en": ""
+   "en": "Makoto-kun said I was beautiful."
   },
   {
    "id": "s1_320_2f0",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_320_31a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "信じられないけど……やっぱり、そうなんでしょうか？",
-   "en": ""
+   "en": "It's hard to believe, but... could it really be true?"
   },
   {
    "id": "s1_320_398",
@@ -98,21 +98,21 @@
    "box": "sub",
    "jp": "まぁ……桂さんは綺麗だと思うし[n]誠もそう思ってるんじゃない？",
    "whole": "まぁ……桂さんは綺麗だと思うし、誠もそう思ってるんじゃない？",
-   "en": ""
+   "en": "Well... I think you're beautiful,[n]Katsura-san. I bet Makoto thinks so, too."
   },
   {
    "id": "s1_320_429",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうじゃなくて……実はですね",
-   "en": ""
+   "en": "That's not what I meant... You see..."
   },
   {
    "id": "s1_320_47b",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_320_49d",
@@ -120,14 +120,14 @@
    "box": "sub",
    "jp": "今日持ってきたレモネードって[n]お母さんに作り方教えて貰ったんですよ",
    "whole": "今日持ってきたレモネードって、お母さんに作り方教えて貰ったんですよ",
-   "en": ""
+   "en": "My mom taught me how to make[n]the lemonade I brought today."
   },
   {
    "id": "s1_320_53a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだったんだ",
-   "en": ""
+   "en": "Oh, she did?"
   },
   {
    "id": "s1_320_570",
@@ -135,14 +135,14 @@
    "box": "sub",
    "jp": "そのとき、お母さんが[n]このレモネードを飲んだら、カレもイチコロよって",
    "whole": "そのとき、お母さんが、このレモネードを飲んだら、カレもイチコロよって",
-   "en": ""
+   "en": "And she said, \"One sip of this lemonade[n]and he'll be smitten with you.\""
   },
   {
    "id": "s1_320_611",
    "speaker": "世界",
    "box": "sub",
    "jp": "イチコロ……",
-   "en": ""
+   "en": "Smitten..."
   },
   {
    "id": "s1_320_643",
@@ -150,63 +150,63 @@
    "box": "sub",
    "jp": "あ、今時イチコロはないだろってのは[n]そうなんですけど……[next]そういうことじゃなくてですね[n]お母さんが言うみたく、ホントに効果あったのかなぁって",
    "whole": "あ、今時イチコロはないだろってのはそうなんですけど……そういうことじゃなくてですね、お母さんが言うみたく、ホントに効果あったのかなぁって",
-   "en": ""
+   "en": "Oh, I know, who says \"smitten\" anymore...?[next]But what I meant was, I wonder if it[n]really worked the way Mom said it would."
   },
   {
    "id": "s1_320_781",
    "speaker": "世界",
    "box": "sub",
    "jp": "レモネードに？",
-   "en": ""
+   "en": "The lemonade?"
   },
   {
    "id": "s1_320_7b7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_320_7d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "……効果あったんじゃない？",
-   "en": ""
+   "en": "...I'd say it worked, wouldn't you?"
   },
   {
    "id": "s1_320_827",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか？",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_320_859",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、桂さんのことを見直したんだと思うな",
-   "en": ""
+   "en": "I think Makoto's seeing you in a whole new light, Katsura-san."
   },
   {
    "id": "s1_320_8bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "You do...?"
   },
   {
    "id": "s1_320_8f5",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きになったんだと思う……また",
-   "en": ""
+   "en": "I think he's fallen for you... again."
   },
   {
    "id": "s1_320_94b",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   }
  ]
 }

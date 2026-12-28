@@ -5,42 +5,42 @@
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_353_36",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "何？　寝てたの？　もうご飯の時間だってのに",
-   "en": ""
+   "en": "What, were you asleep? It's already time for dinner."
   },
   {
    "id": "s1_353_a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "要らない。　お腹空いてない",
-   "en": ""
+   "en": "I don't want any. I'm not hungry."
   },
   {
    "id": "s1_353_f6",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "違うわよ。　お客さん",
-   "en": ""
+   "en": "That's not why I'm here. You've got company."
   },
   {
    "id": "s1_353_13c",
    "speaker": "世界",
    "box": "sub",
    "jp": "会いたくない",
-   "en": ""
+   "en": "I don't want to see anybody."
   },
   {
    "id": "s1_353_16e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そういうわけにもいかないでしょ",
-   "en": ""
+   "en": "You can't just turn your visitor away."
   },
   {
    "id": "s1_353_1c8",
@@ -48,56 +48,56 @@
    "box": "sub",
    "jp": "具合悪いって言っといて[next]刹那には明日ちゃんと話すから",
    "whole": "具合悪いって言っといて。　刹那には明日ちゃんと話すから",
-   "en": ""
+   "en": "Tell her I'm not feeling well.[next]I'll talk things over with Setsuna tomorrow."
   },
   {
    "id": "s1_353_25e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "せっちゃんじゃないわよ",
-   "en": ""
+   "en": "It's not Set-chan."
   },
   {
    "id": "s1_353_2a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "七海？",
-   "en": ""
+   "en": "Nanami?"
   },
   {
    "id": "s1_353_2ce",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "違います",
-   "en": ""
+   "en": "Nope."
   },
   {
    "id": "s1_353_2fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "誰？",
-   "en": ""
+   "en": "Who is it?"
   },
   {
    "id": "s1_353_31e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "母さんが知るもんですか",
-   "en": ""
+   "en": "How should I know?"
   },
   {
    "id": "s1_353_368",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_353_38a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "男の子よ",
-   "en": ""
+   "en": "It's a boy."
   }
  ]
 }

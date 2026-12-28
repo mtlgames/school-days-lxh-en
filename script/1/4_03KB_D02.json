@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_578_22",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……相談っていうか……聞きたいことがあるんだ",
-   "en": ""
+   "en": "...I could use some advice... Well,[n]there's something I wanna ask you."
   },
   {
    "id": "s1_578_94",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_578_b8",
    "speaker": "泰介",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_578_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "言えって",
-   "en": ""
+   "en": "Just say it."
   },
   {
    "id": "s1_578_f6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "…実は、前から気になってる子が……いるんだ",
-   "en": ""
+   "en": "...The thing is, there's this girl... I've liked for a while."
   },
   {
    "id": "s1_578_164",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ？",
-   "en": ""
+   "en": "Oh, yeah?"
   }
  ]
 }

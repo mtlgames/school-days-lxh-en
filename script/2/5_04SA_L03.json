@@ -5,7 +5,7 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "４組の委員の子って、何か関係ある？",
-   "en": "",
+   "en": "Does the class rep from Class 4[n]have anything to do with it?",
    "same": "s1_473_6c"
   },
   {
@@ -69,63 +69,63 @@
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_196_1ca",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_196_1de",
    "speaker": "刹那",
    "box": "sub",
    "jp": "落ち込んでるのは、そのせいもない？",
-   "en": ""
+   "en": "Isn't that part of why you're feeling down?"
   },
   {
    "id": "s2_196_23c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……別にいいけど",
-   "en": ""
+   "en": "...It's fine, though."
   },
   {
    "id": "s2_196_276",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……そうか",
-   "en": ""
+   "en": "Oh... I get it."
   },
   {
    "id": "s2_196_2a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "私のために……？",
-   "en": ""
+   "en": "For me...?"
   },
   {
    "id": "s2_196_2e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "What was that?"
   },
   {
    "id": "s2_196_308",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、ううんっ。　何でもない",
-   "en": ""
+   "en": "N-No! It's nothing."
   },
   {
    "id": "s2_196_356",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……",
-   "en": ""
+   "en": "Setsuna..."
   }
  ]
 }

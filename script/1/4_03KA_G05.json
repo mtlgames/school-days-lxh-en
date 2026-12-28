@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あるけど……",
-   "en": ""
+   "en": "I do, but..."
   },
   {
    "id": "s1_442_40",
    "speaker": "",
    "box": "sub",
    "jp": "多分、あの中庭だと思うけど……",
-   "en": ""
+   "en": "Probably that courtyard, I guess..."
   },
   {
    "id": "s1_442_92",
    "speaker": "刹那",
    "box": "sub",
    "jp": "会えない？",
-   "en": ""
+   "en": "You can't see her?"
   },
   {
    "id": "s1_442_c0",
    "speaker": "誠",
    "box": "log",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_442_d4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ケンカ？",
-   "en": ""
+   "en": "Did you two fight?"
   },
   {
    "id": "s1_442_fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "……関係ないだろ",
-   "en": ""
+   "en": "...It's none of your business."
   },
   {
    "id": "s1_442_136",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   }
  ]
 }

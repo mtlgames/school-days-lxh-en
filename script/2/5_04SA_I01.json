@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……行かない",
-   "en": ""
+   "en": "...I'm not going."
   },
   {
    "id": "s2_180_40",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_180_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "当日、具合が悪くなったとか言って行かなければいいか",
-   "en": ""
+   "en": "I could just tell them I got sick that[n]morning or something and stay home."
   },
   {
    "id": "s2_180_dc",
@@ -27,35 +27,35 @@
    "box": "sub",
    "jp": "チケットは泰介が持ってるんだし[n]丁度４人になるからいいよな",
    "whole": "チケットは泰介が持ってるんだし、丁度４人になるからいいよな",
-   "en": ""
+   "en": "Taisuke's got the tickets, and that'd leave[n]exactly four of them, so it should work out."
   },
   {
    "id": "s2_180_167",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_180_179",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介と、女の子３人か……",
-   "en": ""
+   "en": "Taisuke and three girls, huh...?"
   },
   {
    "id": "s2_180_1c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介、ウハウハだな",
-   "en": ""
+   "en": "Taisuke's gonna be in heaven."
   },
   {
    "id": "s2_180_1fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "……寝よう",
-   "en": ""
+   "en": "...Time for bed."
   }
  ]
 }

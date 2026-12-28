@@ -6,139 +6,139 @@
    "box": "sub",
    "jp": "ごめん。　せっかく楽しい後夜祭なのに[n]つまらないこと聞かせて",
    "whole": "ごめん。　せっかく楽しい後夜祭なのに、つまらないこと聞かせて",
-   "en": ""
+   "en": "Sorry to bore you with all this when[n]you're having fun at the after-party."
   },
   {
    "id": "s1_644_9f",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、ううん！",
-   "en": ""
+   "en": "N-No, it's okay!"
   },
   {
    "id": "s1_644_d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、帰る",
-   "en": ""
+   "en": "Well, I'm heading home."
   },
   {
    "id": "s1_644_fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "ね、ねえ",
-   "en": ""
+   "en": "H-Hey."
   },
   {
    "id": "s1_644_127",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_644_147",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、いていいかな？",
-   "en": ""
+   "en": "Can I stay?"
   },
   {
    "id": "s1_644_185",
    "speaker": "誠",
    "box": "sub",
    "jp": "いて……？",
-   "en": ""
+   "en": "Stay...?"
   },
   {
    "id": "s1_644_1b1",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の隣に",
-   "en": ""
+   "en": "By your side, Makoto."
   },
   {
    "id": "s1_644_1db",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_644_203",
    "speaker": "世界",
    "box": "sub",
    "jp": "また、誠の隣に行ってもいいのかな？",
-   "en": ""
+   "en": "Can I be by your side again, Makoto?"
   },
   {
    "id": "s1_644_261",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_644_273",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんの代わりでいいし……",
-   "en": ""
+   "en": "I don't mind if I'm just a stand-in for Katsura-san..."
   },
   {
    "id": "s1_644_2c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "s1_644_2f1",
    "speaker": "世界",
    "box": "sub",
    "jp": "いたいの。　隣に",
-   "en": ""
+   "en": "I want to be there. By your side."
   },
   {
    "id": "s1_644_32b",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_644_33d",
    "speaker": "世界",
    "box": "sub",
    "jp": "いていいでしょ",
-   "en": ""
+   "en": "You'll let me, right?"
   },
   {
    "id": "s1_644_373",
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_644_39b",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_644_3c1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あーあ",
-   "en": ""
+   "en": "Aw, man."
   },
   {
    "id": "s1_644_5e9",
    "box": "title",
    "jp": "4話｢学祭｣",
-   "en": ""
+   "en": "Episode 4: School Festival"
   }
  ]
 }

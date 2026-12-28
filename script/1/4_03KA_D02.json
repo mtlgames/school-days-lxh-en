@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_426_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "残念なのは？",
-   "en": ""
+   "en": "What were you disappointed about?"
   },
   {
    "id": "s1_426_54",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや。　何でもないよ",
-   "en": ""
+   "en": "Oh, uh, nothing."
   },
   {
    "id": "s1_426_9c",
@@ -50,56 +50,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_426_120",
    "speaker": "言葉",
    "box": "sub",
    "jp": "心がいたから……あんまりお話できなかったし",
-   "en": ""
+   "en": "With Kokoro there... we didn't get to talk much."
   },
   {
    "id": "s1_426_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、気にしなくていいって",
-   "en": ""
+   "en": "Like I said, don't worry about it."
   },
   {
    "id": "s1_426_1de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当にごめんなさい……[next]次に、誠くんが来るときには、絶対に入れないです",
-   "en": ""
+   "en": "I'm really sorry...[next]Next time you come over, Makoto-kun,[n]I won't let her in. I promise."
   },
   {
    "id": "s1_426_294",
    "speaker": "誠",
    "box": "sub",
    "jp": "何もそこまで……[next]あ",
-   "en": ""
+   "en": "You don't have to go that far...[next]Oh."
   },
   {
    "id": "s1_426_2e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_426_30a",
    "speaker": "誠",
    "box": "sub",
    "jp": "次も呼んでくれる？",
-   "en": ""
+   "en": "You'll invite me over again?"
   },
   {
    "id": "s1_426_346",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが来てくれるなら……私は、すごく嬉しいです",
-   "en": ""
+   "en": "If you'd like to come over, Makoto-kun... I'd be really happy."
   },
   {
    "id": "s1_426_3c0",
@@ -107,28 +107,28 @@
    "box": "sub",
    "jp": "だけど、そうなったら[n]今度こそ二人きりになっちゃうよ？",
    "whole": "だけど、そうなったら、今度こそ二人きりになっちゃうよ？",
-   "en": ""
+   "en": "But then we'd really be alone together this time, you know?"
   },
   {
    "id": "s1_426_443",
    "speaker": "言葉",
    "box": "sub",
    "jp": "なりますね。　心がいなければ、ちゃんとお話できます",
-   "en": ""
+   "en": "We would. Without Kokoro there,[n]we'll be able to have a nice talk."
   },
   {
    "id": "s1_426_4c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃなくて……それって、キスしてもいいってこと？",
-   "en": ""
+   "en": "That's not what I meant... Does that mean I can kiss you?"
   },
   {
    "id": "s1_426_539",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

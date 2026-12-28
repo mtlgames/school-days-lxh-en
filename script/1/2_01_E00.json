@@ -5,161 +5,161 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_47_26",
    "speaker": "世界",
    "box": "log",
    "jp": "いっただきまーす",
-   "en": ""
+   "en": "Thanks for the fooood!"
   },
   {
    "id": "s1_47_46",
    "speaker": "言葉",
    "box": "log",
    "jp": "頂きます",
-   "en": ""
+   "en": "Thanks for the food."
   },
   {
    "id": "s1_47_5e",
    "speaker": "誠",
    "box": "log",
    "jp": "もぐ……",
-   "en": ""
+   "en": "Munch..."
   },
   {
    "id": "s1_47_74",
    "speaker": "世界",
    "box": "sub",
    "jp": "あー。　また、頂きますも言わずに",
-   "en": ""
+   "en": "Hey! You started eating without saying thanks again!"
   },
   {
    "id": "s1_47_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだよ",
-   "en": ""
+   "en": "It's fine."
   },
   {
    "id": "s1_47_fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "良くない",
-   "en": ""
+   "en": "It's not fine."
   },
   {
    "id": "s1_47_124",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁいふぁい……いただきまふ",
-   "en": ""
+   "en": "Yeah, yeah... Fanks for the food."
   },
   {
    "id": "s1_47_174",
    "speaker": "世界",
    "box": "sub",
    "jp": "宜しい",
-   "en": ""
+   "en": "Very good."
   },
   {
    "id": "s1_47_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ったく……おっ。　世界の弁当、今日もうまそうだな",
-   "en": ""
+   "en": "Sheesh... Oh, your lunch looks good again today, Sekai."
   },
   {
    "id": "s1_47_212",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日は、お母さんが作ってくれたんだけどね",
-   "en": ""
+   "en": "Mom made it for me today, though."
   },
   {
    "id": "s1_47_27c",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、うまいな",
-   "en": ""
+   "en": "Then it's gotta be good."
   },
   {
    "id": "s1_47_2b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあって何よー",
-   "en": ""
+   "en": "What's that \"then\" supposed to mean?"
   },
   {
    "id": "s1_47_2ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "卵焼きいただき",
-   "en": ""
+   "en": "I'll take some of that omelet."
   },
   {
    "id": "s1_47_2ee_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは。　卵焼きいただき",
-   "en": ""
+   "en": "Haha. I'll take some of that omelet."
   },
   {
    "id": "s1_47_32a",
    "speaker": "世界",
    "box": "log",
    "jp": "あーっ！",
-   "en": ""
+   "en": "Hey!"
   },
   {
    "id": "s1_47_342",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう……しょうがないね。　桂さん、こんなヤツだよ",
-   "en": ""
+   "en": "Geez... You're hopeless. See what he's like, Katsura-san?"
   },
   {
    "id": "s1_47_3bc",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ……",
-   "en": ""
+   "en": "Hee hee..."
   },
   {
    "id": "s1_47_3d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっさいな。　もっと食うぞ",
-   "en": ""
+   "en": "Oh, shut up. I'll take some more."
   },
   {
    "id": "s1_47_422",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……伊藤くん",
-   "en": ""
+   "en": "Oh... Itou-kun."
   },
   {
    "id": "s1_47_458",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_47_47c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私のも、どうぞ",
-   "en": ""
+   "en": "Please, have some of mine, too."
   },
   {
    "id": "s1_47_4b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_47_4d6",
@@ -167,20 +167,20 @@
    "box": "sub",
    "jp": "クラブサンド。　駅前のベーカリーショップで[next]買ったものですけど……ここのパンって[next]天然酵母で毎日焼いてて、おいしいんですよ",
    "whole": "クラブサンド。　駅前のベーカリーショップで買ったものですけど……ここのパンって、天然酵母で毎日焼いてて、おいしいんですよ",
-   "en": ""
+   "en": "It's a club sandwich. I bought it at the bakery[next]by the station... They bake their bread[next]fresh every day with natural yeast. It's delicious."
   },
   {
    "id": "s1_47_606",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_47_ce3.0",
    "box": "choice",
    "jp": "いただきます",
-   "en": ""
+   "en": "Thanks for the food."
   }
  ]
 }

@@ -5,132 +5,132 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "さて",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s1_416_32",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　始めてくれ",
-   "en": ""
+   "en": "Yeah. Go ahead."
   },
   {
    "id": "s1_416_6e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "プリント出して",
-   "en": ""
+   "en": "Get your handout out."
   },
   {
    "id": "s1_416_a4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……で、長机の申請は生徒会に出して、搬出は倉庫",
-   "en": ""
+   "en": "...So, put in a request for long tables with[n]the student council. Pick them up in storage."
   },
   {
    "id": "s1_416_11a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ええと……",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "s1_416_146",
    "speaker": "刹那",
    "box": "sub",
    "jp": "その端の一覧",
-   "en": ""
+   "en": "The list on the side there."
   },
   {
    "id": "s1_416_178",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　コレか。　ううむ……",
-   "en": ""
+   "en": "Oh, this one. Hmm..."
   },
   {
    "id": "s1_416_1c8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だいたい、後はプリント持ち歩いていれば大丈夫",
-   "en": ""
+   "en": "For the rest, you should be fine[n]if you keep the handout with you."
   },
   {
    "id": "s1_416_23a",
    "speaker": "誠",
    "box": "sub",
    "jp": "わ、わかった",
-   "en": ""
+   "en": "G-Got it."
   },
   {
    "id": "s1_416_26a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、ご飯食べる",
-   "en": ""
+   "en": "Okay, I'm having lunch."
   },
   {
    "id": "s1_416_2a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　じゃあな",
-   "en": ""
+   "en": "Okay. See you."
   },
   {
    "id": "s1_416_2dc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "食べないの？",
-   "en": ""
+   "en": "Aren't you eating?"
   },
   {
    "id": "s1_416_30e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、食うけど",
-   "en": ""
+   "en": "Yeah, I am."
   },
   {
    "id": "s1_416_342",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、広げて",
-   "en": ""
+   "en": "Then get your lunch out."
   },
   {
    "id": "s1_416_374",
    "speaker": "誠",
    "box": "sub",
    "jp": "ここで、お前と食うのか？",
-   "en": ""
+   "en": "I'm eating here? With you?"
   },
   {
    "id": "s1_416_3bc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "他の人はもう食べ終わってる",
-   "en": ""
+   "en": "Everyone else is done eating."
   },
   {
    "id": "s1_416_40a",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは、そうだけどな……",
-   "en": ""
+   "en": "Well, yeah, I guess..."
   },
   {
    "id": "s1_416_b4b.0",
    "box": "choice",
    "jp": "一緒に食うか",
-   "en": "",
+   "en": "Let's eat together.",
    "dup": "s1_416_b4b"
   },
   {
    "id": "s1_416_b4b.1",
    "box": "choice",
    "jp": "食堂に行く",
-   "en": "",
+   "en": "Go to the cafeteria.",
    "dup": "s1_416_b4b"
   }
  ]

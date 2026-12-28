@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "調べてきたよー",
-   "en": ""
+   "en": "I got the scoop!"
   },
   {
    "id": "s1_552_10_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　調べてきたよー",
-   "en": ""
+   "en": "Hehe. I got the scoop!"
   },
   {
    "id": "s1_552_50",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もぉ。　いいのに",
-   "en": ""
+   "en": "Geez. You didn't have to."
   },
   {
    "id": "s1_552_8a",
@@ -27,35 +27,35 @@
    "box": "sub",
    "jp": "いいでしょ。　あのねえ、山県さんが[n]伊藤と同じ中学出身なんだって。　あ、と言っても[next]山県さんは中三のときに転校してきて[next]１年しか一緒じゃなかったから詳しく知らないって[n]言ってたんだけどね、でもねでもね……",
    "whole": "いいでしょ。　あのねえ、山県さんが、伊藤と同じ中学出身なんだって。　あ、と言っても。　山県さんは中三のときに転校してきて、１年しか一緒じゃなかったから詳しく知らないって言ってたんだけどね、でもねでもね……",
-   "en": ""
+   "en": "What's the harm? Guess what? Yamagata-san[n]went to the same middle school as Itou! Well...[next]Yamagata-san transferred there in her third year,[next]so she only knew him for a year and said she[n]didn't know much about him. But get this..."
   },
   {
    "id": "s1_552_25e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_552_280",
    "speaker": "世界",
    "box": "sub",
    "jp": "伊藤ってさ、なんだか結構いいヤツっぽいよ",
-   "en": ""
+   "en": "Itou actually sounds like a pretty nice guy."
   },
   {
    "id": "s1_552_280_log",
    "speaker": "世界",
    "box": "log",
    "jp": "伊藤ってさ、なんだか結構いいヤツっぽいよ。　えへへ",
-   "en": ""
+   "en": "Itou actually sounds like a pretty nice guy. Hehe."
   },
   {
    "id": "s1_552_2f4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_552_316",
@@ -63,98 +63,98 @@
    "box": "sub",
    "jp": "でもさ、見ず知らずの女の子を行きがかりで[n]助けるなんて、ちょっとしないよね[next]もしかしてさ",
    "whole": "でもさ、見ず知らずの女の子を行きがかりで助けるなんて、ちょっとしないよね。　もしかしてさ",
-   "en": ""
+   "en": "But most guys wouldn't just happen by and[n]stop to help a girl they don't even know, right?[next]Maybe..."
   },
   {
    "id": "s1_552_3f1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_552_413",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那のこと好きだったりしてー",
-   "en": ""
+   "en": "Maybe he likes you, Setsuna!"
   },
   {
    "id": "s1_552_465",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ぶっ。　そ、そんなわけない",
-   "en": ""
+   "en": "Pfft! N-no way."
   },
   {
    "id": "s1_552_4b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きは言い過ぎにしてもさ[n]気にはしたりしてるよね",
-   "en": ""
+   "en": "Okay, maybe \"likes you\" is a stretch,[n]but you must've caught his eye."
   },
   {
    "id": "s1_552_4b3_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　好きは言い過ぎにしてもさ、気にはしたりしてるよね",
-   "en": ""
+   "en": "Hahaha! Okay, maybe \"likes you\" is a stretch, but you must've caught his eye."
   },
   {
    "id": "s1_552_536",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そ、そんなことないよ",
-   "en": ""
+   "en": "N-no, I didn't."
   },
   {
    "id": "s1_552_578",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかなー",
-   "en": ""
+   "en": "You sure about that?"
   },
   {
    "id": "s1_552_5a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん。　だって……あれから一言も口聞いてないし",
-   "en": ""
+   "en": "Yeah. I mean... we haven't said a word to each other since."
   },
   {
    "id": "s1_552_61c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう？　でも、嫌いじゃないと思うけどなー",
-   "en": ""
+   "en": "Really? Well, I don't think he dislikes you."
   },
   {
    "id": "s1_552_686",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、しつこい",
-   "en": ""
+   "en": "Give it a rest, Sekai."
   },
   {
    "id": "s1_552_6bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "また、伊藤誠情報が入ったら[n]刹那にも教えてあげるね",
-   "en": ""
+   "en": "If I hear anything else about Makoto[n]Itou, I'll fill you in too, Setsuna."
   },
   {
    "id": "s1_552_6bc_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　また、伊藤誠情報が入ったら、刹那にも教えてあげるね",
-   "en": ""
+   "en": "Hahaha! If I hear anything else about Makoto Itou, I'll fill you in too, Setsuna."
   },
   {
    "id": "s1_552_743",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう",
-   "en": ""
+   "en": "Geez."
   }
  ]
 }

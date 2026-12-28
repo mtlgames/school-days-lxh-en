@@ -5,104 +5,104 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "してない",
-   "en": ""
+   "en": "No, I don't."
   },
   {
    "id": "s1_740_38",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そ、そうなんだ。　良かった……",
-   "en": ""
+   "en": "O-oh, good. That's a relief..."
   },
   {
    "id": "s1_740_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "良かった？",
-   "en": ""
+   "en": "A relief?"
   },
   {
    "id": "s1_740_ba",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ううん。　何でもないっ",
-   "en": ""
+   "en": "No, it's nothing!"
   },
   {
    "id": "s1_740_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　じゃあ、行くぜ",
-   "en": ""
+   "en": "Okay. Well, I'm gonna get going."
   },
   {
    "id": "s1_740_147",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_740_169",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_740_189",
    "speaker": "乙女",
    "box": "sub",
    "jp": "特に約束とかないんだったら……",
-   "en": ""
+   "en": "If you don't have any plans or anything..."
   },
   {
    "id": "s1_740_1df",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、ないって",
-   "en": ""
+   "en": "I told you, I don't."
   },
   {
    "id": "s1_740_217",
    "speaker": "乙女",
    "box": "sub",
    "jp": "後で、私と回らない？",
-   "en": ""
+   "en": "Wanna go around with me later?"
   },
   {
    "id": "s1_740_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "学祭を？",
-   "en": ""
+   "en": "Around the festival?"
   },
   {
    "id": "s1_740_281",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_740_2ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_740_5e7.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure.",
    "dup": "s1_740_5e7"
   },
   {
    "id": "s1_740_5e7.1",
    "box": "choice",
    "jp": "駄目だ",
-   "en": "",
+   "en": "I can't.",
    "dup": "s1_740_5e7"
   }
  ]

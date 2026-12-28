@@ -5,34 +5,34 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さん？",
-   "en": ""
+   "en": "Katsura-san?"
   },
   {
    "id": "s1_440_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_440_62",
    "speaker": "刹那",
    "box": "sub",
    "jp": "約束の相手",
-   "en": ""
+   "en": "Who you're meeting."
   },
   {
    "id": "s1_440_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_440_21e.0",
    "box": "choice",
    "jp": "違う",
-   "en": ""
+   "en": "No"
   }
  ]
 }

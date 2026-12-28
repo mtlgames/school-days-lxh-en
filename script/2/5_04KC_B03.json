@@ -228,14 +228,14 @@
    "id": "s2_102_c8a.0",
    "box": "choice",
    "jp": "綺麗だなって",
-   "en": "",
+   "en": "Just thinking how[n]pretty you are.",
    "dup": "s2_102_c8a"
   },
   {
    "id": "s2_102_c8a.1",
    "box": "choice",
    "jp": "言葉のこと……抱きしめたい",
-   "en": "",
+   "en": "Kotonoha... I[n]want to hold you.",
    "dup": "s2_102_c8a"
   }
  ]

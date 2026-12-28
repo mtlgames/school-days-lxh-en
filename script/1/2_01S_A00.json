@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、世界……",
-   "en": ""
+   "en": "Well, Sekai..."
   },
   {
    "id": "s1_178_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おい。　待てって",
-   "en": ""
+   "en": "H-Hey, wait up!"
   },
   {
    "id": "s1_178_84",
    "speaker": "世界",
    "box": "sub",
    "jp": "パス",
-   "en": ""
+   "en": "I'll pass."
   },
   {
    "id": "s1_178_a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼は一緒にって…",
-   "en": ""
+   "en": "I thought we'd have lunch together..."
   },
   {
    "id": "s1_178_de",
@@ -34,28 +34,28 @@
    "box": "sub",
    "jp": "よく考えたらさ[n]私、誠と桂さんをくっつけるのに夢中で[next]しばらく刹那や七海たちとお昼してなかったんだよね",
    "whole": "よく考えたらさ。　私、誠と桂さんをくっつけるのに夢中で、しばらく刹那や七海たちとお昼してなかったんだよね",
-   "en": ""
+   "en": "You know, I got so caught up in getting[n]you and Katsura-san together, Makoto...[next]I haven't had lunch with Setsuna and[n]Nanami and the others in a while."
   },
   {
    "id": "s1_178_1d7",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s1_178_203",
    "speaker": "世界",
    "box": "sub",
    "jp": "久々に、友情を取り戻さないと、ハブにされちゃう",
-   "en": ""
+   "en": "I'd better go rekindle those friendships[n]before they start leaving me out."
   },
   {
    "id": "s1_178_279",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_178_2a5",
@@ -63,14 +63,14 @@
    "box": "sub",
    "jp": "うん。　だから、お昼は二人で行ってきてよ[next]私も、友情をじーっくり堪能して[n]もう飽き飽きしてきたら[next]また３人で食べよって、誘うから",
    "whole": "うん。　だから、お昼は二人で行ってきてよ。　私も、友情をじーっくり堪能してもう飽き飽きしてきたら、また３人で食べよって、誘うから",
-   "en": ""
+   "en": "Yeah. So you two go ahead and have lunch together.[next]I'll take my sweet time enjoying the company[n]of my friends, and once I'm sick of it...[next]I'll ask you two if we can all have lunch together again."
   },
   {
    "id": "s1_178_3e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか",
-   "en": ""
+   "en": "O-Okay."
   },
   {
    "id": "s1_178_40e",
@@ -78,35 +78,35 @@
    "box": "sub",
    "jp": "うん。　覚悟しといてよー！[next]あ、そうだ。　コレは、二人にプレゼント",
    "whole": "うん。　覚悟しといてよー！　あ、そうだ。　コレは、二人にプレゼント",
-   "en": ""
+   "en": "Yep. You'd better be ready for me![next]Oh, right. Here's a little present for you two."
   },
   {
    "id": "s1_178_4be",
    "speaker": "誠",
    "box": "sub",
    "jp": "プレゼント？　なんだよ。　コレ",
-   "en": ""
+   "en": "A present? What is this?"
   },
   {
    "id": "s1_178_512",
    "speaker": "世界",
    "box": "sub",
    "jp": "見ての通り",
-   "en": ""
+   "en": "What's it look like?"
   },
   {
    "id": "s1_178_540",
    "speaker": "誠",
    "box": "sub",
    "jp": "……映画の割引券？",
-   "en": ""
+   "en": "...Movie coupons?"
   },
   {
    "id": "s1_178_57c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そそ",
-   "en": ""
+   "en": "Yep, yep."
   },
   {
    "id": "s1_178_59e",
@@ -114,7 +114,7 @@
    "box": "sub",
    "jp": "何の映画？　ラディッシュ・シアターとか[n]映画館の名前しか書いてない",
    "whole": "何の映画？　ラディッシュ・シアターとか、映画館の名前しか書いてない",
-   "en": ""
+   "en": "What movie? All it says here is Radish[n]Theater and a bunch of other theater names."
   },
   {
    "id": "s1_178_639",
@@ -122,14 +122,14 @@
    "box": "sub",
    "jp": "確かねえ、シルマリルなんとかって[n]ファンタジーっぽいヤツだったかな",
    "whole": "確かねえ、シルマリルなんとかって、ファンタジーっぽいヤツだったかな",
-   "en": ""
+   "en": "Let's see, I think it was some kind of fantasy[n]movie called Silmaril something or other."
   },
   {
    "id": "s1_178_6d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふーん",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s1_178_6fa",
@@ -137,56 +137,56 @@
    "box": "sub",
    "jp": "まあ、何にしても、この割引クーポンを持っていくと[n]２００円引きになるのさ",
    "whole": "まあ、何にしても、この割引クーポンを持っていくと、２００円引きになるのさ",
-   "en": ""
+   "en": "Anyway, take that coupon with you and you'll get 200 yen off."
   },
   {
    "id": "s1_178_7a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちぇ。　どうせなら、招待券くれ",
-   "en": ""
+   "en": "Aw, come on. Couldn't you have given me free passes?"
   },
   {
    "id": "s1_178_7f7",
    "speaker": "世界",
    "box": "sub",
    "jp": "招待券なんかあったら、自分で行きますー",
-   "en": ""
+   "en": "If I had free passes, I'd go see it myself!"
   },
   {
    "id": "s1_178_85d",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ。　それ",
-   "en": ""
+   "en": "Oh, come on."
   },
   {
    "id": "s1_178_895",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、購買行ってきまーす",
-   "en": ""
+   "en": "Well, I'm off to the school store!"
   },
   {
    "id": "s1_178_895_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　じゃ、購買行ってきまーす",
-   "en": ""
+   "en": "Ahaha. Well, I'm off to the school store!"
   },
   {
    "id": "s1_178_8e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "いってらっしゃい",
-   "en": ""
+   "en": "See you later."
   },
   {
    "id": "s1_178_921",
    "speaker": "世界",
    "box": "log",
    "jp": "んふふー",
-   "en": ""
+   "en": "Hee hee!"
   }
  ]
 }

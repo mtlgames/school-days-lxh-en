@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "それとも、まだ屋上で二人きりでいたかった？",
-   "en": ""
+   "en": "Or did you still want to be up on the roof, just the two of us?"
   },
   {
    "id": "s1_780_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "違うって",
-   "en": ""
+   "en": "That's not it."
   },
   {
    "id": "s1_780_a6",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "も～、そこで否定するかな普通[n]でも、うれしかったな",
    "whole": "も～、そこで否定するかな普通。　でも、うれしかったな",
-   "en": ""
+   "en": "Oh, come on! Who'd say no to that? I was happy, though."
   },
   {
    "id": "s1_780_125",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_780_145",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "あの服、大事にとっておくから[n]いい思い出になったし",
    "whole": "あの服、大事にとっておくから、いい思い出になったし",
-   "en": ""
+   "en": "I'm gonna take good care of that outfit.[n]I've got some good memories of it now."
   },
   {
    "id": "s1_780_1c2",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "内緒にしようか",
-   "en": ""
+   "en": "Should we keep it a secret?"
   },
   {
    "id": "s1_297_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_297_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱり、気まずいよ",
-   "en": ""
+   "en": "It's just too awkward."
   },
   {
    "id": "s1_297_ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "で、でもっ",
-   "en": ""
+   "en": "B-But..."
   },
   {
    "id": "s1_297_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉、絶対怒ると思う",
-   "en": ""
+   "en": "I'm sure Kotonoha's gonna get mad."
   },
   {
    "id": "s1_297_11c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだけど……内緒にしちゃいけないと思う",
-   "en": ""
+   "en": "I know, but... I don't think we should keep it a secret."
   },
   {
    "id": "s1_297_186",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、でもな……",
-   "en": ""
+   "en": "B-But, you know..."
   },
   {
    "id": "s1_297_2a8.0",
    "box": "choice",
    "jp": "そうだな……言うか",
-   "en": "",
+   "en": "You're right... I'll tell her.",
    "dup": "s1_297_2a8"
   },
   {
    "id": "s1_297_2a8.1",
    "box": "choice",
    "jp": "言いにくいよ",
-   "en": "",
+   "en": "It's hard to tell her.",
    "dup": "s1_297_2a8"
   }
  ]

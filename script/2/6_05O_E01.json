@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行けないよ",
-   "en": ""
+   "en": "I can't go."
   },
   {
    "id": "s2_655_3c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why not?"
   },
   {
    "id": "s2_655_6a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_655_7c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界は、伊藤のこと待ってる",
-   "en": ""
+   "en": "Sekai's waiting for you, Itou."
   },
   {
    "id": "s2_655_ca",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_655_dc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行って",
-   "en": ""
+   "en": "Go."
   },
   {
    "id": "s2_655_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_655_290.0",
    "box": "choice",
    "jp": "行く",
-   "en": "",
+   "en": "I'll go.",
    "dup": "s2_655_290"
   },
   {
    "id": "s2_655_290.1",
    "box": "choice",
    "jp": "行かない",
-   "en": "",
+   "en": "I'm not going.",
    "dup": "s2_655_290"
   }
  ]

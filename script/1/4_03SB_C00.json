@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_812_36",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_812_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ご、ごめんなさい",
-   "en": ""
+   "en": "I-I'm sorry."
   },
   {
    "id": "s1_812_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_812_aa",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Ah..."
   }
  ]
 }

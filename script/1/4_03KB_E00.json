@@ -5,21 +5,21 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前の彼女が誰だっていいんだ。　ただ、[n]俺は西園寺を誘うのに、お前に気兼ねしてたから",
-   "en": ""
+   "en": "I don't care who you're dating. I just felt[n]bad about asking Saionji out because of you."
   },
   {
    "id": "s1_587_cf",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_587_e1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "でも、西園寺とつきあってないって分かったら、[n]明日はちゃんと勇気出して誘えそうな気がしたからさ",
-   "en": ""
+   "en": "I figured if I knew you weren't dating Saionji,[n]I'd have the guts to ask her out tomorrow."
   },
   {
    "id": "s1_587_1b4",
@@ -50,7 +50,7 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "さて、明日は頑張るぞ。　まあ、見ててくれ",
-   "en": ""
+   "en": "All right, I'm gonna give it my best[n]shot tomorrow. Just watch me."
   },
   {
    "id": "s1_587_2c0",
@@ -64,7 +64,7 @@
    "id": "s1_587_3d3.0",
    "box": "choice",
    "jp": "待てよ",
-   "en": ""
+   "en": "Wait."
   }
  ]
 }

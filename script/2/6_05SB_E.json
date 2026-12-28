@@ -6,56 +6,56 @@
    "box": "sub",
    "jp": "はー……あのＣＤイイよね。[n]今度初回版も買っちゃおうかな",
    "whole": "はー……あのＣＤイイよね。　今度初回版も買っちゃおうかな",
-   "en": ""
+   "en": "Ahh... That CD's so good, isn't it?[n]Maybe I'll get the first pressing too."
   },
   {
    "id": "s2_742_97",
    "speaker": "世界",
    "box": "sub",
    "jp": "初回版って、曲は同じなんでしょ",
-   "en": ""
+   "en": "But the songs are the same on the first pressing, right?"
   },
   {
    "id": "s2_742_ed",
    "speaker": "光",
    "box": "sub",
    "jp": "そうだけど、ライナーとか違うし",
-   "en": ""
+   "en": "Yeah, but the liner notes and stuff are different."
   },
   {
    "id": "s2_742_141",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうもの？",
-   "en": ""
+   "en": "That makes a difference?"
   },
   {
    "id": "s2_742_177",
    "speaker": "光",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s2_742_197",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふーん",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s2_742_1bd",
    "speaker": "光",
    "box": "sub",
    "jp": "ピュアバーガー寄ってかなくて、良かった？",
-   "en": ""
+   "en": "You sure you didn't want to stop at Pure Burger?"
   },
   {
    "id": "s2_742_225",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_742_253",
@@ -63,49 +63,49 @@
    "box": "sub",
    "jp": "だって、最近世界行ってないし。[n]世界も、ライチシェイクの良さを知るべきだと思うな",
    "whole": "だって、最近世界行ってないし。　世界も、ライチシェイクの良さを知るべきだと思うな",
-   "en": ""
+   "en": "You haven't been lately, Sekai. You should find[n]out how good those lychee shakes are too."
   },
   {
    "id": "s2_742_30a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなの……あっ",
-   "en": ""
+   "en": "Oh, I don't... Ah!"
   },
   {
    "id": "s2_742_344",
    "speaker": "光",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s2_742_374",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん…",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_742_39e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、あのさっ。　やっぱ、私、シェイク飲んでみようかな",
-   "en": ""
+   "en": "H-Hey, you know what? Maybe I will try that shake after all."
   },
   {
    "id": "s2_742_420",
    "speaker": "光",
    "box": "sub",
    "jp": "ホント？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_742_448",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから、戻ろ？",
-   "en": ""
+   "en": "Yeah. So let's go back, okay?"
   },
   {
    "id": "s2_742_48e",
@@ -113,21 +113,21 @@
    "box": "sub",
    "jp": "え？　模手原坂下駅前のピュアバーガーでもいいよ。[n]途中下車するし",
    "whole": "え？　模手原坂下駅前のピュアバーガーでもいいよ。　途中下車するし",
-   "en": ""
+   "en": "Huh? We could get off at Motehara-Sakashita[n]and go to the Pure Burger by the station."
   },
   {
    "id": "s2_742_525",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの。　戻ろ",
-   "en": ""
+   "en": "That's okay. Let's go back."
   },
   {
    "id": "s2_742_55b",
    "speaker": "光",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

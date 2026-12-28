@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あんなヤツ知らない",
-   "en": ""
+   "en": "Oh, forget her."
   },
   {
    "id": "s1_50_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s1_50_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のヤツ、もう行かないって意地張りやがって……[next]急に、変なんだよ",
-   "en": ""
+   "en": "Sekai's being so damn stubborn about not coming anymore...[next]She's acting weird all of a sudden."
   },
   {
    "id": "s1_50_126",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんが……",
-   "en": ""
+   "en": "Saionji-san is...?"
   },
   {
    "id": "s1_50_160",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "変に気を遣いすぎなんだよ[n]世界が居た方が楽しいに決まってるのにな",
    "whole": "変に気を遣いすぎなんだよ。　世界が居た方が楽しいに決まってるのにな",
-   "en": ""
+   "en": "She's trying way too hard to be considerate.[n]Of course it's more fun with Sekai around."
   },
   {
    "id": "s1_50_1f9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "Yes, it is."
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_274_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "な、なんてねー！",
-   "en": ""
+   "en": "J-just kidding!"
   },
   {
    "id": "s1_274_5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_274_84",
@@ -27,49 +27,49 @@
    "box": "sub",
    "jp": "やだなー。　何、うろたえてんの[n]冗談に決まってるでしょ",
    "whole": "やだなー。　何、うろたえてんの。　冗談に決まってるでしょ",
-   "en": ""
+   "en": "Oh, come on. What are you getting so[n]flustered for? Of course I was kidding."
   },
   {
    "id": "s1_274_10b",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……はは。　そうなのか。　俺、てっきり……",
-   "en": ""
+   "en": "Oh... Haha. You were? I thought for sure..."
   },
   {
    "id": "s1_274_17b",
    "speaker": "世界",
    "box": "sub",
    "jp": "当たり前でしょー。　もー、やだなあ",
-   "en": ""
+   "en": "Of course I was! Geez, come on."
   },
   {
    "id": "s1_274_1d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよなあ",
-   "en": ""
+   "en": "Yeah, of course."
   },
   {
    "id": "s1_274_1d9_log",
    "speaker": "誠",
    "box": "log",
    "jp": "そうだよなあ。　はは……",
-   "en": ""
+   "en": "Yeah, of course. Haha..."
   },
   {
    "id": "s1_274_215",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_274_215_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あははは……はぁ",
-   "en": ""
+   "en": "Ahahaha... Haah..."
   }
  ]
 }

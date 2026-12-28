@@ -45,14 +45,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_767_14e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは……[n]西園寺さんが思ってるような人じゃないですっ……[next]本当は、私のこと好きなんですっ……",
-   "en": ""
+   "en": "Makoto-kun... isn't the kind of[n]person you think he is, Saionji-san...[next]I'm the one he really likes...!"
   },
   {
    "id": "s2_767_235",
@@ -60,35 +60,35 @@
    "box": "sub",
    "jp": "ただ、ちょっと何か間違って[n]西園寺さんのこと好きって言っちゃって……",
    "whole": "ただ、ちょっと何か間違って、西園寺さんのこと好きって言っちゃって……",
-   "en": ""
+   "en": "He just got a little mixed up somehow[n]and said he liked you, Saionji-san..."
   },
   {
    "id": "s2_767_2d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……",
-   "en": ""
+   "en": "Katsura-san..."
   },
   {
    "id": "s2_767_304",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、西園寺さんが誠くんのこといいかもって[n]思っちゃったかもしれないですけど……[next]でも、誠くん、私の彼氏なんですっ！",
-   "en": ""
+   "en": "And maybe that got you thinking you[n]might like Makoto-kun too, Saionji-san...[next]But Makoto-kun is my boyfriend!"
   },
   {
    "id": "s2_767_417",
    "speaker": "世界",
    "box": "sub",
    "jp": "私ね……ずっと誠のこと好きだった",
-   "en": ""
+   "en": "You know... I've liked Makoto all along."
   },
   {
    "id": "s2_767_471",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_767_497",
@@ -96,21 +96,21 @@
    "box": "sub",
    "jp": "だけど……私、誠が桂さんのこと好きだと思って[next]桂さんとつき合わせようとして……[n]誠に迷惑ばっかりかけてた",
    "whole": "だけど……私、誠が桂さんのこと好きだと思って、桂さんとつき合わせようとして……誠に迷惑ばっかりかけてた",
-   "en": ""
+   "en": "But... I thought Makoto liked you, Katsura-san.[next]So I tried to get him to go out with you,[n]Katsura-san... and only made trouble for Makoto."
   },
   {
    "id": "s2_767_590",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん……何言って……",
-   "en": ""
+   "en": "Saionji-san... What are you saying...?"
   },
   {
    "id": "s2_767_5de",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、最初から私のこと好きって言ってくれてたのに[n]……素直になれなくて",
-   "en": ""
+   "en": "Makoto told me he liked me right from the[n]start... but I couldn't be honest with him."
   },
   {
    "id": "s2_767_681",
@@ -118,35 +118,35 @@
    "box": "sub",
    "jp": "嘘ですよ……西園寺さん、今更何言ってるんですか？[next]私と誠くんが似合ってるって言ったじゃないですか[n]……ヘンですよ。　今日の西園寺さん",
    "whole": "嘘ですよ……西園寺さん、今更何言ってるんですか？　私と誠くんが似合ってるって言ったじゃないですか……ヘンですよ。　今日の西園寺さん",
-   "en": ""
+   "en": "That's a lie... Why are you saying this now, Saionji-san?[next]You said Makoto-kun and I made a good couple...[n]You're acting strange today, Saionji-san."
   },
   {
    "id": "s2_767_7b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ずっとヘンだったの。　私",
-   "en": ""
+   "en": "I've been acting strange all along."
   },
   {
    "id": "s2_767_7fc",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_767_810",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、もう素直になる。　私、誠のことが好き",
-   "en": ""
+   "en": "But I'm gonna be honest now. I like Makoto."
   },
   {
    "id": "s2_767_87e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_767_8a8",
@@ -154,91 +154,91 @@
    "box": "sub",
    "jp": "桂さんには、本当に申し訳のないことをしちゃったし[n]どれだけ謝っても許して貰えるとは思ってないけど[next]……ごめんなさい",
    "whole": "桂さんには、本当に申し訳のないことをしちゃったし、どれだけ謝っても許して貰えるとは思ってないけど……ごめんなさい",
-   "en": ""
+   "en": "I did something awful to you, Katsura-san. I don't[n]expect you to forgive me, however much I apologize...[next]...I'm sorry."
   },
   {
    "id": "s2_767_9b5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いやです……そんなの……",
-   "en": ""
+   "en": "No... I don't want that..."
   },
   {
    "id": "s2_767_9ff",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、誠とつき合います",
-   "en": ""
+   "en": "I'm going to go out with Makoto."
   },
   {
    "id": "s2_767_a41",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だめです……だめですよ……",
-   "en": ""
+   "en": "You can't... You can't do that..."
   },
   {
    "id": "s2_767_a8f",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のこと、諦めて下さい",
-   "en": ""
+   "en": "Please give up on Makoto."
   },
   {
    "id": "s2_767_ad5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_767_aff",
    "speaker": "世界",
    "box": "sub",
    "jp": "お願い",
-   "en": ""
+   "en": "Please."
   },
   {
    "id": "s2_767_b25",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌ぁっ！！",
-   "en": ""
+   "en": "No!!"
   },
   {
    "id": "s2_767_b53",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_767_b67",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁっ……はぁっ……",
-   "en": ""
+   "en": "Hah... Hah..."
   },
   {
    "id": "s2_767_ba9",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_767_be3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌ぁぁぁーーーーっ！",
-   "en": ""
+   "en": "Noooooooo!"
   },
   {
    "id": "s2_767_c25",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

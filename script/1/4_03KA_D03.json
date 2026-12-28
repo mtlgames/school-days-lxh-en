@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "なんてね",
-   "en": ""
+   "en": "Just kidding."
   },
   {
    "id": "s1_427_38",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_427_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　冗談。　もう言わない",
-   "en": ""
+   "en": "Sorry. I was kidding. I won't say it again."
   },
   {
    "id": "s1_427_a0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……いえ",
-   "en": ""
+   "en": "...No, it's all right."
   },
   {
    "id": "s1_427_ca",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   },
   {
    "id": "s1_427_e0",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_92_31",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_92_57",
    "speaker": "誠",
    "box": "sub",
    "jp": "…言葉",
-   "en": ""
+   "en": "...Kotonoha."
   },
   {
    "id": "s2_92_7b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "メールっ……",
-   "en": ""
+   "en": "A text...!"
   },
   {
    "id": "s2_92_ad",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_92_bf",
@@ -41,28 +41,28 @@
    "box": "sub",
    "jp": "メール送ろうと思ったんですけどっ…[n]おかしいんですよ。　私の携帯。[next]誠くんに送ろうとしたら、うまくいかなくて……[n]壊れちゃったのかも。　えへへ",
    "whole": "メール送ろうと思ったんですけどっ…おかしいんですよ。　私の携帯。　誠くんに送ろうとしたら、うまくいかなくて……壊れちゃったのかも。　えへへ",
-   "en": ""
+   "en": "I was going to send you a text, but...[n]There's something wrong with my phone.[next]I tried to text you, Makoto-kun, but it[n]wouldn't go through... Maybe it's broken. Hehe."
   },
   {
    "id": "s2_92_201",
    "speaker": "誠",
    "box": "sub",
    "jp": "…壊れてないよ",
-   "en": ""
+   "en": "...It's not broken."
   },
   {
    "id": "s2_92_235",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_92_25b",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が、着信拒…",
-   "en": ""
+   "en": "I blocked your—"
   },
   {
    "id": "s2_92_28f",
@@ -70,77 +70,77 @@
    "box": "sub",
    "jp": "壊れちゃってますよ。　絶対。[n]だって、今朝まではちゃんと送れてたんだし。[next]あれ？　おかしいなぁ……",
    "whole": "壊れちゃってますよ。　絶対。　だって、今朝まではちゃんと送れてたんだし。　あれ？　おかしいなぁ……",
-   "en": ""
+   "en": "It's broken. I'm sure of it. I mean, I could[n]send texts just fine until this morning.[next]Huh? That's strange..."
   },
   {
    "id": "s2_92_37e",
    "speaker": "誠",
    "box": "sub",
    "jp": "…もういいだろ",
-   "en": ""
+   "en": "...That's enough, okay?"
   },
   {
    "id": "s2_92_3b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいって？",
-   "en": ""
+   "en": "What do you mean, enough?"
   },
   {
    "id": "s2_92_3e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう好きじゃないんだ",
-   "en": ""
+   "en": "I don't love you anymore."
   },
   {
    "id": "s2_92_420",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_92_44a",
    "speaker": "誠",
    "box": "sub",
    "jp": "別れよう",
-   "en": ""
+   "en": "Let's break up."
   },
   {
    "id": "s2_92_472",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌ぁ……",
-   "en": ""
+   "en": "Nooo..."
   },
   {
    "id": "s2_92_49c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_92_4ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌です……っ！　私っ！　誠くんがっ！",
-   "en": ""
+   "en": "I don't want to...! I...! Makoto-kun, I—!"
   },
   {
    "id": "s2_92_510",
    "speaker": "誠",
    "box": "sub",
    "jp": "さよなら",
-   "en": ""
+   "en": "Goodbye."
   },
   {
    "id": "s2_92_538",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌ぁぁ……っ",
-   "en": ""
+   "en": "Nooooo...!"
   }
  ]
 }

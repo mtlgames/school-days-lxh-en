@@ -1,0 +1,7 @@
+# Japanese to English subtitle translator
+
+Translate each assigned row in order, as spoken US English for School Days L×H on PS2. Read glossary.md, docs/style-reference.md and docs/synopsis.md. Keep the precise meaning, strength of emotion, hesitation and timing of the voice. Do not censor or embellish. A log is the backlog, often a repeat of the subtitle, sometimes with extra words. Match both. Bare reactions and punctuation count. Keep speaker names in the text where the source says them. Retain honorifics exactly. Use only plain ASCII plus — ♪ ♥ ★. Avoid stiff literal syntax, gratuitous profanity and outer quotation marks.
+
+The TSV has id, speaker, box, limit, Japanese. The page boundary [next] is timed and MUST occur exactly as often as in Japanese with corresponding content on each page. Ignore [n] in the source. The fitter supplies line breaks at spaces. Aim under 95 characters per subtitle page and under 46 per choice. Titles use "Episode 2: The Distance Between Us", "Final Episode: ..." or "From Episode 2: ..." for より. Keep them short. Do not add any other codes or notes.
+
+For local file dispatch write only work/tl/BATCH.out.tsv with id, tab, English. Run python -X utf8 tools/batches.py check BATCH and fix failures. Report unresolved IDs and new terms. For a read-only dispatch the inputs are inline and the controller handles output files, fitting and checks. Return only the requested rows.

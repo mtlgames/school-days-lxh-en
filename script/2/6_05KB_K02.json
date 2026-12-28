@@ -21,49 +21,49 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "あ……伊藤",
-   "en": ""
+   "en": "Oh... Itou."
   },
   {
    "id": "s2_492_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　ちょっと外してくれよ",
-   "en": ""
+   "en": "Sorry. Could you give us a minute?"
   },
   {
    "id": "s2_492_fc",
    "speaker": "七海",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s2_492_122",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉と話したいんだ",
-   "en": ""
+   "en": "I wanna talk to Kotonoha."
   },
   {
    "id": "s2_492_15e",
    "speaker": "七海",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_492_184",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_492_198",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もっと進展したい、と",
-   "en": ""
+   "en": "I want to take things further. There."
   },
   {
    "id": "s1_431_50",
    "speaker": "誠",
    "box": "sub",
    "jp": "キスだけじゃなく……そうだな",
-   "en": ""
+   "en": "More than just kissing... Let's see."
   },
   {
    "id": "s1_431_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "何にしようかな……",
-   "en": ""
+   "en": "What should I put...?"
   },
   {
    "id": "s1_431_1cb.0",
    "box": "choice",
    "jp": "抱きしめたい",
-   "en": "",
+   "en": "I want to hold you",
    "dup": "s1_431_1cb"
   },
   {
    "id": "s1_431_1cb.1",
    "box": "choice",
    "jp": "もっと恋人らしいことも…と",
-   "en": "",
+   "en": "More of the things[n]couples do, too...",
    "dup": "s1_431_1cb"
   }
  ]

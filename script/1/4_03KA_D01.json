@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "心ちゃんが邪魔だったかな",
-   "en": ""
+   "en": "I guess it's that Kokoro-chan got in the way."
   },
   {
    "id": "s1_425_58",
@@ -13,35 +13,35 @@
    "box": "sub",
    "jp": "ごめんなさい……[next]次はもう部屋に来ないように、言っておきますから[next]次は二人きりで……",
    "whole": "ごめんなさい……次はもう部屋に来ないように、言っておきますから。　次は二人きりで……",
-   "en": ""
+   "en": "I'm sorry...[next]I'll tell her to stay out of my room next time.[next]Next time, it'll be just the two of us..."
   },
   {
    "id": "s1_425_13e",
    "speaker": "誠",
    "box": "sub",
    "jp": "二人きりで？",
-   "en": ""
+   "en": "Just the two of us?"
   },
   {
    "id": "s1_425_16e",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_425_184",
    "speaker": "誠",
    "box": "sub",
    "jp": "キスしていいってこと？",
-   "en": ""
+   "en": "Does that mean I can kiss you?"
   },
   {
    "id": "s1_425_1c8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……それは……何というか……",
-   "en": ""
+   "en": "Um, well... That's... How should I put it..."
   }
  ]
 }

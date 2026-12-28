@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_854_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_854_56",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠。　待っててくれた？　私もこれから休け……",
-   "en": ""
+   "en": "Makoto. Were you waiting for me?[n]I'm just about to go on my br—"
   },
   {
    "id": "s1_854_c8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　西園寺さん",
-   "en": ""
+   "en": "Oh, Saionji-san."
   },
   {
    "id": "s1_854_102",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂……さん",
-   "en": ""
+   "en": "Katsura...-san."
   },
   {
    "id": "s1_854_130",
@@ -41,56 +41,56 @@
    "box": "sub",
    "jp": "３組すごいですね。[next]注文が追いつかないぐらい大盛況だそうですよ",
    "whole": "３組すごいですね。　注文が追いつかないぐらい大盛況だそうですよ",
-   "en": ""
+   "en": "Class 3's doing so well![next]I hear you're so popular you can[n]barely keep up with the orders."
   },
   {
    "id": "s1_854_1d8",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-yeah..."
   },
   {
    "id": "s1_854_20a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それ、追加の買い出しですか？",
-   "en": ""
+   "en": "Did you go out for more supplies?"
   },
   {
    "id": "s1_854_25c",
    "speaker": "世界",
    "box": "sub",
    "jp": "まあね",
-   "en": ""
+   "en": "Yeah, pretty much."
   },
   {
    "id": "s1_854_282",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大変ですね",
-   "en": ""
+   "en": "That must be a lot of work."
   },
   {
    "id": "s1_854_2b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうね",
-   "en": ""
+   "en": "Yeah, it is."
   },
   {
    "id": "s1_854_2d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私たちも、ちょっとお茶しようかって[n]寄ってみたんですけど、忙しそうだから、[next]これから他を回るところなんですよ",
-   "en": ""
+   "en": "We stopped by for some tea, too, but you looked so busy...[next]so we're just heading off to look around somewhere else."
   },
   {
    "id": "s1_854_3d5",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s1_854_40b",
@@ -113,42 +113,42 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "それじゃ、西園寺さん。　頑張って下さいね",
-   "en": ""
+   "en": "Well, good luck, Saionji-san."
   },
   {
    "id": "s1_854_4a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah."
   },
   {
    "id": "s1_854_4d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_854_4fb",
    "speaker": "世界",
    "box": "sub",
    "jp": "いってらっしゃい",
-   "en": ""
+   "en": "Have fun."
   },
   {
    "id": "s1_854_4fb_log",
    "speaker": "世界",
    "box": "log",
    "jp": "はは。　いってらっしゃい",
-   "en": ""
+   "en": "Ha ha. Have fun."
   },
   {
    "id": "s1_854_53d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "We will!"
   }
  ]
 }

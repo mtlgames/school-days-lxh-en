@@ -21,91 +21,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ。　世界",
-   "en": ""
+   "en": "Hey, Sekai."
   },
   {
    "id": "s2_175_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_175_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼、空く？",
-   "en": ""
+   "en": "You free at lunch?"
   },
   {
    "id": "s2_175_e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "何で？　ご飯一緒に食べる？",
-   "en": ""
+   "en": "Why? Wanna eat together?"
   },
   {
    "id": "s2_175_12e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　まあ、そういうことなんだけど……",
-   "en": ""
+   "en": "Yeah. Well, that's the idea, but..."
   },
   {
    "id": "s2_175_196",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s2_175_1c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が、世界や泰介たちと一緒に食べないかって",
-   "en": ""
+   "en": "Kotonoha was wondering if we could have[n]lunch with you, Taisuke and the others, Sekai."
   },
   {
    "id": "s2_175_238",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_175_25a",
    "speaker": "誠",
    "box": "sub",
    "jp": "…駄目かな",
-   "en": ""
+   "en": "...Would that be okay?"
   },
   {
    "id": "s2_175_286",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は、駄目じゃないけど……",
-   "en": ""
+   "en": "It's fine with me, but..."
   },
   {
    "id": "s2_175_2d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介も、いいって言うだろ。　黒田が駄目？",
-   "en": ""
+   "en": "I'm sure Taisuke'll be fine with it too. Is Kuroda busy?"
   },
   {
    "id": "s2_175_33c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうじゃなくて……[n]昨日の夜、光が澤永に電話したんだって",
-   "en": ""
+   "en": "It's not that... Hikari told me she called Sawanaga last night."
   },
   {
    "id": "s2_175_3c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_175_3ef",
@@ -113,7 +113,7 @@
    "box": "sub",
    "jp": "プール楽しかったね、とか無理矢理話題[n]続けていくうちに、なんとか盛り上がって[next]今日は一緒に学食行く約束したって、はしゃいでた",
    "whole": "プール楽しかったね、とか無理矢理話題続けていくうちに、なんとか盛り上がって、今日は一緒に学食行く約束したって、はしゃいでた",
-   "en": ""
+   "en": "She kept fishing for things to say, like how[n]fun the pool was, and they finally got talking.[next]She was so excited they made plans[n]to go to the cafeteria together today."
   }
  ]
 }

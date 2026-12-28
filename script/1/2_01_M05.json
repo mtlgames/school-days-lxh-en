@@ -5,77 +5,77 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……誠",
-   "en": ""
+   "en": "...Makoto."
   },
   {
    "id": "s1_94_36",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、帰るね",
-   "en": ""
+   "en": "I'm going home now."
   },
   {
    "id": "s1_94_64",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_94_78",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ",
-   "en": ""
+   "en": "Hey, you know..."
   },
   {
    "id": "s1_94_9e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_94_b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんも、同じかもしれないよ",
-   "en": ""
+   "en": "Katsura-san might feel the same way."
   },
   {
    "id": "s1_94_102",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_94_116",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠と同じで、どう接していいか判らなくて……[n]戸惑ってるのかも",
-   "en": ""
+   "en": "Maybe she's just as lost as you are, Makoto...[n]She doesn't know how to act around you."
   },
   {
    "id": "s1_94_1a5",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_94_1b9",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、また明日",
-   "en": ""
+   "en": "Well, see you tomorrow."
   },
   {
    "id": "s1_94_1ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂も……同じ……？",
-   "en": ""
+   "en": "Katsura feels... the same way...?"
   }
  ]
 }

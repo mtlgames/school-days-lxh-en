@@ -5,84 +5,84 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_22",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤？",
-   "en": ""
+   "en": "Itou?"
   },
   {
    "id": "s1_860_48",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま、いいか。　直接聞けば",
-   "en": ""
+   "en": "Oh, well. I'll just ask her myself."
   },
   {
    "id": "s1_860_90",
    "speaker": "七海",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_860_be",
    "speaker": "誠",
    "box": "sub",
    "jp": "んじゃな",
-   "en": ""
+   "en": "See ya."
   },
   {
    "id": "s1_860_e6",
    "speaker": "七海",
    "box": "sub",
    "jp": "あっ。　待ってよ。　伊藤！",
-   "en": ""
+   "en": "Hey, wait! Itou!"
   },
   {
    "id": "s1_860_134",
    "speaker": "誠",
    "box": "sub",
    "jp": "いた……",
-   "en": ""
+   "en": "There she is..."
   },
   {
    "id": "s1_860_15c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_860_17c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s1_860_1aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "何で、また受付やってんの",
-   "en": ""
+   "en": "How come you're working the front desk again?"
   },
   {
    "id": "s1_860_1f2",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_206",
    "speaker": "誠",
    "box": "sub",
    "jp": "さっきのやつら、逃げたのか？",
-   "en": ""
+   "en": "Did those girls from earlier take off?"
   },
   {
    "id": "s1_860_256",
@@ -90,133 +90,133 @@
    "box": "sub",
    "jp": "自分で引き受けたわけじゃないだろ。[n]押しつけられたのか？",
    "whole": "自分で引き受けたわけじゃないだろ。　押しつけられたのか？",
-   "en": ""
+   "en": "You didn't volunteer for this, did[n]you? Did they dump it on you?"
   },
   {
    "id": "s1_860_2dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "違います……自分で引き受けました",
-   "en": ""
+   "en": "No... I volunteered."
   },
   {
    "id": "s1_860_337",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな嘘……っ",
-   "en": ""
+   "en": "Come on, that's a lie—!"
   },
   {
    "id": "s1_860_36b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘じゃ……ないです",
-   "en": ""
+   "en": "I'm not... lying."
   },
   {
    "id": "s1_860_3a9",
    "speaker": "誠",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_860_3c9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘じゃないです",
-   "en": ""
+   "en": "I'm not lying."
   },
   {
    "id": "s1_860_3ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして……",
-   "en": ""
+   "en": "Then why...?"
   },
   {
    "id": "s1_860_42f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……迷惑かけちゃうから……",
-   "en": ""
+   "en": "Because I'd... just be a bother..."
   },
   {
    "id": "s1_860_481",
    "speaker": "誠",
    "box": "sub",
    "jp": "迷惑？",
-   "en": ""
+   "en": "A bother?"
   },
   {
    "id": "s1_860_4a6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……何でもないです",
-   "en": ""
+   "en": "...It's nothing."
   },
   {
    "id": "s1_860_4e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "何言ってんだよ。　迷惑って誰にかけるの？",
-   "en": ""
+   "en": "What are you talking about? Who would you be bothering?"
   },
   {
    "id": "s1_860_54c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんに……",
-   "en": ""
+   "en": "You, Makoto-kun..."
   },
   {
    "id": "s1_860_57e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺！？　俺は別に迷惑なんてしてないよ！",
-   "en": ""
+   "en": "Me?! You're not bothering me at all!"
   },
   {
    "id": "s1_860_5e2",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_5f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちのクラスで、何か言われた？",
-   "en": ""
+   "en": "Did somebody in my class say something to you?"
   },
   {
    "id": "s1_860_64a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_65e",
    "speaker": "誠",
    "box": "sub",
    "jp": "教えて",
-   "en": ""
+   "en": "Tell me."
   },
   {
    "id": "s1_860_683",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……言ったら、甘露寺さんが",
-   "en": ""
+   "en": "...If I tell you, Kanroji-san will..."
   },
   {
    "id": "s1_860_6d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘露寺が、何て言ったんだよ",
-   "en": ""
+   "en": "What did Kanroji say to you?"
   },
   {
    "id": "s1_860_71d",
@@ -239,168 +239,168 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くんに近づくなって",
-   "en": ""
+   "en": "...She told me to stay away from you, Makoto-kun."
   },
   {
    "id": "s1_860_79f",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ？　なんであいつ……",
-   "en": ""
+   "en": "What? Why would she..."
   },
   {
    "id": "s1_860_7e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは、別の女の子と[n]学祭を回るから、近づくなって……",
-   "en": ""
+   "en": "She said to stay away because you're going around[n]the festival with another girl, Makoto-kun..."
   },
   {
    "id": "s1_860_86e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな予定ないって。　気にするなよ",
-   "en": ""
+   "en": "I don't have any plans like that. Don't worry about it."
   },
   {
    "id": "s1_860_8ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、迷惑してるんだから……気づけって……",
-   "en": ""
+   "en": "She said I should take a hint... That[n]I'm bothering you, Makoto-kun..."
   },
   {
    "id": "s1_860_93c",
    "speaker": "誠",
    "box": "sub",
    "jp": "してないって",
-   "en": ""
+   "en": "I'm telling you, you're not."
   },
   {
    "id": "s1_860_96c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……そういうのニブくて……ごめんなさい……",
-   "en": ""
+   "en": "I'm... slow to pick up on things like that... I'm sorry..."
   },
   {
    "id": "s1_860_9de",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから！　聞いてくれって！",
-   "en": ""
+   "en": "Come on! Listen to me!"
   },
   {
    "id": "s1_860_a2a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_a3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、迷惑してないよ",
-   "en": ""
+   "en": "You're not bothering me."
   },
   {
    "id": "s1_860_a7e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_a92",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺の言葉と、甘露寺の言葉。　どっちを信じる？",
-   "en": ""
+   "en": "Whose word are you gonna take? Mine or Kanroji's?"
   },
   {
    "id": "s1_860_b02",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くんのことば……",
-   "en": ""
+   "en": "...Yours, Makoto-kun..."
   },
   {
    "id": "s1_860_b48",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "s1_860_b68",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……信じたいです",
-   "en": ""
+   "en": "...I want to believe you."
   },
   {
    "id": "s1_860_ba2",
    "speaker": "誠",
    "box": "sub",
    "jp": "信じていいよ",
-   "en": ""
+   "en": "You can believe me."
   },
   {
    "id": "s1_860_bd2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントですか……？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "s1_860_c10",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_860_c30",
    "speaker": "見知らぬ男",
    "box": "sub",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Whew..."
   },
   {
    "id": "s1_860_c60",
    "speaker": "来実",
    "box": "sub",
    "jp": "もぉ。　待ってよぅ",
-   "en": ""
+   "en": "Oh, come on. Wait up!"
   },
   {
    "id": "s1_860_c9e",
    "speaker": "来実",
    "box": "sub",
    "jp": "あ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_860_cbc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ど、ども",
-   "en": ""
+   "en": "H-Hi."
   },
   {
    "id": "s1_860_ce6",
    "speaker": "来実",
    "box": "sub",
    "jp": "何？　次は、桂なの？",
-   "en": ""
+   "en": "What? You're up next, Katsura?"
   },
   {
    "id": "s1_860_d28",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_860_d52",
@@ -408,189 +408,189 @@
    "box": "sub",
    "jp": "ま、いっか。　先生にタレこまれるよりは、[n]共犯者になってくれたほうが",
    "whole": "ま、いっか先生にタレこまれるよりは、共犯者になってくれたほうが",
-   "en": ""
+   "en": "Oh, well. Better to have you in on it[n]than have you rat us out to a teacher."
   },
   {
    "id": "s1_860_ded",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……その……",
-   "en": ""
+   "en": "No... Um..."
   },
   {
    "id": "s1_860_e27",
    "speaker": "来実",
    "box": "sub",
    "jp": "やっぱり、桂っておとなしそうに見えて……くすっ",
-   "en": ""
+   "en": "I knew it, Katsura. You look so innocent, but... Hehe."
   },
   {
    "id": "s1_860_e9d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……っ",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "s1_860_ec7",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だ？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_860_eeb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誤解されちゃったみたいです",
-   "en": ""
+   "en": "...I think she got the wrong idea."
   },
   {
    "id": "s1_860_f41",
    "speaker": "誠",
    "box": "sub",
    "jp": "誤解？",
-   "en": ""
+   "en": "The wrong idea?"
   },
   {
    "id": "s1_860_f65",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_860_f87",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺たちのこと？",
-   "en": ""
+   "en": "About us?"
   },
   {
    "id": "s1_860_fbb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_860_fdd",
    "speaker": "誠",
    "box": "sub",
    "jp": "彼氏だと思われたってことなら、別に……",
-   "en": ""
+   "en": "If she thinks I'm your boyfriend, that's fine by me..."
   },
   {
    "id": "s1_860_1040",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうじゃなくてですね……",
-   "en": ""
+   "en": "That's not what I meant..."
   },
   {
    "id": "s1_860_108a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_860_10aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "実は……ここのお化け屋敷、[n]ちょっと仕掛けがしてあって、奥にスペースがあるんです",
-   "en": ""
+   "en": "Well... There's a little trick to our haunted[n]house. There's a space hidden in the back."
   },
   {
    "id": "s1_860_1161",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_860_118d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちだけじゃなくて……他のクラスにも[n]何カ所かあるらしいんですけど……",
-   "en": ""
+   "en": "It's not just our class... I hear a[n]few other classes have them, too..."
   },
   {
    "id": "s1_860_1230",
    "speaker": "誠",
    "box": "sub",
    "jp": "へ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_860_1250",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学校の伝統なんだって、他の子たちが言ってました",
-   "en": ""
+   "en": "The other girls told me it's a school tradition."
   },
   {
    "id": "s1_860_12c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "伝統？　聞いたことないけど",
-   "en": ""
+   "en": "A tradition? I've never heard of it."
   },
   {
    "id": "s1_860_1312",
    "speaker": "言葉",
    "box": "sub",
    "jp": "女子の中だけですから……[n]女子だけに伝わる秘密の儀式なんです",
-   "en": ""
+   "en": "It's just among the girls... It's a[n]secret ritual only the girls pass down."
   },
   {
    "id": "s1_860_13a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "儀式ね……そうなんだ。　それで？",
-   "en": ""
+   "en": "A ritual, huh... Okay. So?"
   },
   {
    "id": "s1_860_13f9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、ですね……そこに、女の子が[n]男の子を誘うと、本当の恋人になれるって……",
-   "en": ""
+   "en": "Well, you see... They say if a girl invites a boy[n]back there, they'll become a real couple..."
   },
   {
    "id": "s1_860_14ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "本当の恋人……？",
-   "en": ""
+   "en": "A real couple...?"
   },
   {
    "id": "s1_860_14e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きな男の子に……こうやって、手を差し出して……",
-   "en": ""
+   "en": "You hold out your hand... to the boy you like, like this..."
   },
   {
    "id": "s1_860_155e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s1_860_1586",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つきあって下さいって……言って……",
-   "en": ""
+   "en": "You say... \"Please go out with me\"..."
   },
   {
    "id": "s1_860_15e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_860_1608",
@@ -613,21 +613,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで……っ……奥で二人きりになって……[n]そこで二人は……っ",
-   "en": ""
+   "en": "And then... the two of them go in the[n]back alone... and that's where they..."
   },
   {
    "id": "s1_860_1758",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_860_176a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "二人は……っ……本当の恋人に……なるんですっ",
-   "en": ""
+   "en": "That's where they... become... a real couple!"
   },
   {
    "id": "s1_860_17dc",

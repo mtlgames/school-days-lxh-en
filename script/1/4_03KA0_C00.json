@@ -5,28 +5,28 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、起きてる？",
-   "en": ""
+   "en": "Sekai, you awake?"
   },
   {
    "id": "s1_505_4a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_505_5e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "覚えてる？　伊藤と会ったときのこと",
-   "en": ""
+   "en": "Remember when we met Itou?"
   },
   {
    "id": "s1_505_bc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_505_d0",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "入学式のとき、私……先生に中学生と間違えられて[next]それで男子にはやしたてられたでしょ",
    "whole": "入学式のとき、私……先生に中学生と間違えられて、それで男子にはやしたてられたでしょ",
-   "en": ""
+   "en": "At the entrance ceremony, I... a teacher[n]mistook me for a middle schooler.[next]And the boys started teasing me, remember?"
   },
   {
    "id": "s1_505_1a0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そのとき、助けてくれたのが、伊藤だったよね",
-   "en": ""
+   "en": "It was Itou who stuck up for me, wasn't it?"
   },
   {
    "id": "s1_505_20e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ばーか。　いい歳して、女子いじめてんじゃねーよって",
-   "en": ""
+   "en": "He went, \"You idiots. Aren't you a[n]little old to be picking on girls?\""
   },
   {
    "id": "s1_505_28c",
@@ -56,70 +56,70 @@
    "box": "sub",
    "jp": "それで、世界が伊藤っていいヤツだー……って言い出して[next]二人でよく伊藤のこと話すようになって……",
    "whole": "それで、世界が伊藤っていいヤツだー……って言い出して、二人でよく伊藤のこと話すようになって……",
-   "en": ""
+   "en": "Then you started saying what a nice guy Itou was, Sekai...[next]And the two of us started talking about Itou a lot..."
   },
   {
    "id": "s1_505_374",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そのうち、世界が伊藤のこと好きになって……[next]私、応援するって約束したよね",
-   "en": ""
+   "en": "After a while, you fell for Itou, Sekai...[next]And I promised I'd help you out, remember?"
   },
   {
    "id": "s1_505_42e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だけど……世界が好きになったときより前に……[next]入学式のときに、本当は……",
-   "en": ""
+   "en": "But... even before you fell for him, Sekai...[next]Back at the entrance ceremony, I actually..."
   },
   {
    "id": "s1_505_4e8",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_505_4fc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……聞いてる？",
-   "en": ""
+   "en": "...Are you listening?"
   },
   {
    "id": "s1_505_532",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_505_55c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界には、伊藤がいるよ",
-   "en": ""
+   "en": "You've got Itou, Sekai."
   },
   {
    "id": "s1_505_5a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤がそばにいれば、大丈夫だよ",
-   "en": ""
+   "en": "As long as Itou's there for you, you'll be okay."
   },
   {
    "id": "s1_505_5f8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから……元気出して",
-   "en": ""
+   "en": "So... cheer up."
   },
   {
    "id": "s1_505_63a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

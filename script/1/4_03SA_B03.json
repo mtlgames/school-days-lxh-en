@@ -5,7 +5,7 @@
    "speaker": "光",
    "box": "sub",
    "jp": "あれ？　澤永は？",
-   "en": ""
+   "en": "Huh? Where's Sawanaga?"
   },
   {
    "id": "s1_716_48",
@@ -13,28 +13,28 @@
    "box": "sub",
    "jp": "飾り付けのときに蛍光灯割っちゃって[n]倉庫に取りに行ってる",
    "whole": "飾り付けのときに蛍光灯割っちゃって、倉庫に取りに行ってる",
-   "en": ""
+   "en": "He broke a fluorescent light while we were[n]decorating. He's getting another one from storage."
   },
   {
    "id": "s1_716_d1",
    "speaker": "光",
    "box": "sub",
    "jp": "あーあ。　何やってんだか……",
-   "en": ""
+   "en": "Oh, boy. What's he doing...?"
   },
   {
    "id": "s1_716_121",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_716_141",
    "speaker": "",
    "box": "sub",
    "jp": "学祭が始まる",
-   "en": ""
+   "en": "The school festival begins."
   }
  ]
 }

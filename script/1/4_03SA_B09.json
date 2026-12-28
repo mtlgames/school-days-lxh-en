@@ -5,77 +5,77 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "ばーか",
-   "en": ""
+   "en": "Idiot."
   },
   {
    "id": "s1_724_36",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ここって……うわ。　なんだ、この部屋……？",
-   "en": ""
+   "en": "Is this... Whoa. What's with this room...?"
   },
   {
    "id": "s1_724_a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へんな臭いがします",
-   "en": ""
+   "en": "It smells strange in here."
   },
   {
    "id": "s1_724_e2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうだね……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_724_114",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_724_128",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あのさ……気落ちしないほうがいいよ？",
-   "en": ""
+   "en": "Hey... Don't let it get you down, okay?"
   },
   {
    "id": "s1_724_18a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大丈夫です",
-   "en": ""
+   "en": "I'm fine."
   },
   {
    "id": "s1_724_1b8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いつかは、心の痛みも癒えるものだし……[n]ていうか、俺が今癒してあげたいっていうか",
-   "en": ""
+   "en": "A broken heart heals eventually... I mean,[n]I'd kinda like to heal yours right now."
   },
   {
    "id": "s1_724_26f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "気にしてませんから",
-   "en": ""
+   "en": "It doesn't bother me."
   },
   {
    "id": "s1_724_2ad",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうやって、ムキにならなくてもいいって",
-   "en": ""
+   "en": "You don't have to get so worked up about it."
   },
   {
    "id": "s1_724_313",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ムキになってません",
-   "en": ""
+   "en": "I'm not worked up."
   },
   {
    "id": "s1_724_351",
@@ -83,7 +83,7 @@
    "box": "sub",
    "jp": "ムキになっても、彼の心は戻らない[n]新しい人に目を向けるべきだよ",
    "whole": "ムキになっても、彼の心は戻らない。　新しい人に目を向けるべきだよ",
-   "en": ""
+   "en": "Getting worked up won't win him back.[n]You should give someone new a chance."
   },
   {
    "id": "s1_724_3e8",
@@ -91,35 +91,35 @@
    "box": "sub",
    "jp": "戻りますっ！　一度の間違いだけなんですっ[n]本当は私のこと……好きだって……",
    "whole": "戻りますっ！　一度の間違いだけなんですっ。　本当は私のこと……好きだって……",
-   "en": ""
+   "en": "He'll come back! He just made one[n]mistake! Deep down, he really... loves me..."
   },
   {
    "id": "s1_724_497",
    "speaker": "泰介",
    "box": "sub",
    "jp": "やっぱり……忘れられないんだ",
-   "en": ""
+   "en": "So you still... can't get over him, huh?"
   },
   {
    "id": "s1_724_4e9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "忘れるわけないです",
-   "en": ""
+   "en": "How could I ever forget him?"
   },
   {
    "id": "s1_724_527",
    "speaker": "泰介",
    "box": "sub",
    "jp": "頑固だな……",
-   "en": ""
+   "en": "You're stubborn..."
   },
   {
    "id": "s1_724_559",
    "speaker": "言葉",
    "box": "sub",
    "jp": "頑固でいいです",
-   "en": ""
+   "en": "I'm fine with being stubborn."
   },
   {
    "id": "s1_724_58f",
@@ -127,49 +127,49 @@
    "box": "sub",
    "jp": "男らしくせまったら[n]アンタのこと好きになるわよ",
    "whole": "男らしくせまったら、アンタのこと好きになるわよ",
-   "en": ""
+   "en": "Make a move like a man and she'll fall for you."
   },
   {
    "id": "s1_724_604",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それより、澤永さん。　みんなに、澤永さんが[n]私の彼氏だって誤解させちゃった件ですけど……",
-   "en": ""
+   "en": "Anyway, Sawanaga-san, about how I made[n]everyone think you were my boyfriend..."
   },
   {
    "id": "s1_724_6cb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何とか、誤解を解く方法を……",
-   "en": ""
+   "en": "There must be some way to clear things up..."
   },
   {
    "id": "s1_724_71d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さんっ！",
-   "en": ""
+   "en": "Katsura-san!"
   },
   {
    "id": "s1_724_74b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_724_775",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いやっ！！",
-   "en": ""
+   "en": "No!!"
   },
   {
    "id": "s1_724_7a3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "好きなんだっ！　俺っ！　桂さんのことっ！！",
-   "en": ""
+   "en": "I like you! I do! I like you, Katsura-san!!"
   },
   {
    "id": "s1_724_811",
@@ -177,21 +177,21 @@
    "box": "sub",
    "jp": "待ってくださいっ！！[n]私っ！　つき合ってる人がいますっ！",
    "whole": "待ってくださいっ！！　私っ！　つき合ってる人がいますっ！",
-   "en": ""
+   "en": "Wait, please!! I'm... I'm already seeing someone!"
   },
   {
    "id": "s1_724_89a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "振られた相手なんて諦めろよっ！！",
-   "en": ""
+   "en": "Give it up! He dumped you!!"
   },
   {
    "id": "s1_724_8f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "振られてなんてませんっ！　きゃっ！！",
-   "en": ""
+   "en": "He didn't dump me! Eek!!"
   },
   {
    "id": "s1_724_956",
@@ -199,168 +199,168 @@
    "box": "sub",
    "jp": "現実見ろよっ！[n]桂さんがこんな時に、ソイツこなかったじゃないか",
    "whole": "現実見ろよっ！　桂さんがこんな時に、ソイツこなかったじゃないか！",
-   "en": ""
+   "en": "Face it, Katsura-san! He didn't even[n]show up when you needed him like this!"
   },
   {
    "id": "s1_724_9ed",
    "speaker": "泰介",
    "box": "sub",
    "jp": "残念だけど、ソイツと桂さんは終わったんだよ",
-   "en": ""
+   "en": "I'm sorry, Katsura-san, but it's over between you and him."
   },
   {
    "id": "s1_724_a5b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないですっ！　誠くんは…誠くんは……",
-   "en": ""
+   "en": "That's not true! Makoto-kun... Makoto-kun..."
   },
   {
    "id": "s1_724_ad1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s1_724_afb",
    "speaker": "みなみ",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_724_b11",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まこっ……誠くんっ！！　誠くん…誠くん…誠くん……っ",
-   "en": ""
+   "en": "Mako... Makoto-kun!! Makoto-kun...[n]Makoto-kun... Makoto-kun...!"
   },
   {
    "id": "s1_724_b93",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何っ……言ってんだよっ！　桂さんっ",
-   "en": ""
+   "en": "What... are you talking about, Katsura-san?!"
   },
   {
    "id": "s1_724_bf1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ……誠くんっ……",
-   "en": ""
+   "en": "Makoto-kun... Makoto-kun..."
   },
   {
    "id": "s1_724_c3b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さんがつき合ってたのって……誠だったのか？",
-   "en": ""
+   "en": "Wait, Katsura-san... The guy you[n]were going out with was Makoto?"
   },
   {
    "id": "s1_724_cad",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですっ！　だからっ……お願いっ！　離してっ！",
-   "en": ""
+   "en": "Yes! So... please! Let go of me!"
   },
   {
    "id": "s1_724_d27",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠なら、今頃西園寺と仲良くやってるよ！",
-   "en": ""
+   "en": "Makoto's probably all cozy with Saionji right about now!"
   },
   {
    "id": "s1_724_d8d",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_724_da1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠と西園寺はつき合ってるんだ",
-   "en": ""
+   "en": "Makoto and Saionji are going out."
   },
   {
    "id": "s1_724_df3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなの……嘘ですっ……[n]西園寺さんは……西園寺さんは……",
-   "en": ""
+   "en": "That's... a lie...! Saionji-san... Saionji-san..."
   },
   {
    "id": "s1_724_e7e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "嘘じゃない",
-   "en": ""
+   "en": "It's not a lie."
   },
   {
    "id": "s1_724_eac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんと誠くんは、一度だけ間違いを[n]おこしただけで……私、ゆるしてますっ……だからっ",
-   "en": ""
+   "en": "Saionji-san and Makoto-kun just made one[n]mistake... I've forgiven them... So please!"
   },
   {
    "id": "s1_724_f73",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんだ。　二人がつき合ってるのは知ってるんじゃないか",
-   "en": ""
+   "en": "Oh, so you already knew they were going out."
   },
   {
    "id": "s1_724_ff5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つき合ってませんっ……つき合ってなんて……",
-   "en": ""
+   "en": "They're not going out...! They're not..."
   },
   {
    "id": "s1_724_1063",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……もう諦めなよ",
-   "en": ""
+   "en": "...Just give up on him already."
   },
   {
    "id": "s1_724_109d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "諦めませんっ！",
-   "en": ""
+   "en": "I won't!"
   },
   {
    "id": "s1_724_10d3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺が、忘れさせてあげるから",
-   "en": ""
+   "en": "I'll make you forget him."
   },
   {
    "id": "s1_724_1121",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、嫌……誠くぅぅぅぅぅぅぅんっ！！",
-   "en": ""
+   "en": "N-no... Makoto-kuuuuun!!"
   },
   {
    "id": "s1_724_1183",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……桂さん、落ち着いた？",
-   "en": ""
+   "en": "...Have you calmed down, Katsura-san?"
   },
   {
    "id": "s1_724_11cd",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_724_11e1",
@@ -368,14 +368,14 @@
    "box": "sub",
    "jp": "悪かったよ、強引に抱きついたりして。[n]でもさ、俺の気持ちは嘘じゃないんだ",
    "whole": "悪かったよ、強引に抱きついたりして。　でもさ、俺の気持ちは嘘じゃないんだ",
-   "en": ""
+   "en": "I'm sorry I grabbed you and hugged you like[n]that. But I meant what I said about how I feel."
   },
   {
    "id": "s1_724_128a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_724_129e",
@@ -383,28 +383,28 @@
    "box": "sub",
    "jp": "な、なあ。　俺、ホントに桂さんのこと好きなんだ[n]だから……マジでつき合わない？",
    "whole": "な、なあ。　俺、ホントに桂さんのこと好きなんだ。　だから……マジでつき合わない？",
-   "en": ""
+   "en": "H-hey, Katsura-san. I really do like you.[n]So... wanna go out with me? I'm serious."
   },
   {
    "id": "s1_724_1355",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_724_1369",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さん？",
-   "en": ""
+   "en": "Katsura-san?"
   },
   {
    "id": "s1_724_1393",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……あれ？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s2_728_3c",
@@ -28,14 +28,14 @@
    "speaker": "光",
    "box": "sub",
    "jp": "世界なら、具合悪いって帰ったわよ",
-   "en": ""
+   "en": "If you're looking for Sekai, she said[n]she wasn't feeling well and went home."
   },
   {
    "id": "s2_728_ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "具合悪いのか……",
-   "en": ""
+   "en": "She's sick...?"
   },
   {
    "id": "s2_728_122",
@@ -43,42 +43,42 @@
    "box": "sub",
    "jp": "体育も見学してたんだけど[n]体育の途中でもっと具合悪くなったみたいで[next]保健室寄って帰ったみたい",
    "whole": "体育も見学してたんだけど、体育の途中でもっと具合悪くなったみたいで、保健室寄って帰ったみたい",
-   "en": ""
+   "en": "She was sitting out gym, too, but I guess[n]she started feeling worse during class.[next]Sounds like she stopped by the nurse's office and went home."
   },
   {
    "id": "s2_728_203",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　心配だな……",
-   "en": ""
+   "en": "Oh. I'm worried about her..."
   },
   {
    "id": "s2_728_247",
    "speaker": "光",
    "box": "sub",
    "jp": "心配なら、後でお見舞いにでも、行ってあげたら？",
-   "en": ""
+   "en": "If you're worried, why don't you go check on her later?"
   },
   {
    "id": "s2_728_2bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_728_2e3",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤も、彼氏なら、彼氏らしく[n]世界のことしっかり見ててあげなさいよね",
-   "en": ""
+   "en": "Itou, if you're her boyfriend, act like it[n]and make sure you look out for Sekai."
   },
   {
    "id": "s2_728_380",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……何て？",
-   "en": ""
+   "en": "Huh...? What'd you say?"
   },
   {
    "id": "s2_728_3b4",
@@ -86,28 +86,28 @@
    "box": "sub",
    "jp": "ちょっと不本意だけどさ。[n]認めてあげるって言ってるの。　あんたと世界のこと",
    "whole": "ちょっと不本意だけどさ。　認めてあげるって言ってるの。　あんたと世界のこと",
-   "en": ""
+   "en": "I'm still not thrilled about it. I'm[n]saying I'm okay with it. You and Sekai."
   },
   {
    "id": "s2_728_45f",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田……ありがとう",
-   "en": ""
+   "en": "Kuroda... Thanks."
   },
   {
    "id": "s2_728_49b",
    "speaker": "光",
    "box": "sub",
    "jp": "ふん。　…ほらっ、泰介っ。　ご飯行こっ",
-   "en": ""
+   "en": "Hmph. ...Come on, Taisuke! Let's go get lunch!"
   },
   {
    "id": "s2_728_4ff",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ。　あ、ああ。　待てよ。　光っ",
-   "en": ""
+   "en": "Huh? Oh, yeah. Wait up, Hikari!"
   },
   {
    "id": "s2_728_55d",
@@ -130,14 +130,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　帰りましょう",
-   "en": ""
+   "en": "Makoto-kun. Let's go home."
   },
   {
    "id": "s2_728_5c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ああ",
-   "en": ""
+   "en": "...Yeah."
   }
  ]
 }

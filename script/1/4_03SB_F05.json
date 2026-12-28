@@ -5,76 +5,76 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_833_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_833_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、そういうの好きじゃなくて",
-   "en": ""
+   "en": "I'm not really into that kind of thing."
   },
   {
    "id": "s1_833_aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇ……？",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s1_833_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "みんなで輪になって踊るなんて、趣味じゃない",
-   "en": ""
+   "en": "Dancing in a big circle with everybody just isn't my thing."
   },
   {
    "id": "s1_833_144",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_833_172",
    "speaker": "誠",
    "box": "sub",
    "jp": "今時、フォークダンスなんてタルいって",
-   "en": ""
+   "en": "Come on, folk dancing in this day and age? What a drag."
   },
   {
    "id": "s1_833_1d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そうかもしれないですけど……その、伝統とかあるし",
-   "en": ""
+   "en": "M-Maybe so, but... well, there's the tradition and all..."
   },
   {
    "id": "s1_833_254",
    "speaker": "誠",
    "box": "sub",
    "jp": "伝統ねえ……",
-   "en": ""
+   "en": "Tradition, huh..."
   },
   {
    "id": "s1_833_284",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お願いです……踊って欲しい……ですっ",
-   "en": ""
+   "en": "Please... I want you to dance with me... please!"
   },
   {
    "id": "s1_833_546.0",
    "box": "choice",
    "jp": "踊る",
-   "en": ""
+   "en": "Dance with her"
   }
  ]
 }

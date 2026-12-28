@@ -5,126 +5,126 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、言葉には近づかない",
-   "en": ""
+   "en": "So I'll stay away from you, Kotonoha."
   },
   {
    "id": "s1_256_5c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_256_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、言葉を困らせることしかできないみたいだ……[next]だから",
-   "en": ""
+   "en": "It seems like all I ever do is make[n]things hard for you, Kotonoha...[next]So..."
   },
   {
    "id": "s1_256_112",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょ、ちょっと",
-   "en": ""
+   "en": "W-Wait a minute."
   },
   {
    "id": "s1_256_148",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだ。　言葉には、耐え難いことだって、判ってる",
-   "en": ""
+   "en": "It's okay, Kotonoha. I know how hard it is for you to bear."
   },
   {
    "id": "s1_256_1c4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "耐えます。　耐えられますから",
-   "en": ""
+   "en": "I'll bear it. I can bear it."
   },
   {
    "id": "s1_256_216",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_256_242",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんがそういうことしたいって気持ちも判るから……",
-   "en": ""
+   "en": "I understand why you want to do[n]those things, too, Makoto-kun..."
   },
   {
    "id": "s1_256_2c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……？",
-   "en": ""
+   "en": "You do...?"
   },
   {
    "id": "s1_256_2ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "判るから……我慢だって、できます",
-   "en": ""
+   "en": "I understand... so I can put up with it."
   },
   {
    "id": "s1_256_346",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_256_36e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、近づかないなんて言わないで下さい",
-   "en": ""
+   "en": "So please don't say you'll stay away from me."
   },
   {
    "id": "s1_256_3d8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_256_3ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そばにいたいって気持ちは、私も一緒ですから",
-   "en": ""
+   "en": "I want to be close to you, too."
   },
   {
    "id": "s1_256_458",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう……",
-   "en": ""
+   "en": "Thanks..."
   },
   {
    "id": "s1_256_48c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ううん。　私こそ、ごめんなさい",
-   "en": ""
+   "en": "No. I'm the one who should be sorry."
   },
   {
    "id": "s1_256_4e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が謝ることなんてないって",
-   "en": ""
+   "en": "You've got nothing to apologize for, Kotonoha."
   },
   {
    "id": "s1_256_532",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん……だけど、誠くんを苦しめてると思うと、辛いもの",
-   "en": ""
+   "en": "I know... But it hurts to think I'm[n]making you suffer, Makoto-kun."
   },
   {
    "id": "s1_256_5b4",
@@ -132,98 +132,98 @@
    "box": "sub",
    "jp": "時間をかければ[n]きっとお互いにいい距離とか関係が築けると思うよ",
    "whole": "時間をかければ、きっとお互いにいい距離とか関係が築けると思うよ",
-   "en": ""
+   "en": "If we give it time, I think we'll find a way to[n]be together that feels right for both of us."
   },
   {
    "id": "s1_256_647",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_256_669",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、そろそろ",
-   "en": ""
+   "en": "Well, I should probably go."
   },
   {
    "id": "s1_256_6a1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　あのですね",
-   "en": ""
+   "en": "Oh! Um, there's something..."
   },
   {
    "id": "s1_256_6df",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_256_6ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "抱きしめられたとき……[n]少し緊張したし、嫌だなって思ったのは思ったけど……",
-   "en": ""
+   "en": "When you held me... I was a little nervous,[n]and I did think I didn't like it, but..."
   },
   {
    "id": "s1_256_7aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_256_7d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、ちょっと嬉しかったです",
-   "en": ""
+   "en": "But I was a little happy, too."
   },
   {
    "id": "s1_256_824",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "You were..."
   },
   {
    "id": "s1_256_858",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　それも、本当の気持ち……[next]だから、もう少し時間が欲しいんだと思います。　私",
-   "en": ""
+   "en": "Yes. That's how I really felt, too...[next]So I think I just need a little more time."
   },
   {
    "id": "s1_256_926",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね。　少しずつ",
-   "en": ""
+   "en": "Yeah. A little at a time."
   },
   {
    "id": "s1_256_966",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん。　少しずつ……",
-   "en": ""
+   "en": "Yeah. A little at a time..."
   },
   {
    "id": "s1_256_9a8",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s1_256_9be",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…電話くれて、嬉しかったです",
-   "en": ""
+   "en": "...I'm glad you called."
   },
   {
    "id": "s1_256_a10",
@@ -231,14 +231,14 @@
    "box": "sub",
    "jp": "俺も、話せて良かった[next]おやすみ",
    "whole": "俺も、話せて良かった。　おやすみ",
-   "en": ""
+   "en": "I'm glad we got to talk, too.[next]Good night."
   },
   {
    "id": "s1_256_a78",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おやすみなさい",
-   "en": ""
+   "en": "Good night."
   }
  ]
 }

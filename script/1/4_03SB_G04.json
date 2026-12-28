@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_842_22",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何悩んでるんだ？",
-   "en": ""
+   "en": "What's there to think so hard about?"
   },
   {
    "id": "s1_842_5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや……",
-   "en": ""
+   "en": "Oh, nothing..."
   },
   {
    "id": "s1_842_8c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "これ、次のオーダー。　あ、澤永",
-   "en": ""
+   "en": "Here's the next order. Oh, Sawanaga."
   },
   {
    "id": "s1_842_e2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おう。　手伝いに来た",
-   "en": ""
+   "en": "Hey. I came to help out."
   },
   {
    "id": "s1_842_124",
    "speaker": "刹那",
    "box": "sub",
    "jp": "って、澤永は、当番の時間でしょ。　しかも１０分遅刻",
-   "en": ""
+   "en": "It's your shift, Sawanaga. And you're ten minutes late."
   },
   {
    "id": "s1_842_1a2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "バレたか",
-   "en": ""
+   "en": "You caught me."
   },
   {
    "id": "s1_842_1cc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は、これからどっか行くの？",
-   "en": ""
+   "en": "Are you headed somewhere now, Itou?"
   },
   {
    "id": "s1_842_222",
    "speaker": "泰介",
    "box": "sub",
    "jp": "特に用事ないっぽいから、手伝わせようぜ",
-   "en": ""
+   "en": "Doesn't sound like he's got any plans. Let's put him to work."
   },
   {
    "id": "s1_842_288",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうね……ううん",
-   "en": ""
+   "en": "Yeah... Actually, no."
   },
   {
    "id": "s1_842_2c2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_842_2f0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "暇なら、別なとこ手伝って",
-   "en": ""
+   "en": "If you're free, help out somewhere else."
   },
   {
    "id": "s1_842_33a",
    "speaker": "誠",
    "box": "sub",
    "jp": "別なとこ？",
-   "en": ""
+   "en": "Somewhere else?"
   },
   {
    "id": "s1_842_366",
@@ -97,112 +97,112 @@
    "box": "sub",
    "jp": "補充の買い出し[next]サンドイッチ用のパンとポテトサラダが切れたの",
    "whole": "補充の買い出し。　サンドイッチ用のパンとポテトサラダが切れたの",
-   "en": ""
+   "en": "We need someone to pick up supplies.[next]We're out of bread and potato salad for the sandwiches."
   },
   {
    "id": "s1_842_40c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　いいぜ",
-   "en": ""
+   "en": "Oh, sure."
   },
   {
    "id": "s1_842_440",
    "speaker": "刹那",
    "box": "sub",
    "jp": "先に行ってる子と合流して",
-   "en": ""
+   "en": "Meet up with the girl who went on ahead."
   },
   {
    "id": "s1_842_48a",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこだよ",
-   "en": ""
+   "en": "Where?"
   },
   {
    "id": "s1_842_4b2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "駅前のスーパー。　駅前に荷物まとめて待たせておくから",
-   "en": ""
+   "en": "The supermarket by the station. I'll have her[n]wait in front of the station with all the bags."
   },
   {
    "id": "s1_842_534",
    "speaker": "誠",
    "box": "sub",
    "jp": "まとめてって、そんなに量が多いのか……わかった",
-   "en": ""
+   "en": "All the bags? Is there that much stuff? ...All right."
   },
   {
    "id": "s1_842_5a8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、よろしく",
-   "en": ""
+   "en": "Okay, I'm counting on you."
   },
   {
    "id": "s1_842_5de",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ねえ。　光",
-   "en": ""
+   "en": "Hey, Hikari."
   },
   {
    "id": "s1_842_60c",
    "speaker": "光",
    "box": "sub",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_842_63c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "サンドイッチ、お待たせしますから、品切れに変更",
-   "en": ""
+   "en": "Change the sandwich sign from \"Please wait\" to \"Sold out.\""
   },
   {
    "id": "s1_842_6b2",
    "speaker": "光",
    "box": "sub",
    "jp": "わかった。　どうしたの？　スーパーでも品切れ？",
-   "en": ""
+   "en": "Okay. What happened? Is the supermarket sold out, too?"
   },
   {
    "id": "s1_842_726",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、戻らないから",
-   "en": ""
+   "en": "Sekai won't be back."
   },
   {
    "id": "s1_842_764",
    "speaker": "光",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_842_784",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_842_798",
    "speaker": "光",
    "box": "sub",
    "jp": "また、伊藤？",
-   "en": ""
+   "en": "Itou again?"
   },
   {
    "id": "s1_842_7c8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "お願い",
-   "en": ""
+   "en": "Please."
   },
   {
    "id": "s1_842_7ee",
@@ -210,28 +210,28 @@
    "box": "sub",
    "jp": "はー。　わかりました。　でも、どうすんの？[n]この後、刹那と世界、交代じゃない？",
    "whole": "はー。　わかりました。　でも、どうすんの？　この後、刹那と世界、交代じゃない？",
-   "en": ""
+   "en": "Oh, all right. But what are you gonna do?[n]Isn't Sekai taking over for you next, Setsuna?"
   },
   {
    "id": "s1_842_8a1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "このまま続けるから、大丈夫",
-   "en": ""
+   "en": "I'll just keep working. It's fine."
   },
   {
    "id": "s1_842_8ef",
    "speaker": "光",
    "box": "sub",
    "jp": "うわ。　友情",
-   "en": ""
+   "en": "Wow. That's friendship."
   },
   {
    "id": "s1_842_91f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_595_22",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_595_40",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_595_60",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ダメモトで、ぶつかってみるからさ。　俺",
-   "en": ""
+   "en": "I know it's a long shot, but I'm gonna go for it."
   },
   {
    "id": "s1_595_c6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_595_d8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "結果がどうあれ、恨みっこなしだぜ？",
-   "en": ""
+   "en": "No hard feelings either way, okay?"
   },
   {
    "id": "s1_595_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_595_15a",
@@ -55,35 +55,35 @@
    "box": "sub",
    "jp": "ダメだったときは、なぐさめてくれよ？[n]なんてな。　はは。　んじゃな",
    "whole": "ダメだったときは、なぐさめてくれよ？　なんてな。　はは。　んじゃな",
-   "en": ""
+   "en": "If she turns me down, you'll cheer me[n]up, right? Just kidding. Haha. See ya."
   },
   {
    "id": "s1_595_1f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_595_21f",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介……",
-   "en": ""
+   "en": "Taisuke..."
   },
   {
    "id": "s1_595_247",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_595_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……どうしたいんだろう……",
-   "en": ""
+   "en": "What do I... really want to do...?"
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_48_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂って、いつもパン？",
-   "en": ""
+   "en": "Do you always have bread for lunch, Katsura?"
   },
   {
    "id": "s1_48_66",
@@ -20,21 +20,21 @@
    "box": "sub",
    "jp": "え？　あ、はい[next]毎朝、駅前のベーカリーショップで買ってます[next]天然酵母で毎朝焼いてる自家製パンなんですよ",
    "whole": "え？　あ、はい。　毎朝、駅前のベーカリーショップで買ってます。天然酵母で毎朝焼いてる自家製パンなんですよ",
-   "en": ""
+   "en": "Hm? Oh, yes.[next]I buy it at the bakery by the station every morning.[next]They bake their own bread every morning with natural yeast."
   },
   {
    "id": "s1_48_172",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ。　うまそうだな",
-   "en": ""
+   "en": "Wow. That looks good."
   },
   {
    "id": "s1_48_1b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おひとつどうですか？",
-   "en": ""
+   "en": "Would you like one?"
   },
   {
    "id": "s1_48_1f4",
@@ -42,77 +42,77 @@
    "box": "sub",
    "jp": "あ、うん。　じゃあ、俺のも[next]俺のは、普通に購買の総菜パンだけど",
    "whole": "あ、うん。　じゃあ、俺のも。　俺のは、普通に購買の総菜パンだけど",
-   "en": ""
+   "en": "Oh, sure. Here, have some of mine, too.[next]Mine's just a regular stuffed roll[n]from the school store, though."
   },
   {
    "id": "s1_48_29c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えと……じゃあ",
-   "en": ""
+   "en": "Um... All right, then."
   },
   {
    "id": "s1_48_2d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん。　確かに、うまいな",
-   "en": ""
+   "en": "Mm. You're right, this is good."
   },
   {
    "id": "s1_48_2d2_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はむはむ……ん。　確かに、うまいな",
-   "en": ""
+   "en": "Munch, munch... Mm. You're right, this is good."
   },
   {
    "id": "s1_48_32c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_48_35a",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_48_36e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_48_382",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのさ",
-   "en": ""
+   "en": "H-hey, um..."
   },
   {
    "id": "s1_48_3ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はいっ",
-   "en": ""
+   "en": "Y-yes?"
   },
   {
    "id": "s1_48_3dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂って、今日暇？",
-   "en": ""
+   "en": "Are you free today, Katsura?"
   },
   {
    "id": "s1_48_414",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日？",
-   "en": ""
+   "en": "Today?"
   },
   {
    "id": "s1_48_43a",
@@ -120,21 +120,21 @@
    "box": "sub",
    "jp": "今日っていうか……放課後[n]暇なら、昨日みたくどこかに行かない？",
    "whole": "今日っていうか……放課後。　暇なら、昨日みたくどこかに行かない？",
-   "en": ""
+   "en": "I mean... after school. If you're free, wanna[n]go somewhere like we did yesterday?"
   },
   {
    "id": "s1_48_4cf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……でも、今日も、委員会が……",
-   "en": ""
+   "en": "Oh... But I have another committee meeting today..."
   },
   {
    "id": "s1_48_529",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうなんだ。　でも、昨日みたく[n]少しでも時間あるかな。　だったら……",
-   "en": ""
+   "en": "Oh, y-you do? But do you think you'll have[n]a little time like yesterday? If you do..."
   },
   {
    "id": "s1_48_5ce",
@@ -142,153 +142,153 @@
    "box": "sub",
    "jp": "昨日、遅かったから……お父さんに怒られてて[n]今日は早く帰らなきゃいけなくて……",
    "whole": "昨日、遅かったから……お父さんに怒られてて、今日は早く帰らなきゃいけなくて……",
-   "en": ""
+   "en": "Dad got mad at me for getting home late[n]yesterday... I have to be home early today..."
   },
   {
    "id": "s1_48_683",
    "speaker": "誠",
    "box": "sub",
    "jp": "怒られてたんだ……",
-   "en": ""
+   "en": "You got in trouble...?"
   },
   {
    "id": "s1_48_6bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うち、門限厳しくて……",
-   "en": ""
+   "en": "My parents are strict about my curfew..."
   },
   {
    "id": "s1_48_705",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　知らなくて",
-   "en": ""
+   "en": "Sorry. I didn't know."
   },
   {
    "id": "s1_48_745",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ううん。　誘ってくれて嬉しかったし……",
-   "en": ""
+   "en": "It's okay. I was happy you asked me out..."
   },
   {
    "id": "s1_48_7ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_48_7d3",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_48_7e7",
    "speaker": "誠",
    "box": "sub",
    "jp": "委員会って、毎日あるの？",
-   "en": ""
+   "en": "Does the committee meet every day?"
   },
   {
    "id": "s1_48_82f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "毎日じゃないですけど、学祭までは結構……",
-   "en": ""
+   "en": "Not every day, but pretty often until the festival..."
   },
   {
    "id": "s1_48_899",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_48_8bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "すみません……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s1_48_8f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　桂が謝ることじゃないよ。　学校行事だし",
-   "en": ""
+   "en": "N-no, you don't have to apologize,[n]Katsura. It's a school event and all."
   },
   {
    "id": "s1_48_96f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_48_999",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_48_9ad",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "Um, I..."
   },
   {
    "id": "s1_48_9df",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah?"
   },
   {
    "id": "s1_48_a07",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日、西園寺さんって……",
-   "en": ""
+   "en": "About Saionji-san today..."
   },
   {
    "id": "s1_48_a51",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　世界？",
-   "en": ""
+   "en": "Oh, Sekai?"
   },
   {
    "id": "s1_48_a85",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_48_aa7",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_48_1a02.0",
    "box": "choice",
    "jp": "二人きりで食べて来いって",
-   "en": "",
+   "en": "She said we should[n]eat alone together.",
    "dup": "s1_48_1a02"
   },
   {
    "id": "s1_48_1a02.1",
    "box": "choice",
    "jp": "あんなヤツ知らない",
-   "en": "",
+   "en": "Who cares about her?",
    "dup": "s1_48_1a02"
   }
  ]

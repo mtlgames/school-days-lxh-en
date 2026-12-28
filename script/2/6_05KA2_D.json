@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_445_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……おかえりなさい",
-   "en": ""
+   "en": "Makoto-kun... Welcome home."
   },
   {
    "id": "s2_445_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして……",
-   "en": ""
+   "en": "How come...?"
   },
   {
    "id": "s2_445_ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　誠くんのお母さんが、中で待っていていいって",
-   "en": ""
+   "en": "Hehe. Your mom said I could wait inside, Makoto-kun."
   },
   {
    "id": "s2_445_130",
    "speaker": "誠",
    "box": "sub",
    "jp": "母さんが……",
-   "en": ""
+   "en": "Mom did...?"
   },
   {
    "id": "s2_445_160",
@@ -41,7 +41,7 @@
    "box": "sub",
    "jp": "私、誠くんのお母さんと仲良くなっちゃいましたよ。[next]誠くんのお母さんも、私はいいお嫁さんになれそう[n]って言ってくれて、だから……",
    "whole": "私、誠くんのお母さんと仲良くなっちゃいましたよ。　誠くんのお母さんも、私はいいお嫁さんになれそうって言ってくれて、だから……",
-   "en": ""
+   "en": "Your mom and I really hit it off, Makoto-kun.[next]Your mom even said she thought I'd[n]make a good wife, Makoto-kun, so..."
   },
   {
    "id": "s2_445_285",
@@ -64,273 +64,273 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "学校で言った通りだから……",
-   "en": ""
+   "en": "It's like I told you at school..."
   },
   {
    "id": "s2_445_313",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_327",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、世界のことが好きだ",
-   "en": ""
+   "en": "I love Sekai."
   },
   {
    "id": "s2_445_36f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でもっ！　西園寺さんは……",
-   "en": ""
+   "en": "But! Saionji-san..."
   },
   {
    "id": "s2_445_3bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西…園寺……さん……",
-   "en": ""
+   "en": "Sai...onji...san..."
   },
   {
    "id": "s2_445_3ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は……赦してくれたんだ……[n]こんな弱くてフラフラとしてばかりの俺を……",
-   "en": ""
+   "en": "Sekai... forgave me... Even though I'm so[n]weak and I keep going back and forth..."
   },
   {
    "id": "s2_445_4a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わ、私だって……",
-   "en": ""
+   "en": "B-But I could, too..."
   },
   {
    "id": "s2_445_4e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……世界が好きだから……",
-   "en": ""
+   "en": "I... love Sekai, so..."
   },
   {
    "id": "s2_445_532",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_546",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……",
-   "en": ""
+   "en": "Katsura-san..."
   },
   {
    "id": "s2_445_574",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしても……諦められません！",
-   "en": ""
+   "en": "I just... can't give up!"
   },
   {
    "id": "s2_445_5ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_445_5f2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……誠くんを愛してるんです",
-   "en": ""
+   "en": "I... I love you, Makoto-kun."
   },
   {
    "id": "s2_445_644",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_656",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんがいないと生きていけません",
-   "en": ""
+   "en": "I can't live without you, Makoto-kun."
   },
   {
    "id": "s2_445_6b0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_6c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのためなら、何でもします……どんなことでも",
-   "en": ""
+   "en": "I'd do anything for you, Makoto-kun... Anything at all."
   },
   {
    "id": "s2_445_73c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_74e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それでも……駄目ですか？",
-   "en": ""
+   "en": "Even then... is it still no?"
   },
   {
    "id": "s2_445_798",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_7aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つき合って下さい……お願いします……",
-   "en": ""
+   "en": "Please go out with me... I'm begging you..."
   },
   {
    "id": "s2_445_80c",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ごめん",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_445_834",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_445_862",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉には、悪いことしたと思ってるけど……",
-   "en": ""
+   "en": "I know I did you wrong, Kotonoha, but..."
   },
   {
    "id": "s2_445_8ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_445_8f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんなさい……桂さん",
-   "en": ""
+   "en": "I'm sorry... Katsura-san."
   },
   {
    "id": "s2_445_93a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん……",
-   "en": ""
+   "en": "Saionji-san..."
   },
   {
    "id": "s2_445_970",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、誠のこと好きだから……だから、もう迷わない",
-   "en": ""
+   "en": "I love Makoto... So I'm done having second thoughts."
   },
   {
    "id": "s2_445_9e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……誠くんがいないと生きていけないんですよ……[n]なのに、私から誠くんを奪うんですか？",
-   "en": ""
+   "en": "I... I can't live without Makoto-kun... And[n]you're still going to take him away from me?"
   },
   {
    "id": "s2_445_aa9",
    "speaker": "世界",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_445_acf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、二人は幸せになれないと思います",
-   "en": ""
+   "en": "I don't think the two of you can ever be happy."
   },
   {
    "id": "s2_445_b2d",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉っ",
-   "en": ""
+   "en": "Kotonoha!"
   },
   {
    "id": "s2_445_b51",
    "speaker": "言葉",
    "box": "sub",
    "jp": "二人を幸せになんか……しませんから",
-   "en": ""
+   "en": "I won't let the two of you... be happy."
   },
   {
    "id": "s2_445_baf",
    "speaker": "誠",
    "box": "sub",
    "jp": "何を……",
-   "en": ""
+   "en": "What are you...?"
   },
   {
    "id": "s2_445_bd7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって、私は、ずっと誠くんを好きでいますから",
-   "en": ""
+   "en": "Because I'll always be in love with Makoto-kun."
   },
   {
    "id": "s2_445_c49",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂……さん……",
-   "en": ""
+   "en": "Katsura...san..."
   },
   {
    "id": "s2_445_c7f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_445_c91",
    "speaker": "言葉",
    "box": "sub",
    "jp": "永遠に……",
-   "en": ""
+   "en": "Forever..."
   },
   {
    "id": "s2_445_cbf",
    "speaker": "誠",
    "box": "sub",
    "jp": "……行こう",
-   "en": ""
+   "en": "...Let's go."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_715_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "…どこか変？",
-   "en": ""
+   "en": "...Do I look funny?"
   },
   {
    "id": "s1_715_54",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "s1_715_84",
    "speaker": "光",
    "box": "sub",
    "jp": "って何見とれてんのよぅ！",
-   "en": ""
+   "en": "Hey, how long are you gonna stand there gawking at her?!"
   },
   {
    "id": "s1_715_cc",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "痛っ！[next]何だよ。　黒田か",
    "whole": "痛っ！　何だよ。　黒田か",
-   "en": ""
+   "en": "Ow![next]What the heck? Oh, it's you, Kuroda."
   },
   {
    "id": "s1_715_126",
@@ -42,21 +42,21 @@
    "box": "sub",
    "jp": "世界も、彼氏とイチャついてないで[next]オーダー表の確認っ！",
    "whole": "世界も、彼氏とイチャついてないで、オーダー表の確認っ！",
-   "en": ""
+   "en": "And Sekai, quit flirting with your boyfriend[next]and check the order slips!"
   },
   {
    "id": "s1_715_1bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "はーい……[next]誠っ、またね！",
-   "en": ""
+   "en": "Okaaay...[next]See you later, Makoto!"
   },
   {
    "id": "s1_715_21a",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう！",
-   "en": ""
+   "en": "Yeah!"
   }
  ]
 }

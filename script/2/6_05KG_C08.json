@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ど、どうも……",
-   "en": ""
+   "en": "H-Hi..."
   },
   {
    "id": "s2_531_46",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s2_531_76",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あのですね……お二人を誘いに来ました",
-   "en": ""
+   "en": "U-Um... I came to invite you both to lunch."
   },
   {
    "id": "s2_531_e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_531_106",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "もし良かったら[n]また３人でお食事できると嬉しいかなー……なんて",
    "whole": "もし良かったら、また３人でお食事できると嬉しいかなー……なんて",
-   "en": ""
+   "en": "If you'd like to, I thought it'd be nice for[n]the three of us to eat together again..."
   }
  ]
 }

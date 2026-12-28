@@ -5,77 +5,77 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、紅茶です",
-   "en": ""
+   "en": "Today I brought black tea."
   },
   {
    "id": "s1_215_10_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ。　今日は、紅茶です",
-   "en": ""
+   "en": "Hehe. Today I brought black tea."
   },
   {
    "id": "s1_215_54",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……良い香り",
-   "en": ""
+   "en": "Oh... That smells good."
   },
   {
    "id": "s1_215_88",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんが、上海に出張したときに[n]買ってきたおみやげなんですよ",
-   "en": ""
+   "en": "My mom brought it back as a gift when[n]she went to Shanghai on business."
   },
   {
    "id": "s1_215_11b",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ。　高そう",
-   "en": ""
+   "en": "Wow. Looks expensive."
   },
   {
    "id": "s1_215_14f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないですよ",
-   "en": ""
+   "en": "Oh, it wasn't."
   },
   {
    "id": "s1_215_191",
    "speaker": "誠",
    "box": "sub",
    "jp": "何て紅茶なの？",
-   "en": ""
+   "en": "What kind of tea is it?"
   },
   {
    "id": "s1_215_1c5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "キームンって言うんです",
-   "en": ""
+   "en": "It's called Keemun."
   },
   {
    "id": "s1_215_20b",
    "speaker": "誠",
    "box": "sub",
    "jp": "キームン……[next]あ、おいしい",
-   "en": ""
+   "en": "Keemun...[next]Oh, that's good."
   },
   {
    "id": "s1_215_267",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_215_27d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "屋上って、いつも、私たちだけですよね",
-   "en": ""
+   "en": "It's always just the two of us up here on the roof, isn't it?"
   },
   {
    "id": "s1_215_2df",
@@ -133,7 +133,7 @@
    "box": "sub",
    "jp": "だから、世界があんまりこっちに顔出さないなら[next]俺たちも天文部員ってコトにしておいたほうがいいのかも",
    "whole": "だから、世界があんまりこっちに顔出さないなら、俺たちも天文部員ってコトにしておいたほうがいいのかも",
-   "en": ""
+   "en": "Yeah, so if Sekai's hardly ever gonna come up here,[next]maybe we should say we're in the astronomy club, too."
   },
   {
    "id": "s1_215_6bb",
@@ -214,34 +214,34 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょっと寒くなってきましたね",
-   "en": ""
+   "en": "It's getting a little chilly, isn't it?"
   },
   {
    "id": "s1_215_a1f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_215_a31",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_215_14fb.0",
    "box": "choice",
    "jp": "こうすれば寒くないよ",
-   "en": "",
+   "en": "This'll keep you warm.",
    "dup": "s1_215_14fb"
   },
   {
    "id": "s1_215_14fb.1",
    "box": "choice",
    "jp": "じっとして",
-   "en": "",
+   "en": "Hold still.",
    "dup": "s1_215_14fb"
   }
  ]

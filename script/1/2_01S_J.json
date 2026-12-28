@@ -5,42 +5,42 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "ふぅ",
-   "en": ""
+   "en": "Phew."
   },
   {
    "id": "s1_187_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごちそうさま？",
-   "en": ""
+   "en": "All done?"
   },
   {
    "id": "s1_187_58",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_187_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、このぐらいかな。　今日はちょっと買いすぎたかも",
-   "en": ""
+   "en": "I think I'm about done, too. I might've[n]bought a little too much today."
   },
   {
    "id": "s1_187_fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうかも。　まだ袋に何個か残ってる",
-   "en": ""
+   "en": "Maybe you did. There are still a few left in the bag."
   },
   {
    "id": "s1_187_fa_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ。　そうかも。　まだ袋に何個か残ってる",
-   "en": ""
+   "en": "Hehe. Maybe you did. There are still a few left in the bag."
   },
   {
    "id": "s1_187_162",
@@ -48,14 +48,14 @@
    "box": "sub",
    "jp": "今日に限って[n]駅前のパン屋が創業記念セールなんてやってるから[next]普段買わない量買っちゃったんだよ",
    "whole": "今日に限って、駅前のパン屋が創業記念セールなんてやってるから、普段買わない量買っちゃったんだよ",
-   "en": ""
+   "en": "Of all days, the bakery by the station[n]had to have its anniversary sale today.[next]So I ended up buying way more than I usually do."
   },
   {
    "id": "s1_187_247",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_187_27d",
@@ -63,42 +63,42 @@
    "box": "sub",
    "jp": "ま。　残りは夕食にするよ[n]今日は母さんの帰りも遅いし",
    "whole": "ま。　残りは夕食にするよ。　今日は母さんの帰りも遅いし",
-   "en": ""
+   "en": "Well, I'll have the rest for dinner. Mom's[n]getting home late tonight anyway."
   },
   {
    "id": "s1_187_2fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの。　誠くん",
-   "en": ""
+   "en": "Um, Makoto-kun?"
   },
   {
    "id": "s1_187_334",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_187_354",
    "speaker": "言葉",
    "box": "sub",
    "jp": "屋上って、いつも、私たちだけですよね",
-   "en": ""
+   "en": "It's always just the two of us up here on the roof, isn't it?"
   },
   {
    "id": "s1_187_3b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？　ああ、世界は友達と一緒だから",
-   "en": ""
+   "en": "Hm? Oh, yeah. Sekai's with her friends."
   },
   {
    "id": "s1_187_412",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうじゃなくて……他の生徒は誰も来ないから",
-   "en": ""
+   "en": "That's not what I meant... None of[n]the other students ever come up here."
   },
   {
    "id": "s1_187_480",
@@ -106,28 +106,28 @@
    "box": "sub",
    "jp": "ああ。　それはね[n]ここって一般生徒は立ち入り禁止なんだって",
    "whole": "ああ。　それはね、ここって一般生徒は立ち入り禁止なんだって",
-   "en": ""
+   "en": "Oh, that. Apparently, the roof's[n]off-limits to regular students."
   },
   {
    "id": "s1_187_50b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ！？　じゃあ、私たちも",
-   "en": ""
+   "en": "What?! Then we shouldn't be up here either..."
   },
   {
    "id": "s1_187_559",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、そうなんだけど……世界が許可を取ってるんだよ",
-   "en": ""
+   "en": "Well, yeah, but... Sekai got permission."
   },
   {
    "id": "s1_187_5d5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんが？",
-   "en": ""
+   "en": "Saionji-san did?"
   },
   {
    "id": "s1_187_60b",
@@ -135,14 +135,14 @@
    "box": "sub",
    "jp": "そう。　世界が、廃部になっていた天文部を復活させて[next]友達を幽霊部員に仕立て上げて[n]天体観測の名目で屋上の使用許可を取ってるんだ",
    "whole": "そう。　世界が、廃部になっていた天文部を復活させて、友達を幽霊部員に仕立て上げて、天体観測の名目で屋上の使用許可を取ってるんだ",
-   "en": ""
+   "en": "Yeah. Sekai started the astronomy[n]club back up after it got disbanded...[next]signed her friends up in name only and got[n]permission to use the roof for \"stargazing.\""
   },
   {
    "id": "s1_187_730",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか",
-   "en": ""
+   "en": "Oh, so that's how it happened."
   },
   {
    "id": "s1_187_76e",
@@ -150,21 +150,21 @@
    "box": "sub",
    "jp": "だから、世界があんまりこっちに顔を出さないなら[next]俺たちも天文部員ってコトに[n]しておいたほうがいいのかも",
    "whole": "だから、世界があんまりこっちに顔を出さないなら、俺たちも天文部員ってコトにしておいたほうがいいのかも",
-   "en": ""
+   "en": "So if Sekai's hardly ever gonna come up here...[next]maybe we should say we're in the astronomy club, too."
   },
   {
    "id": "s1_187_861",
    "speaker": "言葉",
    "box": "sub",
    "jp": "天文部員ですか……",
-   "en": ""
+   "en": "The astronomy club..."
   },
   {
    "id": "s1_187_89f",
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌？",
-   "en": ""
+   "en": "You don't want to?"
   },
   {
    "id": "s1_187_8bf",
@@ -172,21 +172,21 @@
    "box": "sub",
    "jp": "ううん。　星って好きだし[next]名前だけの天文部員じゃなくて[n]本当に天体観測なんかもできるといいなって",
    "whole": "ううん。　星って好きだし、名前だけの天文部員じゃなくて、本当に天体観測なんかもできるといいなって",
-   "en": ""
+   "en": "No, I like the stars.[next]I just thought it'd be nice to actually go[n]stargazing instead of being members in name only."
   },
   {
    "id": "s1_187_9aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "廃部になって、機材は何も残ってないって話だしなぁ",
-   "en": ""
+   "en": "I heard there wasn't any equipment[n]left after the club disbanded, though."
   },
   {
    "id": "s1_187_a22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですよね",
-   "en": ""
+   "en": "I suppose so."
   },
   {
    "id": "s1_187_a54",
@@ -194,126 +194,126 @@
    "box": "sub",
    "jp": "もし、星が観たいなら[n]榊野ヒルズのプラネタリウムなんかもあるけど",
    "whole": "もし、星が観たいなら、榊野ヒルズのプラネタリウムなんかもあるけど",
-   "en": ""
+   "en": "If you want to see the stars, there's[n]always the planetarium at Sakakino Hills."
   },
   {
    "id": "s1_187_aeb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "プラネタリウム",
-   "en": ""
+   "en": "The planetarium..."
   },
   {
    "id": "s1_187_b21",
    "speaker": "誠",
    "box": "sub",
    "jp": "今度行こうよ",
-   "en": ""
+   "en": "Let's go sometime."
   },
   {
    "id": "s1_187_b51",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_187_b73",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "s1_187_b93",
    "speaker": "言葉",
    "box": "sub",
    "jp": "寒い",
-   "en": ""
+   "en": "It's cold!"
   },
   {
    "id": "s1_187_bb5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと風が強くなってきたかな",
-   "en": ""
+   "en": "I think the wind's picking up a little."
   },
   {
    "id": "s1_187_c09",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ですね",
-   "en": ""
+   "en": "It is."
   },
   {
    "id": "s1_187_c2f",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、戻る？",
-   "en": ""
+   "en": "So, wanna head back?"
   },
   {
    "id": "s1_187_c5f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、でも、もう少し……",
-   "en": ""
+   "en": "Oh, but... just a little longer..."
   },
   {
    "id": "s1_187_ca5",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_187_cc5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ほら、星は見えないけど、秋空だって綺麗ですよ",
-   "en": ""
+   "en": "Look, we can't see the stars, but the fall sky's beautiful, too."
   },
   {
    "id": "s1_187_d37",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_187_d57",
    "speaker": "言葉",
    "box": "sub",
    "jp": "鰯雲、あんなに大きく広がって……",
-   "en": ""
+   "en": "Those little ripples of cloud stretch so far across the sky..."
   },
   {
    "id": "s1_187_db1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ひゃっ",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_187_dd7",
    "speaker": "誠",
    "box": "sub",
    "jp": "寒いから……",
-   "en": ""
+   "en": "It's cold, so..."
   },
   {
    "id": "s1_187_e07",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ま、誠くん……",
-   "en": ""
+   "en": "M-Makoto-kun..."
   },
   {
    "id": "s1_187_e3d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_187_e4f",
@@ -336,49 +336,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そう。　そろそろ、教室に戻らなくちゃ",
-   "en": ""
+   "en": "Oh, r-right. I'd better get back to class soon."
   },
   {
    "id": "s1_187_e93_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ。　そ、そう。　そろそろ、教室に戻らなくちゃ",
-   "en": ""
+   "en": "Ah! Oh, r-right. I'd better get back to class soon."
   },
   {
    "id": "s1_187_f03",
    "speaker": "誠",
    "box": "sub",
    "jp": "さっき、もう少しいようって…",
-   "en": ""
+   "en": "But you just said you wanted to stay a little longer..."
   },
   {
    "id": "s1_187_f53",
    "speaker": "言葉",
    "box": "sub",
    "jp": "用事、思い出したから",
-   "en": ""
+   "en": "I just remembered I have something to do."
   },
   {
    "id": "s1_187_f95",
    "speaker": "誠",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...Oh."
   },
   {
    "id": "s1_187_fbd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ほ、ほら。　戻りましょう。　誠くんも",
-   "en": ""
+   "en": "C-come on. Let's head back. You too, Makoto-kun."
   },
   {
    "id": "s1_187_101f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

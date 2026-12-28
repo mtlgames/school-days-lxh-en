@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_528_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "けだもの",
-   "en": ""
+   "en": "You animal."
   },
   {
    "id": "s1_528_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦が想像してるようなことはしてないっ！",
-   "en": ""
+   "en": "I didn't do what you're thinking, Kiyoura!"
   },
   {
    "id": "s1_528_b4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何を想像したと思ってる？",
-   "en": ""
+   "en": "What do you think I was thinking?"
   },
   {
    "id": "s1_528_fe",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_528_110",
@@ -41,35 +41,35 @@
    "box": "sub",
    "jp": "それで、桂さんが襲われたショックで嫌うようになって[next]世界とつき合うようになった？",
    "whole": "それで、桂さんが襲われたショックで嫌うようになって、世界とつき合うようになった？",
-   "en": ""
+   "en": "So Katsura-san was so shaken up by you[n]attacking her that she started to hate you,[next]and then you started going out with Sekai?"
   },
   {
    "id": "s1_528_1dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "襲ってない……って、あれ？",
-   "en": ""
+   "en": "I didn't attack her... Wait, huh?"
   },
   {
    "id": "s1_528_228",
    "speaker": "刹那",
    "box": "sub",
    "jp": "襲ったの思い出した？",
-   "en": ""
+   "en": "Remember attacking her now?"
   },
   {
    "id": "s1_528_26a",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う。　お前、勘違いしてる",
-   "en": ""
+   "en": "No. You've got it all wrong."
   },
   {
    "id": "s1_528_2b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "Got what wrong?"
   },
   {
    "id": "s1_528_2dc",
@@ -77,14 +77,14 @@
    "box": "sub",
    "jp": "俺が、言葉とちゃんとつき合うようになったのは[next]世界に振られてから",
    "whole": "俺が、言葉とちゃんとつき合うようになったのは、世界に振られてから",
-   "en": ""
+   "en": "I didn't start going out with Kotonoha for real[next]until after Sekai turned me down."
   },
   {
    "id": "s1_528_386",
    "speaker": "刹那",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_528_3b0",
@@ -92,14 +92,14 @@
    "box": "sub",
    "jp": "世界に言葉を紹介されてつき合いかけて曖昧なときに[next]俺は本当は世界のことが好きだったから[next]告白したんだけど……",
    "whole": "世界に言葉を紹介されてつき合いかけて曖昧なときに、俺は本当は世界のことが好きだったから告白したんだけど……",
-   "en": ""
+   "en": "Sekai introduced me to Kotonoha, and we were[n]sort of dating, but nothing was settled yet.[next]The one I really liked was Sekai,[next]so I told her how I felt, but..."
   },
   {
    "id": "s1_528_4c2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "紹介……？",
-   "en": ""
+   "en": "She introduced you...?"
   },
   {
    "id": "s1_528_4f0",
@@ -107,35 +107,35 @@
    "box": "sub",
    "jp": "世界は、俺が好きだって言ったら[next]好きって言ってくれたんだけど[next]言葉が俺のことを好きなのを知って[next]言葉とつき合えって言って……",
    "whole": "世界は、俺が好きだって言ったら、好きって言ってくれたんだけど、言葉が俺のことを好きなのを知って、言葉とつき合えって言って……",
-   "en": ""
+   "en": "When I told Sekai I liked her,[next]she said she liked me too,[next]but when she found out Kotonoha liked me,[next]she told me to go out with Kotonoha..."
   },
   {
    "id": "s1_528_636",
    "speaker": "刹那",
    "box": "sub",
    "jp": "複雑",
-   "en": ""
+   "en": "That's complicated."
   },
   {
    "id": "s1_528_658",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……俺も、思い出すと、何だかわからなくなる",
-   "en": ""
+   "en": "Yeah... Even I get confused when I think back on it."
   },
   {
    "id": "s1_528_6cc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それで？",
-   "en": ""
+   "en": "And then?"
   },
   {
    "id": "s1_528_6f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Oh, right."
   }
  ]
 }

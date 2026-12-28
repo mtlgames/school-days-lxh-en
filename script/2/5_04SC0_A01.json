@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "駄目だ",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_309_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "入れて下さい",
-   "en": ""
+   "en": "Please let me in."
   },
   {
    "id": "s2_309_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "駄目ったら、駄目だ",
-   "en": ""
+   "en": "I said no, and I mean it."
   },
   {
    "id": "s2_309_a2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしてですか？",
-   "en": ""
+   "en": "Why not?"
   },
   {
    "id": "s2_309_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_309_1f9.0",
    "box": "choice",
    "jp": "世界が好きだから",
-   "en": "",
+   "en": "Because I like Sekai",
    "dup": "s2_309_1f9"
   },
   {
    "id": "s2_309_1f9.1",
    "box": "choice",
    "jp": "言葉が嫌いだから",
-   "en": "",
+   "en": "Because I hate you, Kotonoha",
    "dup": "s2_309_1f9"
   }
  ]

@@ -5,105 +5,105 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_620_32",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……刹那",
-   "en": ""
+   "en": "Oh... Setsuna."
   },
   {
    "id": "s1_620_60",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どこ行くの？",
-   "en": ""
+   "en": "Where are you going?"
   },
   {
    "id": "s1_620_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "なんか、砂糖足りないらしいんだ。　だから、買い出し",
-   "en": ""
+   "en": "Sounds like we're short on sugar, so I'm going to get some."
   },
   {
    "id": "s1_620_110",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_620_124",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　刹那も何か買うものあるなら、[n]ついでに買ってくるよ？",
-   "en": ""
+   "en": "Oh, Setsuna, if you need anything,[n]I can pick it up while I'm out."
   },
   {
    "id": "s1_620_1af",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……誘った？",
-   "en": ""
+   "en": "...Did you ask him?"
   },
   {
    "id": "s1_620_1e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_620_203",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤、さっき今日は特に用事ないって言ってた",
-   "en": ""
+   "en": "Itou just told me he didn't have any plans today."
   },
   {
    "id": "s1_620_271",
    "speaker": "世界",
    "box": "sub",
    "jp": "だ、だけど、交代の男子が休みで[n]ずっと厨房の当番だって……",
-   "en": ""
+   "en": "B-But he said the guy taking over for him's out[n]today, so he's stuck in the kitchen all day..."
   },
   {
    "id": "s1_620_2fc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "逃げるの？",
-   "en": ""
+   "en": "Running away?"
   },
   {
    "id": "s1_620_32a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうじゃなくて……",
-   "en": ""
+   "en": "That's not it..."
   },
   {
    "id": "s1_620_368",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_620_37c",
    "speaker": "世界",
    "box": "sub",
    "jp": "とにかく、ダメなのっ！",
-   "en": ""
+   "en": "Look, I just can't, okay?!"
   },
   {
    "id": "s1_620_3c2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

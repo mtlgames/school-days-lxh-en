@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ！",
-   "en": ""
+   "en": "No way!"
   },
   {
    "id": "s1_135_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇー",
-   "en": ""
+   "en": "Aww!"
   },
   {
    "id": "s1_135_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "もし、桂が来たら……[n]そのとき、世界が寝てたりしたら、桂だって気分悪いだろ",
-   "en": ""
+   "en": "What if Katsura shows up... and you're[n]fast asleep, Sekai? She'd be pretty upset."
   },
   {
    "id": "s1_135_107",
@@ -27,42 +27,42 @@
    "box": "sub",
    "jp": "そんなことないよ。むしろ[next]その寝っぷりあっぱれ！　褒美を遣わす！[next]ぐらいなことは言うね",
    "whole": "そんなことないよ。　むしろ、その寝っぷりあっぱれ！　褒美を遣わす！　ぐらいなことは言うね",
-   "en": ""
+   "en": "No, she wouldn't. If anything, she'd say...[next]\"What a magnificent display of[n]napping! You shall be rewarded!\"[next]Or something like that."
   },
   {
    "id": "s1_135_1f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "言うか、バカ",
-   "en": ""
+   "en": "Like hell she would, idiot."
   },
   {
    "id": "s1_135_223",
    "speaker": "世界",
    "box": "sub",
    "jp": "うー……どうしても眠い",
-   "en": ""
+   "en": "Ugh... I can't keep my eyes open."
   },
   {
    "id": "s1_135_269",
    "speaker": "誠",
    "box": "sub",
    "jp": "我慢しろって",
-   "en": ""
+   "en": "Just hang in there."
   },
   {
    "id": "s1_135_299",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぁー……だめだー。　教室戻って寝てくる",
-   "en": ""
+   "en": "Yaaawn... I can't. I'm going back to the classroom to sleep."
   },
   {
    "id": "s1_135_303",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　世界",
-   "en": ""
+   "en": "Hey, Sekai."
   },
   {
    "id": "s1_135_333",
@@ -70,49 +70,49 @@
    "box": "sub",
    "jp": "まっ。　二人っきりのラブラブランチについては[n]５時限目の体育で桂さんから聞くとしますわーん",
    "whole": "まっ。　二人っきりのラブラブランチについては、５時限目の体育で桂さんから聞くとしますわーん",
-   "en": ""
+   "en": "Well, I'll ask Katsura-san all about your[n]romantic lunch for two in fifth period gym!"
   },
   {
    "id": "s1_135_400",
    "speaker": "誠",
    "box": "sub",
    "jp": "来てればだけどな",
-   "en": ""
+   "en": "If she's here, anyway."
   },
   {
    "id": "s1_135_438",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　じゃ、戻るね",
-   "en": ""
+   "en": "Yeah. Well, I'm heading back."
   },
   {
    "id": "s1_135_47a",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_135_49a",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……？",
-   "en": ""
+   "en": "Katsura-san...?"
   },
   {
    "id": "s1_135_4cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_135_4f8",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……いや。　なんでもないよ",
-   "en": ""
+   "en": "Oh... No, it's nothing."
   }
  ]
 }

@@ -5,189 +5,189 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おっはー……[next]あれ？",
-   "en": ""
+   "en": "Morning...[next]Huh?"
   },
   {
    "id": "s1_32_60",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よ。　おはよう",
-   "en": ""
+   "en": "Hey. Morning."
   },
   {
    "id": "s1_32_96",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　おはよう",
-   "en": ""
+   "en": "Oh, morning."
   },
   {
    "id": "s1_32_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界まで寝坊かよ",
-   "en": ""
+   "en": "Did Sekai oversleep too?"
   },
   {
    "id": "s1_32_106",
    "speaker": "世界",
    "box": "sub",
    "jp": "誰が寝坊だって",
-   "en": ""
+   "en": "Who are you saying overslept?"
   },
   {
    "id": "s1_32_13c",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　来てたのか",
-   "en": ""
+   "en": "Whoa! You're here already?"
   },
   {
    "id": "s1_32_178",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぅ……いやー、実際危なかったんだけど",
-   "en": ""
+   "en": "Phew... Well, I did cut it pretty close."
   },
   {
    "id": "s1_32_1de",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ",
-   "en": ""
+   "en": "Oh, come on."
   },
   {
    "id": "s1_32_1de_log",
    "speaker": "誠",
    "box": "log",
    "jp": "ぷっ。　なんだよ",
-   "en": ""
+   "en": "Pfft. Oh, come on."
   },
   {
    "id": "s1_32_20e",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、寝坊じゃないからね",
-   "en": ""
+   "en": "But I didn't oversleep, okay?"
   },
   {
    "id": "s1_32_258",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、何だよ",
-   "en": ""
+   "en": "Then what happened?"
   },
   {
    "id": "s1_32_288",
    "speaker": "世界",
    "box": "sub",
    "jp": "ラジオ聞いてるうちに、朝になっちゃっただけ",
-   "en": ""
+   "en": "I was listening to the radio and[n]before I knew it, it was morning."
   },
   {
    "id": "s1_32_2f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "寝坊じゃん",
-   "en": ""
+   "en": "So you overslept."
   },
   {
    "id": "s1_32_322",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、寝坊じゃないって。　…寝てないから",
-   "en": ""
+   "en": "I told you, I didn't oversleep. ...I never went to sleep."
   },
   {
    "id": "s1_32_390",
    "speaker": "誠",
    "box": "sub",
    "jp": "徹夜かよ",
-   "en": ""
+   "en": "You were up all night?"
   },
   {
    "id": "s1_32_390_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ。　徹夜かよ",
-   "en": ""
+   "en": "Sheesh. You were up all night?"
   },
   {
    "id": "s1_32_3c0",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぁ……眠……",
-   "en": ""
+   "en": "Aaah... So sleepy..."
   },
   {
    "id": "s1_32_3f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "ところで……",
-   "en": ""
+   "en": "By the way..."
   },
   {
    "id": "s1_32_3f6_log",
    "speaker": "世界",
    "box": "log",
    "jp": "はふ。　ところで……",
-   "en": ""
+   "en": "Haaah. By the way..."
   },
   {
    "id": "s1_32_430",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ、桂のことだろ",
-   "en": ""
+   "en": "Oh, you wanna know about Katsura, right?"
   },
   {
    "id": "s1_32_46c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？　何々？　その自信たっぷりの態度は",
-   "en": ""
+   "en": "Hm? What's this? Where'd all that confidence come from?"
   },
   {
    "id": "s1_32_4d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "しっかり謝ってきたぜ[n]もう大丈夫。　ばっちり",
-   "en": ""
+   "en": "I went and gave her a proper apology.[n]We're good now. Couldn't be better."
   },
   {
    "id": "s1_32_4d2_log",
    "speaker": "誠",
    "box": "log",
    "jp": "ふふ。　しっかり謝ってきたぜ。　もう大丈夫。　ばっちり",
-   "en": ""
+   "en": "Heh heh. I went and gave her a proper apology. We're good now. Couldn't be better."
   },
   {
    "id": "s1_32_54b",
    "speaker": "世界",
    "box": "sub",
    "jp": "おー",
-   "en": ""
+   "en": "Ooh!"
   },
   {
    "id": "s1_32_56d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　俺もやるときはやるよ",
-   "en": ""
+   "en": "Hey, I can pull it off when it counts."
   },
   {
    "id": "s1_32_5b9",
    "speaker": "世界",
    "box": "sub",
    "jp": "このくらいでそんな……",
-   "en": ""
+   "en": "All that over a little thing like this...?"
   },
   {
    "id": "s1_32_5b9_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　このくらいでそんな……",
-   "en": ""
+   "en": "Ahaha. All that over a little thing like this...?"
   }
  ]
 }

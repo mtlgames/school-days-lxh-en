@@ -5,154 +5,154 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "黙ってたら、わかんないよ",
-   "en": ""
+   "en": "I won't know unless you tell me."
   },
   {
    "id": "s1_91_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……そうなんだ",
-   "en": ""
+   "en": "Yeah... That's just it."
   },
   {
    "id": "s1_91_96",
    "speaker": "世界",
    "box": "sub",
    "jp": "……誠？",
-   "en": ""
+   "en": "...Makoto?"
   },
   {
    "id": "s1_91_c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "黙ってたら、判らないのに……[next]話を聞くこともできなくて……",
-   "en": ""
+   "en": "I can't know if she doesn't say anything...[next]and I couldn't even get her to talk to me..."
   },
   {
    "id": "s1_91_15c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_91_170",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_91_194",
    "speaker": "世界",
    "box": "sub",
    "jp": "よく判らないけど……桂さんのこと？",
-   "en": ""
+   "en": "I'm not sure I follow... Is this about Katsura-san?"
   },
   {
    "id": "s1_91_1f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_91_216",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s1_91_244",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ。　私から聞いてみようか？",
-   "en": ""
+   "en": "Hey, want me to ask her for you?"
   },
   {
    "id": "s1_91_29e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_91_2be",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "You sure?"
   },
   {
    "id": "s1_91_2e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "自分で解決する",
-   "en": ""
+   "en": "I'll work it out myself."
   },
   {
    "id": "s1_91_318",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, you're right."
   },
   {
    "id": "s1_91_342",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_91_362",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_91_384",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_91_3b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "いえいえ",
-   "en": ""
+   "en": "Anytime."
   },
   {
    "id": "s1_91_3da",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、帰る",
-   "en": ""
+   "en": "Well, I'm heading home."
   },
   {
    "id": "s1_91_408",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　また明日",
-   "en": ""
+   "en": "Okay. See you tomorrow."
   },
   {
    "id": "s1_91_440",
    "speaker": "世界",
    "box": "sub",
    "jp": "がーんばれ！",
-   "en": ""
+   "en": "Go get 'em!"
   },
   {
    "id": "s1_91_472",
    "speaker": "誠",
    "box": "sub",
    "jp": "またかよ……",
-   "en": ""
+   "en": "That again...?"
   }
  ]
 }

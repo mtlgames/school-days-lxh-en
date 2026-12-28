@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "こうして、二人で歩くのって、はじめてです",
-   "en": ""
+   "en": "This is the first time we've walked[n]together like this, just the two of us."
   },
   {
    "id": "s2_557_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちと言葉の家、隣町なのにな",
-   "en": ""
+   "en": "And we live just one town apart, Kotonoha."
   },
   {
    "id": "s2_557_ca",
@@ -20,42 +20,42 @@
    "box": "sub",
    "jp": "……もしかしたら、私たち[n]小さい頃からすれちがってたかもしれないですよね",
    "whole": "……もしかしたら、私たち、小さい頃からすれちがってたかもしれないですよね",
-   "en": ""
+   "en": "...You know, we might've been passing each[n]other on the street since we were little."
   },
   {
    "id": "s2_557_173",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_557_193",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、中学まで、ずっとお稽古ごと三昧で[next]あんまり自由に外を歩いたりすることは[n]なかったんですけど",
-   "en": ""
+   "en": "I was always busy with lessons through middle school,[next]so I didn't get to go out and walk[n]around on my own very often."
   },
   {
    "id": "s2_557_276",
    "speaker": "誠",
    "box": "sub",
    "jp": "お稽古ごとって、どんなのやってた？",
-   "en": ""
+   "en": "What kind of lessons did you take?"
   },
   {
    "id": "s2_557_2d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ピアノに、バレエに、舞踊、習字に……色々です",
-   "en": ""
+   "en": "Piano, ballet, traditional dance,[n]calligraphy... All sorts of things."
   },
   {
    "id": "s2_557_344",
    "speaker": "誠",
    "box": "sub",
    "jp": "今はやってない？",
-   "en": ""
+   "en": "You don't take lessons anymore?"
   },
   {
    "id": "s2_557_37c",
@@ -80,7 +80,7 @@
    "box": "sub",
    "jp": "中学までは絶対やりなさいって[n]お母さんに言われてて……[next]だけど、榊野学園に入れたら[n]止めてもいいって約束だったんです",
    "whole": "中学までは絶対やりなさいって、お母さんに言われてて……だけど、榊野学園に入れたら止めてもいいって約束だったんです",
-   "en": ""
+   "en": "Mom said I had to keep taking them through middle school...[next]But she promised I could quit if I got into Sakakino Academy."
   },
   {
    "id": "s2_557_53f",
@@ -144,7 +144,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、もしかしたら[n]……西園寺さんに誘われても、応じてなかったかも[next]……なんて思うと、止めて良かったって思います",
-   "en": ""
+   "en": "So I might've... turned Saionji-san down when she invited me.[next]...When I think about that, I'm glad I quit."
   },
   {
    "id": "s2_557_911",
@@ -257,7 +257,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌いにさえならなければ……[n]ちょっと親しい知人でも……",
-   "en": ""
+   "en": "As long as you don't end up hating me... even if[n]we're just a little more than acquaintances..."
   },
   {
    "id": "s2_557_d47",

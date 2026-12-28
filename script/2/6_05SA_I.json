@@ -29,14 +29,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉のうちと比べられると、厳しいけどね",
-   "en": ""
+   "en": "It's hard to compete with your place, Kotonoha."
   },
   {
    "id": "s2_726_fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　そういうことじゃ……",
-   "en": ""
+   "en": "No. That's not what I meant..."
   },
   {
    "id": "s2_726_14c",
@@ -131,14 +131,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、レモネード持ってきたの覚えてますか？",
-   "en": ""
+   "en": "Do you remember when I brought you lemonade?"
   },
   {
    "id": "s2_726_441",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　あれはおいしかったな",
-   "en": ""
+   "en": "Yeah. That was really good."
   },
   {
    "id": "s2_726_491",
@@ -146,42 +146,42 @@
    "box": "sub",
    "jp": "はい……あのときのレモネード[n]すごく温かかったって思います",
    "whole": "はい……あのときのレモネード、すごく温かかったって思います",
-   "en": ""
+   "en": "Yes... I remember how warm that lemonade was."
   },
   {
    "id": "s2_726_51e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_726_53e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まるで、あのときの誠くんの気持ちみたいに……",
-   "en": ""
+   "en": "Just like the way you felt about me back then, Makoto-kun..."
   },
   {
    "id": "s2_726_5b0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_726_5c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s2_726_5e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……逃げてるから",
-   "en": "",
+   "en": "It's because... you've been running away, Makoto-kun.",
    "same": "s2_314_4b7"
   },
   {
@@ -189,7 +189,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "逃げてる？",
-   "en": "",
+   "en": "Running away?",
    "same": "s2_314_4fd"
   },
   {
@@ -229,28 +229,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんと……したことありますか？",
-   "en": ""
+   "en": "Have you ever... done it with Saionji-san?"
   },
   {
    "id": "s2_726_794",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_726_7bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、許してあげます",
-   "en": ""
+   "en": "Then I'll forgive you."
   },
   {
    "id": "s2_726_802",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_726_826",
@@ -274,7 +274,7 @@
    "box": "sub",
    "jp": "だけど、ずるいです。[next]私と誠くんがケンカしてる間に[n]とっちゃおうとするんだから",
    "whole": "だけど、ずるいです。　私と誠くんがケンカしてる間に、とっちゃおうとするんだから",
-   "en": ""
+   "en": "But she's playing dirty.[next]Trying to steal you away while you[n]and I were fighting, Makoto-kun."
   },
   {
    "id": "s2_726_96d",
@@ -369,42 +369,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "好きな……ように……",
-   "en": ""
+   "en": "Whatever... I want...?"
   },
   {
    "id": "s2_726_c93",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……。　誠くんの、思うがままに……",
-   "en": ""
+   "en": "Yes... Anything you want, Makoto-kun..."
   },
   {
    "id": "s2_726_cf9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_726_d0b",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ごめん",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_726_d37",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうして……謝るんですか",
-   "en": ""
+   "en": "Why are you... apologizing?"
   },
   {
    "id": "s2_726_d81",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、言葉のこと……傷つけてるから",
-   "en": ""
+   "en": "Because I'm... hurting you, Kotonoha."
   },
   {
    "id": "s2_726_dd9",
@@ -412,21 +412,21 @@
    "box": "sub",
    "jp": "傷つけてなんてないですよ！[next]西園寺さんのこと忘れてくれれば[n]私は平気です。　私だけを見てくれれば……っ",
    "whole": "傷つけてなんてないですよ！　西園寺さんのこと忘れてくれれば、私は平気です。　私だけを見てくれれば……っ",
-   "en": ""
+   "en": "You're not hurting me at all![next]I'll be fine if you forget about Saionji-san.[n]If you only have eyes for me...!"
   },
   {
    "id": "s2_726_ed0",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ごめん",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_726_efc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もぉ……謝らないで下さい……",
-   "en": ""
+   "en": "Oh... Please stop apologizing..."
   },
   {
    "id": "s2_726_f4e",
@@ -434,7 +434,7 @@
    "box": "sub",
    "jp": "俺は、やっぱり世界のことが好きなんだ。[n]だから、言葉には悪いと思うけど、言葉とこれ以上は……",
    "whole": "俺は、やっぱり世界のことが好きなんだ。　だから、言葉には悪いと思うけど、言葉とこれ以上は……",
-   "en": ""
+   "en": "I do love Sekai. So I'm sorry, Kotonoha,[n]but I can't go any further with you..."
   },
   {
    "id": "s2_726_101d",
@@ -457,56 +457,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ズルイです……誠くん……",
-   "en": ""
+   "en": "That's not fair... Makoto-kun..."
   },
   {
    "id": "s2_726_10a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "たしかに私……[n]誠くんに触れられること、怖がってました",
-   "en": ""
+   "en": "It's true... I was afraid to let you touch me, Makoto-kun."
   },
   {
    "id": "s2_726_1126",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、本当は誠くんだって、[n]私に触れることを怖がってたんじゃないですか？",
-   "en": ""
+   "en": "But weren't you actually afraid to touch me too, Makoto-kun?"
   },
   {
    "id": "s2_726_11cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s2_726_11f5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、勇気を出してここまで来ました……[n]でも誠くん、なにもできないじゃないですか",
-   "en": ""
+   "en": "I worked up the courage to come this far...[n]But you can't do a thing, Makoto-kun."
   },
   {
    "id": "s2_726_12a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それなのに、今になって[n]一方的に別れようだなんて……勝手すぎます",
-   "en": ""
+   "en": "And now you think you can just decide on your[n]own to break up with me... That's so selfish."
   },
   {
    "id": "s2_726_133f",
    "speaker": "誠",
    "box": "sub",
    "jp": "だからそれは、世界のことが大切だから……",
-   "en": ""
+   "en": "I told you, it's because Sekai means so much to me..."
   },
   {
    "id": "s2_726_13a7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘ですっ！　誠くんは逃げてるだけで……",
-   "en": ""
+   "en": "That's a lie! You're just running away, Makoto-kun..."
   },
   {
    "id": "s2_726_140d",
@@ -529,70 +529,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……これで満足だろ",
-   "en": ""
+   "en": "...Satisfied now?"
   },
   {
    "id": "s2_726_146f",
    "speaker": "誠",
    "box": "sub",
    "jp": "だからもう、俺と世界のことは……",
-   "en": ""
+   "en": "So just leave me and Sekai..."
   },
   {
    "id": "s2_726_14c7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いやです",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_726_14f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってくれよ……言葉……",
-   "en": ""
+   "en": "Please try to understand... Kotonoha..."
   },
   {
    "id": "s2_726_153d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、西園寺さんを説得します",
-   "en": ""
+   "en": "I'll make Saionji-san see reason."
   },
   {
    "id": "s2_726_158b",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_726_15ab",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、西園寺さんに誘惑されて、今どうかしてます",
-   "en": ""
+   "en": "Saionji-san's seduced you, Makoto-kun.[n]You're not thinking straight."
   },
   {
    "id": "s2_726_1625",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う。　俺は、ずっと世界のこと……",
-   "en": ""
+   "en": "No. I've always felt this way about Sekai..."
   },
   {
    "id": "s2_726_1681",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そう思いこまされているだけです。　西園寺さんに",
-   "en": ""
+   "en": "That's just what she's made you think. Saionji-san, I mean."
   },
   {
    "id": "s2_726_16f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "違うんだ……",
-   "en": ""
+   "en": "That's not it..."
   },
   {
    "id": "s2_726_1727",
@@ -600,14 +600,14 @@
    "box": "sub",
    "jp": "私、説得します。[next]もし、それで西園寺さんが誠くんのこと[n]諦めるって言ったら、私とつきあってくれますよね",
    "whole": "私、説得します。　もし、それで西園寺さんが誠くんのこと諦めるって言ったら、私とつきあってくれますよね",
-   "en": ""
+   "en": "I'll convince her.[next]If Saionji-san says she'll give you up,[n]Makoto-kun, you'll go out with me, won't you?"
   },
   {
    "id": "s2_726_181c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと……あるわけないだろ",
-   "en": ""
+   "en": "There's no way... that's gonna happen."
   },
   {
    "id": "s2_726_1870",
@@ -615,28 +615,28 @@
    "box": "sub",
    "jp": "約束……して下さい。　西園寺さんが諦めたら[n]私のところに戻ってきてくれるって",
    "whole": "約束……して下さい。　西園寺さんが諦めたら、私のところに戻ってきてくれるって",
-   "en": ""
+   "en": "Please... promise me you'll come[n]back to me if Saionji-san gives up."
   },
   {
    "id": "s2_726_1921",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな約束できないよ……絶対にありえないんだから",
-   "en": ""
+   "en": "I can't promise you that... There's no way that'll ever happen."
   },
   {
    "id": "s2_726_1999",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_726_19ad",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は、誰よりも俺のことを好きなんだ",
-   "en": ""
+   "en": "Sekai loves me more than anyone else does."
   },
   {
    "id": "s2_726_1a0d",
@@ -644,63 +644,63 @@
    "box": "sub",
    "jp": "…もし、西園寺さんが諦めなかったら[n]私も誠くんのことを諦めます",
    "whole": "…もし、西園寺さんが諦めなかったら、私も誠くんのことを諦めます",
-   "en": ""
+   "en": "...If Saionji-san won't give you up, Makoto-kun, then I will."
   },
   {
    "id": "s2_726_1aa2",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_726_1ac2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私にだって、諦めるきっかけくらい……貰えますよね",
-   "en": ""
+   "en": "You can at least give me... a reason to give up, can't you?"
   },
   {
    "id": "s2_726_1b3c",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……うん",
-   "en": ""
+   "en": "Well... yeah."
   },
   {
    "id": "s2_726_1b70",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、約束して下さい",
-   "en": ""
+   "en": "Then please promise me."
   },
   {
    "id": "s2_726_1bb6",
    "speaker": "誠",
    "box": "sub",
    "jp": "約束……",
-   "en": ""
+   "en": "Promise..."
   },
   {
    "id": "s2_726_1bde",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_726_1c00",
    "speaker": "誠",
    "box": "sub",
    "jp": "……わかった。　約束する",
-   "en": ""
+   "en": "...Okay. I promise."
   },
   {
    "id": "s2_726_1c48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "約束ですよ",
-   "en": ""
+   "en": "That's a promise."
   }
  ]
 }

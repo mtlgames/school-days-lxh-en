@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、まぁ……[n]世界のうちで、お茶するぐらいはできるんじゃない？",
-   "en": ""
+   "en": "But, well... I guess we could have tea at your place, Sekai."
   },
   {
    "id": "s2_715_a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_715_c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のお母さんと３人で",
-   "en": ""
+   "en": "Just the three of us. You, me and your mom."
   },
   {
    "id": "s2_715_10b",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　そうだね",
-   "en": ""
+   "en": "Yeah. We could."
   },
   {
    "id": "s2_715_145",
    "speaker": "誠",
    "box": "sub",
    "jp": "お菓子でも作って行こうか",
-   "en": ""
+   "en": "Want me to bake something and bring it over?"
   },
   {
    "id": "s2_715_18d",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　誠って、料理できるの？",
-   "en": ""
+   "en": "Huh? You can cook, Makoto?"
   },
   {
    "id": "s2_715_1df",
    "speaker": "誠",
    "box": "sub",
    "jp": "慎ましやかな母子家庭なめんなよ？　",
-   "en": ""
+   "en": "Hey, don't underestimate a kid[n]raised by a single mom on a budget."
   },
   {
    "id": "s2_715_23b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　ちょっと楽しみ",
-   "en": ""
+   "en": "Ahaha. I'm kinda looking forward to it."
   },
   {
    "id": "s2_715_285",
@@ -62,21 +62,21 @@
    "box": "sub",
    "jp": "って言っても、止に作ってやってた程度だから[n]たいしたものは作れないけどな。[next]市販の材料でレシピ通り作るだけ",
    "whole": "って言っても、止に作ってやってた程度だから、たいしたものは作れないけどな。　市販の材料でレシピ通り作るだけ",
-   "en": ""
+   "en": "I mean, I only ever baked for Itaru,[n]so I can't make anything fancy.[next]I just buy the ingredients at the store and follow the recipe."
   },
   {
    "id": "s2_715_382",
    "speaker": "世界",
    "box": "sub",
    "jp": "充分。　誠のお菓子食べてみたーい",
-   "en": ""
+   "en": "That's plenty! I wanna try something you baked, Makoto!"
   },
   {
    "id": "s2_715_3dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、今度な",
-   "en": ""
+   "en": "Okay, next time."
   }
  ]
 }

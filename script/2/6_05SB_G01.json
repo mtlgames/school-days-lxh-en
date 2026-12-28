@@ -6,35 +6,35 @@
    "box": "sub",
    "jp": "いや、酷いって！　だけど、あいつっ！[n]どうしても外せない用があるからって……",
    "whole": "いや、酷いって！　だけど、あいつっ！　どうしても外せない用があるからって……",
-   "en": ""
+   "en": "It is awful! But he just... He said he[n]had something he couldn't get out of..."
   },
   {
    "id": "s2_748_c1",
    "speaker": "世界",
    "box": "sub",
    "jp": "外せない……用……",
-   "en": ""
+   "en": "Something... he couldn't get out of..."
   },
   {
    "id": "s2_748_ff",
    "speaker": "七海",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_748_121",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　ありがとう、七海",
-   "en": ""
+   "en": "No, it's okay. Thanks, Nanami."
   },
   {
    "id": "s2_748_16f",
    "speaker": "七海",
    "box": "sub",
    "jp": "……ごめん……世界……",
-   "en": ""
+   "en": "...I'm sorry... Sekai..."
   },
   {
    "id": "s2_748_1b5",
@@ -42,35 +42,35 @@
    "box": "sub",
    "jp": "本当にありがとう。[n]……もう大丈夫だから、行っていいよ",
    "whole": "本当にありがとう。　……もう大丈夫だから、行っていいよ",
-   "en": ""
+   "en": "Thank you so much. ...I'm okay now, so go ahead."
   },
   {
    "id": "s2_748_23a",
    "speaker": "七海",
    "box": "sub",
    "jp": "……うん。　元気出してね",
-   "en": ""
+   "en": "...Okay. Cheer up, okay?"
   },
   {
    "id": "s2_748_284",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_748_2ae",
    "speaker": "七海",
    "box": "sub",
    "jp": "それじゃ。　メリークリスマス！",
-   "en": ""
+   "en": "See you, then. Merry Christmas!"
   },
   {
    "id": "s2_748_304",
    "speaker": "世界",
    "box": "sub",
    "jp": "メリー……クリスマス……",
-   "en": ""
+   "en": "Merry... Christmas..."
   }
  ]
 }

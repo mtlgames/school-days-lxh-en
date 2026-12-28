@@ -6,42 +6,42 @@
    "box": "sub",
    "jp": "あ……そういえば、こんなことしてたら[n]世界のお母さんにバレてないかな？",
    "whole": "あ……そういえば、こんなことしてたら、世界のお母さんにバレてないかな？",
-   "en": ""
+   "en": "Oh... Come to think of it, Sekai, you think[n]your mom's caught on to what we're doing?"
   },
   {
    "id": "s1_288_b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん、いないよ",
-   "en": ""
+   "en": "Mom's not here."
   },
   {
    "id": "s1_288_f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_288_115",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日夜勤だって言ってたからもうでかけてるはずだもん",
-   "en": ""
+   "en": "She said she's working the night shift[n]today, so she should be gone by now."
   },
   {
    "id": "s1_288_193",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ってことは",
-   "en": ""
+   "en": "...So that means..."
   },
   {
    "id": "s1_288_1c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_288_1e9",
@@ -49,14 +49,14 @@
    "box": "sub",
    "jp": "だって、親がいないって言ったら[n]モロ誘ってるみたいじゃない！",
    "whole": "だって、親がいないって言ったら、モロ誘ってるみたいじゃない！",
-   "en": ""
+   "en": "Well, if I told you my mom wouldn't be[n]home, it'd sound like I was coming on to you!"
   },
   {
    "id": "s1_288_27a",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな",
-   "en": ""
+   "en": "Yeah, I guess."
   },
   {
    "id": "s1_288_29e",
@@ -64,35 +64,35 @@
    "box": "sub",
    "jp": "うーっ。　ホントは[n]こんなコトするつもりじゃなかったの！　信じて！",
    "whole": "うーっ。　ホントは、こんなコトするつもりじゃなかったの！　信じて！",
-   "en": ""
+   "en": "Ugh! I really wasn't planning on doing this! Believe me!"
   },
   {
    "id": "s1_288_33b",
    "speaker": "誠",
    "box": "log",
    "jp": "……ぷっ……",
-   "en": ""
+   "en": "...Pfft..."
   },
   {
    "id": "s1_288_355",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ぉ？",
-   "en": ""
+   "en": "Makotooo?"
   },
   {
    "id": "s1_288_37b",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかってる……って",
-   "en": ""
+   "en": "I know... I know."
   },
   {
    "id": "s1_288_3b9",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

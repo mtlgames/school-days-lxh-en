@@ -5,35 +5,35 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "あっ！",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s2_479_43",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_479_6f",
    "speaker": "七海",
    "box": "sub",
    "jp": "山本が、朝イチで職員室来いって言ってた",
-   "en": ""
+   "en": "Yamamoto said to come to the teachers'[n]lounge first thing this morning."
   },
   {
    "id": "s2_479_d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰に？",
-   "en": ""
+   "en": "Who?"
   },
   {
    "id": "s2_479_f9",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "You, Itou."
   },
   {
    "id": "s2_479_11b",
@@ -41,28 +41,28 @@
    "box": "sub",
    "jp": "嘘つけ。[n]俺、最近山本に説教されるようなことしてないぞ",
    "whole": "嘘つけ。　俺、最近山本に説教されるようなことしてないぞ",
-   "en": ""
+   "en": "Yeah, right. I haven't done anything lately[n]that'd get me a lecture from Yamamoto."
   },
   {
    "id": "s2_479_19e",
    "speaker": "七海",
    "box": "sub",
    "jp": "そんなの、私に言われても",
-   "en": ""
+   "en": "Hey, don't ask me."
   },
   {
    "id": "s2_479_1e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "だいたい、甘露寺は、いつ山本に聞いたんだよ",
-   "en": ""
+   "en": "When'd Yamamoto even tell you that, Kanroji?"
   },
   {
    "id": "s2_479_254",
    "speaker": "七海",
    "box": "sub",
    "jp": "えーと……放課後？",
-   "en": ""
+   "en": "Um... After school?"
   },
   {
    "id": "s2_479_292",
@@ -70,112 +70,112 @@
    "box": "sub",
    "jp": "放課後って、山本はテニス部の顧問だろ。[n]女バスと接点ないだろうがっ",
    "whole": "放課後って、山本はテニス部の顧問だろ。　女バスと接点ないだろうがっ",
-   "en": ""
+   "en": "After school? Yamamoto's the tennis club advisor.[n]What's that got to do with girls' basketball?"
   },
   {
    "id": "s2_479_32d",
    "speaker": "七海",
    "box": "sub",
    "jp": "か、帰りにばったりあったんだって",
-   "en": ""
+   "en": "We just happened to run into each other on the way home!"
   },
   {
    "id": "s2_479_387",
    "speaker": "誠",
    "box": "sub",
    "jp": "本当か……？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "s2_479_3b7",
    "speaker": "光",
    "box": "sub",
    "jp": "そんなの、行ってみれば判ることでしょ",
-   "en": ""
+   "en": "Well, you'll find out if you go, won't you?"
   },
   {
    "id": "s2_479_417",
    "speaker": "誠",
    "box": "sub",
    "jp": "……それもそうか",
-   "en": ""
+   "en": "...Good point."
   },
   {
    "id": "s2_479_417_log",
    "speaker": "誠",
    "box": "log",
    "jp": "む……それもそうか",
-   "en": ""
+   "en": "Hmm... Good point."
   },
   {
    "id": "s2_479_451",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうそうっ！",
-   "en": ""
+   "en": "Exactly!"
   },
   {
    "id": "s2_479_483",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_479_495",
    "speaker": "七海",
    "box": "sub",
    "jp": "…光、さんきゅー",
-   "en": ""
+   "en": "...Thanks, Hikari."
   },
   {
    "id": "s2_479_4cf",
    "speaker": "光",
    "box": "sub",
    "jp": "どういたしまして",
-   "en": ""
+   "en": "You're welcome."
   },
   {
    "id": "s2_479_507",
    "speaker": "七海",
    "box": "sub",
    "jp": "さて……",
-   "en": ""
+   "en": "Now then..."
   },
   {
    "id": "s2_479_531",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_479_557",
    "speaker": "七海",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s2_479_575",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい……",
-   "en": ""
+   "en": "Y-yes...?"
   },
   {
    "id": "s2_479_5a7",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタ、伊藤にちょっかい出すのやめな",
-   "en": ""
+   "en": "Quit making passes at Itou."
   },
   {
    "id": "s2_479_609",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……別に、ちょっかいとか……[n]そういうのじゃ……ない……",
-   "en": ""
+   "en": "Huh...? I'm not making passes at[n]him... It's nothing... like that..."
   },
   {
    "id": "s2_479_694",
@@ -183,14 +183,14 @@
    "box": "sub",
    "jp": "伊藤は、西園寺世界って彼女がいるんだよ。[next]あんたみたいなのに、うろちょろされたら[n]こっちが迷惑するのっ",
    "whole": "伊藤は、西園寺世界って彼女がいるんだよ。　あんたみたいなのに、うろちょろされたら、こっちが迷惑するのっ",
-   "en": ""
+   "en": "Itou's got a girlfriend. Her name's Sekai Saionji.[next]It's a real pain for us having someone[n]like you hanging around him!"
   },
   {
    "id": "s2_479_78b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺……さん？",
-   "en": ""
+   "en": "Saionji... san?"
   },
   {
    "id": "s2_479_7c5",
@@ -198,91 +198,91 @@
    "box": "sub",
    "jp": "そうよ。　ちょっと認めたくないけど[n]世界と伊藤は似合ってるし、私らも応援してるんだから",
    "whole": "そうよ。　ちょっと認めたくないけど、世界と伊藤は似合ってるし、私らも応援してるんだから",
-   "en": ""
+   "en": "Yeah. I hate to admit it, but Sekai and Itou look[n]good together. We're rooting for them, too."
   },
   {
    "id": "s2_479_888",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……西園寺さんは、誠くんの彼女じゃないですから",
-   "en": ""
+   "en": "But... Saionji-san isn't Makoto-kun's girlfriend."
   },
   {
    "id": "s2_479_906",
    "speaker": "七海",
    "box": "sub",
    "jp": "はぁ……何？　じゃ、誰が彼女だっての？",
-   "en": ""
+   "en": "Huh...? What? Then who do you think his girlfriend is?"
   },
   {
    "id": "s2_479_96c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……です",
-   "en": ""
+   "en": "It's... me."
   },
   {
    "id": "s2_479_99a",
    "speaker": "七海",
    "box": "sub",
    "jp": "ふざけんな！",
-   "en": ""
+   "en": "Give me a break!"
   },
   {
    "id": "s2_479_9cc",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ！？",
-   "en": ""
+   "en": "!?"
   },
   {
    "id": "s2_479_9e2",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤に近づくなよ。　忠告したからな",
-   "en": ""
+   "en": "Stay away from Itou. You've been warned."
   },
   {
    "id": "s2_479_a40",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_479_a54",
    "speaker": "七海",
    "box": "sub",
    "jp": "返事しなよ",
-   "en": ""
+   "en": "Answer me."
   },
   {
    "id": "s2_479_a82",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s2_479_aac",
    "speaker": "七海",
    "box": "sub",
    "jp": "約束したからね。　行こう、光",
-   "en": ""
+   "en": "You promised, okay? Let's go, Hikari."
   },
   {
    "id": "s2_479_afe",
    "speaker": "光",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_479_b1e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

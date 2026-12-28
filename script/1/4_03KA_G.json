@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁぁ……",
-   "en": ""
+   "en": "Yawwwn..."
   },
   {
    "id": "s1_436_28",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は、今日も休みか……",
-   "en": ""
+   "en": "Sekai's out again today, huh..."
   },
   {
    "id": "s1_436_70",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s1_436_86",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう一眠りするか……",
-   "en": ""
+   "en": "Guess I'll get a little more sleep..."
   },
   {
    "id": "s1_436_86_log",
    "speaker": "誠",
    "box": "log",
    "jp": "もう一眠りするか……むにゃ",
-   "en": ""
+   "en": "Guess I'll get a little more sleep... Mmm..."
   },
   {
    "id": "s1_436_cc",
    "speaker": "光",
    "box": "sub",
    "jp": "って、寝るなー！",
-   "en": ""
+   "en": "Hey, don't go back to sleep!"
   },
   {
    "id": "s1_436_104",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわっ！　なんだよ、黒田",
-   "en": ""
+   "en": "Whoa! What is it, Kuroda?"
   },
   {
    "id": "s1_436_14c",
    "speaker": "光",
    "box": "sub",
    "jp": "あんた、朝のホームルーム聞いてなかったの！？",
-   "en": ""
+   "en": "Weren't you listening in homeroom this morning?!"
   },
   {
    "id": "s1_436_1bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か言ってたっけ？",
-   "en": ""
+   "en": "Did they say something?"
   },
   {
    "id": "s1_436_1f8",
    "speaker": "光",
    "box": "sub",
    "jp": "昼休み、実行委員は大会議室で[next]ミーティングって言ってたでしょ",
-   "en": ""
+   "en": "They said the festival committee's[n]meeting in the big conference room[next]at lunch, remember?"
   },
   {
    "id": "s1_436_298",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　言ってたな[next]そんなの俺に関係ないだろ。　寝させろよ……",
-   "en": ""
+   "en": "Oh, yeah. They did.[next]What's that got to do with me? Let me sleep..."
   },
   {
    "id": "s1_436_298_log",
    "speaker": "誠",
    "box": "log",
    "jp": "ああ。　言ってたな。　そんなの俺に関係ないだろ。　寝させろよ……むにゃ",
-   "en": ""
+   "en": "Oh, yeah. They did. What's that got to do with me? Let me sleep... Mmm..."
   },
   {
    "id": "s1_436_346",
    "speaker": "光",
    "box": "sub",
    "jp": "って、実行委員は、アンタじゃー！！",
-   "en": ""
+   "en": "You're on the festival committee!!"
   },
   {
    "id": "s1_436_3a2",
@@ -97,35 +97,35 @@
    "box": "sub",
    "jp": "わかった！　わかったって！[next]ったく。　うるせーよ！！",
    "whole": "わかった！　わかったって！　ったく。　うるせーよ！！",
-   "en": ""
+   "en": "Okay! I get it already![next]Jeez, quit yelling!!"
   },
   {
    "id": "s1_436_434",
    "speaker": "光",
    "box": "sub",
    "jp": "ふん。　……刹那。　起きたよ",
-   "en": ""
+   "en": "Hmph. ...Setsuna. He's up."
   },
   {
    "id": "s1_436_484",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_436_4a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行こう",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_436_4cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "……はいはい",
-   "en": ""
+   "en": "...Yeah, yeah."
   }
  ]
 }

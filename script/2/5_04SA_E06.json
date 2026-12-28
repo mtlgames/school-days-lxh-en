@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_155_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめん。　私が聞いていい質問じゃないね",
-   "en": ""
+   "en": "...Sorry. It's not really my place to ask, is it?"
   },
   {
    "id": "s2_155_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃないけど",
-   "en": ""
+   "en": "It's not that."
   },
   {
    "id": "s2_155_c8",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_155_dc",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "まあ、かいつまんで言うと、ちょっとやらしいことして[n]嫌われてしまったワケで……はは",
    "whole": "まあ、かいつまんで言うと、ちょっとやらしいことして、嫌われてしまったワケで……はは",
-   "en": ""
+   "en": "Well, long story short, I did something[n]kinda dirty, and now she hates me... Haha."
   },
   {
    "id": "s2_155_197",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   }
  ]
 }

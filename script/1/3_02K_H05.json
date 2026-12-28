@@ -5,49 +5,49 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界ー。　帰り、ピュアバーガー寄って行こ",
-   "en": ""
+   "en": "Sekai! Let's stop by Pure Burger on the way home."
   },
   {
    "id": "s1_235_7a",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "s1_235_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰るか",
-   "en": ""
+   "en": "Guess I'll head home."
   },
   {
    "id": "s1_235_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあな",
-   "en": ""
+   "en": "See ya."
   },
   {
    "id": "s1_235_f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　さよなら",
-   "en": ""
+   "en": "Yeah. Bye."
   },
   {
    "id": "s1_235_12e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行こ",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_235_150",
    "speaker": "世界",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Okay."
   }
  ]
 }

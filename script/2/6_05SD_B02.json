@@ -21,63 +21,63 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_813_74",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s2_813_9e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……っ",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "s2_813_c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "もしもしっ！",
-   "en": ""
+   "en": "Hello!"
   },
   {
    "id": "s2_813_fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那っ！　刹那っ！",
-   "en": ""
+   "en": "Setsuna! Setsuna!"
   },
   {
    "id": "s2_813_138",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今日もお母さん帰って来ないの？",
-   "en": ""
+   "en": "Your mom's not coming home tonight either?"
   },
   {
    "id": "s2_813_18e",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……？",
-   "en": ""
+   "en": "Setsuna...?"
   },
   {
    "id": "s2_813_1bc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃあ……本当に泊まっても大丈夫？",
-   "en": ""
+   "en": "Then... are you sure it's okay if I stay over?"
   },
   {
    "id": "s2_813_21a",
    "speaker": "世界",
    "box": "sub",
    "jp": "……誠と一緒なの？",
-   "en": ""
+   "en": "...Are you with Makoto?"
   },
   {
    "id": "s2_813_258",
@@ -85,7 +85,7 @@
    "box": "sub",
    "jp": "伊藤……いつも夜は一人が多いんだ……[n]寂しくない？",
    "whole": "伊藤……いつも夜は一人が多いんだ……　寂しくない？",
-   "en": ""
+   "en": "Itou... So you're alone most nights... Don't you get lonely?"
   },
   {
    "id": "s2_813_2d5",
@@ -93,280 +93,280 @@
    "box": "sub",
    "jp": "慣れてるから寂しくはないけど……[n]でも……時々無性に誰かにいて欲しいって思うかな……",
    "whole": "慣れてるから寂しくはないけど……　でも……時々無性に誰かにいて欲しいって思うかな……",
-   "en": ""
+   "en": "I'm used to it, so I don't get lonely... But...[n]sometimes I really wish someone was here..."
   },
   {
    "id": "s2_813_394",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……そこにいるの？",
-   "en": ""
+   "en": "Makoto... Are you there?"
   },
   {
    "id": "s2_813_3d6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ね……キス",
-   "en": ""
+   "en": "Hey... Kiss me."
   },
   {
    "id": "s2_813_404",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦……",
-   "en": ""
+   "en": "Kiyoura..."
   },
   {
    "id": "s2_813_42c",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠っ！　誠ぉっ！　駄目だよっ！　キスしちゃ……っ",
-   "en": ""
+   "en": "Makoto! Makotooo! Don't! Don't kiss her...!"
   },
   {
    "id": "s2_813_4a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s2_813_4cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "やぁ……っ",
-   "en": ""
+   "en": "No...!"
   },
   {
    "id": "s2_813_4fa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "キス、上手……",
-   "en": ""
+   "en": "You're a good kisser..."
   },
   {
    "id": "s2_813_530",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦もな",
-   "en": ""
+   "en": "So are you, Kiyoura."
   },
   {
    "id": "s2_813_558",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私たち……相性いいのかも",
-   "en": ""
+   "en": "Maybe we're... good together."
   },
   {
    "id": "s2_813_5a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_813_5d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "よくない……よくないよ……やめてよぉ……",
-   "en": ""
+   "en": "You're not... You're not... Please stop..."
   },
   {
    "id": "s2_813_63c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "これからずっと、こんな風に来てもいい？",
-   "en": ""
+   "en": "Can I keep coming over like this from now on?"
   },
   {
    "id": "s2_813_6a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……俺から頼みたいくらいだよ",
-   "en": ""
+   "en": "Yeah... I should be the one asking you to come over."
   },
   {
    "id": "s2_813_6fa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん、ありがとう……",
-   "en": ""
+   "en": "Okay. Thanks..."
   },
   {
    "id": "s2_813_73c",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだ……やめてよ……",
-   "en": ""
+   "en": "No... Stop it..."
   },
   {
    "id": "s2_813_77e",
    "speaker": "誠",
    "box": "sub",
    "jp": "伊藤の部屋……男の子の匂いがする……",
-   "en": ""
+   "en": "Itou, your room... It smells like a boy in here..."
   },
   {
    "id": "s2_813_7de",
    "speaker": "刹那",
    "box": "sub",
    "jp": "前にも来ただろ？　あのときはしなかったのか……？",
-   "en": ""
+   "en": "You've been here before, right?[n]Didn't it smell like that then...?"
   },
   {
    "id": "s2_813_858",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのときと今日は……来た目的が違うから……",
-   "en": ""
+   "en": "I'm here today for a different reason... than I was back then..."
   },
   {
    "id": "s2_813_8c6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "意識しすぎて、ちょっと敏感になってるかも……",
-   "en": ""
+   "en": "Maybe I'm a little more sensitive[n]because I'm so conscious of it..."
   },
   {
    "id": "s2_813_938",
    "speaker": "世界",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s2_813_962",
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌か？　俺の匂い……",
-   "en": ""
+   "en": "You don't like it? The way I smell..."
   },
   {
    "id": "s2_813_9a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ううん……なんかドキドキするけど……[n]嫌じゃない……",
-   "en": ""
+   "en": "No... It kinda makes my heart race, but... I don't mind it..."
   },
   {
    "id": "s2_813_a21",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……安心した",
-   "en": ""
+   "en": "Oh... That's a relief."
   },
   {
    "id": "s2_813_a5d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_813_a87",
    "speaker": "世界",
    "box": "sub",
    "jp": "ぅ……っく……ひっく……うぅ……",
-   "en": ""
+   "en": "Uh... Hic... Hic... Ugh..."
   },
   {
    "id": "s2_813_ae1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "これからは……伊藤の匂い……[n]もっともっと好きになると思う",
-   "en": ""
+   "en": "I think... I'm going to like the way[n]you smell more and more, Itou..."
   },
   {
    "id": "s2_813_b6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……そうなってくれると嬉しいよ……",
-   "en": ""
+   "en": "Haha... I'd be happy if you did..."
   },
   {
    "id": "s2_813_bd0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "好きな人の匂いだもの……[n]女の子は自然にそうなっちゃうの……",
-   "en": ""
+   "en": "It's the smell of someone I like...[n]It just comes naturally to girls..."
   },
   {
    "id": "s2_813_c5f",
    "speaker": "世界",
    "box": "sub",
    "jp": "ぐす……ひっく……うっ……うっ……",
-   "en": ""
+   "en": "Sniff... Hic... Uh... Uh..."
   },
   {
    "id": "s2_813_cbd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤……もう一度キスして……",
-   "en": ""
+   "en": "Itou... Kiss me again..."
   },
   {
    "id": "s2_813_d0f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_813_d21",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……どうしたの？",
-   "en": ""
+   "en": "...What's wrong?"
   },
   {
    "id": "s2_813_d5b",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s2_813_d7f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は、私のこと嫌い？",
-   "en": ""
+   "en": "Itou, do you hate me?"
   },
   {
    "id": "s2_813_dc5",
    "speaker": "誠",
    "box": "sub",
    "jp": "き、嫌いじゃない……けど",
-   "en": ""
+   "en": "I-I don't hate you... but..."
   },
   {
    "id": "s2_813_e0d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "けど？",
-   "en": ""
+   "en": "But?"
   },
   {
    "id": "s2_813_e33",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……やっぱり、世界が……",
-   "en": ""
+   "en": "I... I still... Sekai..."
   },
   {
    "id": "s2_813_e7f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いいの。　もういなくなっちゃう人なんて忘れて",
-   "en": ""
+   "en": "It's okay. Just forget about her. She'll be gone soon anyway."
   },
   {
    "id": "s2_813_ef1",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   }
  ]
 }

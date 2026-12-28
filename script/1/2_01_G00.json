@@ -61,34 +61,34 @@
    "speaker": "",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s1_61_152",
    "speaker": "",
    "box": "sub",
    "jp": "何か言いかけてたけど、何だったのかな",
-   "en": ""
+   "en": "I wonder what she was about to say."
   },
   {
    "id": "s1_61_1b0",
    "speaker": "",
    "box": "sub",
    "jp": "もしかして……",
-   "en": ""
+   "en": "Could it be..."
   },
   {
    "id": "s1_61_439.0",
    "box": "choice",
    "jp": "別れ話！？",
-   "en": "",
+   "en": "She wants to break up!?",
    "dup": "s1_61_439"
   },
   {
    "id": "s1_61_439.1",
    "box": "choice",
    "jp": "大事なことかも",
-   "en": "",
+   "en": "Maybe it's something[n]important.",
    "dup": "s1_61_439"
   }
  ]

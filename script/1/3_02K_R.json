@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "結構遅くなっちゃったな",
-   "en": ""
+   "en": "It's gotten pretty late."
   },
   {
    "id": "s1_289_54",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん心配するんじゃない？",
-   "en": ""
+   "en": "Won't your mom worry?"
   },
   {
    "id": "s1_289_a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "幸い、うちも今晩夜勤",
-   "en": ""
+   "en": "Lucky for me, my mom's working the night shift tonight, too."
   },
   {
    "id": "s1_289_e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "あらあら。　それじゃ、誠のうちでも良かったね",
-   "en": ""
+   "en": "Oh, my. We could've gone to your place then, Makoto."
   },
   {
    "id": "s1_289_158",
@@ -34,90 +34,90 @@
    "box": "sub",
    "jp": "そうだな。　そのときは、俺が[n]こんなつもりじゃなかったのにー！って言ってたかも",
    "whole": "そうだな。　そのときは、俺が、こんなつもりじゃなかったのにー！って言ってたかも",
-   "en": ""
+   "en": "Yeah. Then I might've been the one[n]going, \"I wasn't planning on doing this!\""
   },
   {
    "id": "s1_289_20b",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   },
   {
    "id": "s1_289_221",
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ",
-   "en": ""
+   "en": "See you, then."
   },
   {
    "id": "s1_289_249",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　ばいばい",
-   "en": ""
+   "en": "Yeah. Bye-bye."
   },
   {
    "id": "s1_289_283",
    "speaker": "誠",
    "box": "sub",
    "jp": "おやすみ",
-   "en": ""
+   "en": "Good night."
   },
   {
    "id": "s1_289_2ab",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s1_289_2cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_289_2f9",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね",
-   "en": ""
+   "en": "Listen..."
   },
   {
    "id": "s1_289_31f",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ。　もう、電車出るって",
-   "en": ""
+   "en": "What is it? The train's about to leave."
   },
   {
    "id": "s1_289_373",
    "speaker": "世界",
    "box": "sub",
    "jp": "……桂さんには、言わないから",
-   "en": ""
+   "en": "...I won't tell Katsura-san."
   },
   {
    "id": "s1_289_3c5",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_289_3e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "これにて練習終了。　おやすみ！",
-   "en": ""
+   "en": "That concludes our practice session. Good night!"
   },
   {
    "id": "s1_289_bdf",
    "box": "title",
    "jp": "3話｢初体験｣",
-   "en": ""
+   "en": "Episode 3: The First Time"
   }
  ]
 }

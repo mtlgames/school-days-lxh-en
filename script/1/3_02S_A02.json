@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ただいまー",
-   "en": ""
+   "en": "I'm home!"
   },
   {
    "id": "s1_293_3e",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "お帰り",
-   "en": ""
+   "en": "Welcome home."
   },
   {
    "id": "s1_293_68",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　お母さん、チケット返す",
-   "en": ""
+   "en": "Oh, Mom, here are your tickets back."
   },
   {
    "id": "s1_293_ba",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "返すって[next]今日までのチケットを返して貰ってもしょうがないわよ",
    "whole": "返すって、今日までのチケットを返して貰ってもしょうがないわよ",
-   "en": ""
+   "en": "Back?[next]What am I supposed to do with them?[n]Today's the last day I can use them."
   },
   {
    "id": "s1_293_162",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだよね",
-   "en": ""
+   "en": "That's true."
   },
   {
    "id": "s1_293_190",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "何？　振られた？",
-   "en": ""
+   "en": "What happened? Did he turn you down?"
   },
   {
    "id": "s1_293_1ce",
@@ -49,63 +49,63 @@
    "box": "sub",
    "jp": "ちーがーいーまーすー[n]誠くん、妹さんの用事があるんだって",
    "whole": "ちーがーいーまーすー。　誠くん、妹さんの用事があるんだって",
-   "en": ""
+   "en": "No, he diiidn't! Makoto-kun said he had[n]something to do for his little sister."
   },
   {
    "id": "s1_293_259",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "へえ。　誠くんって言うんだ",
-   "en": ""
+   "en": "Oh, so his name's Makoto-kun."
   },
   {
    "id": "s1_293_2ab",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s1_293_2bd",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "残念だったね。　でも、そんなに落ち込んでないみたい",
-   "en": ""
+   "en": "That's too bad. You don't seem[n]all that down about it, though."
   },
   {
    "id": "s1_293_33f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん。　良いことあったし",
-   "en": ""
+   "en": "Yeah. Something good happened, too."
   },
   {
    "id": "s1_293_389",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そう。　良かったね",
-   "en": ""
+   "en": "Oh, good. I'm happy for you."
   },
   {
    "id": "s1_293_3cb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "後で、誠くんにも報告しなくちゃ",
-   "en": ""
+   "en": "I'll have to tell Makoto-kun about it later, too."
   },
   {
    "id": "s1_293_421",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "今度、”誠くん”を連れてきなさいよ",
-   "en": ""
+   "en": "You should bring this \"Makoto-kun\" over sometime."
   },
   {
    "id": "s1_293_483",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えー",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_293_4a5",
@@ -113,35 +113,35 @@
    "box": "sub",
    "jp": "さっき、お父さんから電話あったけど[n]お父さんも見たいって",
    "whole": "さっき、お父さんから電話あったけど、お父さんも見たいって",
-   "en": ""
+   "en": "Your dad called a little while ago. He wants to meet him, too."
   },
   {
    "id": "s1_293_532",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やだ。　お父さんには会わせたくない",
-   "en": ""
+   "en": "No way. I don't want him meeting Dad."
   },
   {
    "id": "s1_293_590",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "いいから、連れてきなさい",
-   "en": ""
+   "en": "Oh, just bring him over."
   },
   {
    "id": "s1_293_590_log",
    "speaker": "言葉の母",
    "box": "log",
    "jp": "ふふ。　いいから、連れてきなさい",
-   "en": ""
+   "en": "Hehe. Oh, just bring him over."
   },
   {
    "id": "s1_293_5e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "んー。　考えとく",
-   "en": ""
+   "en": "Hmm. I'll think about it."
   }
  ]
 }

@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はー……じゃ、行くか",
-   "en": ""
+   "en": "Ah... Well, guess I'll get going."
   },
   {
    "id": "s1_421_50",
@@ -28,41 +28,41 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "打ち合わせ、しよう",
-   "en": ""
+   "en": "Let's go over the plans."
   },
   {
    "id": "s1_421_d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "今から？　昼休みだぜ？",
-   "en": ""
+   "en": "Right now? It's lunch break."
   },
   {
    "id": "s1_421_118",
    "speaker": "刹那",
    "box": "sub",
    "jp": "授業中はできないし、放課後は委員会",
-   "en": ""
+   "en": "We can't do it in class, and we've got[n]a committee meeting after school."
   },
   {
    "id": "s1_421_176",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かにそうだけど……",
-   "en": ""
+   "en": "Well, yeah, that's true..."
   },
   {
    "id": "s1_421_5fb.0",
    "box": "choice",
    "jp": "逃げる",
-   "en": "",
+   "en": "Make a run for it.",
    "dup": "s1_421_5fb"
   },
   {
    "id": "s1_421_5fb.1",
    "box": "choice",
    "jp": "打ち合わせる",
-   "en": "",
+   "en": "Go over the plans.",
    "dup": "s1_421_5fb"
   }
  ]

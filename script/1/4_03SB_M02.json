@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_874_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめんね",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s1_874_54",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_874_74",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、ムキになっちゃった",
-   "en": ""
+   "en": "I got a little worked up."
   },
   {
    "id": "s1_874_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺のほうこそ",
-   "en": ""
+   "en": "I'm the one who should be sorry."
   },
   {
    "id": "s1_874_f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　仲直り",
-   "en": ""
+   "en": "Hehe. Friends again?"
   },
   {
    "id": "s1_874_130",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_874_331.0",
    "box": "choice",
    "jp": "握手する",
-   "en": "",
+   "en": "Shake hands",
    "dup": "s1_874_331"
   },
   {
    "id": "s1_874_331.1",
    "box": "choice",
    "jp": "キスする",
-   "en": "",
+   "en": "Kiss her",
    "dup": "s1_874_331"
   }
  ]

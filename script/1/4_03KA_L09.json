@@ -6,20 +6,20 @@
    "box": "sub",
    "jp": "今日[next]言葉と昼食を共にしていないだけなのに[next]なんだか……",
    "whole": "今日、言葉と昼食を共にしていないだけなのに、なんだか……",
-   "en": ""
+   "en": "Today...[next]all I did was miss one lunch with Kotonoha,[next]and somehow..."
   },
   {
    "id": "s1_485_145.0",
    "box": "choice",
    "jp": "忘れかけている",
-   "en": "",
+   "en": "I'm starting to forget her",
    "dup": "s1_485_145"
   },
   {
    "id": "s1_485_145.1",
    "box": "choice",
    "jp": "恋しくなる",
-   "en": "",
+   "en": "I miss her",
    "dup": "s1_485_145"
   }
  ]

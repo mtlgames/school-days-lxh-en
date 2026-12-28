@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "レモネードおいしいね",
-   "en": ""
+   "en": "This lemonade's good."
   },
   {
    "id": "s1_312_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……そうですか！",
-   "en": ""
+   "en": "...Really?!"
   },
   {
    "id": "s1_312_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘くて、暖かくて……この季節にぴったりだよ",
-   "en": ""
+   "en": "It's sweet and warm... It's perfect for this time of year."
   },
   {
    "id": "s1_312_f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "このレモネードって、お母さん直伝なんです",
-   "en": ""
+   "en": "My mom taught me how to make this lemonade herself."
   },
   {
    "id": "s1_312_f6_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ。　このレモネードって、お母さん直伝なんです",
-   "en": ""
+   "en": "Hehe. My mom taught me how to make this lemonade herself."
   },
   {
    "id": "s1_312_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_312_196",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんが、お父さんとデートするときに[n]よく作っていった思い出の味なんだって……",
-   "en": ""
+   "en": "She says it brings back memories. She used[n]to make it to take on dates with Dad..."
   },
   {
    "id": "s1_312_24d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_312_24d_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……そっか",
-   "en": ""
+   "en": "Haha... Oh, I see."
   },
   {
    "id": "s1_312_279",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_312_29b",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

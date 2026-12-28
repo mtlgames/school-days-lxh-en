@@ -5,126 +5,126 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "楽しいね",
-   "en": ""
+   "en": "This is fun, isn't it?"
   },
   {
    "id": "s1_642_10_log",
    "speaker": "世界",
    "box": "log",
    "jp": "はぁ……楽しいね",
-   "en": ""
+   "en": "Whew... This is fun, isn't it?"
   },
   {
    "id": "s1_642_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_642_62",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、あの……さ",
-   "en": ""
+   "en": "H-Hey, um..."
   },
   {
    "id": "s1_642_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_642_bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "後夜祭のフォークダンスって、どういう意味かわかる？",
-   "en": ""
+   "en": "Do you know what it means to do the[n]folk dance together at the after-party?"
   },
   {
    "id": "s1_642_13a",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　何？",
-   "en": ""
+   "en": "Huh? What?"
   },
   {
    "id": "s1_642_166",
    "speaker": "世界",
    "box": "sub",
    "jp": "えへへ。　何でもないよ",
-   "en": ""
+   "en": "Hehe. Nothing."
   },
   {
    "id": "s1_642_1ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　教えろよ",
-   "en": ""
+   "en": "Oh, come on. Tell me."
   },
   {
    "id": "s1_642_1e8",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの。　それより、桂さんは？",
-   "en": ""
+   "en": "Forget it. Anyway, what about Katsura-san?"
   },
   {
    "id": "s1_642_23e",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_642_25e",
    "speaker": "世界",
    "box": "sub",
    "jp": "最近、ちょっとギクシャクしてたみたいだけど……",
-   "en": ""
+   "en": "Things seemed a little awkward between you two lately..."
   },
   {
    "id": "s1_642_2d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_642_2f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱり、そうなんだ",
-   "en": ""
+   "en": "I thought so."
   },
   {
    "id": "s1_642_336",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんか、お互いの気持ちがうまく伝わらなくて、[n]息苦しくなっちゃって……",
-   "en": ""
+   "en": "We just can't seem to tell each other how[n]we feel, and I'm starting to feel trapped..."
   },
   {
    "id": "s1_642_3d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_642_3f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで、しばらく距離をおこうって",
-   "en": ""
+   "en": "So we decided to give each other some space for a while."
   },
   {
    "id": "s1_642_451",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだったんだ",
-   "en": ""
+   "en": "Oh, I see."
   }
  ]
 }

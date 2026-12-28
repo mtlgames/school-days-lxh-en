@@ -5,7 +5,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……楽しいね",
-   "en": ""
+   "en": "Ah... This is fun, isn't it?"
   },
   {
    "id": "s1_893_4a",
@@ -60,14 +60,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……楽しかったね",
-   "en": ""
+   "en": "Ah... That was fun, wasn't it?"
   },
   {
    "id": "s1_893_1f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_893_21e",
@@ -201,7 +201,7 @@
    "id": "s1_893_9d0",
    "box": "title",
    "jp": "4話｢かわりの彼女｣",
-   "en": ""
+   "en": "Episode 4: A Stand-In Girlfriend"
   }
  ]
 }

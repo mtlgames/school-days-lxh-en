@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…悪い",
-   "en": ""
+   "en": "...Sorry."
   },
   {
    "id": "s1_271_34",
    "speaker": "世界",
    "box": "sub",
    "jp": "上手くいってないの？",
-   "en": ""
+   "en": "Things not going so well?"
   },
   {
    "id": "s1_271_76",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃ……ないけど",
-   "en": ""
+   "en": "It's not... that, but..."
   },
   {
    "id": "s1_271_b6",
@@ -27,49 +27,49 @@
    "box": "sub",
    "jp": "私で良かったら、話聞くけど……[next]あ、私じゃ頼りないってんなら[n]もっと頼りある人探して連れてくるし！",
    "whole": "私で良かったら、話聞くけど……あ、私じゃ頼りないってんなら、もっと頼りある人探して連れてくるし！",
-   "en": ""
+   "en": "I'm here if you want to talk...[next]Oh, and if you think I'm no help, I'll go find[n]someone you can count on and bring them here!"
   },
   {
    "id": "s1_271_1a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_271_1cb",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_271_1f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……おかしいかな",
-   "en": ""
+   "en": "Do you think... there's something wrong with me?"
   },
   {
    "id": "s1_271_22d",
    "speaker": "世界",
    "box": "sub",
    "jp": "おかしい？",
-   "en": ""
+   "en": "Wrong with you?"
   },
   {
    "id": "s1_271_25b",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉のこと好きなんだ",
-   "en": ""
+   "en": "I like Kotonoha."
   },
   {
    "id": "s1_271_29b",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、おかしいことじゃないよ",
-   "en": ""
+   "en": "There's nothing wrong with that."
   },
   {
    "id": "s1_271_2f1",
@@ -77,7 +77,7 @@
    "box": "sub",
    "jp": "おかしいんだ……俺[next]言葉のこと考えると、言葉を抱きしめたいって思うし[next]言葉と……世界の言う[n]エッチなことってヤツだってしたいって思ってる",
    "whole": "おかしいんだ……俺。　言葉のこと考えると、言葉を抱きしめたいって思うし、言葉と……世界の言うエッチなことってヤツだってしたいって思ってる",
-   "en": ""
+   "en": "There is... something wrong with me.[next]When I think about Kotonoha, I want to hold her in my arms.[next]And with Kotonoha... I even want to[n]do what you call \"dirty stuff,\" Sekai."
   },
   {
    "id": "s1_271_43c",
@@ -85,49 +85,49 @@
    "box": "sub",
    "jp": "昨日も、我慢できなくて[n]強引に言葉に迫っちゃって……",
    "whole": "昨日も、我慢できなくて、強引に言葉に迫っちゃって……",
-   "en": ""
+   "en": "Yesterday, too, I couldn't hold back, and I[n]came on way too strong with Kotonoha..."
   },
   {
    "id": "s1_271_4bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "それで、桂さんが……",
-   "en": ""
+   "en": "And that's why Katsura-san..."
   },
   {
    "id": "s1_271_4fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、ダメだよなあ……",
-   "en": ""
+   "en": "I'm hopeless, aren't I...?"
   },
   {
    "id": "s1_271_53d",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、好きな人とそうしたいっていうのは……[n]普通じゃない？",
-   "en": ""
+   "en": "But wanting to do that with someone[n]you like... That's normal, isn't it?"
   },
   {
    "id": "s1_271_5c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな……？",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s1_271_5fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "多分、仕方がまずいんだよ",
-   "en": ""
+   "en": "It's probably how you're going about it."
   },
   {
    "id": "s1_271_646",
    "speaker": "誠",
    "box": "sub",
    "jp": "仕方って……？",
-   "en": ""
+   "en": "How I'm going about it...?"
   },
   {
    "id": "s1_271_67a",
@@ -135,56 +135,56 @@
    "box": "sub",
    "jp": "いきなり、がばーっと襲いかかられたら[n]誰だって怖いもん",
    "whole": "いきなり、がばーっと襲いかかられたら、誰だって怖いもん",
-   "en": ""
+   "en": "Anyone would get scared if you just[n]pounced on them out of nowhere."
   },
   {
    "id": "s1_271_6ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "がばーって、そんなことしてないって",
-   "en": ""
+   "en": "Pounced on her? I didn't do that!"
   },
   {
    "id": "s1_271_75b",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホントにぃ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_271_789",
    "speaker": "誠",
    "box": "sub",
    "jp": "し、してないっ",
-   "en": ""
+   "en": "I-I didn't!"
   },
   {
    "id": "s1_271_7bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホントのホントに？",
-   "en": ""
+   "en": "Really, truly?"
   },
   {
    "id": "s1_271_7fb",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっとは……強引だったかな",
-   "en": ""
+   "en": "Maybe I was... a little pushy."
   },
   {
    "id": "s1_271_84b",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほらね",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s1_271_871",
    "speaker": "誠",
    "box": "log",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_271_887",
@@ -192,98 +192,98 @@
    "box": "sub",
    "jp": "だけど、わかんないよ[n]女の子の気持ちに添ったやり方なんて……",
    "whole": "だけど、わかんないよ。　女の子の気持ちに添ったやり方なんて……",
-   "en": ""
+   "en": "But I don't know how to do it in a way that[n]takes the girl's feelings into account..."
   },
   {
    "id": "s1_271_918",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_271_93e",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*"
   },
   {
    "id": "s1_271_954",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、世界はどうしてる？",
-   "en": ""
+   "en": "Hey, Sekai, how do you do it?"
   },
   {
    "id": "s1_271_99c",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_271_9c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界なら、一応女の子なんだし、わかるだろ",
-   "en": ""
+   "en": "You're technically a girl, Sekai, so you'd know, right?"
   },
   {
    "id": "s1_271_a2a",
    "speaker": "世界",
    "box": "sub",
    "jp": "一応はひどいなあ……[next]そうねえ。　普通にキスして……",
-   "en": ""
+   "en": "\"Technically\"? That's mean...[next]Let's see. You start with a regular kiss..."
   },
   {
    "id": "s1_271_abc",
    "speaker": "誠",
    "box": "sub",
    "jp": "うんうん",
-   "en": ""
+   "en": "Uh-huh, uh-huh."
   },
   {
    "id": "s1_271_ae4",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_271_af8",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　続けてくれよ",
-   "en": ""
+   "en": "What? Go on."
   },
   {
    "id": "s1_271_b3c",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ。　練習台になってあげようか",
-   "en": ""
+   "en": "Hey, how about I let you practice on me?"
   },
   {
    "id": "s1_271_b9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？　そりゃ、マズいだろ",
-   "en": ""
+   "en": "What?! That's a bad idea!"
   },
   {
    "id": "s1_271_bee",
    "speaker": "世界",
    "box": "sub",
    "jp": "フリだけ。　優しく迫る練習",
-   "en": ""
+   "en": "We'll just pretend. You can practice making a move gently."
   },
   {
    "id": "s1_271_c3c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……練習か……",
-   "en": ""
+   "en": "Oh, I see... Practice, huh..."
   },
   {
    "id": "s1_271_c7c",
@@ -291,14 +291,14 @@
    "box": "sub",
    "jp": "言葉で言うより[n]実際的な練習のほうが身に付くと思うのよね",
    "whole": "言葉で言うより、実際的な練習のほうが身に付くと思うのよね",
-   "en": ""
+   "en": "I think you'll learn more from hands-on[n]practice than from me just explaining it."
   },
   {
    "id": "s1_271_d05",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かに",
-   "en": ""
+   "en": "Good point."
   },
   {
    "id": "s1_271_d29",
@@ -306,62 +306,62 @@
    "box": "sub",
    "jp": "あ。　言っとくけど、あくまで練習だからね[next]ホントにキスとかしたらぶっ殺す",
    "whole": "あ。　言っとくけど、あくまで練習だからね。　ホントにキスとかしたらぶっ殺す",
-   "en": ""
+   "en": "Oh, just so we're clear, this is strictly practice.[next]If you actually kiss me or anything, I'll kill you."
   },
   {
    "id": "s1_271_de7",
    "speaker": "誠",
    "box": "sub",
    "jp": "しねーって！",
-   "en": ""
+   "en": "I told you I won't!"
   },
   {
    "id": "s1_271_e17",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、いい",
-   "en": ""
+   "en": "Okay, then."
   },
   {
    "id": "s1_271_e49",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、実際的な練習ねえ……",
-   "en": ""
+   "en": "Still, hands-on practice, huh..."
   },
   {
    "id": "s1_271_e95",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、いい？",
-   "en": ""
+   "en": "So, you up for it?"
   },
   {
    "id": "s1_271_ecb",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……そうだな……",
-   "en": ""
+   "en": "Hmm... Let's see..."
   },
   {
    "id": "s1_271_183e.0",
    "box": "choice",
    "jp": "じゃあ…",
-   "en": "",
+   "en": "Okay, then...",
    "dup": "s1_271_183e"
   },
   {
    "id": "s1_271_183e.1",
    "box": "choice",
    "jp": "やっぱ、マズイって",
-   "en": "",
+   "en": "I still think this is a bad idea.",
    "dup": "s1_271_183e"
   },
   {
    "id": "s1_271_1882.0",
    "box": "choice",
    "jp": "やっぱ、マズイって",
-   "en": ""
+   "en": "I still think this is a bad idea."
   }
  ]
 }

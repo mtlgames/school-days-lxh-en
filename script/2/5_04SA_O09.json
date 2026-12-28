@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……すっかり暗くなっちゃったよ",
-   "en": ""
+   "en": "Whew... It's gotten completely dark out."
   },
   {
    "id": "s2_231_6c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね。　引き留めちゃった",
-   "en": ""
+   "en": "Sorry I kept you so long."
   },
   {
    "id": "s2_231_be",
@@ -20,28 +20,28 @@
    "box": "sub",
    "jp": "楽しかったよ。[n]世界のお母さんって、面白い人だな",
    "whole": "楽しかったよ。　世界のお母さんって、面白い人だな",
-   "en": ""
+   "en": "I had fun. Your mom's pretty funny, Sekai."
   },
   {
    "id": "s2_231_135",
    "speaker": "世界",
    "box": "sub",
    "jp": "うー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_231_15f",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　褒めてるんだって",
-   "en": ""
+   "en": "Haha. I meant that as a compliment."
   },
   {
    "id": "s2_231_1a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいけど……",
-   "en": ""
+   "en": "Well, okay..."
   }
  ]
 }

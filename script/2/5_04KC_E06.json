@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_125_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　ごめんなさい！　誠くん、具合悪いのに、[n]私何も考えずに長々とお話しちゃって……",
-   "en": ""
+   "en": "Oh, I'm sorry! You're sick, Makoto-kun, and[n]here I am going on and on without thinking..."
   },
   {
    "id": "s2_125_e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "It's okay..."
   }
  ]
 }

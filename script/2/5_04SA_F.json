@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "今度、どこか遊びにいかない？",
-   "en": ""
+   "en": "Wanna go somewhere together sometime?"
   },
   {
    "id": "s2_159_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_159_86",
@@ -20,62 +20,62 @@
    "box": "sub",
    "jp": "デートってわけじゃなくて……いや、デートなんだけど[n]そうじゃなくて……えと……",
    "whole": "デートってわけじゃなくて……いや、デートなんだけど、そうじゃなくて……えと……",
-   "en": ""
+   "en": "It's not a date... Well, it is a date,[n]but that's not what I... Um..."
   },
   {
    "id": "s2_159_13b",
    "speaker": "誠",
    "box": "sub",
    "jp": "つまり？",
-   "en": ""
+   "en": "Meaning?"
   },
   {
    "id": "s2_159_163",
    "speaker": "世界",
    "box": "sub",
    "jp": "友達誘って、４人で行くっていうことなんだけど……",
-   "en": ""
+   "en": "I was thinking we could each invite[n]a friend and go out, the four of us..."
   },
   {
    "id": "s2_159_1dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺と世界と？",
-   "en": ""
+   "en": "So, Sekai, who else is coming with you and me?"
   },
   {
    "id": "s2_159_20d",
    "speaker": "世界",
    "box": "sub",
    "jp": "例えばー……澤永とか",
-   "en": ""
+   "en": "Oh, say... Sawanaga?"
   },
   {
    "id": "s2_159_24f",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介ね",
-   "en": ""
+   "en": "Taisuke, huh?"
   },
   {
    "id": "s2_159_273",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も、友達連れてくし",
-   "en": ""
+   "en": "And I'll bring a friend, too."
   },
   {
    "id": "s2_159_414.0",
    "box": "choice",
    "jp": "誰を？",
-   "en": "",
+   "en": "Who?",
    "dup": "s2_159_414"
   },
   {
    "id": "s2_159_414.1",
    "box": "choice",
    "jp": "黒田を？",
-   "en": "",
+   "en": "Kuroda?",
    "dup": "s2_159_414"
   }
  ]

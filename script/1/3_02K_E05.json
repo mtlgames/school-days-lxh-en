@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_210_30",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_210_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ありがとな",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s1_210_86",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_210_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "頑張ってみる",
-   "en": ""
+   "en": "I'll give it my best shot."
   },
   {
    "id": "s1_210_d8",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

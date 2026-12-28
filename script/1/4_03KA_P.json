@@ -21,49 +21,49 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "やっぱり、行くことになったって",
-   "en": ""
+   "en": "Mom says we're going after all."
   },
   {
    "id": "s1_492_9c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_b0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界のお母さん、どうしてる？",
-   "en": ""
+   "en": "How's your mom doing, Sekai?"
   },
   {
    "id": "s1_492_102",
    "speaker": "世界",
    "box": "sub",
    "jp": "普通。　ちょっと落ち込んでたかもしれないけど",
-   "en": ""
+   "en": "Same as always. Maybe a little down, I guess."
   },
   {
    "id": "s1_492_174",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うちのお母さん、大はしゃぎしてた",
-   "en": ""
+   "en": "My mom was jumping for joy."
   },
   {
    "id": "s1_492_1ce",
    "speaker": "世界",
    "box": "sub",
    "jp": "……決まりなの？",
-   "en": ""
+   "en": "...Is it settled?"
   },
   {
    "id": "s1_492_208",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_492_22a",
@@ -71,140 +71,140 @@
    "box": "sub",
    "jp": "うち来ない？[next]狭いけど、刹那と二人なら全然平気だしっ！",
    "whole": "うち来ない？　狭いけど、刹那と二人なら全然平気だしっ！",
-   "en": ""
+   "en": "Why don't you come live with me?[next]It's a little cramped, but you and[n]I could manage just fine, Setsuna!"
   },
   {
    "id": "s1_492_2c2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "無理だよ",
-   "en": ""
+   "en": "I can't."
   },
   {
    "id": "s1_492_2ec",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_300",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界には、伊藤がいるから",
-   "en": ""
+   "en": "You've got Itou, Sekai."
   },
   {
    "id": "s1_492_34a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_35e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "これからは、伊藤が支えてくれるから",
-   "en": ""
+   "en": "Itou'll be there for you from now on."
   },
   {
    "id": "s1_492_3bc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_3d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤なら、きっと世界と一緒にいてくれるから",
-   "en": ""
+   "en": "I'm sure Itou'll stay with you, Sekai."
   },
   {
    "id": "s1_492_43e",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_452",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから、大丈夫",
-   "en": ""
+   "en": "So you'll be okay."
   },
   {
    "id": "s1_492_488",
    "speaker": "世界",
    "box": "sub",
    "jp": "駄目だよ……誠はそんなことしちゃ駄目だから",
-   "en": ""
+   "en": "No... Makoto shouldn't be doing that for me."
   },
   {
    "id": "s1_492_4f6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why not?"
   },
   {
    "id": "s1_492_524",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_538",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ケンカしてる？",
-   "en": ""
+   "en": "Are you two fighting?"
   },
   {
    "id": "s1_492_56e",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_582",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界。　わかって",
-   "en": ""
+   "en": "Sekai. Please understand."
   },
   {
    "id": "s1_492_5bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "……わかんない",
-   "en": ""
+   "en": "...I don't understand."
   },
   {
    "id": "s1_492_5f2",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_606",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかんないよ！　やだよ！",
-   "en": ""
+   "en": "I don't understand! I don't want this!"
   },
   {
    "id": "s1_492_650",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_492_664",
@@ -212,35 +212,35 @@
    "box": "sub",
    "jp": "刹那は平気なの！？[next]私はやだ。　…そんなの絶対にやだ！",
    "whole": "刹那は平気なの！？　私はやだ。　…そんなの絶対にやだ！",
-   "en": ""
+   "en": "You're okay with this, Setsuna?![next]I'm not. ...I don't want this at all!"
   },
   {
    "id": "s1_492_6fc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界っ",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s1_492_722",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那とずっと一緒だよ……",
-   "en": ""
+   "en": "We're supposed to be together forever, Setsuna..."
   },
   {
    "id": "s1_492_76c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_492_796",
    "speaker": "世界",
    "box": "sub",
    "jp": "一緒にいようよ……ひとりじゃ嫌だよ……",
-   "en": ""
+   "en": "Let's stay together... I don't wanna be alone..."
   }
  ]
 }

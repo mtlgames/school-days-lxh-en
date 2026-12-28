@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_834_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　お願いですっ",
-   "en": ""
+   "en": "Makoto-kun, please!"
   },
   {
    "id": "s1_834_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_834_90",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、どうしても……誠くんと[n]フォークダンスしたいんですっ",
-   "en": ""
+   "en": "I really, really want to... do the[n]folk dance with you, Makoto-kun!"
   },
   {
    "id": "s1_834_117",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_834_249.0",
    "box": "choice",
    "jp": "踊る",
-   "en": ""
+   "en": "Dance with her"
   }
  ]
 }

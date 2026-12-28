@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "うっわ……寒っ",
-   "en": ""
+   "en": "Whoa... It's freezing!"
   },
   {
    "id": "s2_820_44",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_820_58",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　話って。　早くすませて戻ろうぜ",
-   "en": ""
+   "en": "So what'd you want to talk about?[n]Let's make it quick and get back inside."
   },
   {
    "id": "s2_820_c0",
@@ -42,27 +42,27 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は……私のこと好きだよね？",
-   "en": ""
+   "en": "Makoto... You love me, right?"
   },
   {
    "id": "s2_820_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_820_435.0",
    "box": "choice",
    "jp": "好きだ",
-   "en": "",
+   "en": "I love you.",
    "dup": "s2_820_435"
   },
   {
    "id": "s2_820_435.1",
    "box": "choice",
    "jp": "多分…",
-   "en": "",
+   "en": "Probably...",
    "dup": "s2_820_435"
   }
  ]

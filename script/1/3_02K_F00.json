@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "こうすれば寒くないよ",
-   "en": ""
+   "en": "This'll keep you warm."
   },
   {
    "id": "s1_216_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっと……あ、あの……",
-   "en": ""
+   "en": "Um... Uh, I..."
   },
   {
    "id": "s1_216_96",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_216_b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-yes?"
   },
   {
    "id": "s1_216_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉って……",
-   "en": ""
+   "en": "Kotonoha, you..."
   },
   {
    "id": "s1_216_194.0",
    "box": "choice",
    "jp": "良い匂いがする",
-   "en": "",
+   "en": "You smell nice.",
    "dup": "s1_216_194"
   },
   {
    "id": "s1_216_194.1",
    "box": "choice",
    "jp": "柔らかいね",
-   "en": "",
+   "en": "You're so soft.",
    "dup": "s1_216_194"
   }
  ]

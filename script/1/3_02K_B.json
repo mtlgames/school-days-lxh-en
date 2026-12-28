@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…ふぅ。　うまいね",
-   "en": ""
+   "en": "...Ahh. This is good."
   },
   {
    "id": "s1_198_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_198_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "レモネードって、暖かくして飲むものなんだな",
-   "en": ""
+   "en": "I didn't know you could drink lemonade hot."
   },
   {
    "id": "s1_198_e6",
@@ -27,35 +27,35 @@
    "box": "sub",
    "jp": "冷たくしてもおいしいんですけど[n]昨日、今日と寒かったから、暖かいほうがいいかなって",
    "whole": "冷たくしてもおいしいんですけど、昨日、今日と寒かったから、暖かいほうがいいかなって",
-   "en": ""
+   "en": "It's good cold, too, but it's been so cold yesterday[n]and today, I thought hot might be better."
   },
   {
    "id": "s1_198_1a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　確かに、暖まるね",
-   "en": ""
+   "en": "Oh, yeah. It sure warms you up."
   },
   {
    "id": "s1_198_1ef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "良かった[next]あ、そうだ",
-   "en": ""
+   "en": "I'm glad.[next]Oh, that's right."
   },
   {
    "id": "s1_198_1ef_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ。　良かった。　あ、そうだ",
-   "en": ""
+   "en": "Hehe. I'm glad. Oh, that's right."
   },
   {
    "id": "s1_198_24f",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_198_273",
@@ -63,21 +63,21 @@
    "box": "sub",
    "jp": "うちで余ってた映画のチケットあるんですけど[next]観にいきませんか？",
    "whole": "うちで余ってた映画のチケットあるんですけど、観にいきませんか？",
-   "en": ""
+   "en": "We had some spare movie tickets at home.[next]Would you like to go see it with me?"
   },
   {
    "id": "s1_198_31b",
    "speaker": "誠",
    "box": "sub",
    "jp": "映画？",
-   "en": ""
+   "en": "A movie?"
   },
   {
    "id": "s1_198_33f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ええ。　これなんですけど",
-   "en": ""
+   "en": "Yes. This one here."
   },
   {
    "id": "s1_198_389",
@@ -85,56 +85,56 @@
    "box": "sub",
    "jp": "恋愛映画かあ[next]あれ？　これ、今週いっぱいだよ。　金曜まで",
    "whole": "恋愛映画かあ。　あれ？　これ、今週いっぱいだよ。　金曜まで",
-   "en": ""
+   "en": "A romance, huh?[next]Hey, wait. This is the last week[n]it's playing. Friday's the last day."
   },
   {
    "id": "s1_198_425",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ですね",
-   "en": ""
+   "en": "You're right."
   },
   {
    "id": "s1_198_44b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ってことは、今週中に行かないと……[next]言葉は空く？　委員会とか",
-   "en": ""
+   "en": "Then we'd have to go sometime this week...[next]Are you free, Kotonoha? What about[n]your committee meetings and stuff?"
   },
   {
    "id": "s1_198_4eb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "金曜日は大丈夫ですよ",
-   "en": ""
+   "en": "Friday's fine for me."
   },
   {
    "id": "s1_198_52d",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、金曜日",
-   "en": ""
+   "en": "Friday it is, then."
   },
   {
    "id": "s1_198_55d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいんですか？",
-   "en": ""
+   "en": "Are you sure?"
   },
   {
    "id": "s1_198_593",
    "speaker": "誠",
    "box": "sub",
    "jp": "当たり前だろ",
-   "en": ""
+   "en": "Of course I am."
   },
   {
    "id": "s1_198_5c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   }
  ]
 }

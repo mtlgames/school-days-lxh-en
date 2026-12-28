@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きじゃないけど……[n]澤永さん、私のこと好きって言ってくれるし……",
-   "en": ""
+   "en": "I don't like him, but... Sawanaga-san[n]tells me he likes me, and..."
   },
   {
    "id": "s2_256_ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな考え方で、つき合っちゃいけないだろ",
-   "en": ""
+   "en": "You shouldn't go out with someone just because of that."
   },
   {
    "id": "s2_256_113",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だけど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_256_141",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "自分の気持ちを押し殺してまで[n]泰介とつき合っても……",
    "whole": "自分の気持ちを押し殺してまで、泰介とつき合っても……",
-   "en": ""
+   "en": "If you have to bury how you really[n]feel just to go out with Taisuke..."
   },
   {
    "id": "s2_256_1c0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、誠くんのことが好きです",
-   "en": ""
+   "en": "It's you I like, Makoto-kun."
   },
   {
    "id": "s2_256_20e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_256_232",
@@ -49,14 +49,14 @@
    "box": "sub",
    "jp": "だけど……誠くんは、西園寺さんとつき合って[n]私はどうしようもなくて……[next]澤永さんは、私のこと好きって言ってくれるし[n]彼女だって言ってくれるから",
    "whole": "だけど……誠くんは、西園寺さんとつき合って、私はどうしようもなくて……澤永さんは、私のこと好きって言ってくれるし、彼女だって言ってくれるから",
-   "en": ""
+   "en": "But... you're going out with Saionji-san,[n]Makoto-kun, and there's nothing I can do...[next]And Sawanaga-san tells me he[n]likes me. He calls me his girlfriend."
   },
   {
    "id": "s2_256_376",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_256_388",
@@ -64,28 +64,28 @@
    "box": "sub",
    "jp": "誠くんは、西園寺さんと別れて[n]私とつき合ってくれますか？",
    "whole": "誠くんは、西園寺さんと別れて、私とつき合ってくれますか？",
-   "en": ""
+   "en": "Makoto-kun, would you break up[n]with Saionji-san and go out with me?"
   },
   {
    "id": "s2_256_411",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_256_423",
    "speaker": "言葉",
    "box": "sub",
    "jp": "無理ですよね……言ってみただけです",
-   "en": ""
+   "en": "You couldn't, could you...? I was just asking."
   },
   {
    "id": "s2_256_481",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

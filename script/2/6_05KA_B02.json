@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁ……",
-   "en": ""
+   "en": "Hwaa..."
   },
   {
    "id": "s2_411_38",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_411_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "んん……腹減ったな",
-   "en": ""
+   "en": "Mmm... I'm hungry."
   },
   {
    "id": "s2_411_88",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_411_a6",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "ああ。　世界。　今日は、どこで飯食う？[n]俺、朝食ってないから、腹減って……",
    "whole": "ああ。　世界。　今日は、どこで飯食う？　俺、朝食ってないから、腹減って……",
-   "en": ""
+   "en": "Oh, Sekai. Where are we eating today?[n]I skipped breakfast, so I'm starving..."
   },
   {
    "id": "s2_411_151",
    "speaker": "世界",
    "box": "sub",
    "jp": "聞きたいことがあるんだけど",
-   "en": ""
+   "en": "There's something I want to ask you."
   }
  ]
 }

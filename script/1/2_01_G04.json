@@ -5,105 +5,105 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_24",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、今日のお昼って……？",
-   "en": ""
+   "en": "Katsura-san, what did you do for lunch today...?"
   },
   {
    "id": "s1_65_76",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ。　お弁当忘れちゃって……学食でした",
-   "en": ""
+   "en": "Hehe. I forgot my lunch, so... I ate in the cafeteria."
   },
   {
    "id": "s1_65_e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "学食って……言ってくれれば、誠も学食に行ったのに",
-   "en": ""
+   "en": "The cafeteria...? If you'd told us, Makoto[n]would've gone to the cafeteria too."
   },
   {
    "id": "s1_65_15e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だって、お邪魔かと……",
-   "en": ""
+   "en": "Well, I thought I'd be in the way..."
   },
   {
    "id": "s1_65_1a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_65_1c6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_1da",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_1ee",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s1_65_214",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_228",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠と、何かあったの？",
-   "en": ""
+   "en": "Did something happen between you and Makoto?"
   },
   {
    "id": "s1_65_26a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_27e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、昨日謝ったから、もう大丈夫って……",
-   "en": ""
+   "en": "Makoto said he apologized yesterday,[n]so everything was fine now..."
   },
   {
    "id": "s1_65_2e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大丈夫って……そんな簡単なことなんですか！",
-   "en": ""
+   "en": "Fine...? Do you really think it's that simple?!"
   },
   {
    "id": "s1_65_356",
    "speaker": "世界",
    "box": "sub",
    "jp": "か、桂……さん？",
-   "en": ""
+   "en": "K-Katsura... san?"
   },
   {
    "id": "s1_65_390",
@@ -111,21 +111,21 @@
    "box": "sub",
    "jp": "確かに、私じゃ伊藤くんと一緒にいても[next]楽しい思いはさせてあげられないかもしれないけど……[next]だからって……一言でおしまいなんて……",
    "whole": "確かに、私じゃ伊藤くんと一緒にいても、楽しい思いはさせてあげられないかもしれないけど……だからって……一言でおしまいなんて……",
-   "en": ""
+   "en": "I know that when Itou-kun's with me...[next]I might not be able to make it fun for him, but...[next]Even so... to end it all with just a few words..."
   },
   {
    "id": "s1_65_4cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　あ、あの？",
-   "en": ""
+   "en": "Huh? U-um...?"
   },
   {
    "id": "s1_65_506",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……もういいです",
-   "en": ""
+   "en": "...Just forget it."
   },
   {
    "id": "s1_65_540",
@@ -133,35 +133,35 @@
    "box": "sub",
    "jp": "いや、ちょっと待ってよ[n]私、全然わかってないっぽい",
    "whole": "いや、ちょっと待ってよ。　私、全然わかってないっぽい",
-   "en": ""
+   "en": "No, hold on a second. I don't think[n]I have any idea what's going on."
   },
   {
    "id": "s1_65_5bf",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_5d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ……おしまいって、誠が？",
-   "en": ""
+   "en": "Hey... When you say it's over, did Makoto say that?"
   },
   {
    "id": "s1_65_625",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ？　今日、誠はそんなこと言って無かったけど",
-   "en": ""
+   "en": "Huh? Makoto didn't say anything like that today."
   },
   {
    "id": "s1_65_69b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それは、伊藤くんは西園寺さんのことが好きだから……",
-   "en": ""
+   "en": "That's because Itou-kun likes you, Saionji-san..."
   },
   {
    "id": "s1_65_719",
@@ -169,7 +169,7 @@
    "box": "sub",
    "jp": "あ……いや、だからさ。　ちょっと待ってよ[next]だから、どうして、そういう結論に……",
    "whole": "あ……いや、だからさ。　ちょっと待ってよ。　だから、どうして、そういう結論に……",
-   "en": ""
+   "en": "Oh... No, look. Hang on a second.[next]How'd you come to that conclusion in the first place...?"
   },
   {
    "id": "s1_65_7e3",
@@ -177,14 +177,14 @@
    "box": "sub",
    "jp": "今日だって、二人で肩寄せ合って[next]こ……恋人みたい……に……",
    "whole": "今日だって、二人で肩寄せ合って、こ……恋人みたい……に……",
-   "en": ""
+   "en": "Even today, the two of you were leaning against each other...[next]L-like you were... a couple..."
   },
   {
    "id": "s1_65_883",
    "speaker": "世界",
    "box": "sub",
    "jp": "さっき？",
-   "en": ""
+   "en": "You mean earlier?"
   },
   {
    "id": "s1_65_8ad",
@@ -192,14 +192,14 @@
    "box": "sub",
    "jp": "あれは、私が今日徹夜しちゃってて[n]ついウトウト寝ちゃっただけよ？",
    "whole": "あれは、私が今日徹夜しちゃってて、ついウトウト寝ちゃっただけよ？",
-   "en": ""
+   "en": "I was up all night, so I just kind of nodded off, that's all."
   },
   {
    "id": "s1_65_946",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_95a",
@@ -207,21 +207,21 @@
    "box": "sub",
    "jp": "いや、ホントだってば[n]誠と、そーゆーんじゃないよ？　私",
    "whole": "いや、ホントだってば。　誠と、そーゆーんじゃないよ？　私",
-   "en": ""
+   "en": "No, really, I swear. There's nothing like that[n]going on between me and Makoto, okay?"
   },
   {
    "id": "s1_65_9e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、伊藤くんは……",
-   "en": ""
+   "en": "But Itou-kun..."
   },
   {
    "id": "s1_65_a23",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーとね。　じゃ、まず昼休みのは誤解。　これはいい",
-   "en": ""
+   "en": "Um, okay. So first off, lunch was a[n]misunderstanding. We've got that cleared up."
   },
   {
    "id": "s1_65_aa1",
@@ -229,21 +229,21 @@
    "box": "sub",
    "jp": "で、誠がおしまいって言ったのは……？[next]昨日の昼休みに三人でご飯食べたときに[n]ちょっと落ち込んでたのは、そのせいだったの？",
    "whole": "で、誠がおしまいって言ったのは……？　昨日の昼休みに三人でご飯食べたときに、ちょっと落ち込んでたのは、そのせいだったの？",
-   "en": ""
+   "en": "So when did Makoto say it was over...?[next]Is that why you seemed a little down when[n]the three of us had lunch yesterday?"
   },
   {
    "id": "s1_65_bbc",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、いつ言われたの？",
-   "en": ""
+   "en": "Then when did he tell you?"
   },
   {
    "id": "s1_65_c06",
    "speaker": "言葉",
    "box": "sub",
    "jp": "放課後、委員会に行く前にちょっと……って",
-   "en": ""
+   "en": "After school. He asked if I had a[n]minute before my committee meeting..."
   },
   {
    "id": "s1_65_c70",
@@ -251,28 +251,28 @@
    "box": "sub",
    "jp": "えぇ！？　ホントに別れるって言ったの？[next]私、誠からそうは聞かなかったけど……",
    "whole": "えぇ！？　ホントに別れるって言ったの？　私、誠からそうは聞かなかったけど……",
-   "en": ""
+   "en": "What!? Did he really say he wanted to break up?[next]That's not what I heard from Makoto..."
   },
   {
    "id": "s1_65_d34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……やっぱり、伊藤くんは西園寺さんと相談……",
-   "en": ""
+   "en": "...So Itou-kun did talk it over with you, Saionji-san..."
   },
   {
    "id": "s1_65_da6",
    "speaker": "世界",
    "box": "sub",
    "jp": "って、そうじゃなく！",
-   "en": ""
+   "en": "That's not what I meant!"
   },
   {
    "id": "s1_65_de8",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_dfc",
@@ -280,98 +280,98 @@
    "box": "sub",
    "jp": "私思うんだけど……誠ってああいうヤツだけど[next]いきなりサヨナラなんて[n]言わないようなタイプなんじゃないかな？",
    "whole": "私思うんだけど……誠ってああいうヤツだけど、いきなりサヨナラなんて言わないようなタイプなんじゃないかな？",
-   "en": ""
+   "en": "You know what I think...? Makoto's the way he is, but...[next]I don't think he's the type to just[n]say goodbye out of the blue, do you?"
   },
   {
    "id": "s1_65_ef9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_65_f23",
    "speaker": "世界",
    "box": "sub",
    "jp": "誤解かもしれないよ？　何て言ってたの？",
-   "en": ""
+   "en": "Maybe it's just a misunderstanding. What'd he say?"
   },
   {
    "id": "s1_65_f89",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_f9d",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ。　桂さん",
-   "en": ""
+   "en": "Hey, Katsura-san."
   },
   {
    "id": "s1_65_fd3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……”ゴメン”って",
-   "en": ""
+   "en": "...He said, \"Sorry.\""
   },
   {
    "id": "s1_65_1011",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、それって……",
-   "en": ""
+   "en": "See, that could mean..."
   },
   {
    "id": "s1_65_104f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "”それだけ”って……笑って……",
-   "en": ""
+   "en": "He said, \"That's all\"... and laughed..."
   },
   {
    "id": "s1_65_10a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_65_10d3",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_10e7",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、あのね。　桂さん",
-   "en": ""
+   "en": "U-Um, listen, Katsura-san."
   },
   {
    "id": "s1_65_1129",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_113d",
    "speaker": "世界",
    "box": "sub",
    "jp": "もしかしたら、私が……悪いかも",
-   "en": ""
+   "en": "Maybe it's... my fault."
   },
   {
    "id": "s1_65_1193",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっぱり、西園寺さんと……",
-   "en": ""
+   "en": "So you and he really are, Saionji-san..."
   },
   {
    "id": "s1_65_11e1",
@@ -379,14 +379,14 @@
    "box": "sub",
    "jp": "そうじゃなくて……あのね、昨日の昼[n]私と誠だけで盛り上がっちゃったでしょ",
    "whole": "そうじゃなくて……あのね、昨日の昼、私と誠だけで盛り上がっちゃったでしょ",
-   "en": ""
+   "en": "That's not it... You know how Makoto and I[n]got carried away talking at lunch yesterday?"
   },
   {
    "id": "s1_65_128a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_129e",
@@ -394,21 +394,21 @@
    "box": "sub",
    "jp": "それで、桂さんが退屈そうだったから[n]誠に謝っておけって言っちゃったの",
    "whole": "それで、桂さんが退屈そうだったから、誠に謝っておけって言っちゃったの",
-   "en": ""
+   "en": "Well, you looked bored, Katsura-san, so I[n]told Makoto he should apologize to you."
   },
   {
    "id": "s1_65_133f",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_1353",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠って、ぶっきらぼうっていうか……[n]喋るのはうまくないじゃない？",
-   "en": ""
+   "en": "Makoto's kinda blunt... I mean, he's[n]not very good with words, is he?"
   },
   {
    "id": "s1_65_13ea",
@@ -416,42 +416,42 @@
    "box": "sub",
    "jp": "それでね……お昼のことを謝ってたツモリが[n]すごーく誤解させちゃったんじゃないかな",
    "whole": "それでね……お昼のことを謝ってたツモリが、すごーく誤解させちゃったんじゃないかな",
-   "en": ""
+   "en": "So... maybe he meant to apologize for[n]lunch and gave you the totally wrong idea."
   },
   {
    "id": "s1_65_14a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それって……",
-   "en": ""
+   "en": "You mean..."
   },
   {
    "id": "s1_65_14d5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_65_14ff",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ……伊藤くんは……",
-   "en": ""
+   "en": "Then... Itou-kun..."
   },
   {
    "id": "s1_65_1549",
    "speaker": "世界",
    "box": "sub",
    "jp": "今も、ずっと桂さんのこと好きだよ",
-   "en": ""
+   "en": "He still likes you, Katsura-san. He has all along."
   },
   {
    "id": "s1_65_15a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_65_15c9",
@@ -459,49 +459,49 @@
    "box": "sub",
    "jp": "昼も、桂さんが来るまで食わずに待ってる！[next]なーんて言ってたから、今頃男子の体育でヘバってるかも",
    "whole": "昼も、桂さんが来るまで食わずに待ってる！　なーんて言ってたから、今頃男子の体育でヘバってるかも",
-   "en": ""
+   "en": "At lunch he was all, \"I'm not[n]eating till Katsura-san gets here!\"[next]So he's probably about ready to drop[n]in the boys' gym class right now."
   },
   {
    "id": "s1_65_16b1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか……",
-   "en": ""
+   "en": "He said that...?"
   },
   {
    "id": "s1_65_16f7",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかってくれた？",
-   "en": ""
+   "en": "Do you see what I mean now?"
   },
   {
    "id": "s1_65_1731",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……私……",
-   "en": ""
+   "en": "I'm sorry... I..."
   },
   {
    "id": "s1_65_1777",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠ね、桂さんのことがすごくすごく好きで……[next]だから、緊張しちゃってるみたい",
-   "en": ""
+   "en": "See, Makoto really, really likes you, Katsura-san...[next]And I think that's why he gets so nervous."
   },
   {
    "id": "s1_65_1835",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くんが……？",
-   "en": ""
+   "en": "Itou-kun does...?"
   },
   {
    "id": "s1_65_186f",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ。　桂さんも、誰かと付き合うの初めてでしょ？",
-   "en": ""
+   "en": "Yep. This is your first time dating[n]anyone too, right, Katsura-san?"
   },
   {
    "id": "s1_65_18e9",
@@ -509,84 +509,84 @@
    "box": "sub",
    "jp": "初めて同士だもん[n]お互い緊張ばっかりで、思いやる余裕なくて[next]すれ違ったり、ギクシャクすることだってあるよ",
    "whole": "初めて同士だもん。　お互い緊張ばっかりで、思いやる余裕なくて、すれ違ったり、ギクシャクすることだってあるよ",
-   "en": ""
+   "en": "It's new to both of you. You're both too[n]nervous to think about how the other feels.[next]So sometimes you get your wires[n]crossed and things get awkward."
   },
   {
    "id": "s1_65_19e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そう……でしょうか……",
-   "en": ""
+   "en": "Do you... really think so...?"
   },
   {
    "id": "s1_65_1a2c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_65_1a4e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_65_1a62",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠には、私から説明しとく？",
-   "en": ""
+   "en": "Want me to explain it to Makoto?"
   },
   {
    "id": "s1_65_1ab0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　大丈夫です",
-   "en": ""
+   "en": "No, that's all right."
   },
   {
    "id": "s1_65_1aee",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_65_1b10",
    "speaker": "言葉",
    "box": "sub",
    "jp": "自分で……伊藤くんに、話してみます",
-   "en": ""
+   "en": "I'll try talking to Itou-kun... myself."
   },
   {
    "id": "s1_65_1b6e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_65_1b90",
    "speaker": "言葉",
    "box": "sub",
    "jp": "自分の言葉で……自分の気持ちを……",
-   "en": ""
+   "en": "I'll tell him how I feel... in my own words..."
   },
   {
    "id": "s1_65_1bee",
    "speaker": "世界",
    "box": "sub",
    "jp": "それがいいよね",
-   "en": ""
+   "en": "Yeah, I think that's best."
   },
   {
    "id": "s1_65_1c24",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   }
  ]
 }

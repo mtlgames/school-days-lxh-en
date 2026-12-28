@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ねっ。　どこ行こうか",
-   "en": ""
+   "en": "Hey, where should we go?"
   },
   {
    "id": "s1_734_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……腹は減ってないよな",
-   "en": ""
+   "en": "Let's see... You're not hungry, are you?"
   },
   {
    "id": "s1_734_a6",
    "speaker": "世界",
    "box": "sub",
    "jp": "つまみ食いしてるしね",
-   "en": ""
+   "en": "We've been sneaking snacks, after all."
   },
   {
    "id": "s1_734_e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界、結構食べてたよな",
-   "en": ""
+   "en": "You ate quite a bit, Sekai."
   },
   {
    "id": "s1_734_12c",
@@ -34,139 +34,139 @@
    "box": "sub",
    "jp": "そんなことないよ。[n]サンドイッチとケーキが幾つかだもん",
    "whole": "そんなことないよ。　サンドイッチとケーキが幾つかだもん",
-   "en": ""
+   "en": "I did not. I just had a sandwich and a few pieces of cake."
   },
   {
    "id": "s1_734_1b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ケーキは、幾つかどころじゃなかったような気が……",
-   "en": ""
+   "en": "I seem to remember you having[n]more than a few pieces of cake..."
   },
   {
    "id": "s1_734_229",
    "speaker": "世界",
    "box": "sub",
    "jp": "マロンカスタードと、チーズケーキと、アップルパイかな",
-   "en": ""
+   "en": "Chestnut custard, cheesecake and... apple pie, I think."
   },
   {
    "id": "s1_734_2ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "食い過ぎ",
-   "en": ""
+   "en": "That's way too much."
   },
   {
    "id": "s1_734_2d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、おいしいんだよー",
-   "en": ""
+   "en": "But it's so good!"
   },
   {
    "id": "s1_734_319",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かに、うまかったけど",
-   "en": ""
+   "en": "Yeah, it was pretty good."
   },
   {
    "id": "s1_734_35d",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、何を食べたの？",
-   "en": ""
+   "en": "What'd you have, Makoto?"
   },
   {
    "id": "s1_734_39f",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、サンドイッチとレモンカスタード",
-   "en": ""
+   "en": "I had a sandwich and some lemon custard."
   },
   {
    "id": "s1_734_3ff",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ。　あのねあのね！　レモンカスタードは、私焼いた",
-   "en": ""
+   "en": "Oh! Hey, guess what! I baked the lemon custard!"
   },
   {
    "id": "s1_734_481",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジで？　アレ、すごいうまかった",
-   "en": ""
+   "en": "Seriously? That was really good."
   },
   {
    "id": "s1_734_4d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "やった！　光の家で、修行した甲斐があったね",
-   "en": ""
+   "en": "Yes! All that practice at Hikari's place paid off!"
   },
   {
    "id": "s1_734_547",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田のうちって、ケーキ屋だっけ",
-   "en": ""
+   "en": "Kuroda's family runs a cake shop, right?"
   },
   {
    "id": "s1_734_59b",
    "speaker": "世界",
    "box": "sub",
    "jp": "洋菓子屋さんだけどね。　ケーキが有名なの",
-   "en": ""
+   "en": "Well, it's a pastry shop. They're famous for their cakes."
   },
   {
    "id": "s1_734_605",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか。　じゃあ、本格的なんだな",
-   "en": ""
+   "en": "Oh, so you learned from the pros."
   },
   {
    "id": "s1_734_65d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから、どんどん食べてよ",
-   "en": ""
+   "en": "Yeah. So go ahead and eat all you want!"
   },
   {
    "id": "s1_734_6b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "おうっ……って、バレたら、清浦に殺されるな",
-   "en": ""
+   "en": "You bet! ...Wait, Kiyoura'll kill me if she finds out."
   },
   {
    "id": "s1_734_723",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホント。　あはは",
-   "en": ""
+   "en": "She sure will. Ahaha!"
   },
   {
    "id": "s1_734_75d",
    "speaker": "誠",
    "box": "sub",
    "jp": "さて……どこ回ろうか",
-   "en": ""
+   "en": "So... where should we go?"
   },
   {
    "id": "s1_734_79d",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、私行きたいところがあるんだけど、いい？",
-   "en": ""
+   "en": "Well, there's someplace I'd like to go. Is that okay?"
   },
   {
    "id": "s1_734_e1b.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   }
  ]
 }

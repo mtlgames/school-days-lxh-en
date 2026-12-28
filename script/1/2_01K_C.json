@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_143_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s1_143_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界？　俺だけど",
-   "en": ""
+   "en": "Sekai? It's me."
   },
   {
    "id": "s1_143_7c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_143_9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……今、いい？",
-   "en": ""
+   "en": "Uh... Is now a good time?"
   },
   {
    "id": "s1_143_d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、うん。　大丈夫",
-   "en": ""
+   "en": "Oh, yeah. Sure."
   },
   {
    "id": "s1_143_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ。　映画の割引券。　サンキュな",
-   "en": ""
+   "en": "Hey, thanks for the movie coupons."
   },
   {
    "id": "s1_143_174",
    "speaker": "世界",
    "box": "sub",
    "jp": "割引券でゴメンね",
-   "en": ""
+   "en": "Sorry they're just coupons."
   },
   {
    "id": "s1_143_174_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　割引券でゴメンね",
-   "en": ""
+   "en": "Ha ha! Sorry they're just coupons."
   },
   {
    "id": "s1_143_1b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "それはいいんだけど……映画ってさ、普通何見に行く？",
-   "en": ""
+   "en": "That's fine, but... what kind of movie do you usually go see?"
   },
   {
    "id": "s1_143_234",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_143_256",
@@ -83,28 +83,28 @@
    "box": "sub",
    "jp": "この割引券で見られる映画って[n]幾つかあるんだけど……[next]どれがいいのか迷って",
    "whole": "この割引券で見られる映画って、幾つかあるんだけど……どれがいいのか迷って",
-   "en": ""
+   "en": "There are a few movies we can see with these coupons...[next]and I can't decide which one to pick."
   },
   {
    "id": "s1_143_311",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなの、桂さんに聞けば？",
-   "en": ""
+   "en": "Why don't you ask Katsura-san?"
   },
   {
    "id": "s1_143_35f",
    "speaker": "誠",
    "box": "sub",
    "jp": "馬鹿。　失敗したくないの",
-   "en": ""
+   "en": "Idiot. I don't wanna mess this up."
   },
   {
    "id": "s1_143_3a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "だからって、どうして私に",
-   "en": ""
+   "en": "So why are you asking me?"
   },
   {
    "id": "s1_143_3f1",
@@ -112,7 +112,7 @@
    "box": "sub",
    "jp": "お前なら、そういうの[n]的確にアドバイスしてくれそうだろ",
    "whole": "お前なら、そういうの、的確にアドバイスしてくれそうだろ",
-   "en": ""
+   "en": "I figured you'd give me good advice on stuff like this."
   },
   {
    "id": "s1_143_474",
@@ -120,49 +120,49 @@
    "box": "sub",
    "jp": "どうかなー[n]わざと、桂さんの嫌いなチョイスしたりしてー",
    "whole": "どうかなー。　わざと、桂さんの嫌いなチョイスしたりしてー",
-   "en": ""
+   "en": "I don't know... Maybe I'll pick one[n]Katsura-san hates on purpose."
   },
   {
    "id": "s1_143_4fb",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふざけてんなよ",
-   "en": ""
+   "en": "Quit messing with me."
   },
   {
    "id": "s1_143_52f",
    "speaker": "世界",
    "box": "sub",
    "jp": "それで、何上映してるんだって？",
-   "en": ""
+   "en": "So, what'd you say was playing?"
   },
   {
    "id": "s1_143_52f_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　それで、何上映してるんだって？",
-   "en": ""
+   "en": "Ahaha. So, what'd you say was playing?"
   },
   {
    "id": "s1_143_58f",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと、シルマリルなんとかって[n]ファンタジーっぽい映画だろ",
-   "en": ""
+   "en": "Let's see, there's this fantasy movie[n]called Silmaril something or other."
   },
   {
    "id": "s1_143_618",
    "speaker": "世界",
    "box": "sub",
    "jp": "ファンタジーねえ",
-   "en": ""
+   "en": "Fantasy, huh?"
   },
   {
    "id": "s1_143_652",
    "speaker": "誠",
    "box": "sub",
    "jp": "それと、トライアングル・ラブって……恋愛映画かな？",
-   "en": ""
+   "en": "Then there's Triangle Love... I guess it's a romance?"
   },
   {
    "id": "s1_143_6ce",
@@ -170,84 +170,84 @@
    "box": "sub",
    "jp": "はいはい。　テレビでＣＭやってるよね[n]三角関係ドロドロな恋愛映画",
    "whole": "はいはい。　テレビでＣＭやってるよね。　三角関係ドロドロな恋愛映画",
-   "en": ""
+   "en": "Oh, yeah, yeah. I've seen the ads on TV.[n]The one with the really messy love triangle."
   },
   {
    "id": "s1_143_769",
    "speaker": "誠",
    "box": "sub",
    "jp": "あとは、ファイティング・ネモって、闘う幽霊船の船長が[n]主人公のＣＧアニメ……コメディなのかな",
-   "en": ""
+   "en": "Then there's Fighting Nemo, a CG cartoon about a[n]ghost ship captain who fights... A comedy, maybe?"
   },
   {
    "id": "s1_143_836",
    "speaker": "世界",
    "box": "sub",
    "jp": "可愛いよねえ！　ネモって",
-   "en": ""
+   "en": "Nemo's so cute!"
   },
   {
    "id": "s1_143_880",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、子供向けだ",
-   "en": ""
+   "en": "But it's for kids."
   },
   {
    "id": "s1_143_8b8",
    "speaker": "世界",
    "box": "sub",
    "jp": "えー、いいじゃない？　好きだけどなあ",
-   "en": ""
+   "en": "Aw, what's wrong with that? I like it."
   },
   {
    "id": "s1_143_91a",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、ネモか？",
-   "en": ""
+   "en": "So, Nemo, then?"
   },
   {
    "id": "s1_143_952",
    "speaker": "世界",
    "box": "log",
    "jp": "んー……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_143_96a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ち、違うか。　じゃあ……",
-   "en": ""
+   "en": "N-no? Then..."
   },
   {
    "id": "s1_143_9b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、どれがいいと思う？",
-   "en": ""
+   "en": "Which one do you think would be good, Makoto?"
   },
   {
    "id": "s1_143_9fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかんないから、聞いてんだろ",
-   "en": ""
+   "en": "I'm asking you 'cause I don't know."
   },
   {
    "id": "s1_143_a4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんが観たそうな映画じゃなくて",
-   "en": ""
+   "en": "I don't mean which one you think Katsura-san wants to see."
   },
   {
    "id": "s1_143_aa6",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が観たい映画ってこと？",
-   "en": ""
+   "en": "You mean which one I want to see?"
   },
   {
    "id": "s1_143_aee",
@@ -255,70 +255,70 @@
    "box": "sub",
    "jp": "それも、ちょっと違うかなー[next]あのね、桂さんと一緒に観たいって思う映画",
    "whole": "それも、ちょっと違うかなー。　あのね、桂さんと一緒に観たいって思う映画",
-   "en": ""
+   "en": "That's not quite it either.[next]I mean, which one do you want to see with Katsura-san?"
   },
   {
    "id": "s1_143_ba4",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に観たい映画……",
-   "en": ""
+   "en": "One I want to see with her..."
   },
   {
    "id": "s1_143_be4",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_143_c06",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に……",
-   "en": ""
+   "en": "With her..."
   },
   {
    "id": "s1_143_c32",
    "speaker": "世界",
    "box": "sub",
    "jp": "悩め悩め",
-   "en": ""
+   "en": "Go on, sweat it out."
   },
   {
    "id": "s1_143_c5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_143_c88",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、切るね",
-   "en": ""
+   "en": "Well, I'm gonna hang up now."
   },
   {
    "id": "s1_143_cba",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、待てよ。　それ、全然相談にのってないだろ！",
-   "en": ""
+   "en": "Hey, wait a minute. You didn't give me any advice at all!"
   },
   {
    "id": "s1_143_d32",
    "speaker": "世界",
    "box": "sub",
    "jp": "乗った",
-   "en": ""
+   "en": "I did too."
   },
   {
    "id": "s1_143_d58",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこが！",
-   "en": ""
+   "en": "What advice?!"
   },
   {
    "id": "s1_143_d80",
@@ -326,7 +326,7 @@
    "box": "sub",
    "jp": "まー、何だね。　どんな映画でもさ[next]いいムードで暗がりに二人、自然と手を握りあって[next]こもる手の力は二人の気持ちを伝えて……",
    "whole": "まー、何だね。　どんな映画でもさ。　いいムードで暗がりに二人、自然と手を握りあって、こもる手の力は二人の気持ちを伝えて……",
-   "en": ""
+   "en": "Well, you know. Whatever movie you see...[next]The mood's just right, the two of you alone in[n]the dark, and your hands just naturally meet...[next]With every little squeeze, you tell each other how you feel..."
   },
   {
    "id": "s1_143_eb0",
@@ -334,42 +334,42 @@
    "box": "sub",
    "jp": "ああ。　二人の視線は銀幕ではなくお互いを見つめ合い[next]そしてっ……[next]ムチュー！",
    "whole": "ああ。　二人の視線は銀幕ではなくお互いを見つめ合い、そしてっ……ムチュー！",
-   "en": ""
+   "en": "Ah, you gaze deep into each other's[n]eyes, the silver screen forgotten...[next]And then...[next]Mmmwah!"
   },
   {
    "id": "s1_143_f84",
    "speaker": "誠",
    "box": "sub",
    "jp": "ば、馬鹿。　そんなことしねーよ",
-   "en": ""
+   "en": "Y-you idiot. I'm not gonna do that."
   },
   {
    "id": "s1_143_fd8",
    "speaker": "世界",
    "box": "sub",
    "jp": "するよ。　デートだもん",
-   "en": ""
+   "en": "Sure you are. It's a date."
   },
   {
    "id": "s1_143_101e",
    "speaker": "誠",
    "box": "sub",
    "jp": "す、するのか。　デートって、そういうこと",
-   "en": ""
+   "en": "Y-you do that? That's what you do on a date?"
   },
   {
    "id": "s1_143_1086",
    "speaker": "世界",
    "box": "sub",
    "jp": "もしかしたら、むちゅーっと",
-   "en": ""
+   "en": "Maybe you'll go mmmwah!"
   },
   {
    "id": "s1_143_10d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "するのか！？",
-   "en": ""
+   "en": "I will?!"
   },
   {
    "id": "s1_143_1104",
@@ -377,7 +377,7 @@
    "box": "sub",
    "jp": "なんてねー[n]そんなの、誠がしたければするだけじゃない",
    "whole": "なんてねー。　そんなの、誠がしたければするだけじゃない",
-   "en": ""
+   "en": "Just kidding! You just do it if you feel like it, Makoto."
   },
   {
    "id": "s1_143_1187",
@@ -385,7 +385,7 @@
    "box": "sub",
    "jp": "お、俺がしたくったって[n]言葉は嫌がるかもしれないだろ",
    "whole": "お、俺がしたくったって、言葉は嫌がるかもしれないだろ",
-   "en": ""
+   "en": "E-even if I want to, Kotonoha might not like it."
   },
   {
    "id": "s1_143_1206",
@@ -393,28 +393,28 @@
    "box": "sub",
    "jp": "嫌がるなら、映画の誘いは断るって[next]ていうか、きっと誠のこと嫌いだね[next]好きだったら、拒んだりしないよっ",
    "whole": "嫌がるなら、映画の誘いは断るって。　ていうか、きっと誠のこと嫌いだね。　好きだったら、拒んだりしないよっ",
-   "en": ""
+   "en": "If she wouldn't like it, she'd turn you down for the movie.[next]I mean, she'd probably hate you, Makoto.[next]If she likes you, she won't push you away!"
   },
   {
    "id": "s1_143_1310",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか。　そうなのか！",
-   "en": ""
+   "en": "R-really? Is that how it works?!"
   },
   {
    "id": "s1_143_135c",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ノセられやすい奴",
-   "en": ""
+   "en": "...He's so easy to talk into things."
   },
   {
    "id": "s1_143_139e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？　な、何？",
-   "en": ""
+   "en": "Huh?! W-what?"
   },
   {
    "id": "s1_143_13da",
@@ -422,55 +422,55 @@
    "box": "sub",
    "jp": "ふぁーあ。　眠くなっちゃった[n]後は、自分で考えなさい",
    "whole": "ふぁーあ。　眠くなっちゃった。　後は、自分で考えなさい",
-   "en": ""
+   "en": "Ahhh. I'm getting sleepy. You can[n]figure out the rest on your own."
   },
   {
    "id": "s1_143_145d",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おいっ　まだ話がっ",
-   "en": ""
+   "en": "H-hey! I'm not done—"
   },
   {
    "id": "s1_143_14a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちぇ。　何だよ。　冷たいな",
-   "en": ""
+   "en": "Sheesh. What's with her? Talk about cold."
   },
   {
    "id": "s1_143_14ed",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_143_14ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "二人で観たい映画……ねえ",
-   "en": ""
+   "en": "A movie I want to see with her... huh?"
   },
   {
    "id": "s1_143_1547",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が二人で観たい映画は……",
-   "en": ""
+   "en": "The movie I want to see with her is..."
   },
   {
    "id": "s1_143_1d7b.0",
    "box": "choice",
    "jp": "シルマリル",
-   "en": "",
+   "en": "Silmaril",
    "dup": "s1_143_1d7b"
   },
   {
    "id": "s1_143_1d7b.1",
    "box": "choice",
    "jp": "トライアングル・ラブ",
-   "en": "",
+   "en": "Triangle Love",
    "dup": "s1_143_1d7b"
   }
  ]

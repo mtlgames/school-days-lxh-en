@@ -29,56 +29,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……[n]電話、通じなかったから、直接話がしたくなって……",
-   "en": ""
+   "en": "I'm sorry... I couldn't reach you on the[n]phone, so I wanted to talk to you in person..."
   },
   {
    "id": "s2_556_125",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_556_137",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、嬉しかったです。誠くん会ってくれたから",
-   "en": ""
+   "en": "But I was happy you agreed to see me, Makoto-kun."
   },
   {
    "id": "s2_556_1a9",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_556_1c9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "電話、着信拒否されちゃったから、[n]もう会ってもくれないかも……なんて",
-   "en": ""
+   "en": "When you blocked my calls, I thought[n]maybe... you wouldn't even see me anymore."
   },
   {
    "id": "s2_556_268",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ……そういうつもりじゃ……ないけど",
-   "en": ""
+   "en": "Th-that's not... what I meant to do, though..."
   },
   {
    "id": "s2_556_2c8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わかってます、誠くんちゃんと会ってくれました",
-   "en": ""
+   "en": "I know. You did agree to see me, Makoto-kun."
   },
   {
    "id": "s2_556_33a",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰るだろ。　送ってくよ",
-   "en": ""
+   "en": "You're heading home, right? I'll walk you home."
   },
   {
    "id": "s2_556_37e",

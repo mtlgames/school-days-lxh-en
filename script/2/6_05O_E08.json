@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行かない",
-   "en": ""
+   "en": "I'm not going."
   },
   {
    "id": "s2_662_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そっか。　約束あるんだな",
-   "en": ""
+   "en": "Oh, okay. You've got plans, huh?"
   },
   {
    "id": "s2_662_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_662_a2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんか、女の子いっぱいでモメてるって聞いたぞ",
-   "en": ""
+   "en": "I hear you're in some kinda mess with a whole bunch of girls."
   },
   {
    "id": "s2_662_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰から？",
-   "en": ""
+   "en": "Who told you that?"
   },
   {
    "id": "s2_662_13c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "光",
-   "en": ""
+   "en": "Hikari."
   },
   {
    "id": "s2_662_15a",
@@ -48,35 +48,35 @@
    "box": "sub",
    "jp": "光って……ああ、黒田か？[n]何？　お前らつき合ってんの？",
    "whole": "光って……ああ、黒田か？　何？　お前らつき合ってんの？",
-   "en": ""
+   "en": "Hikari... Oh, you mean Kuroda? What, are you two dating?"
   },
   {
    "id": "s2_662_1dd",
    "speaker": "泰介",
    "box": "sub",
    "jp": "…悪いか",
-   "en": ""
+   "en": "...Got a problem with that?"
   },
   {
    "id": "s2_662_207",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘。　マジで？",
-   "en": ""
+   "en": "No way. Seriously?"
   },
   {
    "id": "s2_662_23b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前がけしかけたんだろ！",
-   "en": ""
+   "en": "You're the one who put me up to it!"
   },
   {
    "id": "s2_662_285",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだっけ",
-   "en": ""
+   "en": "Was I?"
   },
   {
    "id": "s2_662_2b1",
@@ -84,28 +84,28 @@
    "box": "sub",
    "jp": "くっ……こんな鳥頭の口車に乗せられたかと思うと[n]情けなくなる",
    "whole": "くっ……こんな鳥頭の口車に乗せられたかと思うと、情けなくなる",
-   "en": ""
+   "en": "Ugh... I can't believe I let a birdbrain[n]like you talk me into it. How pathetic."
   },
   {
    "id": "s2_662_342",
    "speaker": "光",
    "box": "sub",
    "jp": "何が乗せられたって？",
-   "en": ""
+   "en": "Talk you into what?"
   },
   {
    "id": "s2_662_382",
    "speaker": "泰介",
    "box": "sub",
    "jp": "光！？　い、いや……",
-   "en": ""
+   "en": "Hikari!? N-no, I..."
   },
   {
    "id": "s2_662_3c4",
    "speaker": "光",
    "box": "sub",
    "jp": "もーっ。　今日は、一緒にお弁当食べる約束でしょ",
-   "en": ""
+   "en": "Come on! You promised we'd eat[n]lunch together today, remember?"
   }
  ]
 }

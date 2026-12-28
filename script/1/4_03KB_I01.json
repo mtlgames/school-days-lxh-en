@@ -5,21 +5,21 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "ん？　何だ？",
-   "en": ""
+   "en": "Hm? What is it?"
   },
   {
    "id": "s1_611_45",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前、ちゃんと帰ってこいよ？",
-   "en": ""
+   "en": "You'd better come back, okay?"
   },
   {
    "id": "s1_611_95",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_611_bb",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "わかってんのか？[next]今日は鳥居と長谷川が休みなんだから[n]俺の交代要員は、お前だけなんだぞっ",
    "whole": "わかってんのか？　今日は鳥居と長谷川が休みなんだから、俺の交代要員は、お前だけなんだぞっ",
-   "en": ""
+   "en": "You do get it, right?[next]Torii and Hasegawa are out today, so you're[n]the only one who can take over for me!"
   },
   {
    "id": "s1_611_194",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうなのか？",
-   "en": ""
+   "en": "I am?"
   },
   {
    "id": "s1_611_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_611_1e6",
@@ -49,126 +49,126 @@
    "box": "sub",
    "jp": "あいつら、昨日まで普通だったけどな。[n]急に病気になりそうにもないよな？",
    "whole": "あいつら、昨日まで普通だったけどな。　急に病気になりそうにもないよな？",
-   "en": ""
+   "en": "They seemed fine yesterday. You wouldn't[n]think they'd both get sick overnight, huh?"
   },
   {
    "id": "s1_611_28b",
    "speaker": "誠",
    "box": "sub",
    "jp": "学祭、ダルいって言ってたしな……サボりだろ",
-   "en": ""
+   "en": "They said the festival was a pain... They're probably skipping."
   },
   {
    "id": "s1_611_2f7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうか。　なら、俺もサボれば良かったかな",
-   "en": ""
+   "en": "Yeah? Maybe I should've skipped, too."
   },
   {
    "id": "s1_611_361",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ",
-   "en": ""
+   "en": "Hey!"
   },
   {
    "id": "s1_611_385",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんてな。　冗談だよ",
-   "en": ""
+   "en": "Just kidding, man. It was a joke."
   },
   {
    "id": "s1_611_3c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も休みたいのを我慢して来てんのに",
-   "en": ""
+   "en": "I wanted to stay home, too, but I dragged myself in."
   },
   {
    "id": "s1_611_3c7_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ。　俺も休みたいのを我慢して来てんのに",
-   "en": ""
+   "en": "Man... I wanted to stay home, too, but I dragged myself in."
   },
   {
    "id": "s1_611_42b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "彼女と一緒に回る約束とかは？",
-   "en": ""
+   "en": "Any plans to go around the festival with your girlfriend?"
   },
   {
    "id": "s1_611_47d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなご大層なものがあったら、[n]もっとウキウキしてるっての",
-   "en": ""
+   "en": "If I had something that great[n]lined up, I'd be a lot more excited."
   },
   {
    "id": "s1_611_506",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はは。　そりゃそうか",
-   "en": ""
+   "en": "Haha. Guess you've got a point."
   },
   {
    "id": "s1_611_548",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前まで休んでたら、シャレにならなかったぜ",
-   "en": ""
+   "en": "I'd have been in real trouble if you'd stayed home, too."
   },
   {
    "id": "s1_611_5b4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "大丈夫。　今日は、絶対に休まないって",
-   "en": ""
+   "en": "Don't worry. No way I'd miss today."
   },
   {
    "id": "s1_611_616",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_611_636",
    "speaker": "泰介",
    "box": "sub",
    "jp": "西園寺を誘うって言ったろ",
-   "en": ""
+   "en": "I told you I was gonna ask Saionji out, remember?"
   },
   {
    "id": "s1_611_680",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_611_6a4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "まぁ、見ててくれよ。　んじゃ、ちょっと探してくるわ",
-   "en": ""
+   "en": "Well, just you watch. I'm gonna go look for her."
   },
   {
    "id": "s1_611_722",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　おい",
-   "en": ""
+   "en": "Ah! Hey!"
   },
   {
    "id": "s1_611_752",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

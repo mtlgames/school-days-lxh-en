@@ -5,91 +5,91 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_638_31",
    "speaker": "泰介",
    "box": "sub",
    "jp": "西園寺",
-   "en": ""
+   "en": "Saionji."
   },
   {
    "id": "s1_638_57",
    "speaker": "世界",
    "box": "sub",
    "jp": "何の用？",
-   "en": ""
+   "en": "What do you want?"
   },
   {
    "id": "s1_638_81",
    "speaker": "泰介",
    "box": "sub",
    "jp": "一緒に踊らない？",
-   "en": ""
+   "en": "Wanna dance with me?"
   },
   {
    "id": "s1_638_bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういう気分じゃない",
-   "en": ""
+   "en": "I'm not in the mood."
   },
   {
    "id": "s1_638_fd",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だけど、せっかくの後夜祭だから",
-   "en": ""
+   "en": "But come on, it's the after-party."
   },
   {
    "id": "s1_638_153",
    "speaker": "世界",
    "box": "sub",
    "jp": "いい",
-   "en": ""
+   "en": "No, thanks."
   },
   {
    "id": "s1_638_175",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……昼は、桂さんに頼んで誤解させちゃったから、[n]今度は自分で誘いにきたんだけど",
-   "en": ""
+   "en": "...I had Katsura-san ask you at lunch and you[n]got the wrong idea, so I came to ask you myself."
   },
   {
    "id": "s1_638_228",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_638_24e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺と踊って欲しいんだ",
-   "en": ""
+   "en": "I want you to dance with me."
   },
   {
    "id": "s1_638_290",
    "speaker": "世界",
    "box": "sub",
    "jp": "それって……",
-   "en": ""
+   "en": "Does that mean...?"
   },
   {
    "id": "s1_638_2c2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_638_2ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_638_316",
@@ -97,7 +97,7 @@
    "box": "sub",
    "jp": "俺、前から西園寺のこと……気になってたんだ。[next]だから、西園寺が今つきあってるヤツが[n]いないんだったら……",
    "whole": "俺、前から西園寺のこと……気になってたんだ。　だから、西園寺が今つきあってるヤツがいないんだったら……",
-   "en": ""
+   "en": "I've had my eye on you for a while now, Saionji.[next]So, Saionji, if you're not seeing anyone right now..."
   },
   {
    "id": "s1_638_40f",
@@ -105,42 +105,42 @@
    "box": "sub",
    "jp": "あーっ。[next]世界、こんなとこにいるんじゃん。　こっち来なよ",
    "whole": "あーっ。　世界、こんなとこにいるんじゃん。　こっち来なよ",
-   "en": ""
+   "en": "Oh![next]There you are, Sekai! Come on over!"
   },
   {
    "id": "s1_638_4ab",
    "speaker": "光",
    "box": "sub",
    "jp": "そうだよ。　踊ろうよ",
-   "en": ""
+   "en": "Yeah! Let's dance!"
   },
   {
    "id": "s1_638_4eb",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_638_515",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_638_53b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……わかった",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_638_56d",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

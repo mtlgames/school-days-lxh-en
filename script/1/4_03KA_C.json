@@ -5,98 +5,98 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_412_22",
    "speaker": "",
    "box": "sub",
    "jp": "あれから……世界は学校を休んでいた",
-   "en": ""
+   "en": "Ever since then... Sekai had been out of school."
   },
   {
    "id": "s1_412_7c",
    "speaker": "",
    "box": "sub",
    "jp": "何度か電話しようと思ったけれど……[next]何を話していいかもわからなくて……",
-   "en": ""
+   "en": "I'd thought about calling her a few times, but...[next]I didn't even know what to say..."
   },
   {
    "id": "s1_412_12e",
    "speaker": "",
    "box": "sub",
    "jp": "そのままになっている",
-   "en": ""
+   "en": "So I've just left it at that."
   },
   {
    "id": "s1_412_16c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ。　誠",
-   "en": ""
+   "en": "Oh. Makoto."
   },
   {
    "id": "s1_412_196",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　どうかしたのか？",
-   "en": ""
+   "en": "Hey. What's up?"
   },
   {
    "id": "s1_412_1de",
    "speaker": "泰介",
    "box": "sub",
    "jp": "今週も学祭の準備の話しなんだけどよ",
-   "en": ""
+   "en": "We're talking about getting ready for[n]the festival again this week, right?"
   },
   {
    "id": "s1_412_23c",
    "speaker": "誠",
    "box": "sub",
    "jp": "模擬店だろ。　紅茶とかケーキ出すっていう",
-   "en": ""
+   "en": "We're doing a cafe, right? Serving[n]black tea and cake and stuff."
   },
   {
    "id": "s1_412_2a4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうなんだ。　ただ…",
-   "en": ""
+   "en": "Yeah. It's just..."
   },
   {
    "id": "s1_412_2e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "何か、変更されたのか？",
-   "en": ""
+   "en": "Did something change?"
   },
   {
    "id": "s1_412_32a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや。　変更はされてない",
-   "en": ""
+   "en": "No. Nothing's changed."
   },
   {
    "id": "s1_412_374",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ、何でモメてるんだ？",
-   "en": ""
+   "en": "Then what's everybody arguing about?"
   },
   {
    "id": "s1_412_3c0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "実行委員の田中が……",
-   "en": ""
+   "en": "Tanaka, our guy on the festival committee..."
   },
   {
    "id": "s1_412_402",
    "speaker": "誠",
    "box": "sub",
    "jp": "田中がどうかしたのか？",
-   "en": ""
+   "en": "Did something happen to Tanaka?"
   },
   {
    "id": "s1_412_446",
@@ -104,56 +104,56 @@
    "box": "sub",
    "jp": "ああ[next]……死んだ！",
    "whole": "ああ。　……死んだ！",
-   "en": ""
+   "en": "Yeah.[next]...He died!"
   },
   {
    "id": "s1_412_498",
    "speaker": "誠",
    "box": "sub",
    "jp": "何ぃっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_412_4c4",
    "speaker": "光",
    "box": "sub",
    "jp": "って、勝手に殺すな！",
-   "en": ""
+   "en": "Hey, don't go killing him off!"
   },
   {
    "id": "s1_412_504",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田。　田中がどうかしたのか？",
-   "en": ""
+   "en": "Kuroda. What happened to Tanaka?"
   },
   {
    "id": "s1_412_558",
    "speaker": "光",
    "box": "sub",
    "jp": "む……さっき、電話があって、骨折したらしいのよ",
-   "en": ""
+   "en": "Hmph... We just got a call. Apparently he broke a bone."
   },
   {
    "id": "s1_412_5cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇ？　アイツは、柔道部期待のホープって言われてた[n]重戦車みたいな男だぞ？",
-   "en": ""
+   "en": "What? That guy's built like a tank! They[n]called him the judo team's rising star!"
   },
   {
    "id": "s1_412_675",
    "speaker": "光",
    "box": "sub",
    "jp": "だから、その柔道部の遠征について行ったの",
-   "en": ""
+   "en": "Right, and he went out of town with the judo team."
   },
   {
    "id": "s1_412_6dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　１年ながら、レギュラーなんだから、すごいよな",
-   "en": ""
+   "en": "Yeah. He's already a starter as a[n]first-year. Pretty impressive, huh?"
   },
   {
    "id": "s1_412_75d",
@@ -161,14 +161,14 @@
    "box": "sub",
    "jp": "で、練習試合の最中に怪我[next]左足骨折で、大事を取って２週間入院だって",
    "whole": "で、練習試合の最中に怪我。　左足骨折で、大事を取って２週間入院だって",
-   "en": ""
+   "en": "Well, he got hurt during a practice match.[next]He broke his left leg. They're keeping him[n]in the hospital for two weeks to be safe."
   },
   {
    "id": "s1_412_80d",
    "speaker": "誠",
    "box": "sub",
    "jp": "はー……そりゃ、災難だ",
-   "en": ""
+   "en": "Man... That's rough."
   },
   {
    "id": "s1_412_851",
@@ -176,48 +176,48 @@
    "box": "sub",
    "jp": "ちょうど学祭の時期とカブるじゃない？[next]後任を決めなくちゃって議題になったら[n]男子がみんな断って大もめ",
    "whole": "ちょうど学祭の時期とカブるじゃない？　後任を決めなくちゃって議題になったら、男子がみんな断って大もめ",
-   "en": ""
+   "en": "That puts him in the hospital[n]right through the festival, right?[next]So we brought up picking a replacement, and all[n]the guys said no. It turned into a huge fight."
   },
   {
    "id": "s1_412_942",
    "speaker": "誠",
    "box": "sub",
    "jp": "そりゃ大変だ",
-   "en": ""
+   "en": "Sounds like you've got a problem."
   },
   {
    "id": "s1_412_942_log",
    "speaker": "誠",
    "box": "log",
    "jp": "ははは。　そりゃ大変だ",
-   "en": ""
+   "en": "Hahaha. Sounds like you've got a problem."
   },
   {
    "id": "s1_412_97c",
    "speaker": "光",
    "box": "sub",
    "jp": "笑い事かっ！",
-   "en": ""
+   "en": "What's so funny?!"
   },
   {
    "id": "s1_412_9ac",
    "speaker": "誠",
    "box": "log",
    "jp": "うっ",
-   "en": ""
+   "en": "Ugh!"
   },
   {
    "id": "s1_412_101d.0",
    "box": "choice",
    "jp": "女子の委員は誰だっけ？",
-   "en": "",
+   "en": "Who's the girls' rep again?",
    "dup": "s1_412_101d"
   },
   {
    "id": "s1_412_101d.1",
    "box": "choice",
    "jp": "俺がやろうか？",
-   "en": "",
+   "en": "Want me to do it?",
    "dup": "s1_412_101d"
   }
  ]

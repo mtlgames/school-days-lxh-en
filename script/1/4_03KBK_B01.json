@@ -5,56 +5,56 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "次はー……原巳浜……",
-   "en": ""
+   "en": "Next stop... Haramihama..."
   },
   {
    "id": "s1_680_3a",
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁ……っ",
-   "en": ""
+   "en": "Fwah...!"
   },
   {
    "id": "s1_680_52",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_680_78",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_680_98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ばか",
-   "en": ""
+   "en": "...Idiot."
   },
   {
    "id": "s1_680_c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　何？",
-   "en": ""
+   "en": "Huh? What?"
   },
   {
    "id": "s1_680_ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s1_680_10e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…おやすみなさい",
-   "en": ""
+   "en": "...Good night."
   }
  ]
 }

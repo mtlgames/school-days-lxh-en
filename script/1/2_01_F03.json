@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　教えてくれたっていいじゃない",
-   "en": ""
+   "en": "Oh, come on. You could at least tell me."
   },
   {
    "id": "s1_60_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "It's nothing..."
   },
   {
    "id": "s1_60_9a",
    "speaker": "世界",
    "box": "sub",
    "jp": "楽しくなかったの？",
-   "en": ""
+   "en": "Didn't you have fun?"
   },
   {
    "id": "s1_60_d8",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_60_ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   }
  ]
 }

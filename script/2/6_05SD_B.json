@@ -5,77 +5,77 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "むにゃむにゃ……",
-   "en": ""
+   "en": "Mmm... mmm..."
   },
   {
    "id": "s2_810_4a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界ぃ？　そろそろ起きなさーい",
-   "en": ""
+   "en": "Sekai? Time to get up!"
   },
   {
    "id": "s2_810_a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー……すぅ……すぅ",
-   "en": ""
+   "en": "Mmm... Zzz... Zzz..."
   },
   {
    "id": "s2_810_e6",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界っ！",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s2_810_114",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー……起きるよぉ",
-   "en": ""
+   "en": "Mmm... I'm getting up..."
   },
   {
    "id": "s2_810_152",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふぁぁ……",
-   "en": ""
+   "en": "*Yawn*..."
   },
   {
    "id": "s2_810_180",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん、いつ頃帰ってきたの？",
-   "en": ""
+   "en": "Mom, when'd you get home?"
   },
   {
    "id": "s2_810_1d6",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "さっき。　ご飯作ったら、寝るわ",
-   "en": ""
+   "en": "Just a little while ago. I'm going to bed once I make breakfast."
   },
   {
    "id": "s2_810_230",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー……",
-   "en": ""
+   "en": "Mmm..."
   },
   {
    "id": "s2_810_25a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "色々考えたんだけどね。　世界",
-   "en": ""
+   "en": "I've been giving it a lot of thought, Sekai."
   },
   {
    "id": "s2_810_2b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-Yeah...?"
   },
   {
    "id": "s2_810_2e2",
@@ -83,14 +83,14 @@
    "box": "sub",
    "jp": "やっぱり、世界だけこっちに残していくことはできないし[n]なんとか納得して欲しいのよ",
    "whole": "やっぱり、世界だけこっちに残していくことはできないし、なんとか納得して欲しいのよ",
-   "en": ""
+   "en": "I just can't leave you here on your own,[n]Sekai. I really need you to understand that."
   },
   {
    "id": "s2_810_39f",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなこと言ったって…",
-   "en": ""
+   "en": "But, Mom..."
   },
   {
    "id": "s2_810_3e5",
@@ -98,7 +98,7 @@
    "box": "sub",
    "jp": "パリ、いいとこだったわよ。[n]あ、これ、おみやげのうめぼし。",
    "whole": "パリ、いいとこだったわよ。　あ、これ、おみやげのうめぼし。",
-   "en": ""
+   "en": "Paris was lovely. Oh, here. I brought you some pickled plums."
   },
   {
    "id": "s2_810_476",
@@ -106,70 +106,70 @@
    "box": "sub",
    "jp": "パリなのにうめぼしっていうのが、センスあるでしょ？[n]そもそもナポレオン３世の時代[next]万国博覧会が開催されたころにね[n]使節団として派遣された……",
    "whole": "パリなのにうめぼしっていうのが、センスあるでしょ？　そもそもナポレオン３世の時代、万国博覧会が開催されたころにね、使節団として派遣された……",
-   "en": ""
+   "en": "Pickled plums from Paris. Pretty clever, huh?[n]It all started back in Napoleon III's day,[next]around the time of the World's[n]Fair, when they sent a delegation..."
   },
   {
    "id": "s2_810_5bc",
    "speaker": "世界",
    "box": "sub",
    "jp": "なに……これ？",
-   "en": ""
+   "en": "What's... this?"
   },
   {
    "id": "s2_810_5f2",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_810_618",
    "speaker": "世界",
    "box": "sub",
    "jp": "……嘘でしょ",
-   "en": ""
+   "en": "...No way."
   },
   {
    "id": "s2_810_64a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_810_674",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_810_688",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界？",
-   "en": ""
+   "en": "Sekai?"
   },
   {
    "id": "s2_810_6b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "行ってきますっ！",
-   "en": ""
+   "en": "I'm off!"
   },
   {
    "id": "s2_810_6ec",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "転校のこと、真剣に考えてねー……[n]って、聞こえないか",
-   "en": ""
+   "en": "Give changing schools some serious[n]thought, okay...? Oh, she can't hear me."
   },
   {
    "id": "s2_810_76f",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ふぁ……寝よ",
-   "en": ""
+   "en": "*Yawn*... Time for bed."
   }
  ]
 }

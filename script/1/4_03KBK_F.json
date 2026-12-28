@@ -5,132 +5,132 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_695_34",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_695_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "今帰りか？",
-   "en": ""
+   "en": "Heading home now?"
   },
   {
    "id": "s1_695_7e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_695_a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、そんなとこ…かな",
-   "en": ""
+   "en": "Me too... I guess."
   },
   {
    "id": "s1_695_e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　片づけって、面倒だよね",
-   "en": ""
+   "en": "Ha ha. Cleaning up's such a pain, huh?"
   },
   {
    "id": "s1_695_13e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は打ち上げとか行かないのか？",
-   "en": ""
+   "en": "Aren't you going to a party or something, Sekai?"
   },
   {
    "id": "s1_695_196",
    "speaker": "世界",
    "box": "sub",
    "jp": "誘われてたんだけど……パス",
-   "en": ""
+   "en": "I got invited, but... I'll pass."
   },
   {
    "id": "s1_695_1e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "へぇ？",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_695_208",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、明日プールでしょ",
-   "en": ""
+   "en": "Well, we're going to the pool tomorrow, remember?"
   },
   {
    "id": "s1_695_24e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_695_26e",
    "speaker": "世界",
    "box": "sub",
    "jp": "新しい水着買いに行くんだ",
-   "en": ""
+   "en": "I'm going to buy a new swimsuit."
   },
   {
    "id": "s1_695_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "新しい水着？",
-   "en": ""
+   "en": "A new swimsuit?"
   },
   {
    "id": "s1_695_2e8",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_695_30a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、去年と同じのだよ",
-   "en": ""
+   "en": "I'm just wearing the same one I wore last year."
   },
   {
    "id": "s1_695_34e",
    "speaker": "世界",
    "box": "sub",
    "jp": "女の子は、そういうわけにはいかないの！",
-   "en": ""
+   "en": "Girls can't get away with that!"
   },
   {
    "id": "s1_695_3b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうものか……",
-   "en": ""
+   "en": "Is that how it works...?"
   },
   {
    "id": "s1_695_9b4.0",
    "box": "choice",
    "jp": "楽しみだな",
-   "en": "",
+   "en": "I can't wait.",
    "dup": "s1_695_9b4"
   },
   {
    "id": "s1_695_9b4.1",
    "box": "choice",
    "jp": "俺が選んでやろうか",
-   "en": "",
+   "en": "Want me to pick[n]one out for you?",
    "dup": "s1_695_9b4"
   }
  ]

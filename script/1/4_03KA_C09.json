@@ -5,90 +5,90 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　こんなところか",
-   "en": ""
+   "en": "Well, I guess that about covers it."
   },
   {
    "id": "s1_422_50",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_422_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、昼飯にするか",
-   "en": ""
+   "en": "So, how about lunch?"
   },
   {
    "id": "s1_422_ae",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_422_c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "また、待ってるのか",
-   "en": ""
+   "en": "Waiting for her again?"
   },
   {
    "id": "s1_422_fe",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……先に食べていい",
-   "en": ""
+   "en": "...Go ahead and eat without me."
   },
   {
    "id": "s1_422_13c",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、そう言われたら待つしかないんだけどな",
-   "en": ""
+   "en": "Well, now that you've said that, I kinda have to wait."
   },
   {
    "id": "s1_422_1a8",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_422_1bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこ行ってんだろうな……",
-   "en": ""
+   "en": "Wonder where she went..."
   },
   {
    "id": "s1_422_204",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤も知らないんだ",
-   "en": ""
+   "en": "So you don't know either, Itou."
   },
   {
    "id": "s1_422_242",
    "speaker": "誠",
    "box": "sub",
    "jp": "心当たりは……",
-   "en": ""
+   "en": "Do I have any idea where she might be...?"
   },
   {
    "id": "s1_422_5eb.0",
    "box": "choice",
    "jp": "あるけど…",
-   "en": "",
+   "en": "I've got a hunch, but...",
    "dup": "s1_422_5eb"
   },
   {
    "id": "s1_422_5eb.1",
    "box": "choice",
    "jp": "ないな",
-   "en": "",
+   "en": "No idea.",
    "dup": "s1_422_5eb"
   }
  ]

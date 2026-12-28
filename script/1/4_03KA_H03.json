@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_451_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんって",
-   "en": ""
+   "en": "Katsura-san..."
   },
   {
    "id": "s1_451_50",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　っと、清浦。　まだ中入ってなかったのか",
-   "en": ""
+   "en": "Whoa! Oh, Kiyoura. You haven't gone in yet?"
   },
   {
    "id": "s1_451_c4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "知り合い？",
-   "en": ""
+   "en": "You know her?"
   },
   {
    "id": "s1_451_f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　まあな",
-   "en": ""
+   "en": "Y-Yeah. Sort of."
   },
   {
    "id": "s1_451_12e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "親しそうだった",
-   "en": ""
+   "en": "You two seemed close."
   },
   {
    "id": "s1_451_164",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_451_278.0",
    "box": "choice",
    "jp": "いいだろ別に",
-   "en": "",
+   "en": "What's wrong with that?",
    "dup": "s1_451_278"
   },
   {
    "id": "s1_451_278.1",
    "box": "choice",
    "jp": "そうでもない",
-   "en": "",
+   "en": "We're not that close",
    "dup": "s1_451_278"
   }
  ]

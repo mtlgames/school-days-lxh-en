@@ -5,63 +5,63 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_730_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "お待たせー",
-   "en": ""
+   "en": "Sorry to keep you waiting!"
   },
   {
    "id": "s1_730_50",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_730_64",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　ちょっと待たせたよな……[n]ていうか、もう誰もいないのか。　すごい待たせたか？",
-   "en": ""
+   "en": "Sorry. You waited a bit, huh...? Wait, everyone's[n]gone already? Did I keep you waiting long?"
   },
   {
    "id": "s1_730_121",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_730_147",
    "speaker": "誠",
    "box": "sub",
    "jp": "……世界？",
-   "en": ""
+   "en": "...Sekai?"
   },
   {
    "id": "s1_730_173",
    "speaker": "世界",
    "box": "sub",
    "jp": "駄目だよ。　やっぱり……",
-   "en": ""
+   "en": "We can't. I knew it..."
   },
   {
    "id": "s1_730_1bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_730_1dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "私たち、こんなことしてちゃ駄目だよ……",
-   "en": ""
+   "en": "We can't keep doing this..."
   },
   {
    "id": "s1_730_243",
@@ -69,63 +69,63 @@
    "box": "sub",
    "jp": "何言ってるんだよ[n]ほら、後夜祭行こうぜ。　約束したろ",
    "whole": "何言ってるんだよ。　ほら、後夜祭行こうぜ。　約束したろ",
-   "en": ""
+   "en": "What are you talking about? Come on, let's go[n]to the after-party. We promised, remember?"
   },
   {
    "id": "s1_730_2c4",
    "speaker": "世界",
    "box": "sub",
    "jp": "行かないっ！",
-   "en": ""
+   "en": "I'm not going!"
   },
   {
    "id": "s1_730_2f6",
    "speaker": "誠",
    "box": "log",
    "jp": "っ！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_730_308",
    "speaker": "世界",
    "box": "sub",
    "jp": "行かない……行けないから",
-   "en": ""
+   "en": "I'm not going... because I can't."
   },
   {
    "id": "s1_730_352",
    "speaker": "誠",
    "box": "sub",
    "jp": "行けないって……何かあったのか！？",
-   "en": ""
+   "en": "What do you mean, you can't...? Did something happen?!"
   },
   {
    "id": "s1_730_3ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "……桂さんが",
-   "en": ""
+   "en": "...Katsura-san was..."
   },
   {
    "id": "s1_730_3e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が……？",
-   "en": ""
+   "en": "Kotonoha...?"
   },
   {
    "id": "s1_730_410",
    "speaker": "世界",
    "box": "sub",
    "jp": "泣いてたの……",
-   "en": ""
+   "en": "She was crying..."
   },
   {
    "id": "s1_730_446",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_730_458",
@@ -133,7 +133,7 @@
    "box": "sub",
    "jp": "クラスの子に囲まれて[n]嘘つきって言われて……泣いてたの……",
    "whole": "クラスの子に囲まれて、嘘つきって言われて……泣いてたの……",
-   "en": ""
+   "en": "Her classmates had her surrounded,[n]calling her a liar... and she was crying..."
   },
   {
    "id": "s1_730_4e5",
@@ -141,21 +141,21 @@
    "box": "sub",
    "jp": "しょうがないだろ。[n]俺が好きなのは、世界なんだから……",
    "whole": "しょうがないだろ。　俺が好きなのは、世界なんだから……",
-   "en": ""
+   "en": "What can I do about it? You're the one I like, Sekai..."
   },
   {
    "id": "s1_730_568",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうことじゃないよっ！",
-   "en": ""
+   "en": "That's not what I mean!"
   },
   {
    "id": "s1_730_5b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_730_5d6",
@@ -163,14 +163,14 @@
    "box": "sub",
    "jp": "桂さん、誠とつき合ってるって言って[n]みんなに証拠見せてみろって言われて……それで……",
    "whole": "桂さん、誠とつき合ってるって言って、みんなに証拠見せてみろって言われて……それで……",
-   "en": ""
+   "en": "Katsura-san said she was dating you, Makoto,[n]and everyone told her to prove it... And then..."
   },
   {
    "id": "s1_730_697",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_730_6ab",
@@ -178,14 +178,14 @@
    "box": "sub",
    "jp": "誠が来るって、ずっと言い続けて……でも、来なくて……[n]それでも誠を信じてっ！[next]……ずっと信じて……泣いていたの……",
    "whole": "誠が来るって、ずっと言い続けて……でも、来なくて……それでも誠を信じてっ！　……ずっと信じて……泣いていたの……",
-   "en": ""
+   "en": "She kept saying you'd come, Makoto... You[n]didn't... But she still believed in you, Makoto![next]...She kept believing in you the whole time... crying..."
   },
   {
    "id": "s1_730_7b8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_730_7ca",
@@ -193,77 +193,77 @@
    "box": "sub",
    "jp": "それなのに……私、桂さんの気持ちを踏みにじって[n]誠と楽しそうにして……っ",
    "whole": "それなのに……私、桂さんの気持ちを踏みにじって、誠と楽しそうにして……っ",
-   "en": ""
+   "en": "And there I was... trampling all over Katsura-san's[n]feelings, having fun with you, Makoto...!"
   },
   {
    "id": "s1_730_873",
    "speaker": "世界",
    "box": "sub",
    "jp": "最低だよっ！　私、酷い人だっ！　こんな……",
-   "en": ""
+   "en": "I'm the worst! I'm a horrible person! I'm..."
   },
   {
    "id": "s1_730_8e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "こんな酷い……こと……する子なんだから……私……",
-   "en": ""
+   "en": "I'm the kind of girl... who'd do something... that horrible... I..."
   },
   {
    "id": "s1_730_95b",
    "speaker": "世界",
    "box": "sub",
    "jp": "こんな私が……大嫌いになった……",
-   "en": ""
+   "en": "I've come to hate myself... for being like this..."
   },
   {
    "id": "s1_730_9b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_730_9dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "近寄らないで！",
-   "en": ""
+   "en": "Stay away from me!"
   },
   {
    "id": "s1_730_a13",
    "speaker": "誠",
    "box": "log",
    "jp": "っ……",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s1_730_a27",
    "speaker": "世界",
    "box": "sub",
    "jp": "駄目なの……",
-   "en": ""
+   "en": "We can't..."
   },
   {
    "id": "s1_730_a59",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして……",
-   "en": ""
+   "en": "Why...?"
   },
   {
    "id": "s1_730_a89",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、桂さんのところに行かなきゃ駄目なのっ！",
-   "en": ""
+   "en": "You have to go to Katsura-san, Makoto!"
   },
   {
    "id": "s1_730_afb",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

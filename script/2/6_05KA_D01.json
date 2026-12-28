@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "とはいえ……どこに行こう",
-   "en": ""
+   "en": "Still... where should I go?"
   },
   {
    "id": "s2_432_58",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉のいないところ……かな",
-   "en": ""
+   "en": "Somewhere Kotonoha won't be... I guess."
   },
   {
    "id": "s2_432_a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s2_432_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、何やってんだろ",
-   "en": ""
+   "en": "What am I doing?"
   },
   {
    "id": "s2_432_108",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あれ？　伊藤じゃない？",
-   "en": ""
+   "en": "Huh? Is that you, Itou?"
   },
   {
    "id": "s2_432_14e",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤",
-   "en": ""
+   "en": "Katou."
   },
   {
    "id": "s2_432_16e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何、しかめっ面して、廊下に突っ立ってんの",
-   "en": ""
+   "en": "What are you doing standing around in[n]the hall with that scowl on your face?"
   },
   {
    "id": "s2_432_1d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……何でもない",
-   "en": ""
+   "en": "Ugh... It's nothing."
   },
   {
    "id": "s2_432_214",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？　悩み事なら、聞こうか？",
-   "en": ""
+   "en": "What is it? If something's[n]bothering you, wanna talk about it?"
   },
   {
    "id": "s2_432_266",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_432_28e",
@@ -91,28 +91,28 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s2_432_2fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……お昼行きましょう",
-   "en": ""
+   "en": "Um... Let's go have lunch."
   },
   {
    "id": "s2_432_348",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_432_370",
    "speaker": "言葉",
    "box": "sub",
    "jp": "約束です",
-   "en": ""
+   "en": "You promised."
   },
   {
    "id": "s2_432_39a",
@@ -135,70 +135,70 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "私が、話してるんだけど",
-   "en": ""
+   "en": "I'm in the middle of talking to him, you know."
   },
   {
    "id": "s2_432_428",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……ごめんなさい",
-   "en": ""
+   "en": "Oh... I'm sorry."
   },
   {
    "id": "s2_432_466",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_432_47a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "待ちますので……どうぞ",
-   "en": ""
+   "en": "I'll wait, so... please, go ahead."
   },
   {
    "id": "s2_432_4c0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……伊藤",
-   "en": ""
+   "en": "...Itou."
   },
   {
    "id": "s2_432_4ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_432_50a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "どうして……桂とつき合ってるの？",
-   "en": ""
+   "en": "Why... are you going out with Katsura?"
   },
   {
    "id": "s2_432_564",
    "speaker": "誠",
    "box": "sub",
    "jp": "つき合ってるわけじゃ……ないんだ",
-   "en": ""
+   "en": "It's not like we're... going out."
   },
   {
    "id": "s2_432_5bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つき合ってます",
-   "en": ""
+   "en": "We are going out."
   },
   {
    "id": "s2_432_5f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "つき合ってない",
-   "en": ""
+   "en": "We're not going out."
   },
   {
    "id": "s2_432_626",
@@ -206,112 +206,112 @@
    "box": "sub",
    "jp": "つき合ってますよ。[n]誠くん、私のこと好きって言ってくれました",
    "whole": "つき合ってますよ。　誠くん、私のこと好きって言ってくれました",
-   "en": ""
+   "en": "We are, too. You told me you liked me, Makoto-kun."
   },
   {
    "id": "s2_432_6b7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s2_432_6dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな昔のこと……",
-   "en": ""
+   "en": "That was so long ago..."
   },
   {
    "id": "s2_432_719",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今も一緒です",
-   "en": ""
+   "en": "We're still together."
   },
   {
    "id": "s2_432_74b",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_432_75d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日だって、その前だって、学祭のときだって……",
-   "en": ""
+   "en": "We were together yesterday, and[n]the day before, and at the festival..."
   },
   {
    "id": "s2_432_7d3",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_432_7e5",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂、やめな",
-   "en": ""
+   "en": "Katsura, cut it out."
   },
   {
    "id": "s2_432_813",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_432_839",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤が嫌がってるだろ",
-   "en": ""
+   "en": "Can't you see Itou doesn't like it?"
   },
   {
    "id": "s2_432_87b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…加藤さんには、関係ないです",
-   "en": ""
+   "en": "...It's none of your business, Katou-san."
   },
   {
    "id": "s2_432_8cd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_432_8ef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私と、誠くんの話ですから",
-   "en": ""
+   "en": "This is between Makoto-kun and me."
   },
   {
    "id": "s2_432_939",
    "speaker": "乙女",
    "box": "sub",
    "jp": "こいつっ！",
-   "en": ""
+   "en": "Why, you!"
   },
   {
    "id": "s2_432_967",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤",
-   "en": ""
+   "en": "Katou."
   },
   {
    "id": "s2_432_987",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤…",
-   "en": ""
+   "en": "Itou..."
   },
   {
    "id": "s2_432_9ad",
@@ -334,63 +334,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……世界のことが好きだ",
-   "en": ""
+   "en": "I'm... in love with Sekai."
   },
   {
    "id": "s2_432_a3b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それは……ちょっと魔が差して",
-   "en": ""
+   "en": "That was... just a moment of weakness."
   },
   {
    "id": "s2_432_a8d",
    "speaker": "誠",
    "box": "sub",
    "jp": "違うんだ。　ずっと好きだった",
-   "en": ""
+   "en": "No. I've loved her all along."
   },
   {
    "id": "s2_432_add",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_432_b07",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっとしたすれ違いで、言葉とつき合うようになって[n]……世界にも誤解させるような[next]……最低の裏切りをしてしまって",
-   "en": ""
+   "en": "A little mix-up led to me dating you,[n]Kotonoha... I gave Sekai the wrong idea, too...[next]...I betrayed her in the worst way possible."
   },
   {
    "id": "s2_432_c0c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……だから、もう西園寺さんは誠くんの隣にはいません",
-   "en": ""
+   "en": "...And that's why Saionji-san isn't[n]by your side anymore, Makoto-kun."
   },
   {
    "id": "s2_432_c8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_432_cae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だったら、いいじゃないですか",
-   "en": ""
+   "en": "Then what's wrong with that?"
   },
   {
    "id": "s2_432_d00",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_432_d20",
@@ -398,14 +398,14 @@
    "box": "sub",
    "jp": "私、誠くんのことが好きです。[n]誠くんの隣にいたいんです",
    "whole": "私、誠くんのことが好きです。　誠くんの隣にいたいんです",
-   "en": ""
+   "en": "I love you, Makoto-kun. I want to be by your side."
   },
   {
    "id": "s2_432_da5",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_432_db7",
@@ -413,35 +413,35 @@
    "box": "sub",
    "jp": "西園寺さんとつき合ってないなら……いいですよね。[n]私とつき合っても",
    "whole": "西園寺さんとつき合ってないなら……いいですよね。　私とつき合っても",
-   "en": ""
+   "en": "If you're not seeing Saionji-san... it's all[n]right, isn't it? For you to go out with me."
   },
   {
    "id": "s2_432_e54",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_432_e80",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そういうつもりで、西園寺さんを追いつめたんだ",
-   "en": ""
+   "en": "So that's why you pushed Saionji-san so hard."
   },
   {
    "id": "s2_432_ef2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_432_f1c",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤？",
-   "en": ""
+   "en": "Katou?"
   },
   {
    "id": "s2_432_f40",
@@ -449,28 +449,28 @@
    "box": "sub",
    "jp": "見てたんだよね。[n]あんたと、西園寺さんが廊下で言い争ってるところ",
    "whole": "見てたんだよね。　あんたと、西園寺さんが廊下で言い争ってるところ",
-   "en": ""
+   "en": "I saw you, you know. You and Saionji-san arguing in the hall."
   },
   {
    "id": "s2_432_fd9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言い争ってなんて……",
-   "en": ""
+   "en": "We weren't arguing..."
   },
   {
    "id": "s2_432_101b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤のことで、西園寺さんを責め立てて[n]……泣かせてただろ",
-   "en": ""
+   "en": "You kept laying into Saionji-san[n]over Itou... until you made her cry."
   },
   {
    "id": "s2_432_10a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おい。　嘘だろ？",
-   "en": ""
+   "en": "H-Hey. That's not true, is it?"
   },
   {
    "id": "s2_432_10e2",
@@ -478,35 +478,35 @@
    "box": "sub",
    "jp": "そのせいじゃないの？[n]今日も休んでるだろ。　西園寺さん",
    "whole": "そのせいじゃないの？　今日も休んでるだろ。　西園寺さん",
-   "en": ""
+   "en": "Isn't that why she's out again today? Saionji-san, I mean."
   },
   {
    "id": "s2_432_1167",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さあ……",
-   "en": ""
+   "en": "Who knows..."
   },
   {
    "id": "s2_432_1191",
    "speaker": "乙女",
    "box": "sub",
    "jp": "こいつ……",
-   "en": ""
+   "en": "You little..."
   },
   {
    "id": "s2_432_11bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなの……私、わからないです",
-   "en": ""
+   "en": "How... how would I know?"
   },
   {
    "id": "s2_432_1215",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤。　私……",
-   "en": ""
+   "en": "Itou, I..."
   },
   {
    "id": "s2_432_124b",
@@ -529,28 +529,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、もう……お前とつき合わない",
-   "en": ""
+   "en": "I'm not... going out with you anymore."
   },
   {
    "id": "s2_432_12e1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_432_130b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何言ってるんですか……？",
-   "en": ""
+   "en": "What are you saying...?"
   },
   {
    "id": "s2_432_1355",
    "speaker": "誠",
    "box": "sub",
    "jp": "もうやめよう。　こんなこと",
-   "en": ""
+   "en": "Let's put an end to this."
   },
   {
    "id": "s2_432_13a1",
@@ -558,28 +558,28 @@
    "box": "sub",
    "jp": "だって、もう……西園寺さんはいないんですよ？[n]戻ってきませんよ？",
    "whole": "だって、もう……西園寺さんはいないんですよ？　戻ってきませんよ？",
-   "en": ""
+   "en": "But... Saionji-san's gone now, you know?[n]She's not coming back, you know?"
   },
   {
    "id": "s2_432_143a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかもしれないけど",
-   "en": ""
+   "en": "Maybe she isn't, but..."
   },
   {
    "id": "s2_432_147a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だったら……",
-   "en": ""
+   "en": "Then..."
   },
   {
    "id": "s2_432_14ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだ",
-   "en": ""
+   "en": "That's okay."
   },
   {
    "id": "s2_432_14d4",
@@ -602,70 +602,70 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの彼女は……私……ですよ",
-   "en": ""
+   "en": "I'm... your girlfriend... Makoto-kun."
   },
   {
    "id": "s2_432_156a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_432_158a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "彼女……です……",
-   "en": ""
+   "en": "I'm... your girlfriend..."
   },
   {
    "id": "s2_432_15c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "たとえ、世界と仲直りできなくても[n]……もう許してくれなくても……もう、言葉は選ばない",
-   "en": ""
+   "en": "Even if Sekai and I never make up... even if she[n]never forgives me... I won't choose you, Kotonoha."
   },
   {
    "id": "s2_432_1681",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_432_16af",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ",
-   "en": ""
+   "en": "See you."
   },
   {
    "id": "s2_432_16cf",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_432_16f5",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤、行こう",
-   "en": ""
+   "en": "Katou, let's go."
   },
   {
    "id": "s2_432_1725",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_432_174f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

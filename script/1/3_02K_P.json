@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……なるほどね",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_281_46",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_281_58",
    "speaker": "世界",
    "box": "sub",
    "jp": "それ、絶っ対誠が悪い",
-   "en": ""
+   "en": "That was totally your fault, Makoto."
   },
   {
    "id": "s1_281_9a",
    "speaker": "誠",
    "box": "log",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_281_b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "練習、何も生きてないじゃん",
-   "en": ""
+   "en": "You didn't use a thing we practiced!"
   },
   {
    "id": "s1_281_fe",
    "speaker": "誠",
    "box": "log",
    "jp": "ぐぅ……",
-   "en": ""
+   "en": "Argh..."
   },
   {
    "id": "s1_281_114",
@@ -48,21 +48,21 @@
    "box": "sub",
    "jp": "そんなの、桂さんじゃなくても[n]誰だってビンタバシーンとやっちゃうね",
    "whole": "そんなの、桂さんじゃなくても、誰だってビンタバシーンとやっちゃうね",
-   "en": ""
+   "en": "Anyone would've hauled off and slapped[n]you for that, even if it wasn't Katsura-san."
   },
   {
    "id": "s1_281_1b1",
    "speaker": "誠",
    "box": "log",
    "jp": "うぐ……ぅ",
-   "en": ""
+   "en": "Ugh... Ow."
   },
   {
    "id": "s1_281_1c9",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ。　練習のかいがなかったね",
-   "en": ""
+   "en": "Haah... All that practice for nothing, huh?"
   },
   {
    "id": "s1_281_21f",
@@ -70,28 +70,28 @@
    "box": "sub",
    "jp": "ホントにな……せっかく世界が体張って教えてくれたのに[next]俺はホントにダメなやつだ",
    "whole": "ホントにな……せっかく世界が体張って教えてくれたのに、俺はホントにダメなやつだ",
-   "en": ""
+   "en": "Yeah... You really put yourself on[n]the line to teach me, too, Sekai.[next]I'm such a screwup."
   },
   {
    "id": "s1_281_2e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "あら",
-   "en": ""
+   "en": "Oh?"
   },
   {
    "id": "s1_281_307",
    "speaker": "誠",
    "box": "sub",
    "jp": "つくづく、自分に嫌気が差したよ……",
-   "en": ""
+   "en": "I'm so sick of myself..."
   },
   {
    "id": "s1_281_363",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s1_281_385",
@@ -99,77 +99,77 @@
    "box": "sub",
    "jp": "もう、言葉に合わす顔もない……それどころか[next]明日学校に行く電車にだって乗りたくない……",
    "whole": "もう、言葉に合わす顔もない……それどころか、明日学校に行く電車にだって乗りたくない……",
-   "en": ""
+   "en": "I can't face Kotonoha anymore... Heck,[next]I don't even wanna get on the train to school tomorrow..."
   },
   {
    "id": "s1_281_45b",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ。　しょうがないなあ。　小心者なんだから",
-   "en": ""
+   "en": "Haah... What am I gonna do with you? You're such a chicken."
   },
   {
    "id": "s1_281_4cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "だってよ……",
-   "en": ""
+   "en": "But, come on..."
   },
   {
    "id": "s1_281_4fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "一度や二度失敗したからって[n]メゲてちゃしょうがないでしょ",
-   "en": ""
+   "en": "You can't let it get you down every[n]time you mess up once or twice."
   },
   {
    "id": "s1_281_584",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_281_5ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日失敗したなら、もっともっと磨きをかけて[n]再挑戦すればいいじゃない",
-   "en": ""
+   "en": "So you messed up today. Just work on[n]it some more and give it another shot!"
   },
   {
    "id": "s1_281_64b",
    "speaker": "誠",
    "box": "sub",
    "jp": "再挑戦……",
-   "en": ""
+   "en": "Give it another shot..."
   },
   {
    "id": "s1_281_677",
    "speaker": "世界",
    "box": "sub",
    "jp": "いっぱい練習してさ",
-   "en": ""
+   "en": "Get lots of practice in."
   },
   {
    "id": "s1_281_6b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "……無理だ",
-   "en": ""
+   "en": "...I can't."
   },
   {
    "id": "s1_281_6e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理じゃない！",
-   "en": ""
+   "en": "Yes, you can!"
   },
   {
    "id": "s1_281_717",
    "speaker": "誠",
    "box": "log",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_281_72b",
@@ -177,84 +177,84 @@
    "box": "sub",
    "jp": "誠が頑張る気があるなら、なんとかなる！[next]絶対なる！",
    "whole": "誠が頑張る気があるなら、なんとかなる！　絶対なる！",
-   "en": ""
+   "en": "If you're willing to put in the effort, Makoto, it'll work out![next]I know it will!"
   },
   {
    "id": "s1_281_7bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうかな……",
-   "en": ""
+   "en": "Y-you think so...?"
   },
   {
    "id": "s1_281_7f3",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　私が保証しちゃう",
-   "en": ""
+   "en": "Yep. I guarantee it."
   },
   {
    "id": "s1_281_83d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……何とかなるか",
-   "en": ""
+   "en": "Yeah... It'll work out, huh?"
   },
   {
    "id": "s1_281_881",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の頑張り次第だけどね",
-   "en": ""
+   "en": "Depends on how hard you try, though, Makoto."
   },
   {
    "id": "s1_281_8c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……やっぱりダメな気が",
-   "en": ""
+   "en": "Ugh... I'm starting to think I can't do it after all."
   },
   {
    "id": "s1_281_913",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ。　いい加減ウジウジしない",
-   "en": ""
+   "en": "Haah... Enough with the moping already."
   },
   {
    "id": "s1_281_969",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_281_991",
    "speaker": "世界",
    "box": "sub",
    "jp": "練習、しよっ",
-   "en": ""
+   "en": "Let's practice!"
   },
   {
    "id": "s1_281_9c3",
    "speaker": "世界",
    "box": "sub",
    "jp": "つき合ってあげるから",
-   "en": ""
+   "en": "I'll help you out."
   },
   {
    "id": "s1_281_a05",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_281_a2d",
    "speaker": "世界",
    "box": "sub",
    "jp": "続きは、私のうちで……いい？",
-   "en": ""
+   "en": "Can we keep going at my place...?"
   }
  ]
 }

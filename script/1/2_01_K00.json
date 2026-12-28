@@ -5,63 +5,63 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……そうなんですか。　うふふ",
-   "en": ""
+   "en": "...Oh, really? Hee hee."
   },
   {
    "id": "s1_86_3c",
    "speaker": "誠",
    "box": "log",
    "jp": "それで、浜口が教壇の上で……",
-   "en": ""
+   "en": "And then Hamaguchi got up in front of the class and..."
   },
   {
    "id": "s1_86_66",
    "speaker": "七海",
    "box": "sub",
    "jp": "この新しいポテトって、結構オイシイよね",
-   "en": ""
+   "en": "These new fries are pretty good, huh?"
   },
   {
    "id": "s1_86_cc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_86_e0",
    "speaker": "七海",
    "box": "sub",
    "jp": "って、世界、聞いてる？",
-   "en": ""
+   "en": "Hey, Sekai, are you listening?"
   },
   {
    "id": "s1_86_126",
    "speaker": "世界",
    "box": "sub",
    "jp": "わ。　え、えっ？",
-   "en": ""
+   "en": "Oh! H-huh?"
   },
   {
    "id": "s1_86_160",
    "speaker": "七海",
    "box": "sub",
    "jp": "ったく、もう……寝ぼけてる？",
-   "en": ""
+   "en": "Jeez... You still half asleep?"
   },
   {
    "id": "s1_86_1b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "昨日、夜更かししてたし",
-   "en": ""
+   "en": "I was up late last night."
   },
   {
    "id": "s1_86_1b2_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　昨日、夜更かししてたし",
-   "en": ""
+   "en": "Ahaha. I was up late last night."
   },
   {
    "id": "s1_86_202",
@@ -69,28 +69,28 @@
    "box": "sub",
    "jp": "あーっ。　例のラジオ聞いてたでしょ[next]あのアフロの……",
    "whole": "あーっ。　例のラジオ聞いてたでしょ。　あのアフロの……",
-   "en": ""
+   "en": "Oh! You were listening to that radio show again, weren't you?[next]The one with the guy with the Afro..."
   },
   {
    "id": "s1_86_298",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなの",
-   "en": ""
+   "en": "Yeah, I was."
   },
   {
    "id": "s1_86_298_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　そうなの",
-   "en": ""
+   "en": "Ahaha. Yeah, I was."
   },
   {
    "id": "s1_86_2cc",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

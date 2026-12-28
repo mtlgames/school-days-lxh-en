@@ -5,119 +5,119 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "メリー・クリスマス",
-   "en": ""
+   "en": "Merry Christmas."
   },
   {
    "id": "s2_756_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_756_76",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ、夢のようです",
-   "en": ""
+   "en": "Hehe. It's like a dream."
   },
   {
    "id": "s2_756_b4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと、こうしてイブの夜を一緒に過ごせるなんて",
-   "en": ""
+   "en": "I can't believe I get to spend Christmas[n]Eve like this with you, Makoto-kun."
   },
   {
    "id": "s2_756_12e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_756_140",
    "speaker": "言葉",
    "box": "sub",
    "jp": "このホテルのレストラン、いつも予約が一杯なんですよ？",
-   "en": ""
+   "en": "Did you know the restaurant at[n]this hotel is always booked solid?"
   },
   {
    "id": "s2_756_1c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それが、今日にたまたま空席ができただなんて……[n]まさに奇跡ですね",
-   "en": ""
+   "en": "And for a table to open up today of all days... It's a miracle."
   },
   {
    "id": "s2_756_259",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……なんだ……",
-   "en": ""
+   "en": "Oh... really..."
   },
   {
    "id": "s2_756_295",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_756_2b7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きっと神様が私たちのこと、祝福してくれてるんですよ",
-   "en": ""
+   "en": "I'm sure God is giving us his blessing."
   },
   {
    "id": "s2_756_335",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_756_347",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ、最高のイブですね",
-   "en": ""
+   "en": "Hehe. Isn't this the best Christmas Eve ever?"
   },
   {
    "id": "s2_756_38d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……好きです……",
-   "en": ""
+   "en": "Makoto-kun... I really like you..."
   },
   {
    "id": "s2_756_3d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は…",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s2_756_3f7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_756_425",
    "speaker": "言葉",
    "box": "sub",
    "jp": "愛してます",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s2_756_453",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_756_465",
@@ -125,7 +125,7 @@
    "box": "sub",
    "jp": "今夜はたくさん楽しみましょうね。[n]イブの夜は、まだまだ長いんですから",
    "whole": "今夜はたくさん楽しみましょうね。　イブの夜は、まだまだ長いんですから",
-   "en": ""
+   "en": "Let's have lots of fun tonight. We've[n]still got plenty of Christmas Eve left."
   }
  ]
 }

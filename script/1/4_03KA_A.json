@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Whew..."
   },
   {
    "id": "s1_394_28",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "言葉ーっ",
-   "en": ""
+   "en": "Kotonoha!"
   },
   {
    "id": "s1_394_56",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、お風呂ー",
-   "en": ""
+   "en": "I'm in the bath!"
   },
   {
    "id": "s1_394_88",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "電話持ってきたわよ",
-   "en": ""
+   "en": "I brought you the phone."
   },
   {
    "id": "s1_394_ca",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "え？　って、どうして[n]お母さんが私の携帯持ってくるの？",
    "whole": "え？　って、どうして、お母さんが私の携帯持ってくるの？",
-   "en": ""
+   "en": "Huh? Wait, Mom, why are you bringing me my cell phone?"
   },
   {
    "id": "s1_394_14f",
@@ -42,112 +42,112 @@
    "box": "sub",
    "jp": "伊藤誠くんって言うんだって？[next]いい子みたいじゃない",
    "whole": "伊藤誠くんって言うんだって？　いい子みたいじゃない",
-   "en": ""
+   "en": "So his name's Makoto Itou-kun?[next]He sounds like a nice boy."
   },
   {
    "id": "s1_394_1e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_394_20d",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "誠くんのこと、色々聞いちゃった",
-   "en": ""
+   "en": "I asked Makoto-kun all sorts of things about himself."
   },
   {
    "id": "s1_394_267",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さん！　電話出たの！？",
-   "en": ""
+   "en": "Mom! You answered my phone!?"
   },
   {
    "id": "s1_394_2b5",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "リビングに置きっぱなしにしておくんだもん",
-   "en": ""
+   "en": "Well, you left it lying around in the living room."
   },
   {
    "id": "s1_394_323",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ダメだよー！",
-   "en": ""
+   "en": "You can't do that!"
   },
   {
    "id": "s1_394_355",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "ほら。　出る？　それとも、お母さんが続き話そうか？",
-   "en": ""
+   "en": "Here. Want to take it? Or should I keep talking to him?"
   },
   {
    "id": "s1_394_3d7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もぉ……出ます！",
-   "en": ""
+   "en": "Oh, Mom... I'll take it!"
   },
   {
    "id": "s1_394_411",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "今度、家に連れて来なさいよ",
-   "en": ""
+   "en": "Bring him over sometime."
   },
   {
    "id": "s1_394_463",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さん！",
-   "en": ""
+   "en": "Mom!"
   },
   {
    "id": "s1_394_491",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "All right, all right."
   },
   {
    "id": "s1_394_4bf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん？",
-   "en": ""
+   "en": "...Makoto-kun?"
   },
   {
    "id": "s1_394_4f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_394_511",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんねっ。　うちのお母さん出たでしょ？",
-   "en": ""
+   "en": "I'm sorry! My mom answered, didn't she?"
   },
   {
    "id": "s1_394_57b",
    "speaker": "誠",
    "box": "sub",
    "jp": "びっくりしたよ",
-   "en": ""
+   "en": "That sure caught me off guard."
   },
   {
    "id": "s1_394_5af",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホント、ごめんなさいっ！",
-   "en": ""
+   "en": "I'm so sorry!"
   },
   {
    "id": "s1_394_5f9",
@@ -155,70 +155,70 @@
    "box": "sub",
    "jp": "いいよ。　言葉のお母さんって、明るい人なんだな[next]ちょっと面白かったよ",
    "whole": "いいよ。　言葉のお母さんって、明るい人なんだな。　ちょっと面白かったよ",
-   "en": ""
+   "en": "It's okay. Your mom's really cheerful, Kotonoha.[next]It was kinda funny."
   },
   {
    "id": "s1_394_6ad",
    "speaker": "言葉",
    "box": "log",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_394_6c5",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちの母さんとは全然違ってて、何だか楽しそうだった",
-   "en": ""
+   "en": "She's nothing like my mom. She sounded[n]like she was having a good time."
   },
   {
    "id": "s1_394_741",
    "speaker": "言葉",
    "box": "sub",
    "jp": "面白がってるだけなんだけど……",
-   "en": ""
+   "en": "She's just having fun at my expense..."
   },
   {
    "id": "s1_394_797",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_394_7c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_394_7e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_394_809",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今、どこにいると思いますか？",
-   "en": ""
+   "en": "Where do you think I am right now?"
   },
   {
    "id": "s1_394_85b",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……どこかな？",
-   "en": ""
+   "en": "Huh... Where could you be?"
   },
   {
    "id": "s1_394_893",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_394_8a9",
@@ -226,133 +226,133 @@
    "box": "sub",
    "jp": "音……反響がすごいみたいだ[next]それに、水の音……？",
    "whole": "音……反響がすごいみたいだ。　それに、水の音……？",
-   "en": ""
+   "en": "There's... a pretty big echo.[next]And is that water I hear...?"
   },
   {
    "id": "s1_394_935",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_394_957",
    "speaker": "誠",
    "box": "sub",
    "jp": "もしかして……お風呂？",
-   "en": ""
+   "en": "Wait... Are you in the bath?"
   },
   {
    "id": "s1_394_99b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "当たりです",
-   "en": ""
+   "en": "You got it."
   },
   {
    "id": "s1_394_9c9",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？　お風呂入ってたの？",
-   "en": ""
+   "en": "What!? You were taking a bath?"
   },
   {
    "id": "s1_394_a1d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今も入ってますよ",
-   "en": ""
+   "en": "I still am."
   },
   {
    "id": "s1_394_a57",
    "speaker": "誠",
    "box": "sub",
    "jp": "ってことは……は、は……はだ……",
-   "en": ""
+   "en": "So that means... you're n-n... nak..."
   },
   {
    "id": "s1_394_aaf",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ひみつです",
-   "en": ""
+   "en": "That's a secret."
   },
   {
    "id": "s1_394_add",
    "speaker": "誠",
    "box": "log",
    "jp": "うあ……",
-   "en": ""
+   "en": "Whoa..."
   },
   {
    "id": "s1_394_af3",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_394_b07",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ねっ。　誠くん",
-   "en": ""
+   "en": "Hey, Makoto-kun."
   },
   {
    "id": "s1_394_b3d",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "W-what?"
   },
   {
    "id": "s1_394_b65",
    "speaker": "言葉",
    "box": "sub",
    "jp": "最近、なかなか会えないですよね",
-   "en": ""
+   "en": "We haven't had much chance to[n]see each other lately, have we?"
   },
   {
    "id": "s1_394_bbb",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　学祭で、言葉忙しいし……[next]先週映画観に行って以来？",
-   "en": ""
+   "en": "Yeah. You've been busy with the festival, Kotonoha, and...[next]Has it been since we went to the movies last week?"
   },
   {
    "id": "s1_394_c57",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ですね",
-   "en": ""
+   "en": "It has."
   },
   {
    "id": "s1_394_c7d",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……学祭だから、しょうがないけど……",
-   "en": ""
+   "en": "Yeah... I guess we can't help it[n]with the festival coming up, but..."
   },
   {
    "id": "s1_394_ce5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今週末、うちに遊びに来ませんか？",
-   "en": ""
+   "en": "Would you like to come over to my house this weekend?"
   },
   {
    "id": "s1_394_d3f",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_394_d5f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "たまには、ゆっくり二人で、遊びたいかな、なんて",
-   "en": ""
+   "en": "I was just thinking it'd be nice to take it[n]easy together for once, just the two of us."
   }
  ]
 }

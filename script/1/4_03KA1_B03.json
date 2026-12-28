@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あるって！！",
-   "en": ""
+   "en": "Yes, you are!!"
   },
   {
    "id": "s1_512_40",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_512_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いや",
-   "en": ""
+   "en": "Oh... no, I..."
   },
   {
    "id": "s1_512_7e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_512_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "まいったな",
-   "en": ""
+   "en": "Man, what do I do now?"
   },
   {
    "id": "s1_512_be",
    "speaker": "誠",
    "box": "sub",
    "jp": "その……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_512_23e.0",
    "box": "choice",
    "jp": "もしかして昨日の？",
-   "en": ""
+   "en": "Is it about yesterday?"
   }
  ]
 }

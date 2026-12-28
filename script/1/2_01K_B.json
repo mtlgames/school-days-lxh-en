@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いただきまーす",
-   "en": ""
+   "en": "Let's eat!"
   },
   {
    "id": "s1_142_42",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　西園寺さんは？",
-   "en": ""
+   "en": "Oh. Where's Saionji-san?"
   },
   {
    "id": "s1_142_82",
@@ -20,56 +20,56 @@
    "box": "sub",
    "jp": "二人で食えって言って[n]清浦たちと一緒に学食行っちゃったよ[next]最近清浦たちと離れてたから[n]友情を取り戻す！　ってさ",
    "whole": "二人で食えって言って、清浦たちと一緒に学食行っちゃったよ。　最近清浦たちと離れてたから、友情を取り戻す！　ってさ",
-   "en": ""
+   "en": "She told us to eat together and went to[n]the cafeteria with Kiyoura and the others.[next]She hasn't seen much of them lately, so[n]she said, \"I'm gonna win my friends back!\""
   },
   {
    "id": "s1_142_186",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s1_142_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "それと",
-   "en": ""
+   "en": "Oh, and..."
   },
   {
    "id": "s1_142_1dc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_142_1fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "こんなの貰ったんだけど……",
-   "en": ""
+   "en": "She gave me these..."
   },
   {
    "id": "s1_142_246",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……映画の",
-   "en": ""
+   "en": "...Movie tickets?"
   },
   {
    "id": "s1_142_272",
    "speaker": "誠",
    "box": "sub",
    "jp": "割引券。　世界が夏にバイトしてた店の系列映画館が[n]いくつかあって、そこで使えるんだとか言ってた",
-   "en": ""
+   "en": "Coupons. Sekai said they're good at a few theaters[n]run by the company she worked for this summer."
   },
   {
    "id": "s1_142_341",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_142_361",
@@ -77,112 +77,112 @@
    "box": "sub",
    "jp": "どうせならチケットくれればいいのに[n]割引券ってとこが世界らしいよな",
    "whole": "どうせならチケットくれればいいのに、割引券ってとこが世界らしいよな",
-   "en": ""
+   "en": "She could've given us tickets, but[n]nope, coupons. That's Sekai for you."
   },
   {
    "id": "s1_142_3fa",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hee hee."
   },
   {
    "id": "s1_142_40f",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで……どうかな",
-   "en": ""
+   "en": "So... what do you think?"
   },
   {
    "id": "s1_142_449",
    "speaker": "言葉",
    "box": "sub",
    "jp": "映画ですか",
-   "en": ""
+   "en": "About going to the movies?"
   },
   {
    "id": "s1_142_475",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_142_49b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いつですか？",
-   "en": ""
+   "en": "When?"
   },
   {
    "id": "s1_142_4cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が空いてる日ならいつでも……",
-   "en": ""
+   "en": "Any day you're free, Kotonoha..."
   },
   {
    "id": "s1_142_521",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_142_534",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや。　その……例えば、今週末とか",
-   "en": ""
+   "en": "Oh, well, I mean... how about this weekend, for instance?"
   },
   {
    "id": "s1_142_596",
    "speaker": "言葉",
    "box": "sub",
    "jp": "土曜日？",
-   "en": ""
+   "en": "Saturday?"
   },
   {
    "id": "s1_142_5be",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_142_5dc",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_142_5ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメなら、別の日でも……",
-   "en": ""
+   "en": "If that doesn't work, we could go another day..."
   },
   {
    "id": "s1_142_635",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいですよ",
-   "en": ""
+   "en": "That sounds good."
   },
   {
    "id": "s1_142_661",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_142_67f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今週末。　オッケーです",
-   "en": ""
+   "en": "This weekend. That works for me."
   }
  ]
 }

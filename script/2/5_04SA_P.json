@@ -54,14 +54,14 @@
    "box": "sub",
    "jp": "先に快速が通過するのかな……ちょっと待つみたい。[n]うー……ちょっと寒いね",
    "whole": "先に快速が通過するのかな……ちょっと待つみたい。　うー……ちょっと寒いね",
-   "en": ""
+   "en": "Maybe the express goes by first... Looks[n]like we've got a wait. Brr... It's kinda cold."
   },
   {
    "id": "s2_232_293",
    "speaker": "誠",
    "box": "sub",
    "jp": "……もう、秋も終わりだもんなあ",
-   "en": ""
+   "en": "...Fall's almost over, after all."
   },
   {
    "id": "s2_232_2e7",
@@ -140,41 +140,41 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_232_489",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺さ……世界のこと……",
-   "en": ""
+   "en": "I... Sekai, I..."
   },
   {
    "id": "s2_232_4cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってる",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_232_4f7",
    "speaker": "世界",
    "box": "log",
    "jp": "私ね……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s2_232_50f",
    "speaker": "言葉",
    "box": "log",
    "jp": "……！",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s2_232_63d",
    "box": "title",
    "jp": "5話｢見られたキス｣",
-   "en": ""
+   "en": "Episode 5: Caught Kissing"
   }
  ]
 }

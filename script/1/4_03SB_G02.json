@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "内緒だ",
-   "en": ""
+   "en": "It's a secret."
   },
   {
    "id": "s1_840_34",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんだそりゃ",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "s1_840_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふふふ",
-   "en": ""
+   "en": "Heh heh heh."
   },
   {
    "id": "s1_840_8a",
@@ -27,21 +27,21 @@
    "box": "sub",
    "jp": "まあ、お前は西園寺いるしな[n]さっさといちゃつきに行け！",
    "whole": "まあ、お前は西園寺いるしな。　さっさといちゃつきに行け！",
-   "en": ""
+   "en": "Well, you've got Saionji, after all. Go[n]get all lovey-dovey with her already!"
   },
   {
    "id": "s1_840_111",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What's your problem?"
   },
   {
    "id": "s1_840_135",
    "speaker": "泰介",
    "box": "sub",
    "jp": "しっ！　しっ！",
-   "en": ""
+   "en": "Shoo! Shoo!"
   }
  ]
 }

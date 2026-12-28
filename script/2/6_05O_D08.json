@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……ちょっとのぼせてきたな",
-   "en": ""
+   "en": "Whew... I'm getting a little lightheaded."
   },
   {
    "id": "s2_651_64",
    "speaker": "止",
    "box": "sub",
    "jp": "いたる、へいき",
-   "en": ""
+   "en": "I'm okay."
   },
   {
    "id": "s2_651_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "止は、ずっとばしゃばしゃ遊んでるからだ",
-   "en": ""
+   "en": "That's 'cause you've been splashing[n]around the whole time, Itaru."
   },
   {
    "id": "s2_651_fc",
    "speaker": "止",
    "box": "sub",
    "jp": "えへへー",
-   "en": ""
+   "en": "Hee hee!"
   },
   {
    "id": "s2_651_124",
@@ -34,28 +34,28 @@
    "box": "sub",
    "jp": "よーし。　肩まで浸かって２０数えたらあがって[n]ももジュース飲もう",
    "whole": "よーし。　肩まで浸かって２０数えたらあがって、ももジュース飲もう",
-   "en": ""
+   "en": "Okay! Let's soak up to our shoulders, count to[n]twenty, then get out and have some peach juice."
   },
   {
    "id": "s2_651_1bb",
    "speaker": "止",
    "box": "sub",
    "jp": "ももジュース！",
-   "en": ""
+   "en": "Peach juice!"
   },
   {
    "id": "s2_651_1ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "こらこら。　２０数えてから",
-   "en": ""
+   "en": "Hey, hey. Count to twenty first."
   },
   {
    "id": "s2_651_23b",
    "speaker": "止",
    "box": "sub",
    "jp": "うんっ！　いーちっ！　にーぃっ！　さぁーんっ！……",
-   "en": ""
+   "en": "Okay! Oooone! Twoooo! Threeeee!..."
   }
  ]
 }

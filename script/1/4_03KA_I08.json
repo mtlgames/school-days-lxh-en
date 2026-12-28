@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "良くはないだろ",
-   "en": ""
+   "en": "We're not that close."
   },
   {
    "id": "s1_467_44",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "We're not?"
   },
   {
    "id": "s1_467_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんていうか……[next]命令されて動いてる哀れな奴僕って感じだよ",
-   "en": ""
+   "en": "How do I put it...[next]I feel like some poor slave who just does what you tell him to."
   },
   {
    "id": "s1_467_106",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "ああ。[next]自覚はあるんだ",
    "whole": "ああ。　自覚はあるんだ",
-   "en": ""
+   "en": "Oh.[next]So you do realize it."
   },
   {
    "id": "s1_467_15e",
    "speaker": "誠",
    "box": "sub",
    "jp": "くそう……",
-   "en": ""
+   "en": "Damn it..."
   }
  ]
 }

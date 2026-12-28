@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_444_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "別に言わなくていいけど",
-   "en": ""
+   "en": "You don't have to tell me."
   },
   {
    "id": "s1_444_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_444_88",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤が知ってるなら、それでいい",
-   "en": ""
+   "en": "As long as you know, Itou, that's enough."
   },
   {
    "id": "s1_444_de",
@@ -49,7 +49,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   }
  ]
 }

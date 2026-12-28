@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s2_717_42",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_717_64",
@@ -27,49 +27,49 @@
    "box": "sub",
    "jp": "世界、体育の後に早退したらしいんだけど[n]何か聞いてる？",
    "whole": "世界、体育の後に早退したらしいんだけど、何か聞いてる？",
-   "en": ""
+   "en": "I heard Sekai went home early after[n]gym. Did she say anything to you?"
   },
   {
    "id": "s2_717_e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "早退したんですか",
-   "en": ""
+   "en": "She went home early?"
   },
   {
    "id": "s2_717_121",
    "speaker": "誠",
    "box": "sub",
    "jp": "知らないか",
-   "en": ""
+   "en": "Guess you didn't know."
   },
   {
    "id": "s2_717_14d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "よっぽど、ショックだったんですね",
-   "en": ""
+   "en": "It must have been quite a shock for her."
   },
   {
    "id": "s2_717_1a7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ショックって…？",
-   "en": ""
+   "en": "A shock...?"
   },
   {
    "id": "s2_717_1df",
    "speaker": "言葉",
    "box": "sub",
    "jp": "教えてあげたんです。　誠くんと私の深い絆について",
-   "en": ""
+   "en": "I told her, Makoto-kun. I told her[n]how deep the bond between us is."
   },
   {
    "id": "s2_717_259",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_26b",
@@ -77,14 +77,14 @@
    "box": "sub",
    "jp": "そうしたら[n]西園寺さん、最初は信じてくれなかったんですけど[next]最終的には判ってくれましたよ",
    "whole": "そうしたら、西園寺さん、最初は信じてくれなかったんですけど、最終的には判ってくれましたよ",
-   "en": ""
+   "en": "At first, Saionji-san wouldn't believe me...[next]but in the end, she understood."
   },
   {
    "id": "s2_717_346",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘だろ……",
-   "en": ""
+   "en": "You're kidding..."
   },
   {
    "id": "s2_717_372",
@@ -92,42 +92,42 @@
    "box": "sub",
    "jp": "嘘じゃないですよ。　私、ちゃんと西園寺さんとお話して[n]諦めてもらいました",
    "whole": "嘘じゃないですよ。　私、ちゃんと西園寺さんとお話して、諦めてもらいました",
-   "en": ""
+   "en": "I'm serious. I had a good talk with[n]Saionji-san and got her to give up on you."
   },
   {
    "id": "s2_717_41b",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘だ……[n]世界が、そんな……諦めるなんて言うはずない……",
-   "en": ""
+   "en": "No way... Sekai wouldn't... She'd[n]never say she'd give up on me..."
   },
   {
    "id": "s2_717_4a0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、諦めてくれましたから",
-   "en": ""
+   "en": "But she did give up on you."
   },
   {
    "id": "s2_717_4ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "何かしたのか……？",
-   "en": ""
+   "en": "Did you do something to her...?"
   },
   {
    "id": "s2_717_52a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何かって？",
-   "en": ""
+   "en": "Like what?"
   },
   {
    "id": "s2_717_558",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が諦めるように、何か脅したりとか……",
-   "en": ""
+   "en": "Did you threaten Sekai or something[n]to get her to give up on me...?"
   },
   {
    "id": "s2_717_5c0",
@@ -135,14 +135,14 @@
    "box": "sub",
    "jp": "私が脅したりするわけないじゃないですか。[n]話しただけですよ",
    "whole": "私が脅したりするわけないじゃないですか。　話しただけですよ",
-   "en": ""
+   "en": "You know I'd never threaten her. All I did was talk to her."
   },
   {
    "id": "s2_717_64d",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘だ！",
-   "en": ""
+   "en": "You're lying!"
   },
   {
    "id": "s2_717_671",
@@ -150,14 +150,14 @@
    "box": "sub",
    "jp": "誠くん……約束ですよ。[n]西園寺さんが諦めたら、私のことだけを見てくれるって",
    "whole": "誠くん……約束ですよ。　西園寺さんが諦めたら、私のことだけを見てくれるって",
-   "en": ""
+   "en": "Makoto-kun... You promised. If Saionji-san[n]gave up on you, you'd only have eyes for me."
   },
   {
    "id": "s2_717_71e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_730",
@@ -165,56 +165,56 @@
    "box": "sub",
    "jp": "西園寺さんは、諦めました。[n]だから、誠くんが約束を守らなくちゃいけませんよ",
    "whole": "西園寺さんは、諦めました。　だから、誠くんが約束を守らなくちゃいけませんよ",
-   "en": ""
+   "en": "Saionji-san gave up on you. So now you[n]have to keep your promise, Makoto-kun."
   },
   {
    "id": "s2_717_7dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ……一つだけ教えてくれ",
-   "en": ""
+   "en": "Then... just tell me one thing."
   },
   {
    "id": "s2_717_82d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　何ですか？",
-   "en": ""
+   "en": "Of course. What is it?"
   },
   {
    "id": "s2_717_86b",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界に、何を話したんだ？",
-   "en": ""
+   "en": "What did you tell Sekai?"
   },
   {
    "id": "s2_717_8b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんと私の話ですよ",
-   "en": ""
+   "en": "I told her about you and me, Makoto-kun."
   },
   {
    "id": "s2_717_8f5",
    "speaker": "誠",
    "box": "sub",
    "jp": "詳しく",
-   "en": ""
+   "en": "What exactly?"
   },
   {
    "id": "s2_717_919",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなの……どうでもいいじゃないですか",
-   "en": ""
+   "en": "Does that... really matter?"
   },
   {
    "id": "s2_717_97f",
    "speaker": "誠",
    "box": "sub",
    "jp": "よくない。　詳しく教えてくれ",
-   "en": ""
+   "en": "Yeah, it does. Tell me exactly what you said."
   },
   {
    "id": "s2_717_9cf",
@@ -222,7 +222,7 @@
    "box": "sub",
    "jp": "……忘れました。[n]二人の仲を教えてあげただけだったような気がします",
    "whole": "……忘れました。　二人の仲を教えてあげただけだったような気がします",
-   "en": ""
+   "en": "...I forget. I think I just told her about our relationship."
   },
   {
    "id": "s2_717_a6c",
@@ -230,14 +230,14 @@
    "box": "sub",
    "jp": "嘘をつくな。　つい何時間か前のことだぞ。[n]忘れるわけないだろ",
    "whole": "嘘をつくな。　つい何時間か前のことだぞ。　忘れるわけないだろ",
-   "en": ""
+   "en": "Don't lie to me. It was only a few[n]hours ago. There's no way you forgot."
   },
   {
    "id": "s2_717_afb",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_b0f",
@@ -245,63 +245,63 @@
    "box": "sub",
    "jp": "…言葉が本当のことを話せないなら[n]俺も約束なんて知らない",
    "whole": "…言葉が本当のことを話せないなら、俺も約束なんて知らない",
-   "en": ""
+   "en": "...If you can't tell me the truth,[n]Kotonoha, then forget about my promise."
   },
   {
    "id": "s2_717_b96",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな。　ずるいです",
-   "en": ""
+   "en": "But... That's not fair."
   },
   {
    "id": "s2_717_bd8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ずるくなんかない。　教えてくれればすむだけのことだ",
-   "en": ""
+   "en": "It's perfectly fair. All you have to do is tell me."
   },
   {
    "id": "s2_717_c54",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……昨日、誠くんとしたこと、教えてあげただけです",
-   "en": ""
+   "en": "...I just told her what we did yesterday, Makoto-kun."
   },
   {
    "id": "s2_717_cce",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日のこと……？",
-   "en": ""
+   "en": "Yesterday...?"
   },
   {
    "id": "s2_717_d06",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、誠くんが、私を抱きしめて、[n]キスしてくれたって教えてあげました",
-   "en": ""
+   "en": "I told her how you held me in your arms[n]and kissed me yesterday, Makoto-kun."
   },
   {
    "id": "s2_717_da5",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇ……っ！",
-   "en": ""
+   "en": "What...?!"
   },
   {
    "id": "s2_717_dd5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　キスしてくれましたよね？",
-   "en": ""
+   "en": "Makoto-kun, you did kiss me, didn't you?"
   },
   {
    "id": "s2_717_e33",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_e45",
@@ -309,14 +309,14 @@
    "box": "sub",
    "jp": "写真だって残ってます。[next]誠くん、私のこと抱きしめて、キスしてくれたんです",
    "whole": "写真だって残ってます。　誠くん、私のこと抱きしめて、キスしてくれたんです",
-   "en": ""
+   "en": "I even have a picture.[next]You held me in your arms and kissed me, Makoto-kun."
   },
   {
    "id": "s2_717_f01",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう……だけど……",
-   "en": ""
+   "en": "Yeah... but..."
   },
   {
    "id": "s2_717_f3d",
@@ -324,21 +324,21 @@
    "box": "sub",
    "jp": "西園寺さんには、この写真を見せて[next]私とつきあってるから[n]もうちょっかい出さないで下さいって頼んだだけです",
    "whole": "西園寺さんには、この写真を見せて、私とつきあってるからもうちょっかい出さないで下さいって頼んだだけです",
-   "en": ""
+   "en": "All I did was show Saionji-san this picture...[next]and ask her to please stop making passes[n]at you since you're going out with me."
   },
   {
    "id": "s2_717_1036",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_1048",
    "speaker": "言葉",
    "box": "sub",
    "jp": "写真を見たら、青ざめてましたけど……[n]ちゃんと判ってくれましたよ",
-   "en": ""
+   "en": "She went pale when she saw the[n]picture, but... she understood."
   },
   {
    "id": "s2_717_10df",
@@ -369,14 +369,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの彼女は、私なんですよ",
-   "en": ""
+   "en": "I'm your girlfriend, Makoto-kun."
   },
   {
    "id": "s2_717_1199",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_717_11ab",
@@ -384,28 +384,28 @@
    "box": "sub",
    "jp": "誠くんが傷ついてたのは、私が怖がって[n]そういうことをさせてあげられなかったから……[next]恋人として満足させてあげられなかったから",
    "whole": "誠くんが傷ついてたのは、私が怖がって、そういうことをさせてあげられなかったから……恋人として満足させてあげられなかったから",
-   "en": ""
+   "en": "You were hurt because I was too scared[n]to let you do those things, Makoto-kun...[next]Because I couldn't satisfy you as your girlfriend."
   },
   {
    "id": "s2_717_12cc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、もう……何も心配いらないんです",
-   "en": ""
+   "en": "So now... there's nothing to worry about anymore."
   },
   {
    "id": "s2_717_1332",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんに目移りなんてしなくていいんですよ",
-   "en": ""
+   "en": "You don't have to go looking at Saionji-san anymore."
   },
   {
    "id": "s2_717_13a4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

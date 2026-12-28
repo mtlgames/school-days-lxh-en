@@ -5,118 +5,118 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁ……",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "s2_697_38",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤。　おはよう",
-   "en": ""
+   "en": "Itou. Morning."
   },
   {
    "id": "s2_697_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤か…おはよう",
-   "en": ""
+   "en": "Oh, Katou... Morning."
   },
   {
    "id": "s2_697_aa",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤、いつもこの時間？",
-   "en": ""
+   "en": "Itou, do you always catch this train?"
   },
   {
    "id": "s2_697_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……昨日、ちょっと夜更かしして、寝坊気味",
-   "en": ""
+   "en": "No... I stayed up kinda late last night, so I overslept a little."
   },
   {
    "id": "s2_697_160",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そっか……普段は、もう１本早いくらい？",
-   "en": ""
+   "en": "Oh... Do you usually catch the one before this?"
   },
   {
    "id": "s2_697_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、２本前かな……",
-   "en": ""
+   "en": "No, two trains earlier, I think..."
   },
   {
    "id": "s2_697_206",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そっか……じゃ、もう少し早起きしようかな",
-   "en": ""
+   "en": "Oh... Maybe I'll start getting up a little earlier, then."
   },
   {
    "id": "s2_697_270",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんで？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_697_298",
    "speaker": "乙女",
    "box": "sub",
    "jp": "同じ電車乗りたいし",
-   "en": ""
+   "en": "I wanna ride the train with you."
   },
   {
    "id": "s2_697_2d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤……",
-   "en": ""
+   "en": "Katou..."
   },
   {
    "id": "s2_697_2fe",
    "speaker": "乙女",
    "box": "sub",
    "jp": "昨日、言ったでしょ。　私の気持ち",
-   "en": ""
+   "en": "I told you how I felt yesterday, remember?"
   },
   {
    "id": "s2_697_358",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ…",
-   "en": ""
+   "en": "Y-yeah..."
   },
   {
    "id": "s2_697_384",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だから、もう隠さない。　伊藤が嫌なら、言って",
-   "en": ""
+   "en": "So I'm done hiding it. If it bothers you, Itou, just tell me."
   },
   {
    "id": "s2_697_3f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_697_73c.0",
    "box": "choice",
    "jp": "いいけど",
-   "en": "",
+   "en": "I don't mind",
    "dup": "s2_697_73c"
   },
   {
    "id": "s2_697_73c.1",
    "box": "choice",
    "jp": "困る",
-   "en": "",
+   "en": "That'd be a problem",
    "dup": "s2_697_73c"
   }
  ]

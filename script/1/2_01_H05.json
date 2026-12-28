@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "な、何よ。　そこは黙るとこじゃないでしょ？",
-   "en": ""
+   "en": "W-What? You're supposed to say something here, you know!"
   },
   {
    "id": "s1_71_7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くん……",
-   "en": ""
+   "en": "Itou-kun..."
   },
   {
    "id": "s1_71_b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、いや……その……うん。　ご、ごめん",
-   "en": ""
+   "en": "Oh, no... Um... Yeah. S-Sorry."
   },
   {
    "id": "s1_71_114",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_71_128",
@@ -34,56 +34,56 @@
    "box": "sub",
    "jp": "あ……ほ、ほら、誠っていつもこういう[n]ボケかますヤツだからさ[next]桂さんも、いちいち誠のボケを深刻に[n]受け止めなくていいよ",
    "whole": "あ……ほ、ほら、誠っていつもこういうボケかますヤツだからさ。　桂さんも、いちいち誠のボケを深刻に受け止めなくていいよ",
-   "en": ""
+   "en": "Oh... S-See, Makoto's always making dumb jokes like that.[next]You don't have to take every dumb joke[n]Makoto makes so seriously, Katsura-san."
   },
   {
    "id": "s1_71_23c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい……",
-   "en": ""
+   "en": "R-Right..."
   },
   {
    "id": "s1_71_26e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠も桂さんに謝る！",
-   "en": ""
+   "en": "And you, Makoto! Apologize to Katsura-san!"
   },
   {
    "id": "s1_71_2ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_71_2d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら！",
-   "en": ""
+   "en": "Come on!"
   },
   {
    "id": "s1_71_2fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "ご、ごめん",
-   "en": ""
+   "en": "S-Sorry."
   },
   {
    "id": "s1_71_326",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "It's all right..."
   },
   {
    "id": "s1_71_350",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう……",
-   "en": ""
+   "en": "Geez..."
   }
  ]
 }

@@ -13,7 +13,7 @@
    "speaker": "光",
    "box": "sub",
    "jp": "急いでね",
-   "en": ""
+   "en": "Hurry up, okay?"
   },
   {
    "id": "s1_837_90",
@@ -21,14 +21,14 @@
    "box": "sub",
    "jp": "えーと、コーヒー３つと、シュークリーム[n]アップルパイ２つ……っと",
    "whole": "えーと、コーヒー３つと、シュークリーム、アップルパイ２つ……っと",
-   "en": ""
+   "en": "Let's see, three coffees, a cream puff[n]and two slices of apple pie... There."
   },
   {
    "id": "s1_837_127",
    "speaker": "光",
    "box": "sub",
    "jp": "次、これとこれね！",
-   "en": ""
+   "en": "These two are next!"
   },
   {
    "id": "s1_837_163",
@@ -99,7 +99,7 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　体育館で、演劇と……映研の自主制作映画かな",
-   "en": ""
+   "en": "Yeah. A play in the gym and... I[n]guess the movie the film club made."
   },
   {
    "id": "s1_837_3cb",
@@ -154,7 +154,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺か？　俺は……",
-   "en": ""
+   "en": "Me? I'm..."
   }
  ]
 }

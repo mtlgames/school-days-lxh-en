@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_590_34",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_590_48",
@@ -20,21 +20,21 @@
    "box": "sub",
    "jp": "だって、しょうがないだろ。[n]世界が、つきあえって言うんだ。[next]俺は世界のこと好きって言ったのに……だから……",
    "whole": "だって、しょうがないだろ。　世界が、つきあえって言うんだ。　俺は世界のこと好きって言ったのに……だから……",
-   "en": ""
+   "en": "What else was I supposed to do? Sekai[n]told me to go out with that other girl.[next]Even after I told Sekai I liked her... So..."
   },
   {
    "id": "s1_590_145",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_590_163",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah?"
   }
  ]
 }

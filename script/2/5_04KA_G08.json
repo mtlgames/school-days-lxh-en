@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_45_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よう。　サボり魔",
-   "en": ""
+   "en": "Hey, slacker."
   },
   {
    "id": "s2_45_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっせ",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s2_45_96",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何してたんだよ",
-   "en": ""
+   "en": "What were you up to?"
   },
   {
    "id": "s2_45_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "大寝坊したら、学校に行く気が失せたんだよ",
-   "en": ""
+   "en": "I overslept so bad I didn't feel like coming to school anymore."
   },
   {
    "id": "s2_45_134",
    "speaker": "泰介",
    "box": "sub",
    "jp": "珍しい",
-   "en": ""
+   "en": "That's a first."
   },
   {
    "id": "s2_45_15a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほっとけ",
-   "en": ""
+   "en": "Leave me alone."
   },
   {
    "id": "s2_45_182",
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_45_1ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　おはよう",
-   "en": ""
+   "en": "Oh. Morning."
   },
   {
    "id": "s2_45_1e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "…昨日、休んだから心配したよ",
-   "en": ""
+   "en": "...I was worried when you didn't show up yesterday."
   },
   {
    "id": "s2_45_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s2_45_256",
    "speaker": "世界",
    "box": "sub",
    "jp": "どっか悪かったの？",
-   "en": ""
+   "en": "Were you sick or something?"
   },
   {
    "id": "s2_45_294",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いや、寝坊してそのままサボっただけ",
-   "en": ""
+   "en": "...Nah, I overslept and just blew off school."
   },
   {
    "id": "s2_45_2f8",
@@ -97,14 +97,14 @@
    "box": "sub",
    "jp": "なんだ……はは。　心配してソンしちゃった。[n]昨日、心配して電話したんだよ",
    "whole": "なんだ……はは。　心配してソンしちゃった。　昨日、心配して電話したんだよ",
-   "en": ""
+   "en": "Oh... Haha. All that worrying for nothing.[n]I was so worried I called you yesterday."
   },
   {
    "id": "s2_45_3a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん。　起きてから気づいた",
-   "en": ""
+   "en": "Y-Yeah. I saw that when I woke up."
   },
   {
    "id": "s2_45_3f5",
@@ -112,21 +112,21 @@
    "box": "sub",
    "jp": "何？　寝坊したのに、更に早寝したの？[n]誠、寝過ぎだよー",
    "whole": "何？　寝坊したのに、更に早寝したの？　誠、寝過ぎだよー",
-   "en": ""
+   "en": "What? You slept in and went to bed[n]early? Makoto, you sleep way too much!"
   },
   {
    "id": "s2_45_47a",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s2_45_4a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー。　あはは",
-   "en": ""
+   "en": "Oh, come on. Ahaha."
   }
  ]
 }

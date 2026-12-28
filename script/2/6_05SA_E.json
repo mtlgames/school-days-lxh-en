@@ -5,133 +5,133 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はー……到着",
-   "en": ""
+   "en": "Whew... We're here."
   },
   {
    "id": "s2_714_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、何で駅前まで来るんだよ",
-   "en": ""
+   "en": "Why'd we come all the way to the station?"
   },
   {
    "id": "s2_714_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "ここなら、安心",
-   "en": ""
+   "en": "We're safe here."
   },
   {
    "id": "s2_714_c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "Safe from what?"
   },
   {
    "id": "s2_714_ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "いや、独り言",
-   "en": ""
+   "en": "Oh, just talking to myself."
   },
   {
    "id": "s2_714_11e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_714_130",
    "speaker": "世界",
    "box": "sub",
    "jp": "……嫌だった？",
-   "en": ""
+   "en": "...Did you want to go somewhere else?"
   },
   {
    "id": "s2_714_166",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_714_186",
    "speaker": "世界",
    "box": "sub",
    "jp": "ピュアバーガー",
-   "en": ""
+   "en": "Instead of Pure Burger."
   },
   {
    "id": "s2_714_1bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "たまにはいいけど",
-   "en": ""
+   "en": "It's fine once in a while."
   },
   {
    "id": "s2_714_1f4",
    "speaker": "世界",
    "box": "sub",
    "jp": "良かった",
-   "en": ""
+   "en": "Good."
   },
   {
    "id": "s2_714_21e",
    "speaker": "誠",
    "box": "sub",
    "jp": "……食うか",
-   "en": ""
+   "en": "...Shall we eat?"
   },
   {
    "id": "s2_714_24a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_714_26c",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……食ったな",
-   "en": ""
+   "en": "Whew... I'm stuffed."
   },
   {
    "id": "s2_714_2a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごちそうさま",
-   "en": ""
+   "en": "Thanks for the meal."
   },
   {
    "id": "s2_714_2d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、戻るか？",
-   "en": ""
+   "en": "So, ready to head back?"
   },
   {
    "id": "s2_714_30a",
    "speaker": "世界",
    "box": "sub",
    "jp": "のんびりしていこうよ",
-   "en": ""
+   "en": "Let's take our time."
   },
   {
    "id": "s2_714_34c",
    "speaker": "誠",
    "box": "sub",
    "jp": "それもそうか……",
-   "en": ""
+   "en": "Yeah, I guess we could..."
   },
   {
    "id": "s2_714_384",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのさ……誠って、いつ暇？",
-   "en": ""
+   "en": "Hey, Makoto... When are you free?"
   },
   {
    "id": "s2_714_3d2",
@@ -139,28 +139,28 @@
    "box": "sub",
    "jp": "先に言っとくけど[n]俺、今マジで金ないから、遊びには行けないぞ",
    "whole": "先に言っとくけど、俺、今マジで金ないから、遊びには行けないぞ",
-   "en": ""
+   "en": "Just so you know, I'm seriously broke[n]right now. I can't afford to go out."
   },
   {
    "id": "s2_714_461",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_714_487",
    "speaker": "誠",
    "box": "sub",
    "jp": "この前のプールで全部すっからかん",
-   "en": ""
+   "en": "That trip to the pool cleaned me out."
   },
   {
    "id": "s2_714_4df",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh, okay..."
   }
  ]
 }

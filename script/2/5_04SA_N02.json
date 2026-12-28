@@ -5,133 +5,133 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_213_22",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s2_213_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "はっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s2_213_6a",
    "speaker": "光",
    "box": "sub",
    "jp": "何、ぼーっとしてんのよ",
-   "en": ""
+   "en": "What are you spacing out for?"
   },
   {
    "id": "s2_213_ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_213_d6",
    "speaker": "光",
    "box": "sub",
    "jp": "世界がいないんだから、アンタが何とかしなさいよ",
-   "en": ""
+   "en": "Sekai's not here, so you'd better do something about this."
   },
   {
    "id": "s2_213_14a",
    "speaker": "誠",
    "box": "sub",
    "jp": "判ってるよ",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_213_176",
    "speaker": "光",
    "box": "sub",
    "jp": "あの人……４組の桂さんだっけ？",
-   "en": ""
+   "en": "That girl... She's Katsura-san from Class 4, right?"
   },
   {
    "id": "s2_213_1ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_213_1ea",
    "speaker": "光",
    "box": "sub",
    "jp": "澤永と……仲いいのかな",
-   "en": ""
+   "en": "I wonder if she's... close to Sawanaga."
   },
   {
    "id": "s2_213_22e",
    "speaker": "誠",
    "box": "sub",
    "jp": "普通だろ",
-   "en": ""
+   "en": "They seem pretty normal to me."
   },
   {
    "id": "s2_213_256",
    "speaker": "光",
    "box": "sub",
    "jp": "普通って……普通に恋人、とか",
-   "en": ""
+   "en": "Normal how...? Like a normal couple?"
   },
   {
    "id": "s2_213_2a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "違うって",
-   "en": ""
+   "en": "No, I told you."
   },
   {
    "id": "s2_213_2ce",
    "speaker": "光",
    "box": "sub",
    "jp": "桂さん、澤永のこと見るとき、何か優しい感じがする",
-   "en": ""
+   "en": "There's something kind of sweet about[n]the way Katsura-san looks at Sawanaga."
   },
   {
    "id": "s2_213_346",
    "speaker": "誠",
    "box": "sub",
    "jp": "気のせいだって！",
-   "en": ""
+   "en": "You're imagining things!"
   },
   {
    "id": "s2_213_37e",
    "speaker": "光",
    "box": "sub",
    "jp": "そうかな……？",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s2_213_3b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから、俺に任せろよ",
-   "en": ""
+   "en": "Look, just leave it to me."
   },
   {
    "id": "s2_213_3f6",
    "speaker": "光",
    "box": "sub",
    "jp": "んー……頼りない",
-   "en": ""
+   "en": "Hmm... I don't know if I can count on you."
   },
   {
    "id": "s2_213_42e",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰る",
-   "en": ""
+   "en": "I'm going home."
   },
   {
    "id": "s2_213_44e",
@@ -139,14 +139,14 @@
    "box": "sub",
    "jp": "う、嘘だって！　アンタが今帰ったら[n]私とあの二人だけになるじゃないっ！",
    "whole": "う、嘘だって！　アンタが今帰ったら、私とあの二人だけになるじゃないっ！",
-   "en": ""
+   "en": "I-I was kidding! If you go home[n]now, it'll be just me and those two!"
   },
   {
    "id": "s2_213_4f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなるな",
-   "en": ""
+   "en": "Yep, it will."
   },
   {
    "id": "s2_213_51d",
@@ -154,49 +154,49 @@
    "box": "sub",
    "jp": "お願いっ！　引き離せなくてもいいし[n]取り持てなくてもいいからっ！　一緒にいてよ",
    "whole": "お願いっ！　引き離せなくてもいいし、取り持てなくてもいいからっ！　一緒にいてよ",
-   "en": ""
+   "en": "Please! It's okay if you can't get them[n]apart or set us up! Just stay with me!"
   },
   {
    "id": "s2_213_5d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉だって、取って食うわけじゃあるまいし……",
-   "en": ""
+   "en": "It's not like Kotonoha's gonna eat you alive..."
   },
   {
    "id": "s2_213_640",
    "speaker": "光",
    "box": "sub",
    "jp": "……だって",
-   "en": ""
+   "en": "...But..."
   },
   {
    "id": "s2_213_66c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_213_68c",
    "speaker": "光",
    "box": "sub",
    "jp": "澤永、ああいうタイプ好きそうだから……[n]あの子の横にいると死にたくなる",
-   "en": ""
+   "en": "She seems like Sawanaga's type... Standing[n]next to her makes me want to die."
   },
   {
    "id": "s2_213_72d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……黒田",
-   "en": ""
+   "en": "...Kuroda."
   },
   {
    "id": "s2_213_755",
    "speaker": "光",
    "box": "sub",
    "jp": "な、何よ",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s2_213_77d",
@@ -204,49 +204,49 @@
    "box": "sub",
    "jp": "それ、泰介の前で言えば[n]泰介もお前に振り向くと思うんだが",
    "whole": "それ、泰介の前で言えば、泰介もお前に振り向くと思うんだが",
-   "en": ""
+   "en": "I think if you said that in front of Taisuke,[n]Taisuke might start to notice you, too."
   },
   {
    "id": "s2_213_804",
    "speaker": "光",
    "box": "sub",
    "jp": "そっ、そんな恥ずかしいこと言えるわけないでしょ！",
-   "en": ""
+   "en": "Th-There's no way I could say something that embarrassing!"
   },
   {
    "id": "s2_213_87c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか。　はは",
-   "en": ""
+   "en": "Yeah? Ha ha."
   },
   {
    "id": "s2_213_8b0",
    "speaker": "光",
    "box": "sub",
    "jp": "笑うなっ！",
-   "en": ""
+   "en": "Don't laugh!"
   },
   {
    "id": "s2_213_8dc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おーいっ。　二人とも何やってんだ。　入るぞー！",
-   "en": ""
+   "en": "Hey! What are you two doing? We're going in!"
   },
   {
    "id": "s2_213_952",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう。　今行く",
-   "en": ""
+   "en": "Yeah! Coming!"
   },
   {
    "id": "s2_213_986",
    "speaker": "光",
    "box": "sub",
    "jp": "むー……",
-   "en": ""
+   "en": "Hmph..."
   }
  ]
 }

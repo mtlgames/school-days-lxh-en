@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Okay, then..."
   },
   {
    "id": "s1_272_3c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_272_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま……まずは、どうすればいい？",
-   "en": ""
+   "en": "S-so... What do I do first?"
   },
   {
    "id": "s1_272_b2",
@@ -27,84 +27,84 @@
    "box": "sub",
    "jp": "ええとね……そう。　うん[next]キスして…",
    "whole": "ええとね……そう。　うん。　キスして…",
-   "en": ""
+   "en": "Let's see... Right. Yeah.[next]Kiss me..."
   },
   {
    "id": "s1_272_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "キス……",
-   "en": ""
+   "en": "Kiss you..."
   },
   {
    "id": "s1_272_150",
    "speaker": "世界",
    "box": "sub",
    "jp": "わっ。　こら、こら。　フリだけ",
-   "en": ""
+   "en": "Whoa! Hey, hey! Just pretend!"
   },
   {
    "id": "s1_272_1a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おう",
-   "en": ""
+   "en": "O-okay."
   },
   {
    "id": "s1_272_1ce",
    "speaker": "世界",
    "box": "sub",
    "jp": "それじゃ次。　優しく抱き寄せて",
-   "en": ""
+   "en": "All right, next. Gently pull me close."
   },
   {
    "id": "s1_272_224",
    "speaker": "誠",
    "box": "sub",
    "jp": "優しく……抱き寄せる",
-   "en": ""
+   "en": "Gently... pull you close."
   },
   {
    "id": "s1_272_264",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_272_27a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　急過ぎたか？",
-   "en": ""
+   "en": "Oh! Was that too sudden?"
   },
   {
    "id": "s1_272_2ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、ううん。　大丈夫",
-   "en": ""
+   "en": "N-no. I'm fine."
   },
   {
    "id": "s1_272_2fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "よし。　次は？",
-   "en": ""
+   "en": "Okay. What's next?"
   },
   {
    "id": "s1_272_330",
    "speaker": "世界",
    "box": "sub",
    "jp": "ええとね……耳元で、好きとか囁いてみて",
-   "en": ""
+   "en": "Let's see... Try whispering[n]something like \"I like you\" in my ear."
   },
   {
    "id": "s1_272_396",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……好きだ",
-   "en": ""
+   "en": "Sekai... I like you."
   },
   {
    "id": "s1_272_3ca",
@@ -128,7 +128,7 @@
    "box": "sub",
    "jp": "だっ、ダメだって[n]桂さんのフリしてるんだから、言葉ーとか言わなくちゃ",
    "whole": "だっ、ダメだって。　桂さんのフリしてるんだから、言葉ーとか言わなくちゃ",
-   "en": ""
+   "en": "N-no! I'm pretending to be Katsura-san,[n]so you're supposed to say \"Kotonoha\"!"
   },
   {
    "id": "s1_272_4ad",
@@ -136,35 +136,35 @@
    "box": "sub",
    "jp": "いや。　だって、目の前にいるのは世界だし[n]言葉とは言いづらいよ",
    "whole": "いや。　だって、目の前にいるのは世界だし、言葉とは言いづらいよ",
-   "en": ""
+   "en": "But you're the one right in front of me,[n]Sekai. It's hard to call you Kotonoha."
   },
   {
    "id": "s1_272_540",
    "speaker": "世界",
    "box": "sub",
    "jp": "むー……しょうがないな",
-   "en": ""
+   "en": "Hmph... Oh, all right."
   },
   {
    "id": "s1_272_586",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで、次は？",
-   "en": ""
+   "en": "So, what's next?"
   },
   {
    "id": "s1_272_5ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_272_5e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "次はどうすればいい？",
-   "en": ""
+   "en": "What do I do next?"
   },
   {
    "id": "s1_272_624",
@@ -187,14 +187,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "つ、次はだって……やっぱりもう……",
-   "en": ""
+   "en": "Wh-what's next? Well... I guess now we'd..."
   },
   {
    "id": "s1_272_6c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう……って？",
-   "en": ""
+   "en": "Now we'd... what?"
   }
  ]
 }

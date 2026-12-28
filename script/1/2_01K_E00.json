@@ -5,133 +5,133 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あのね。　誠くん",
-   "en": ""
+   "en": "U-um, Makoto-kun?"
   },
   {
    "id": "s1_155_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_155_72",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こ、これ……観るの？",
-   "en": ""
+   "en": "W-we're seeing... this?"
   },
   {
    "id": "s1_155_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "面白そうなタイトルだろ？　ちょっとえっちな感じで……",
-   "en": ""
+   "en": "Sounds like a fun title, right? A little dirty..."
   },
   {
    "id": "s1_155_134",
    "speaker": "言葉",
    "box": "sub",
    "jp": "面白い……かな",
-   "en": ""
+   "en": "Fun... you think?"
   },
   {
    "id": "s1_155_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "面白いと思うんだけどな……",
-   "en": ""
+   "en": "Well, I think it sounds fun..."
   },
   {
    "id": "s1_155_1b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_155_1e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "さあ、観ようよ",
-   "en": ""
+   "en": "Come on, let's go see it."
   },
   {
    "id": "s1_155_218",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　誠くん",
-   "en": ""
+   "en": "Oh! Makoto-kun."
   },
   {
    "id": "s1_155_24e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_155_26e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ほ、ほら。　そこの張り紙",
-   "en": ""
+   "en": "L-look. That sign over there."
   },
   {
    "id": "s1_155_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ。　何々？",
-   "en": ""
+   "en": "Huh? What's it say?"
   },
   {
    "id": "s1_155_2ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学生お断りって……",
-   "en": ""
+   "en": "It says, \"No students allowed\"..."
   },
   {
    "id": "s1_155_32a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ？　ホントだ……？",
-   "en": ""
+   "en": "Huh? It does...?"
   },
   {
    "id": "s1_155_36e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私たちが……観ちゃダメな映画ってことじゃないかな……",
-   "en": ""
+   "en": "Doesn't that mean... we're not allowed to see this movie...?"
   },
   {
    "id": "s1_155_3f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……あきらめるか",
-   "en": ""
+   "en": "Yeah... Guess we'll have to give up on it."
   },
   {
    "id": "s1_155_438",
    "speaker": "言葉",
    "box": "log",
    "jp": "ほっ",
-   "en": ""
+   "en": "Whew."
   },
   {
    "id": "s1_155_44c",
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ……ネモでも観ようか",
-   "en": ""
+   "en": "Well, then... How about we see Nemo?"
   },
   {
    "id": "s1_155_49c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？　ネモって？",
-   "en": ""
+   "en": "Huh? What's Nemo?"
   },
   {
    "id": "s1_155_4da",
@@ -139,28 +139,28 @@
    "box": "sub",
    "jp": "ファイティング・ネモ[n]海賊船の船長が闘うコメディで、可愛いらしいよ",
    "whole": "ファイティング・ネモ。　海賊船の船長が闘うコメディで、可愛いらしいよ",
-   "en": ""
+   "en": "Fighting Nemo. It's a comedy about a[n]pirate captain who fights. I hear it's cute."
   },
   {
    "id": "s1_155_577",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……うん。　それなら",
-   "en": ""
+   "en": "Oh... Sure. That sounds good."
   },
   {
    "id": "s1_155_5bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　ちょっと子供向けっぽいんだけど",
-   "en": ""
+   "en": "Well, it does look like it's more for kids."
   },
   {
    "id": "s1_155_61d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_155_64b",
@@ -168,14 +168,14 @@
    "box": "sub",
    "jp": "だけど、世界がいいって言ってたしさ[n]きっと面白いと思うよ",
    "whole": "だけど、世界がいいって言ってたしさ。　きっと面白いと思うよ",
-   "en": ""
+   "en": "But Sekai said it was good, so I bet it'll be fun."
   },
   {
    "id": "s1_155_6d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんが……",
-   "en": ""
+   "en": "Saionji-san did...?"
   },
   {
    "id": "s1_155_70e",
@@ -183,14 +183,14 @@
    "box": "sub",
    "jp": "ほら、行こう。　ファイティング・ネモも[n]もう上映時間近いみたいだ",
    "whole": "ほら、行こう。　ファイティング・ネモも、もう上映時間近いみたいだ",
-   "en": ""
+   "en": "Come on, let's go. Looks like[n]Fighting Nemo's about to start, too."
   },
   {
    "id": "s1_155_7a5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、うん",
-   "en": ""
+   "en": "Oh, okay."
   }
  ]
 }

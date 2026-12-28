@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_374_35",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱり……つき合ってたんだ",
-   "en": ""
+   "en": "I knew it... You two were dating."
   },
   {
    "id": "s2_374_87",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_374_a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "加藤さんって、中学のときの彼女？",
-   "en": ""
+   "en": "Was Katou-san your girlfriend in middle school?"
   },
   {
    "id": "s2_374_101",
    "speaker": "誠",
    "box": "sub",
    "jp": "ばっ！　違うって、アイツはそういうんじゃないの",
-   "en": ""
+   "en": "You id— No! It wasn't like that with her."
   },
   {
    "id": "s2_374_175",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうだか",
-   "en": ""
+   "en": "Yeah, right."
   },
   {
    "id": "s2_374_19f",
@@ -48,28 +48,28 @@
    "box": "sub",
    "jp": "あのな……俺のいた中学って[n]男女分け隔てなくて、みんな仲良かったの[next]だから、そうやってツルんでた仲間のうちの一人",
    "whole": "あのな……俺のいた中学って、男女分け隔てなくて、みんな仲良かったの。　だから、そうやってツルんでた仲間のうちの一人",
-   "en": ""
+   "en": "Look... At my middle school, guys and girls[n]all hung out together. Everybody got along.[next]And she was one of the people I hung out with."
   },
   {
    "id": "s2_374_2aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "やらしい",
-   "en": ""
+   "en": "You perv."
   },
   {
    "id": "s2_374_2d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃないんだって！　信じてくれよ",
-   "en": ""
+   "en": "I'm telling you, it wasn't like that! Believe me!"
   },
   {
    "id": "s2_374_334",
    "speaker": "世界",
    "box": "sub",
    "jp": "知らない",
-   "en": ""
+   "en": "Whatever."
   }
  ]
 }

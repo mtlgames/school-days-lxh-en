@@ -5,70 +5,70 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_474_32",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah...?"
   },
   {
    "id": "s1_474_5c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今日のお昼、用事あった？",
-   "en": ""
+   "en": "Were you busy at lunch today?"
   },
   {
    "id": "s1_474_a6",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_474_ba",
    "speaker": "刹那",
    "box": "sub",
    "jp": "メール打ったけど、来なかったから",
-   "en": ""
+   "en": "I texted you, but you didn't come."
   },
   {
    "id": "s1_474_114",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、外出てて……",
-   "en": ""
+   "en": "I was out for a bit..."
   },
   {
    "id": "s1_474_15a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤、寂しがってたよ",
-   "en": ""
+   "en": "Itou missed you."
   },
   {
    "id": "s1_474_19c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "来れば良かったのに",
-   "en": ""
+   "en": "You should've come."
   },
   {
    "id": "s1_474_1da",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ……",
-   "en": ""
+   "en": "It's fine..."
   },
   {
    "id": "s1_474_208",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...Okay."
   }
  ]
 }

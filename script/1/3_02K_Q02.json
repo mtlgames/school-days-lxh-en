@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_286_38",
    "speaker": "世界",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_286_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の私服って、初めて見たよな",
-   "en": ""
+   "en": "This is the first time I've seen you in regular clothes, Sekai."
   },
   {
    "id": "s1_286_a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "感想は？",
-   "en": ""
+   "en": "What do you think?"
   },
   {
    "id": "s1_286_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "結構可愛い",
-   "en": ""
+   "en": "You look pretty cute."
   },
   {
    "id": "s1_286_f8",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがと",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_286_122",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ……まずは続きを始める前に復習っ",
-   "en": ""
+   "en": "Okay... Before we pick up where we left off, let's review!"
   },
   {
    "id": "s1_286_188",
@@ -55,7 +55,7 @@
    "box": "sub",
    "jp": "さっき学校で教えたこと[n]ちゃ～んと覚えてるかどうかテストしなきゃね",
    "whole": "さっき学校で教えたこと、ちゃ～んと覚えてるかどうかテストしなきゃね",
-   "en": ""
+   "en": "I gotta test you to see how well you[n]remember what I taught you at school earlier."
   },
   {
    "id": "s1_286_225",
@@ -63,7 +63,7 @@
    "box": "sub",
    "jp": "あれは大丈夫だよ、覚えてるから[n]それより続きを早く……",
    "whole": "あれは大丈夫だよ、覚えてるから。　それより続きを早く……",
-   "en": ""
+   "en": "I'm good on that. I remember it. Let's[n]hurry up and get to the next part..."
   },
   {
    "id": "s1_286_2aa",
@@ -71,14 +71,14 @@
    "box": "sub",
    "jp": "ダメっ。　覚えてても実践で上手くできなきゃ[n]まったく意味ないんだからっ",
    "whole": "ダメっ。　覚えてても実践で上手くできなきゃ、まったく意味ないんだからっ",
-   "en": ""
+   "en": "Nope! Remembering it won't do you any[n]good if you can't actually do it right!"
   },
   {
    "id": "s1_286_34f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぐっ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_286_377",
@@ -86,7 +86,7 @@
    "box": "sub",
    "jp": "さあさあ……果たして伊藤誠君は[n]テストに合格できるのでしょうかぁ？",
    "whole": "さあさあ……果たして伊藤誠君は、テストに合格できるのでしょうかぁ？",
-   "en": ""
+   "en": "Well, well... Will Makoto Itou-kun pass the test?"
   },
   {
    "id": "s1_286_414",
@@ -94,35 +94,35 @@
    "box": "sub",
    "jp": "バ、バカにするなよ[n]そんなこと言ってたら本当にキスするぞ？",
    "whole": "バ、バカにするなよ。　そんなこと言ってたら本当にキスするぞ？",
-   "en": ""
+   "en": "D-don't make fun of me. Keep that up[n]and I'll kiss you for real, you know?"
   },
   {
    "id": "s1_286_4a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは……ゴメンゴメン。　じゃあ……始めて……",
-   "en": ""
+   "en": "Ahaha... Sorry, sorry. Okay... Go ahead..."
   },
   {
    "id": "s1_286_517",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おう……",
-   "en": ""
+   "en": "Y-yeah..."
   },
   {
    "id": "s1_286_547",
    "speaker": "誠",
    "box": "sub",
    "jp": "え～～と……まずは……ん？　あれ？",
-   "en": ""
+   "en": "Let's see... First I... Hm? Wait a minute."
   },
   {
    "id": "s1_286_5a3",
    "speaker": "世界",
    "box": "sub",
    "jp": "なに？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_286_5c9",
@@ -130,35 +130,35 @@
    "box": "sub",
    "jp": "い、いや……先にするのって[n]告白だったか、キスだったか忘れちゃって……",
    "whole": "い、いや……先にするのって、告白だったか、キスだったか忘れちゃって……",
-   "en": ""
+   "en": "N-nothing... I forgot which comes first,[n]telling you I like you or kissing you..."
   },
   {
    "id": "s1_286_66c",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら～！？　やっぱ覚えてないじゃ～ん！！",
-   "en": ""
+   "en": "See?! I knew you didn't remember!"
   },
   {
    "id": "s1_286_6d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……スマン……",
-   "en": ""
+   "en": "Ugh... Sorry..."
   },
   {
    "id": "s1_286_712",
    "speaker": "世界",
    "box": "sub",
    "jp": "もぉ～！　ホント頼りないなぁ……",
-   "en": ""
+   "en": "Sheesh! I really can't count on you, can I...?"
   },
   {
    "id": "s1_286_76c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_286_77e",
@@ -166,84 +166,84 @@
    "box": "sub",
    "jp": "ふふ、まあイイよ[n]そこは誠の好きなほうでやってみれば？",
    "whole": "ふふ、まあイイよ。　そこは誠の好きなほうでやってみれば？",
-   "en": ""
+   "en": "Hehe, well, it's okay. Why don't you try[n]it whichever way you want, Makoto?"
   },
   {
    "id": "s1_286_805",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？　どっちが先でも大丈夫なのか？",
-   "en": ""
+   "en": "Huh...? It doesn't matter which comes first?"
   },
   {
    "id": "s1_286_869",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のやりやすいほうでイイんじゃないかな？　とりあえず",
-   "en": ""
+   "en": "Why don't you go with whatever's easier[n]for you, Makoto? For now, anyway."
   },
   {
    "id": "s1_286_8eb",
    "speaker": "世界",
    "box": "sub",
    "jp": "出来の善し悪しは、どうせ私が判定するんだし",
-   "en": ""
+   "en": "I'm the one who gets to decide how well you did anyway."
   },
   {
    "id": "s1_286_959",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、それじゃあ……告白から先にしよう……かな……",
-   "en": ""
+   "en": "Th-then... I guess I'll tell you how I feel first... maybe..."
   },
   {
    "id": "s1_286_9d1",
    "speaker": "世界",
    "box": "sub",
    "jp": "お好きにどうぞ",
-   "en": ""
+   "en": "Be my guest."
   },
   {
    "id": "s1_286_a07",
    "speaker": "誠",
    "box": "sub",
    "jp": "せ、世界……",
-   "en": ""
+   "en": "S-Sekai..."
   },
   {
    "id": "s1_286_a37",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_286_a59",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだ……世界",
-   "en": ""
+   "en": "I like you... Sekai."
   },
   {
    "id": "s1_286_a8d",
    "speaker": "世界",
    "box": "sub",
    "jp": "また、もぅ……嘘なのに……",
-   "en": ""
+   "en": "Oh, there you go again... You don't even mean it..."
   },
   {
    "id": "s1_286_adb",
    "speaker": "世界",
    "box": "sub",
    "jp": "そこは私じゃなくって、言葉……でしょ？",
-   "en": ""
+   "en": "You're supposed to say Kotonoha there... right? Not me."
   },
   {
    "id": "s1_286_b41",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_286_b53",
@@ -251,42 +251,42 @@
    "box": "sub",
    "jp": "だけど……ちょっと嬉しい……かな[n]嘘でも……",
    "whole": "だけど……ちょっと嬉しい……かな。　嘘でも……",
-   "en": ""
+   "en": "But... I guess it does make me a little[n]happy... Even if you don't mean it..."
   },
   {
    "id": "s1_286_bc6",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘じゃない。　好きだ",
-   "en": ""
+   "en": "I do mean it. I like you."
   },
   {
    "id": "s1_286_c06",
    "speaker": "世界",
    "box": "sub",
    "jp": "……桂さんより？",
-   "en": ""
+   "en": "...More than Katsura-san?"
   },
   {
    "id": "s1_286_c40",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_286_c68",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_286_c8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……俺",
-   "en": ""
+   "en": "Sekai... I..."
   },
   {
    "id": "s1_286_cba",
@@ -294,21 +294,21 @@
    "box": "sub",
    "jp": "な、なんでもないよ。　ほ、ほら……もう[n]しょうがないなー……いいよ。　キスしても",
    "whole": "な、なんでもないよ。　ほ、ほら……もう、しょうがないなー……いいよ。　キスしても",
-   "en": ""
+   "en": "I-it's nothing. C-come on... Oh, all right... You can kiss me."
   },
   {
    "id": "s1_286_d73",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いいのか……？　ホントにしても？",
-   "en": ""
+   "en": "I-I can...? For real?"
   },
   {
    "id": "s1_286_dd3",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-yeah..."
   },
   {
    "id": "s1_286_e05",
@@ -316,70 +316,70 @@
    "box": "sub",
    "jp": "やっぱり実際にしなきゃ練習にならないかなぁ～[n]なんて……",
    "whole": "やっぱり実際にしなきゃ練習にならないかなぁ～……なんて……",
-   "en": ""
+   "en": "I was just thinking... maybe it doesn't[n]count as practice unless we actually do it..."
   },
   {
    "id": "s1_286_e90",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_286_ea2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そ、そのかわり……私の言うこと何でも聞く？",
-   "en": ""
+   "en": "B-but in return... will you do anything I ask?"
   },
   {
    "id": "s1_286_f10",
    "speaker": "誠",
    "box": "sub",
    "jp": "聞く……聞くからっ",
-   "en": ""
+   "en": "I will... I promise!"
   },
   {
    "id": "s1_286_f4c",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあね……",
-   "en": ""
+   "en": "Then..."
   },
   {
    "id": "s1_286_f7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "んっ……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_286_fa6",
    "speaker": "世界",
    "box": "sub",
    "jp": "……私のほうが好きって言って",
-   "en": ""
+   "en": "...Tell me you like me more."
   },
   {
    "id": "s1_286_ff8",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_286_101c",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんより……",
-   "en": ""
+   "en": "More than Katsura-san..."
   },
   {
    "id": "s1_286_1052",
    "speaker": "誠",
    "box": "sub",
    "jp": "それって、どう……",
-   "en": ""
+   "en": "What do you mean...?"
   },
   {
    "id": "s1_286_108e",
@@ -387,77 +387,77 @@
    "box": "sub",
    "jp": "なんてねー……はは[n]キスさせてあげるぐらいじゃ、流石にそこまでは無理か",
    "whole": "なんてねー……はは。　キスさせてあげるぐらいじゃ、流石にそこまでは無理か",
-   "en": ""
+   "en": "Just kidding... Haha. I guess that's a[n]lot to ask just for letting you kiss me."
   },
   {
    "id": "s1_286_1135",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_286_115d",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_286_1171",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだ……",
-   "en": ""
+   "en": "I like you..."
   },
   {
    "id": "s1_286_119d",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……？",
-   "en": ""
+   "en": "Makoto...?"
   },
   {
    "id": "s1_286_11c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "しちゃった……ね",
-   "en": ""
+   "en": "We really did it... huh?"
   },
   {
    "id": "s1_286_1201",
    "speaker": "誠",
    "box": "sub",
    "jp": "したな",
-   "en": ""
+   "en": "Yeah, we did."
   },
   {
    "id": "s1_286_1225",
    "speaker": "世界",
    "box": "sub",
    "jp": "うわー。　最低のキスだ……",
-   "en": ""
+   "en": "Wow. That was the worst kiss ever..."
   },
   {
    "id": "s1_286_1273",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　ひでーなあ",
-   "en": ""
+   "en": "Hey, that's harsh."
   },
   {
    "id": "s1_286_12b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、楽しかったから許す",
-   "en": ""
+   "en": "But I had fun, so I'll forgive you."
   },
   {
    "id": "s1_286_12fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ははは……今のは合格？",
-   "en": ""
+   "en": "Hahaha... Did I pass?"
   },
   {
    "id": "s1_286_1341",
@@ -465,35 +465,35 @@
    "box": "sub",
    "jp": "えへへ、まぁ微妙だけど[n]ギリギリ合格って感じかなっ",
    "whole": "えへへ、まぁ微妙だけど、ギリギリ合格って感じかなっ",
-   "en": ""
+   "en": "Hehe, well, it's a close call, but I guess you just barely passed!"
   },
   {
    "id": "s1_286_13be",
    "speaker": "誠",
    "box": "sub",
    "jp": "これは……俺がしたくて、したことだよ……",
-   "en": ""
+   "en": "That was... I did that because I wanted to..."
   },
   {
    "id": "s1_286_1426",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_286_144c",
    "speaker": "誠",
    "box": "sub",
    "jp": "この続きも……今から教えてくれるんだろ？",
-   "en": ""
+   "en": "You're gonna teach me what comes next now, right?"
   },
   {
    "id": "s1_286_14b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-yeah..."
   }
  ]
 }

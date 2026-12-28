@@ -5,70 +5,70 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s1_539_3e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_539_52",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……寝ちゃったかな",
-   "en": ""
+   "en": "...I wonder if he fell asleep."
   },
   {
    "id": "s1_539_90",
    "speaker": "言葉",
    "box": "sub",
    "jp": "明日……学祭なのに",
-   "en": ""
+   "en": "But the festival's... tomorrow."
   },
   {
    "id": "s1_539_ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "仲直りしなくちゃ……いけないのに……",
-   "en": ""
+   "en": "We have to... make up..."
   },
   {
    "id": "s1_539_130",
    "speaker": "言葉",
    "box": "sub",
    "jp": "このままじゃ……誠くんが怒ったままじゃ……[next]学祭で、一緒に回ったり……[next]後夜祭で踊ったり……できないよ……",
-   "en": ""
+   "en": "If this keeps up... If Makoto-kun's still mad at me...[next]We won't get to walk around the festival together...[next]or dance at the after-party..."
   },
   {
    "id": "s1_539_23e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……出て……",
-   "en": ""
+   "en": "Makoto-kun... Please pick up..."
   },
   {
    "id": "s1_539_27c",
    "speaker": "留守電",
    "box": "log",
    "jp": "留守番電話サービスセンターに接続します……",
-   "en": ""
+   "en": "Connecting you to voicemail..."
   },
   {
    "id": "s1_539_2b8",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*Sigh*..."
   },
   {
    "id": "s1_539_2d0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

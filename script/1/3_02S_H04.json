@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "話があるんだ",
-   "en": ""
+   "en": "I need to talk to you."
   },
   {
    "id": "s1_313_40",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_313_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_313_86",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_313_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……実は……世か",
-   "en": ""
+   "en": "I... The thing is... Seka—"
   }
  ]
 }

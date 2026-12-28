@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_184_22",
    "speaker": "止",
    "box": "sub",
    "jp": "おでんわ……",
-   "en": ""
+   "en": "The phone..."
   },
   {
    "id": "s2_184_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだよ",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s2_184_7e",
    "speaker": "止",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "It is?"
   },
   {
    "id": "s2_184_a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_184_c2",
    "speaker": "止",
    "box": "sub",
    "jp": "きれちゃった……",
-   "en": ""
+   "en": "It stopped ringing..."
   },
   {
    "id": "s2_184_fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、何の話してたっけな？",
-   "en": ""
+   "en": "So, what were we talking about again?"
   },
   {
    "id": "s2_184_142",
@@ -55,35 +55,35 @@
    "box": "sub",
    "jp": "あっ！　そーそー[next]ねねねっ、おにーちゃっ！",
    "whole": "あっ！　そーそー。　ねねねっ、おにーちゃっ！",
-   "en": ""
+   "en": "Oh! That's right![next]Hey, hey, Big Bro!"
   },
   {
    "id": "s2_184_1c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_184_1e6",
    "speaker": "止",
    "box": "sub",
    "jp": "おふろ、この子と入っていい？",
-   "en": ""
+   "en": "Can I take a bath with him?"
   },
   {
    "id": "s2_184_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_184_256",
    "speaker": "止",
    "box": "sub",
    "jp": "おふろもねるときもいっしょなのぅ！",
-   "en": ""
+   "en": "We're gonna take baths together and sleep together, too!"
   },
   {
    "id": "s2_184_2b2",
@@ -91,28 +91,28 @@
    "box": "sub",
    "jp": "いや、寝るときはいいけど、お風呂は駄目[next]濡れたら大変だろ",
    "whole": "いや、寝るときはいいけど、お風呂は駄目。　濡れたら大変だろ",
-   "en": ""
+   "en": "Well, you can sleep with him, but no baths.[next]What if he gets all wet?"
   },
   {
    "id": "s2_184_34e",
    "speaker": "止",
    "box": "sub",
    "jp": "えー。　だいじょぶだよぅ",
-   "en": ""
+   "en": "Aww, he'll be fine!"
   },
   {
    "id": "s2_184_396",
    "speaker": "誠",
    "box": "sub",
    "jp": "お風呂は、俺が一緒に入ってやるから。　な？",
-   "en": ""
+   "en": "I'll take a bath with you, okay?"
   },
   {
    "id": "s2_184_402",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃも、クマさんもいっしょに[n]はいるのぅ…",
-   "en": ""
+   "en": "I wanna take a bath with you and Bear-san, Big Bro..."
   },
   {
    "id": "s2_184_477",
@@ -120,14 +120,14 @@
    "box": "sub",
    "jp": "無理だって……なっ、うちに帰ったら[next]クマさんは俺の代わりなんだろ？",
    "whole": "無理だって……なっ、うちに帰ったら、クマさんは俺の代わりなんだろ？",
-   "en": ""
+   "en": "I'm telling you, we can't... Hey, when you go home,[next]Bear-san's gonna take my place, right?"
   },
   {
    "id": "s2_184_525",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Uh-huh."
   },
   {
    "id": "s2_184_545",
@@ -135,21 +135,21 @@
    "box": "sub",
    "jp": "じゃ、クマさんの代わりに[next]俺がお風呂に入るっていうのはどう？",
    "whole": "じゃ、クマさんの代わりに、俺がお風呂に入るっていうのはどう？",
-   "en": ""
+   "en": "Well, how about I take Bear-san's place[next]and get in the bath with you?"
   },
   {
    "id": "s2_184_5e7",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ、クマさんのやく？",
-   "en": ""
+   "en": "You're gonna play Bear-san, Big Bro?"
   },
   {
    "id": "s2_184_637",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_184_657",
@@ -157,7 +157,7 @@
    "box": "sub",
    "jp": "じゃね、じゃねっ！　いたる、りょうしのやくー！[n]ばきゅーん！",
    "whole": "じゃね、じゃねっ！　いたる、りょうしのやくー！　ばきゅーん！",
-   "en": ""
+   "en": "Then, then! I'm gonna be the hunter! Bang!"
   },
   {
    "id": "s2_184_6e6",
@@ -165,7 +165,7 @@
    "box": "sub",
    "jp": "よーし、返り討ちだーっ！[next]ほらっ、お風呂場に行くぞっ",
    "whole": "よーし、返り討ちだーっ！　ほらっ、お風呂場に行くぞっ",
-   "en": ""
+   "en": "All right, now the bear's gonna get you![next]Come on, let's head for the bathroom!"
   },
   {
    "id": "s2_184_778",
@@ -173,7 +173,7 @@
    "box": "sub",
    "jp": "うんっ！　まてークマさーんっ！！[n]きゃふふぅっ！",
    "whole": "うんっ！　まてークマさーんっ！！　きゃふふぅっ！",
-   "en": ""
+   "en": "Okay! Wait up, Bear-san!! Hee hee!"
   }
  ]
 }

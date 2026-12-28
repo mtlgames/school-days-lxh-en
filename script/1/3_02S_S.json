@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_374_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねえ、誠",
-   "en": ""
+   "en": "Hey, Makoto."
   },
   {
    "id": "s1_374_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_374_6c",
    "speaker": "世界",
    "box": "sub",
    "jp": "…無理に、言わなくてもいいんじゃない",
-   "en": ""
+   "en": "...Maybe you don't have to force yourself to tell her."
   },
   {
    "id": "s1_374_ce",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_374_e0",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も、一緒に言わなくちゃって思ってたけど……[next]言えないよ",
-   "en": ""
+   "en": "I thought I had to tell her with you, too, but...[next]I can't do it."
   },
   {
    "id": "s1_374_17a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな……",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s1_374_1aa",
@@ -55,42 +55,42 @@
    "box": "sub",
    "jp": "言えそうな雰囲気だったら[n]言ってもいいと思うんだけど[next]無理に言わなくてもいいと思う",
    "whole": "言えそうな雰囲気だったら、言ってもいいと思うんだけど、無理に言わなくてもいいと思う",
-   "en": ""
+   "en": "If the moment feels right, I think it's okay to tell her...[next]But I don't think you have to force it."
   },
   {
    "id": "s1_374_279",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_374_2a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は、誠の気持ち判ってるし……[next]桂さんを傷つけたくないのも……あるし",
-   "en": ""
+   "en": "I know how you feel, Makoto...[next]And part of me... doesn't want to hurt Katsura-san, either."
   },
   {
    "id": "s1_374_353",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_374_37b",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがないよ",
-   "en": ""
+   "en": "What can you do?"
   },
   {
    "id": "s1_374_3b1",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

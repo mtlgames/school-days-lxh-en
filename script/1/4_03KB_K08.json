@@ -5,48 +5,48 @@
    "speaker": "",
    "box": "sub",
    "jp": "だけど……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_630_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_630_5a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_630_7c",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_630_a0",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_630_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、やっぱり……",
-   "en": ""
+   "en": "I guess I really do..."
   },
   {
    "id": "s1_630_35b.0",
    "box": "choice",
    "jp": "言葉が好きなんだな",
-   "en": ""
+   "en": "I really do like you, Kotonoha"
   }
  ]
 }

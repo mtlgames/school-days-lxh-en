@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が遠慮するよ",
-   "en": ""
+   "en": "I'll sit this one out."
   },
   {
    "id": "s2_172_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ。　駄目だよ",
-   "en": ""
+   "en": "What? No, you can't!"
   },
   {
    "id": "s2_172_7e",
@@ -20,84 +20,84 @@
    "box": "sub",
    "jp": "いいって。[n]俺はいなくても大丈夫だけど、世界と黒田は必要だろ",
    "whole": "いいって。　俺はいなくても大丈夫だけど、世界と黒田は必要だろ",
-   "en": ""
+   "en": "It's fine. You can get by without me, but[n]we need you and Kuroda there, Sekai."
   },
   {
    "id": "s2_172_10d",
    "speaker": "世界",
    "box": "sub",
    "jp": "私だっていらないよ",
-   "en": ""
+   "en": "They don't need me either."
   },
   {
    "id": "s2_172_14b",
    "speaker": "誠",
    "box": "sub",
    "jp": "黒田が困ったときは、世界でないと助けられない",
-   "en": ""
+   "en": "If Kuroda gets in a bind, you're the[n]only one who can help her, Sekai."
   },
   {
    "id": "s2_172_1bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "そりゃ……誠は光とあんまり仲良くないかもしれないけど",
-   "en": ""
+   "en": "Well... I know you and Hikari might[n]not be all that close, Makoto, but..."
   },
   {
    "id": "s2_172_23d",
    "speaker": "誠",
    "box": "sub",
    "jp": "あんまりっていうか、すごく仲悪いけどな",
-   "en": ""
+   "en": "Not all that close? We get along terribly."
   },
   {
    "id": "s2_172_2a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "うー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_172_2cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "その代わり、結果だけ教えてくれよ",
-   "en": ""
+   "en": "Just let me know how it turns out, okay?"
   },
   {
    "id": "s2_172_323",
    "speaker": "世界",
    "box": "sub",
    "jp": "結果って",
-   "en": ""
+   "en": "How what turns out?"
   },
   {
    "id": "s2_172_34d",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介と黒田がうまくいったかどうか",
-   "en": ""
+   "en": "Whether things work out between Taisuke and Kuroda."
   },
   {
    "id": "s2_172_3a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_172_3cf",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の役目は、泰介が連れてくる[n]女子と泰介を引き離すことだからな",
-   "en": ""
+   "en": "Sekai, your job is to keep Taisuke away[n]from the girl he's bringing, got it?"
   },
   {
    "id": "s2_172_464",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Got it."
   }
  ]
 }

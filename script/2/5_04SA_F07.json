@@ -5,69 +5,69 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_167_22",
    "speaker": "光",
    "box": "sub",
    "jp": "何黙ってんのよぅって聞いてんのよぅ！",
-   "en": ""
+   "en": "I asked you why you're so quiet!"
   },
   {
    "id": "s2_167_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……逃げ遅れたいじめられっ子みたいだ",
-   "en": ""
+   "en": "Ugh... I feel like some kid who didn't[n]get away from the bullies in time."
   },
   {
    "id": "s2_167_ea",
    "speaker": "世界",
    "box": "sub",
    "jp": "まぁまぁ。　何かあったの？",
-   "en": ""
+   "en": "Easy, easy. Did something happen?"
   },
   {
    "id": "s2_167_138",
    "speaker": "誠",
    "box": "sub",
    "jp": "それが……うっ",
-   "en": ""
+   "en": "Well, see... Ugh."
   },
   {
    "id": "s2_167_16c",
    "speaker": "",
    "box": "sub",
    "jp": "とはいえ、泰介がナンパ成功したから黒田はいらない",
-   "en": ""
+   "en": "But if I tell her we don't need Kuroda[n]anymore now that Taisuke's picked up a girl..."
   },
   {
    "id": "s2_167_1e2",
    "speaker": "",
    "box": "sub",
    "jp": "なんて言ったら、俺が殺される",
-   "en": ""
+   "en": "she'll kill me."
   },
   {
    "id": "s2_167_230",
    "speaker": "",
    "box": "sub",
    "jp": "何せ、この計画は、俺が黒田に持ちかけたわけだしな…",
-   "en": ""
+   "en": "I mean, I was the one who came[n]to Kuroda with this whole idea..."
   },
   {
    "id": "s2_167_2aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのな……",
-   "en": ""
+   "en": "Uh, well..."
   },
   {
    "id": "s2_167_536.0",
    "box": "choice",
    "jp": "世界にだけ話す",
-   "en": ""
+   "en": "Tell just Sekai"
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_123_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_123_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ……って？",
-   "en": ""
+   "en": "What does she mean, \"that\"?"
   },
   {
    "id": "s1_123_78",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ、あれって……",
-   "en": ""
+   "en": "What's \"that\" supposed to mean...?"
   },
   {
    "id": "s1_123_bc",
@@ -34,27 +34,27 @@
    "box": "sub",
    "jp": "ったく……何怒ってんだよ[n]昼飯食ってるときは楽しそうにしてたのに",
    "whole": "ったく……何怒ってんだよ。　昼飯食ってるときは楽しそうにしてたのに",
-   "en": ""
+   "en": "Jeez... What's she so mad about? She[n]seemed to be having fun at lunch."
   },
   {
    "id": "s1_123_155",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……アレって、なんだ？",
-   "en": ""
+   "en": "Hmm... What's \"that\"?"
   },
   {
    "id": "s1_123_7ed.0",
    "box": "choice",
    "jp": "キスのこと？",
-   "en": "",
+   "en": "The kiss?",
    "dup": "s1_123_7ed"
   },
   {
    "id": "s1_123_7ed.1",
    "box": "choice",
    "jp": "言葉のこと？",
-   "en": "",
+   "en": "Kotonoha?",
    "dup": "s1_123_7ed"
   }
  ]

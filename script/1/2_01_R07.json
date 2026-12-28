@@ -5,20 +5,20 @@
    "speaker": "",
    "box": "sub",
    "jp": "昼休み……？",
-   "en": ""
+   "en": "Lunch break...?"
   },
   {
    "id": "s1_131_3e",
    "speaker": "",
    "box": "sub",
    "jp": "いや、昼は世界と話してたからだろ……",
-   "en": ""
+   "en": "Well, that's 'cause I was talking to Sekai at lunch..."
   },
   {
    "id": "s1_131_2a6.0",
    "box": "choice",
    "jp": "次は話すよ",
-   "en": ""
+   "en": "I'll talk to her next time."
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "確かめておくか",
-   "en": ""
+   "en": "Better check."
   },
   {
    "id": "s2_189_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと。　確か、駅前の金券ショップは……",
-   "en": ""
+   "en": "Let's see. If I remember right, the[n]discount ticket shop by the station is..."
   },
   {
    "id": "s2_189_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "アクアスクエアのプールチケットは、学生３２００円……",
-   "en": ""
+   "en": "Aqua Square pool tickets... 3,200 yen for students..."
   },
   {
    "id": "s2_189_12c",
    "speaker": "誠",
    "box": "sub",
    "jp": "足りない……",
-   "en": ""
+   "en": "I don't have enough..."
   },
   {
    "id": "s2_189_15c",
@@ -34,35 +34,35 @@
    "box": "sub",
    "jp": "電車賃や、向こうで飲み食いすることを考えたら[n]もっと足りない",
    "whole": "電車賃や、向こうで飲み食いすることを考えたら、もっと足りない",
-   "en": ""
+   "en": "And I'm even shorter if I count train[n]fare and food and drinks while I'm there."
   },
   {
    "id": "s2_189_1eb",
    "speaker": "誠",
    "box": "sub",
    "jp": "とはいえ、バイトしてない俺に余計な金はないし……",
-   "en": ""
+   "en": "But I don't have a part-time job,[n]so I've got no money to spare..."
   },
   {
    "id": "s2_189_263",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ。　当日は仮病で休もう",
-   "en": ""
+   "en": "*sigh* I'll just say I'm sick that day."
   },
   {
    "id": "s2_189_2af",
    "speaker": "誠",
    "box": "sub",
    "jp": "恥かくよりマシだよな",
-   "en": ""
+   "en": "Beats embarrassing myself, right?"
   },
   {
    "id": "s2_189_2ef",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

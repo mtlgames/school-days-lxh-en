@@ -5,20 +5,20 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_103_bd.0",
    "box": "choice",
    "jp": "電話をしてみよう",
-   "en": "",
+   "en": "I'll try calling her.",
    "dup": "s1_103_bd"
   },
   {
    "id": "s1_103_bd.1",
    "box": "choice",
    "jp": "明日話してみよう",
-   "en": "",
+   "en": "I'll try talking to[n]her tomorrow.",
    "dup": "s1_103_bd"
   }
  ]

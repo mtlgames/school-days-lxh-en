@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_120_3e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "クラスじゃ、あいつらつき合ってるんじゃないかって[n]言われてるんですよ",
-   "en": ""
+   "en": "People in our class are saying those two might be going out."
   },
   {
    "id": "s2_120_dd",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_120_f1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなこと、あるわけない",
-   "en": ""
+   "en": "There's no way that's true."
   },
   {
    "id": "s2_120_13b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あるわけないよ……",
-   "en": ""
+   "en": "There's just no way..."
   }
  ]
 }

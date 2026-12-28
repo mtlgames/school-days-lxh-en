@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "その服可愛いよ",
-   "en": ""
+   "en": "That outfit's cute."
   },
   {
    "id": "s1_769_44",
@@ -13,35 +13,35 @@
    "box": "sub",
    "jp": "もお～……思ってないくせに[n]そんなこと言ってぇ……",
    "whole": "もお～……思ってないくせに、そんなこと言ってぇ……",
-   "en": ""
+   "en": "Oh, come on... You don't even mean that..."
   },
   {
    "id": "s1_769_c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ホントだって……スゲー似合ってる",
-   "en": ""
+   "en": "I do... It looks great on you."
   },
   {
    "id": "s1_769_119",
    "speaker": "世界",
    "box": "sub",
    "jp": "……本当？",
-   "en": ""
+   "en": "...Really?"
   },
   {
    "id": "s1_769_147",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_769_167",
    "speaker": "世界",
    "box": "sub",
    "jp": "ふふ……ありがとっ",
-   "en": ""
+   "en": "Hehe... Thanks!"
   }
  ]
 }

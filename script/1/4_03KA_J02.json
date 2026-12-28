@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……すっかり遅くなったな",
-   "en": ""
+   "en": "Man... It's gotten pretty late."
   },
   {
    "id": "s1_472_60",
    "speaker": "刹那",
    "box": "sub",
    "jp": "お疲れ様",
-   "en": ""
+   "en": "Nice work today."
   },
   {
    "id": "s1_472_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦もな",
-   "en": ""
+   "en": "You too, Kiyoura."
   },
   {
    "id": "s1_472_b2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_472_d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "どっか寄って、何か食ってくか？",
-   "en": ""
+   "en": "Wanna stop somewhere and grab a bite?"
   },
   {
    "id": "s1_472_128",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ……うー……",
-   "en": ""
+   "en": "Huh...? Um..."
   },
   {
    "id": "s1_472_162",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_472_176",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_472_1a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪い。　用事できた",
-   "en": ""
+   "en": "Sorry. Something came up."
   },
   {
    "id": "s1_472_1e4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "別に悪くない。　まだ約束してないから",
-   "en": ""
+   "en": "Nothing to be sorry about. We hadn't made plans yet."
   },
   {
    "id": "s1_472_246",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういう言い方にも慣れたきた。　んじゃな",
-   "en": ""
+   "en": "I'm getting used to the way you say things. See ya."
   },
   {
    "id": "s1_472_246_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは。　そういう言い方にも慣れたきた。　んじゃな",
-   "en": ""
+   "en": "Ha ha. I'm getting used to the way you say things. See ya."
   },
   {
    "id": "s1_472_2b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "また明日",
-   "en": ""
+   "en": "See you tomorrow."
   }
  ]
 }

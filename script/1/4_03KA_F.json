@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……はぁ",
-   "en": ""
+   "en": "...Hah."
   },
   {
    "id": "s1_429_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほっぺに、キス……か",
-   "en": ""
+   "en": "A kiss on the cheek... huh?"
   },
   {
    "id": "s1_429_66",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s1_429_7c",
    "speaker": "誠",
    "box": "sub",
    "jp": "一応、返信しとくか",
-   "en": ""
+   "en": "Guess I should at least text her back."
   },
   {
    "id": "s1_429_b8",
    "speaker": "誠",
    "box": "log",
    "jp": "んー……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_429_4fa.0",
    "box": "choice",
    "jp": "おやすみ",
-   "en": "",
+   "en": "Good night",
    "dup": "s1_429_4fa"
   },
   {
    "id": "s1_429_4fa.1",
    "box": "choice",
    "jp": "もっと進展したい",
-   "en": "",
+   "en": "I want to take things further",
    "dup": "s1_429_4fa"
   }
  ]

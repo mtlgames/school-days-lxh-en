@@ -5,42 +5,42 @@
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界ーっ。　起きなさい。　朝よ",
-   "en": ""
+   "en": "Sekai! Wake up. It's morning."
   },
   {
    "id": "s2_731_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー……",
-   "en": ""
+   "en": "Mmm..."
   },
   {
    "id": "s2_731_94",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そろそろ起きないと、遅刻",
-   "en": ""
+   "en": "You're gonna be late if you don't get up soon."
   },
   {
    "id": "s2_731_e2",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん……具合悪いから、今日休む",
-   "en": ""
+   "en": "Mom... I don't feel good. I'm staying home today."
   },
   {
    "id": "s2_731_140",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ホントに、具合悪いの？",
-   "en": ""
+   "en": "Are you really sick?"
   },
   {
    "id": "s2_731_18a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_731_19e",
@@ -48,28 +48,28 @@
    "box": "sub",
    "jp": "あんた、せっちゃんが転校するときに[n]いじけて随分休んでるでしょ。[next]あれで、出席日数アブないって、先生に言われてるのよ？",
    "whole": "あんた、せっちゃんが転校するときにいじけて随分休んでるでしょ。　あれで、出席日数アブないって、先生に言われてるのよ？",
-   "en": ""
+   "en": "You missed a lot of school moping around[n]when Set-chan transferred, remember?[next]Your teacher told me you're close to missing[n]too many days because of that, you know?"
   },
   {
    "id": "s2_731_2b7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_731_2e1",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ちょっとぐらい具合悪くても、頑張っていきなさい",
-   "en": ""
+   "en": "Even if you feel a little sick, try[n]to tough it out and go to school."
   },
   {
    "id": "s2_731_35b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Okay."
   }
  ]
 }

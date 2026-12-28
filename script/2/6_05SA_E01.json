@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "私も、お金ない……",
-   "en": ""
+   "en": "I'm broke, too..."
   },
   {
    "id": "s2_716_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれ？バイト代入ったとか、前に言ってなかった？",
-   "en": ""
+   "en": "Huh? Didn't you tell me you got paid for your part-time job?"
   },
   {
    "id": "s2_716_c2",
@@ -20,56 +20,56 @@
    "box": "sub",
    "jp": "そんなの[n]冬物のコート買ったらなくなっちゃったってばー！",
    "whole": "そんなの、冬物のコート買ったらなくなっちゃったってばー！",
-   "en": ""
+   "en": "I spent it all on a winter coat, okay?!"
   },
   {
    "id": "s2_716_14b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ははは。　なるほど",
-   "en": ""
+   "en": "Hahaha. I see."
   },
   {
    "id": "s2_716_187",
    "speaker": "世界",
    "box": "sub",
    "jp": "あうー。　もう少し安いのにすれば良かった……[n]でも、あれはずっと欲しかったコートだったし……",
-   "en": ""
+   "en": "Ugh... I should've gotten a cheaper one...[n]But I'd wanted that coat forever..."
   },
   {
    "id": "s2_716_256",
    "speaker": "誠",
    "box": "sub",
    "jp": "どんなコート？",
-   "en": ""
+   "en": "What kind of coat is it?"
   },
   {
    "id": "s2_716_28a",
    "speaker": "世界",
    "box": "sub",
    "jp": "フェイクファーのすごい可愛いやつ！　学校に着てくるよ",
-   "en": ""
+   "en": "It's this really cute faux fur one! I'll wear it to school."
   },
   {
    "id": "s2_716_30c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そろそろそんな時期だよな……",
-   "en": ""
+   "en": "It's about that time of year, huh..."
   },
   {
    "id": "s2_716_35c",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　もうすぐ、冬だよ",
-   "en": ""
+   "en": "Yeah. It'll be winter soon."
   },
   {
    "id": "s2_716_3a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "寒いわけだ……",
-   "en": ""
+   "en": "No wonder it's cold..."
   }
  ]
 }

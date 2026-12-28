@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "判った。　聞くよ",
-   "en": ""
+   "en": "Okay. I'm listening."
   },
   {
    "id": "s1_98_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s1_98_6a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_98_7c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、お昼に言いかけたことはですね……",
-   "en": ""
+   "en": "What I started to tell you at lunch yesterday was..."
   },
   {
    "id": "s1_98_e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-Yes?"
   },
   {
    "id": "s1_98_10a",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "私も……西園寺さんみたく[n]伊藤くんのこと、名前で呼びたいなって",
    "whole": "私も……西園寺さんみたく、伊藤くんのこと、名前で呼びたいなって",
-   "en": ""
+   "en": "I'd like to... call you by your first name[n]too, Itou-kun, like Saionji-san does."
   },
   {
    "id": "s1_98_19f",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……名前？",
-   "en": ""
+   "en": "Huh... My first name?"
   },
   {
    "id": "s1_98_1cf",
@@ -56,28 +56,28 @@
    "box": "sub",
    "jp": "西園寺さんが、伊藤くんとすごく仲良さそうに[n]見えるのって、呼び方のせいかなって思ったら[next]私も西園寺さんみたいになれればって……",
    "whole": "西園寺さんが、伊藤くんとすごく仲良さそうに見えるのって、呼び方のせいかなって思ったら、私も西園寺さんみたいになれればって……",
-   "en": ""
+   "en": "I thought maybe you and Saionji-san seem so[n]close because of what she calls you, Itou-kun.[next]And then I thought I'd like to be like Saionji-san, too..."
   },
   {
    "id": "s1_98_2f4",
    "speaker": "誠",
    "box": "sub",
    "jp": "名前って、つまり……誠って？",
-   "en": ""
+   "en": "My first name, as in... Makoto?"
   },
   {
    "id": "s1_98_344",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　じゃ、俺も名前で呼んでいい？",
-   "en": ""
+   "en": "Sure. Then can I call you by your first name, too?"
   },
   {
    "id": "s1_98_3a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……いいんですか？",
-   "en": ""
+   "en": "Oh... Would you really?"
   },
   {
    "id": "s1_98_3ee",
@@ -85,56 +85,56 @@
    "box": "sub",
    "jp": "いいんですかって……ってことは[n]そう呼んだ方がいいよね",
    "whole": "いいんですかって……ってことは、そう呼んだ方がいいよね",
-   "en": ""
+   "en": "Would I...? I guess that means you'd like me to, huh?"
   },
   {
    "id": "s1_98_471",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_98_493",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、言葉って言うよ",
-   "en": ""
+   "en": "Then I'll call you Kotonoha."
   },
   {
    "id": "s1_98_4d3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も、誠くんって言います",
-   "en": ""
+   "en": "And I'll call you Makoto-kun."
   },
   {
    "id": "s1_98_51d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ちょっと照れくさいかな",
-   "en": ""
+   "en": "...It's a little embarrassing, I guess."
   },
   {
    "id": "s1_98_569",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It is."
   },
   {
    "id": "s1_98_569_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "そうですね。　うふふ",
-   "en": ""
+   "en": "It is. Hee hee."
   },
   {
    "id": "s1_98_5a1",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   }
  ]
 }

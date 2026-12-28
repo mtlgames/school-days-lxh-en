@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "昼、つまらなかった？",
-   "en": ""
+   "en": "Were you bored at lunch?"
   },
   {
    "id": "s1_81_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_81_76",
@@ -20,7 +20,7 @@
    "box": "sub",
    "jp": "あー……いや、ほら、世界とばっかり話してて[n]桂とあんまり話せなかったし",
    "whole": "あー……いや、ほら、世界とばっかり話してて、桂とあんまり話せなかったし",
-   "en": ""
+   "en": "Uh... well, I spent all lunch talking to[n]Sekai. I barely got to talk to you, Katsura."
   },
   {
    "id": "s1_81_119",
@@ -28,49 +28,49 @@
    "box": "sub",
    "jp": "い、いえ。　気にしないで下さい[n]そんなことないですから……",
    "whole": "い、いえ。　気にしないで下さい。　そんなことないですから……",
-   "en": ""
+   "en": "N-no. Please don't worry about it. I wasn't bored at all..."
   },
   {
    "id": "s1_81_1a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、そういう顔してなかったよ",
-   "en": ""
+   "en": "But you didn't look like you were having fun."
   },
   {
    "id": "s1_81_1fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あれは、伊藤くんが……",
-   "en": ""
+   "en": "That was because you... Itou-kun..."
   },
   {
    "id": "s1_81_242",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s1_81_262",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ち、違うんですよ。　話がどうってことじゃなくて……[next]い、いえ。　その……",
-   "en": ""
+   "en": "N-no, you've got it wrong. It wasn't[n]the conversation that bothered me...[next]N-no, I mean..."
   },
   {
    "id": "s1_81_31c",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_81_338",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

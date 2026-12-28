@@ -5,7 +5,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい。　うちの家族、騒がしかったですよね",
-   "en": ""
+   "en": "I'm sorry. My family was awfully loud, wasn't it?"
   },
   {
    "id": "s1_423_8a",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "いや、そんなことないよ[next]ほら、前も言ったけど、うちは母子家庭だから[next]ああいうのなんか嬉しい",
    "whole": "いや、そんなことないよ。　ほら、前も言ったけど、うちは母子家庭だから、ああいうのなんか嬉しい",
-   "en": ""
+   "en": "No, not at all.[next]See, like I told you before, it's just me and my mom at home.[next]So being around that kind of thing makes me kinda happy."
   },
   {
    "id": "s1_423_17c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_423_1ae",
@@ -28,7 +28,7 @@
    "box": "sub",
    "jp": "にぎやかで、家族のあったかさみたいな……[next]そういうのが、伝わってきて[next]言葉は、こういう暖かさの中で過ごしてきたんだなぁって",
    "whole": "にぎやかで、家族のあったかさみたいな……そういうのが、伝わってきて、言葉は、こういう暖かさの中で過ごしてきたんだなぁって",
-   "en": ""
+   "en": "It's so lively, and there's this warmth you get from a family...[next]I could really feel it.[next]And I thought, so this is the kind of[n]warmth you grew up with, Kotonoha."
   },
   {
    "id": "s1_423_2dc",
@@ -36,41 +36,41 @@
    "box": "sub",
    "jp": "うちは、両親とも仕事が忙しいから[next]集まれるときはめいっぱい[n]ああやって楽しくしようって……お父さんが",
    "whole": "うちは、両親とも仕事が忙しいから、集まれるときはめいっぱいああやって楽しくしようって……お父さんが",
-   "en": ""
+   "en": "Both my parents are so busy with work.[next]So when we can all get together, we try to have[n]as much fun as we can... That was Dad's idea."
   },
   {
    "id": "s1_423_3cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　すごいんだな。　言葉のお父さんって",
-   "en": ""
+   "en": "Oh, I see. Your dad's pretty amazing, Kotonoha."
   },
   {
    "id": "s1_423_43d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね……",
-   "en": ""
+   "en": "I suppose he is..."
   },
   {
    "id": "s1_423_473",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま。　残念なのは……",
-   "en": ""
+   "en": "Well, the one thing I'm sorry about is..."
   },
   {
    "id": "s1_423_7b8.0",
    "box": "choice",
    "jp": "キスできなかった",
-   "en": "",
+   "en": "We didn't get to kiss.",
    "dup": "s1_423_7b8"
   },
   {
    "id": "s1_423_7b8.1",
    "box": "choice",
    "jp": "心ちゃんが邪魔",
-   "en": "",
+   "en": "Kokoro-chan got in the way.",
    "dup": "s1_423_7b8"
   }
  ]

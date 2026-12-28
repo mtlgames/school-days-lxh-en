@@ -21,49 +21,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……やっぱいい",
-   "en": ""
+   "en": "...Never mind."
   },
   {
    "id": "s2_73_77",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ。　それー",
-   "en": ""
+   "en": "What's that supposed to mean?"
   },
   {
    "id": "s2_73_ad",
    "speaker": "誠",
    "box": "sub",
    "jp": "好意だけありがたくいただいておくってことだよ",
-   "en": ""
+   "en": "I'm saying I appreciate the offer, but I'll pass."
   },
   {
    "id": "s2_73_11d",
    "speaker": "世界",
    "box": "sub",
    "jp": "それじゃ、誠が元気にならないでしょー",
-   "en": ""
+   "en": "But that's not gonna cheer you up, Makoto!"
   },
   {
    "id": "s2_73_17f",
    "speaker": "誠",
    "box": "sub",
    "jp": "元気元気ってうるさいんだよ。　何だよ、元気って、[n]エロいことでもいいのか。　おいっ",
-   "en": ""
+   "en": "Enough with the \"cheer up\" already! What if[n]it takes something dirty to cheer me up, huh?"
   },
   {
    "id": "s2_73_238",
    "speaker": "世界",
    "box": "sub",
    "jp": "エロいことしたいんだ",
-   "en": ""
+   "en": "So you wanna do something dirty."
   },
   {
    "id": "s2_73_27a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いやっ",
-   "en": ""
+   "en": "Uh... no!"
   },
   {
    "id": "s2_73_2aa",
@@ -71,62 +71,62 @@
    "box": "sub",
    "jp": "そうだよね。[n]桂さんそういうこと苦手そうだしねえ",
    "whole": "そうだよね。　桂さんそういうこと苦手そうだしねえ",
-   "en": ""
+   "en": "Makes sense. Katsura-san doesn't[n]seem too comfortable with that stuff."
   },
   {
    "id": "s2_73_323",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、今のは失言っ。　マズかった。　ごめんっ",
-   "en": ""
+   "en": "I-I shouldn't have said that! That was bad. Sorry!"
   },
   {
    "id": "s2_73_38f",
    "speaker": "世界",
    "box": "sub",
    "jp": "むふふー",
-   "en": ""
+   "en": "Heh heh heh."
   },
   {
    "id": "s2_73_3b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_73_3e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_73_3ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_73_41f",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、エロいことでもいいから、話してみ？",
-   "en": ""
+   "en": "Well, go on, tell me. Even if it is something dirty."
   },
   {
    "id": "s2_73_489",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_73_6d4.0",
    "box": "choice",
    "jp": "じゃあ、触りたい……",
-   "en": ""
+   "en": "Then I wanna touch you..."
   }
  ]
 }

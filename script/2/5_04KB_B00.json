@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺がいるよ",
-   "en": ""
+   "en": "You've got me."
   },
   {
    "id": "s2_62_54",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_62_7a",
@@ -20,28 +20,28 @@
    "box": "sub",
    "jp": "俺がそばについてる。[n]清浦と約束したんだ。　世界を支えるって",
    "whole": "俺がそばについてる。　清浦と約束したんだ。　世界を支えるって",
-   "en": ""
+   "en": "I'll be right here with you. I promised[n]Kiyoura I'd be there for you, Sekai."
   },
   {
    "id": "s2_62_109",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那と……",
-   "en": ""
+   "en": "You promised Setsuna..."
   },
   {
    "id": "s2_62_137",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が落ち込んでると、清浦も悲しむだろ",
-   "en": ""
+   "en": "It'd make Kiyoura sad to see you so down, Sekai."
   },
   {
    "id": "s2_62_19b",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……そうだね……",
-   "en": ""
+   "en": "Yeah... You're right..."
   }
  ]
 }

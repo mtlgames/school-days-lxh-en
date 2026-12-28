@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_409_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よう。　一昨日はずる休みで、今日は遅刻かぁ？",
-   "en": ""
+   "en": "Hey. You played hooky the day before[n]yesterday, and now you're late?"
   },
   {
    "id": "s2_409_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっせ…",
-   "en": ""
+   "en": "Shut up..."
   },
   {
    "id": "s2_409_aa_log",
    "speaker": "誠",
    "box": "log",
    "jp": "うっせ…ふぁ",
-   "en": ""
+   "en": "Shut up... Hwaa..."
   },
   {
    "id": "s2_409_d6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何だよ。　夜更かしして、何やってんだぁ……もしかして",
-   "en": ""
+   "en": "Hey, what were you doing up so late...? Wait, don't tell me..."
   },
   {
    "id": "s2_409_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだよ",
-   "en": ""
+   "en": "Wh-what?"
   },
   {
    "id": "s2_409_188",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いいビデオが手に入ったんだろ？　俺にも貸せ",
-   "en": ""
+   "en": "You got your hands on a good[n]video, didn't you? Let me borrow it."
   },
   {
    "id": "s2_409_1f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ばーか",
-   "en": ""
+   "en": "Idiot."
   },
   {
    "id": "s2_409_21a",
@@ -62,14 +62,14 @@
    "box": "sub",
    "jp": "なっ、何だよ！　お前のほうが、ばーか！[n]ばーかばーかっ！！",
    "whole": "なっ、何だよ！　お前のほうが、ばーか！　ばーかばーかっ！！",
-   "en": ""
+   "en": "Wh-what?! You're the idiot! Idiot! Idiot!"
   },
   {
    "id": "s2_409_2a7",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい。　ふぁぁ……眠っ",
-   "en": ""
+   "en": "Yeah, yeah. Hwaaa... I'm so sleepy."
   }
  ]
 }

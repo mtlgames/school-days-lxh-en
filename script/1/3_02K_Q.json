@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ただいまー",
-   "en": ""
+   "en": "I'm home!"
   },
   {
    "id": "s1_282_3e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "おかえりー[next]……あら？",
-   "en": ""
+   "en": "Welcome home![next]...Oh?"
   },
   {
    "id": "s1_282_98",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ。　コレは、同じクラスの”友達”の伊藤ってヤツ",
-   "en": ""
+   "en": "Oh. This is a guy named Itou. He's a \"friend\" from my class."
   },
   {
    "id": "s1_282_112",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと、伊藤誠です",
-   "en": ""
+   "en": "Um, I'm Makoto Itou."
   },
   {
    "id": "s1_282_14e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "伊藤…誠？",
-   "en": ""
+   "en": "Makoto... Itou?"
   },
   {
    "id": "s1_282_180",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい。　伊藤誠ですけど",
-   "en": ""
+   "en": "Yes, I'm Makoto Itou."
   },
   {
    "id": "s1_282_1c4",
@@ -48,14 +48,14 @@
    "box": "sub",
    "jp": "あー！　はいはいっ。　”誠くん”ね[next]よろしくね。　誠くん",
    "whole": "あー！　はいはいっ。　”誠くん”ね。　よろしくね。　誠くん",
-   "en": ""
+   "en": "Oh! Right, right! You're \"Makoto-kun\"![next]Nice to meet you, Makoto-kun."
   },
   {
    "id": "s1_282_266",
    "speaker": "誠",
    "box": "sub",
    "jp": "…どうも",
-   "en": ""
+   "en": "...Likewise."
   }
  ]
 }

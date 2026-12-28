@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ただいまー",
-   "en": ""
+   "en": "I'm home!"
   },
   {
    "id": "s2_83_3e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "おかえりー",
-   "en": ""
+   "en": "Welcome home!"
   },
   {
    "id": "s2_83_70",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん、今日早いね",
-   "en": ""
+   "en": "You're home early today, Mom."
   },
   {
    "id": "s2_83_b2",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "うまく、バイトの男の子に押しつけて帰ってきちゃった",
-   "en": ""
+   "en": "I managed to pawn my work off on one of the[n]guys who work part-time and come home early."
   },
   {
    "id": "s2_83_134",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことやってると、また誤解されるよー",
-   "en": ""
+   "en": "Keep that up and they'll get the wrong idea again."
   },
   {
    "id": "s2_83_19e",
@@ -41,98 +41,98 @@
    "box": "sub",
    "jp": "いいじゃない。[n]若い男の子にちやほやされるのって、楽しいの",
    "whole": "いいじゃない。　若い男の子にちやほやされるのって、楽しいの",
-   "en": ""
+   "en": "So what? It's fun having young guys fuss over me."
   },
   {
    "id": "s2_83_22f",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は、自分と同じぐらいの歳の[n]義父さんなんて、欲しくないの",
-   "en": ""
+   "en": "I don't want a stepdad my own age."
   },
   {
    "id": "s2_83_2ba",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "そう？　もっと年下になるかもよ？",
-   "en": ""
+   "en": "Oh? He might be even younger."
   },
   {
    "id": "s2_83_318",
    "speaker": "世界",
    "box": "sub",
    "jp": "やめてよー",
-   "en": ""
+   "en": "Oh, cut it out!"
   },
   {
    "id": "s2_83_346",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s2_83_36c",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_83_38e",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "元気出たみたいね",
-   "en": ""
+   "en": "You seem to be feeling better."
   },
   {
    "id": "s2_83_3cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……そうかな？",
-   "en": ""
+   "en": "Huh... You think so?"
   },
   {
    "id": "s2_83_40a",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "家出るまで、死人みたいな顔してたのよ。　判ってる？",
-   "en": ""
+   "en": "You looked half dead right up until[n]you left the house. Did you know that?"
   },
   {
    "id": "s2_83_48c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことないと思うけど……",
-   "en": ""
+   "en": "I don't think I looked that bad..."
   },
   {
    "id": "s2_83_4de",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "今日、迎えに来てくれた子のおかげ？",
-   "en": ""
+   "en": "Is it thanks to one of those boys who came to get you today?"
   },
   {
    "id": "s2_83_540",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだ。　そんなんじゃないったら",
-   "en": ""
+   "en": "Oh, come on. I told you, it's nothing like that."
   },
   {
    "id": "s2_83_596",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "教えなさいよ。　どっちの男の子？　髪あげてる子？",
-   "en": ""
+   "en": "Come on, tell me. Which boy was it? The one with his hair up?"
   },
   {
    "id": "s2_83_614",
    "speaker": "世界",
    "box": "sub",
    "jp": "澤永なわけない",
-   "en": ""
+   "en": "No way it'd be Sawanaga."
   },
   {
    "id": "s2_83_64a",
@@ -140,28 +140,28 @@
    "box": "sub",
    "jp": "髪あげてる子が、澤永くんっていうんだ。[n]じゃ、もう片方は？",
    "whole": "髪あげてる子が、澤永くんっていうんだ。　じゃ、もう片方は？",
-   "en": ""
+   "en": "So the one with his hair up is[n]Sawanaga-kun. What about the other one?"
   },
   {
    "id": "s2_83_6db",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_83_6f9",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あっ。　あれが、例の誠くんかぁ！　へー",
-   "en": ""
+   "en": "Oh! So that's the famous Makoto-kun! Well, well!"
   },
   {
    "id": "s2_83_763",
    "speaker": "世界",
    "box": "sub",
    "jp": "あーっ。　もうっ！　嘘っ！　今の嘘だからっ！",
-   "en": ""
+   "en": "Ah! Oh, geez! I lied! I made that up!"
   },
   {
    "id": "s2_83_7d5",
@@ -169,84 +169,84 @@
    "box": "sub",
    "jp": "隠さない隠さない。　そっか……あの子が誠くんね。[n]…結構イイんじゃない？",
    "whole": "隠さない隠さない。　そっか……あの子が誠くんね。　…結構イイんじゃない？",
-   "en": ""
+   "en": "No more secrets now. So... that's[n]Makoto-kun. ...He's pretty cute, isn't he?"
   },
   {
    "id": "s2_83_882",
    "speaker": "世界",
    "box": "sub",
    "jp": "…知らない",
-   "en": ""
+   "en": "...I don't know."
   },
   {
    "id": "s2_83_8b0",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "せっちゃんの転校が決まってから、ずっと抜け殻みたい[n]だったんだもん……お母さん心配してたのよ",
-   "en": ""
+   "en": "You've been like a ghost since we found out[n]Set-chan was transferring... I was worried."
   },
   {
    "id": "s2_83_983",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_83_9ad",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "だから、今度誠くんを家に連れてきなさい",
-   "en": ""
+   "en": "So bring Makoto-kun home with you sometime."
   },
   {
    "id": "s2_83_a17",
    "speaker": "世界",
    "box": "sub",
    "jp": "それ、全然文章つながってない！",
-   "en": ""
+   "en": "How did you get from that to this?!"
   },
   {
    "id": "s2_83_a6d",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "いいじゃない。　紹介しなさいよ",
-   "en": ""
+   "en": "Oh, come on. Introduce me to him."
   },
   {
    "id": "s2_83_ac7",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだ！",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s2_83_aed",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "誠くんとは、どこまで進んでるの？　キスはした？",
-   "en": ""
+   "en": "How far have you gotten with Makoto-kun? Have you kissed?"
   },
   {
    "id": "s2_83_b67",
    "speaker": "世界",
    "box": "sub",
    "jp": "何にもしてませんっ！",
-   "en": ""
+   "en": "We haven't done anything!"
   },
   {
    "id": "s2_83_ba9",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "母の目はごまかせませんことですよ……[n]なむなむ……見える。　世界が誠くんとキスをしてる姿が",
-   "en": ""
+   "en": "You can't fool your mother... Ommm...[n]I see it! Sekai kissing Makoto-kun!"
   },
   {
    "id": "s2_83_c78",
    "speaker": "世界",
    "box": "sub",
    "jp": "えー……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_83_ca2",
@@ -254,35 +254,35 @@
    "box": "sub",
    "jp": "しかも、誠くんが嫌がるのに、世界が無理矢理ですっ！[n]ああっ。　なんて酷い子でしょう。[next]お母さんそんな子に育てた覚えは……",
    "whole": "しかも、誠くんが嫌がるのに、世界が無理矢理ですっ！　ああっ。　なんて酷い子でしょう。　お母さんそんな子に育てた覚えは……",
-   "en": ""
+   "en": "And Makoto-kun doesn't want to, but[n]Sekai's forcing him! Oh, what a terrible girl![next]I don't remember raising you to be so..."
   },
   {
    "id": "s2_83_dc1",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理矢理じゃないもんっ！",
-   "en": ""
+   "en": "I didn't force him!"
   },
   {
    "id": "s2_83_e0b",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ほら、キスはしてるでしょ",
-   "en": ""
+   "en": "See? You did kiss him."
   },
   {
    "id": "s2_83_e59",
    "speaker": "世界",
    "box": "sub",
    "jp": "……お母さん、嫌い",
-   "en": ""
+   "en": "...I hate you, Mom."
   },
   {
    "id": "s2_83_e59_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あぅぅ……お母さん、嫌い",
-   "en": ""
+   "en": "Ugh... I hate you, Mom."
   },
   {
    "id": "s2_83_e9d",
@@ -290,98 +290,98 @@
    "box": "sub",
    "jp": "いいわよぉ。　いくらでも嫌って。[n]そして、誠くんといちゃいちゃしてなさい",
    "whole": "いいわよぉ。　いくらでも嫌って。　そして、誠くんといちゃいちゃしてなさい",
-   "en": ""
+   "en": "That's fine. Hate me all you want. Go[n]get all lovey-dovey with Makoto-kun."
   },
   {
    "id": "s2_83_f4a",
    "speaker": "世界",
    "box": "sub",
    "jp": "しない",
-   "en": ""
+   "en": "I won't."
   },
   {
    "id": "s2_83_f70",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "その分、お母さんは若い男の子と[n]いちゃいちゃするからっ",
-   "en": ""
+   "en": "Then I'll do enough flirting with young guys for both of us!"
   },
   {
    "id": "s2_83_ff7",
    "speaker": "世界",
    "box": "sub",
    "jp": "しないでよ",
-   "en": ""
+   "en": "Please don't."
   },
   {
    "id": "s2_83_1025",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "ケチねえ",
-   "en": ""
+   "en": "You're no fun."
   },
   {
    "id": "s2_83_1053",
    "speaker": "世界",
    "box": "sub",
    "jp": "もぉ……お母さんと話してると、調子狂う",
-   "en": ""
+   "en": "Geez... Talking to you always throws me off, Mom."
   },
   {
    "id": "s2_83_10b9",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "おほほ。　光栄ですわ",
-   "en": ""
+   "en": "Oh ho ho! I'm honored."
   },
   {
    "id": "s2_83_10ff",
    "speaker": "世界",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s2_83_1117",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "恋のため息ね",
-   "en": ""
+   "en": "That's the sigh of a girl in love."
   },
   {
    "id": "s2_83_114d",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ねえ、お母さん",
-   "en": ""
+   "en": "...Hey, Mom?"
   },
   {
    "id": "s2_83_118b",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_83_11b1",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も……お母さんの子供だから、[n]男の子に騙されて捨てられちゃうのかな……",
-   "en": ""
+   "en": "I'm your daughter, so... do you think some[n]guy's gonna fool me and dump me, too?"
   },
   {
    "id": "s2_83_1258",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "お母さんは、捨てられてないのっ！",
-   "en": ""
+   "en": "I didn't get dumped!"
   },
   {
    "id": "s2_83_12b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "捨てられたんだよ",
-   "en": ""
+   "en": "Yes, you did."
   },
   {
    "id": "s2_83_12f0",
@@ -389,42 +389,42 @@
    "box": "sub",
    "jp": "違うっ！　お母さんが捨てたのっ！[n]あんな甲斐性なしっ！",
    "whole": "違うっ！　お母さんが捨てたのっ！　あんな甲斐性なしっ！",
-   "en": ""
+   "en": "No! I dumped him! That good-for-nothing!"
   },
   {
    "id": "s2_83_1379",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうでもいいよ。　そんなの……",
-   "en": ""
+   "en": "Who cares about that, anyway..."
   },
   {
    "id": "s2_83_13cf",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "あーもうっ！　あんなやつのこと思い出したら、腹立って[n]きたっ！　世界っ！　ハンバーグ焼くけど食べるっ？",
-   "en": ""
+   "en": "Ugh! Just thinking about him makes me mad![n]Sekai! I'm making hamburger steaks. Want one?"
   },
   {
    "id": "s2_83_14b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "お母さん、それ腹立ったんじゃなくて[n]空いたんだと思うよ",
-   "en": ""
+   "en": "Mom, I think you're just hungry, not angry."
   },
   {
    "id": "s2_83_1539",
    "speaker": "世界の母",
    "box": "sub",
    "jp": "どっちでもいいの！　食べなさいっ",
-   "en": ""
+   "en": "Whatever! You're having one!"
   },
   {
    "id": "s2_83_1597",
    "speaker": "世界",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yeah, yeah."
   }
  ]
 }

@@ -5,105 +5,105 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……遅いですね",
-   "en": ""
+   "en": "Makoto-kun's... late, isn't he?"
   },
   {
    "id": "s2_199_52",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_199_7c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ったく。　アイツ、何やってんだぁ？",
-   "en": ""
+   "en": "Jeez, what's that guy doing?"
   },
   {
    "id": "s2_199_da",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんっ！　ちょっと、出発に手間取っちゃって",
-   "en": ""
+   "en": "Sorry! Took me a little while to get out the door."
   },
   {
    "id": "s2_199_14a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "遅いっ……って、お前……？",
-   "en": ""
+   "en": "You're late! ...Wait, is that...?"
   },
   {
    "id": "s2_199_198",
    "speaker": "止",
    "box": "sub",
    "jp": "こんにちわ！",
-   "en": ""
+   "en": "Hi!"
   },
   {
    "id": "s2_199_1c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ごめん。　妹がどうしてもついてくるって……[next]あ、こいつのチケットは[n]うちの親から貰ってるんで大丈夫だから",
-   "en": ""
+   "en": "...Sorry. My little sister insisted on coming along...[next]Oh, my folks gave me a ticket for her, so we're good."
   },
   {
    "id": "s2_199_2c5",
    "speaker": "光",
    "box": "sub",
    "jp": "……娘？",
-   "en": ""
+   "en": "...Your daughter?"
   },
   {
    "id": "s2_199_2ed",
    "speaker": "誠",
    "box": "sub",
    "jp": "あほかっ！　妹だっ！",
-   "en": ""
+   "en": "Are you nuts?! She's my little sister!"
   },
   {
    "id": "s2_199_32d",
    "speaker": "止",
    "box": "sub",
    "jp": "いたるですっ！",
-   "en": ""
+   "en": "I'm Itaru!"
   },
   {
    "id": "s2_199_361",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うわぁ。　可愛いっ",
-   "en": ""
+   "en": "Aww, she's so cute!"
   },
   {
    "id": "s2_199_39f",
    "speaker": "世界",
    "box": "sub",
    "jp": "いたるちゃん。　こんにちわ",
-   "en": ""
+   "en": "Hi, Itaru-chan."
   },
   {
    "id": "s2_199_3ed",
    "speaker": "止",
    "box": "sub",
    "jp": "こんにちわぁ！",
-   "en": ""
+   "en": "Hiii!"
   },
   {
    "id": "s2_199_421",
    "speaker": "言葉",
    "box": "sub",
    "jp": "よろしくね。　いたるちゃん",
-   "en": ""
+   "en": "Nice to meet you, Itaru-chan."
   },
   {
    "id": "s2_199_46f",
    "speaker": "止",
    "box": "sub",
    "jp": "えへへぇ",
-   "en": ""
+   "en": "Hee hee!"
   },
   {
    "id": "s2_199_497",
@@ -111,56 +111,56 @@
    "box": "sub",
    "jp": "……誕生日プレゼント買う金無いから[n]諦めてくれって言ったんだけど[next]母さんが水着を引っ張り出すときに[n]止にプールのこと教えちゃって",
    "whole": "……誕生日プレゼント買う金無いから諦めてくれって言ったんだけど、母さんが水着を引っ張り出すときに、止にプールのこと教えちゃって",
-   "en": ""
+   "en": "...I told her I couldn't afford a birthday[n]present for her, so she'd have to go without...[next]But when Mom dug out my swimsuit,[n]she told Itaru about the pool."
   },
   {
    "id": "s2_199_5bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、ついて来たんですか",
-   "en": ""
+   "en": "So that's why she came along?"
   },
   {
    "id": "s2_199_60b",
    "speaker": "誠",
    "box": "sub",
    "jp": "誕生日プレゼントの代わりだと",
-   "en": ""
+   "en": "She said this could be her birthday present."
   },
   {
    "id": "s2_199_65b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　それじゃ、しっかり[n]いい思い出プレゼントしてあげなくちゃ",
-   "en": ""
+   "en": "Ha ha ha! Then you'd better give her[n]some great memories for her birthday."
   },
   {
    "id": "s2_199_6f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるよ",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_199_726",
    "speaker": "光",
    "box": "sub",
    "jp": "ねえ、伊藤",
-   "en": ""
+   "en": "Hey, Itou."
   },
   {
    "id": "s2_199_752",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_199_776",
    "speaker": "光",
    "box": "sub",
    "jp": "止ちゃん、一人で子供プールのほうに[n]走っていったけど……いいの？",
-   "en": ""
+   "en": "Itaru-chan just ran off to the kiddie[n]pool all by herself... Is that okay?"
   },
   {
    "id": "s2_199_80b",
@@ -168,35 +168,35 @@
    "box": "sub",
    "jp": "おっ。　そうか。[n]んじゃ、俺は、子供プールに行ってくる",
    "whole": "おっ。　そうか。　んじゃ、俺は、子供プールに行ってくる",
-   "en": ""
+   "en": "Oh, she did? Guess I'll head over to the kiddie pool, then."
   },
   {
    "id": "s2_199_88e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_199_8b0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、俺らはウォータースライダー行かないか？",
-   "en": ""
+   "en": "So, how about the rest of us hit the water slide?"
   },
   {
    "id": "s2_199_922",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいですね。　ウォータースライダー、大好きです",
-   "en": ""
+   "en": "That sounds great. I love water slides."
   },
   {
    "id": "s2_199_998",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よーしっ！　そうしよう！",
-   "en": ""
+   "en": "All right! Let's do it!"
   },
   {
    "id": "s2_199_9e2",

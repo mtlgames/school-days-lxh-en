@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "これって、どんな映画なんですか？",
-   "en": ""
+   "en": "What kind of movie is this?"
   },
   {
    "id": "s1_158_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　恋愛映画らしいけど",
-   "en": ""
+   "en": "Oh. I hear it's a romance."
   },
   {
    "id": "s1_158_b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_158_d8",
@@ -27,119 +27,119 @@
    "box": "sub",
    "jp": "えーとね。　幼なじみのクリスに[n]ルームメイトのアメリアを紹介して貰ったピーター[next]ピーターは、アメリアとつきあい始め[n]３人の楽しい学園生活が始まる……",
    "whole": "えーとね。　幼なじみのクリスにルームメイトのアメリアを紹介して貰ったピーター。　ピーターは、アメリアとつきあい始め、３人の楽しい学園生活が始まる……",
-   "en": ""
+   "en": "Let's see. Peter's childhood friend Chris[n]introduces him to her roommate, Amelia.[next]Peter and Amelia start dating, and the three[n]of them have a great time at school together..."
   },
   {
    "id": "s1_158_228",
    "speaker": "言葉",
    "box": "sub",
    "jp": "なんだか、私たちみたいですよね",
-   "en": ""
+   "en": "It's a little like us, isn't it?"
   },
   {
    "id": "s1_158_27e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_158_2a2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "クリスが西園寺さんで、アメリアが私",
-   "en": ""
+   "en": "Chris is Saionji-san, and I'm Amelia."
   },
   {
    "id": "s1_158_300",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、ピーターが俺なのかな",
-   "en": ""
+   "en": "So I guess that makes me Peter?"
   },
   {
    "id": "s1_158_34c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうかも",
-   "en": ""
+   "en": "Maybe."
   },
   {
    "id": "s1_158_376",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、世界と幼なじみじゃないけど……[n]まあ、人物関係は似てるかな",
-   "en": ""
+   "en": "Sekai and I didn't grow up together... but[n]I guess we do have a similar thing going."
   },
   {
    "id": "s1_158_407",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そっくりですよ",
-   "en": ""
+   "en": "It's just like us."
   },
   {
    "id": "s1_158_43d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s1_158_469",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ほら、心なしかピーターって、誠くんに似てるかも",
-   "en": ""
+   "en": "Look, maybe it's just me, but Peter[n]even looks a little like you, Makoto-kun."
   },
   {
    "id": "s1_158_4df",
    "speaker": "誠",
    "box": "sub",
    "jp": "アメリアだって……いや",
-   "en": ""
+   "en": "Amelia, too... No, wait."
   },
   {
    "id": "s1_158_523",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_158_549",
    "speaker": "誠",
    "box": "sub",
    "jp": "アメリアより、言葉のほうが綺麗かな",
-   "en": ""
+   "en": "I think you're prettier than Amelia, Kotonoha."
   },
   {
    "id": "s1_158_5a5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_158_5cf",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや……",
-   "en": ""
+   "en": "I-I mean..."
   },
   {
    "id": "s1_158_5ff",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_158_611",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいムードで暗がりに二人、自然と手を握りあって……",
-   "en": ""
+   "en": "Just the two of you in the dark, the mood just[n]right, and your hands naturally find each other..."
   },
   {
    "id": "s1_158_68f",
@@ -147,91 +147,91 @@
    "box": "sub",
    "jp": "ああ。　二人の視線は銀幕ではなくお互いを見つめ合い[next]そしてっ……[next]ムチュー！",
    "whole": "ああ。　二人の視線は銀幕ではなくお互いを見つめ合い、そしてっ……ムチュー！",
-   "en": ""
+   "en": "Ah, now you're gazing into each other's[n]eyes instead of watching the silver screen.[next]And then...[next]MWAAAH!"
   },
   {
    "id": "s1_158_763",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_158_775",
    "speaker": "誠",
    "box": "log",
    "jp": "？",
-   "en": ""
+   "en": "?"
   },
   {
    "id": "s1_158_785",
    "speaker": "アメリア",
    "box": "log",
    "jp": "どうして！？",
-   "en": ""
+   "en": "Why?!"
   },
   {
    "id": "s1_158_7a5",
    "speaker": "クリス",
    "box": "log",
    "jp": "知らなかったの？　私が、ピーターとつきあってるって",
-   "en": ""
+   "en": "Didn't you know? Peter and I are dating."
   },
   {
    "id": "s1_158_7e9",
    "speaker": "アメリア",
    "box": "log",
    "jp": "そんな！？　じゃあ、どうして私に紹介なんて……",
-   "en": ""
+   "en": "What?! Then why did you introduce me to him...?"
   },
   {
    "id": "s1_158_82b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "なんだか、私たちみたいですよね",
-   "en": ""
+   "en": "It's a little like us, isn't it?"
   },
   {
    "id": "s1_158_881",
    "speaker": "誠",
    "box": "sub",
    "jp": "ち、違う。　俺は……世界とつき合ってなんてないし……[n]全然違うって……",
-   "en": ""
+   "en": "N-No, it isn't. I'm... I'm not dating Sekai[n]or anything... It's totally different..."
   },
   {
    "id": "s1_158_922",
    "speaker": "クリス",
    "box": "log",
    "jp": "うふふ。　さようなら。　私たち、卒業しても友達でいましょうね",
-   "en": ""
+   "en": "Hehe. Goodbye. Let's stay friends after graduation, too."
   },
   {
    "id": "s1_158_970",
    "speaker": "アメリア",
    "box": "log",
    "jp": "クリス！",
-   "en": ""
+   "en": "Chris!"
   },
   {
    "id": "s1_158_98c",
    "speaker": "クリス",
    "box": "log",
    "jp": "ごめんなさい。　ピーターが待っているから、行くわね",
-   "en": ""
+   "en": "I'm sorry. Peter's waiting for me, so I have to go."
   },
   {
    "id": "s1_158_9d0",
    "speaker": "アメリア",
    "box": "log",
    "jp": "クリスーッ！！　ピーターァーッッ！！",
-   "en": ""
+   "en": "Chriiis!! Peteeer!!"
   },
   {
    "id": "s1_158_a08",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

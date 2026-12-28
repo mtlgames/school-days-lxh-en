@@ -21,70 +21,70 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ねぇ、誠？",
-   "en": ""
+   "en": "Hey, Makoto?"
   },
   {
    "id": "s2_176_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_176_b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠はお昼、空く？",
-   "en": ""
+   "en": "Are you free at lunch, Makoto?"
   },
   {
    "id": "s2_176_ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "何で？　昼飯一緒に食う？",
-   "en": ""
+   "en": "Why? Wanna grab lunch together?"
   },
   {
    "id": "s2_176_132",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　まあ、そういうことなんだけど……",
-   "en": ""
+   "en": "Yeah. Well, that's the idea, but..."
   },
   {
    "id": "s2_176_19c",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかしたのか？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s2_176_1d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね、さっき桂さんが来て、[n]澤永や光たちとお昼一緒に食べないかって……",
-   "en": ""
+   "en": "Well, Katsura-san came by earlier and asked if we[n]could eat with Sawanaga, Hikari and the others..."
   },
   {
    "id": "s2_176_27b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぅん……いいんじゃない？",
-   "en": ""
+   "en": "Hmm... Sounds good to me."
   },
   {
    "id": "s2_176_2c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "だけどねぇ……",
-   "en": ""
+   "en": "The thing is..."
   },
   {
    "id": "s2_176_2fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "光、澤永とすっかり仲良くなったから、[n]今日はふたりで学食行く約束してるんだって",
-   "en": ""
+   "en": "Hikari and Sawanaga are pretty close now. They're[n]going to the cafeteria alone together today."
   }
  ]
 }

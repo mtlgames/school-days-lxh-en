@@ -5,49 +5,49 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_870_32",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に、回らないか？",
-   "en": ""
+   "en": "Wanna go look around together?"
   },
   {
    "id": "s1_870_72",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_870_94",
    "speaker": "誠",
    "box": "sub",
    "jp": "学祭。　確か、世界もこの後は当番ないだろ",
-   "en": ""
+   "en": "The festival. You don't have another[n]shift after this either, right, Sekai?"
   },
   {
    "id": "s1_870_fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……うんっ",
-   "en": ""
+   "en": "Oh... Right!"
   },
   {
    "id": "s1_870_12e",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭までは、まだちょっと時間あるし、一緒に回ろうぜ",
-   "en": ""
+   "en": "We've still got a little time before the[n]after-party. Let's go look around together."
   },
   {
    "id": "s1_870_1ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんとは、後夜祭で待ち合わせなの？",
-   "en": ""
+   "en": "Are you meeting Katsura-san at the after-party?"
   },
   {
    "id": "s1_870_210",
@@ -70,21 +70,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ワリ……",
-   "en": ""
+   "en": "Oh, sorry..."
   },
   {
    "id": "s1_870_28e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　いいよ。　じゃ、行こっ",
-   "en": ""
+   "en": "No, it's fine. Come on, let's go!"
   },
   {
    "id": "s1_870_2e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

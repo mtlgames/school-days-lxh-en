@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s2_6_2c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それ以上、言わないで……",
-   "en": ""
+   "en": "Don't say another word..."
   },
   {
    "id": "s2_6_76",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_6_9e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は誠くんのことだけが、好きです……",
-   "en": ""
+   "en": "You're the only one I love, Makoto-kun..."
   },
   {
    "id": "s2_6_100",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きなんですっ！",
-   "en": ""
+   "en": "I love you!"
   },
   {
    "id": "s2_6_13a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_6_14c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "So..."
   }
  ]
 }

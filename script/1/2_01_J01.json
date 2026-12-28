@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん！",
-   "en": ""
+   "en": "I'm sorry!"
   },
   {
    "id": "s1_80_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_80_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "謝りたいんだ！　ホント、ごめん！",
-   "en": ""
+   "en": "I wanna apologize! I'm really sorry!"
   },
   {
    "id": "s1_80_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？　え？",
-   "en": ""
+   "en": "Huh? What?"
   },
   {
    "id": "s1_80_e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "それだけ。　時間とらせた。　ありがと！",
-   "en": ""
+   "en": "That's all. Sorry I held you up. Thanks!"
   },
   {
    "id": "s1_80_14c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……伊藤くん、それって……？",
-   "en": ""
+   "en": "Um, w-wait... Itou-kun, what do you mean...?"
   },
   {
    "id": "s1_80_1ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ！",
-   "en": ""
+   "en": "See ya!"
   },
   {
    "id": "s1_80_1d2",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

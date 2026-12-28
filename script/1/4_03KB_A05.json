@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "頑張れよ",
-   "en": ""
+   "en": "Good luck."
   },
   {
    "id": "s1_561_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_561_5a",
@@ -35,49 +35,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　そんなこと言える立場じゃ…",
-   "en": ""
+   "en": "Sorry. I'm in no position to say that..."
   },
   {
    "id": "s1_561_fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ",
-   "en": ""
+   "en": "No, it's okay."
   },
   {
    "id": "s1_561_11c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_561_12e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "頑張ります",
-   "en": ""
+   "en": "I'll do my best."
   },
   {
    "id": "s1_561_15c",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_561_180",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ",
-   "en": ""
+   "en": "Well, bye."
   },
   {
    "id": "s1_561_1a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Y-yeah..."
   }
  ]
 }

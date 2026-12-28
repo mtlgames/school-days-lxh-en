@@ -5,112 +5,112 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "空いてるけど",
-   "en": ""
+   "en": "Yeah, I'm free. Why?"
   },
   {
    "id": "s1_626_40",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そ、そうなんだ！　偶然にも、私も暇なんだけど！",
-   "en": ""
+   "en": "Y-You are?! Well, I just happen to be free, too!"
   },
   {
    "id": "s1_626_b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_626_e2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だから、これから一緒に回らない？",
-   "en": ""
+   "en": "So, wanna go look around together?"
   },
   {
    "id": "s1_626_13c",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？　今から？",
-   "en": ""
+   "en": "Huh?! Right now?"
   },
   {
    "id": "s1_626_178",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_626_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前、甘露寺たちと一緒に回ってんじゃないの？",
-   "en": ""
+   "en": "Aren't you going around with Kanroji and the others?"
   },
   {
    "id": "s1_626_20a",
    "speaker": "七海",
    "box": "sub",
    "jp": "私、これから彼氏と合流",
-   "en": ""
+   "en": "I'm about to meet up with my boyfriend."
   },
   {
    "id": "s1_626_250",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "私たちは、お化け屋敷の交代時間だから",
-   "en": ""
+   "en": "And it's our turn to work the haunted house."
   },
   {
    "id": "s1_626_2b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……じゃあ、一緒に回るか？",
-   "en": ""
+   "en": "Oh... Well, wanna go look around together, then?"
   },
   {
    "id": "s1_626_30c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うんっ！",
-   "en": ""
+   "en": "Y-Yeah!"
   },
   {
    "id": "s1_626_33e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　まだ、話……",
-   "en": ""
+   "en": "Oh. But we haven't finished talking..."
   },
   {
    "id": "s1_626_380",
    "speaker": "誠",
    "box": "sub",
    "jp": "話は、また今度にしよう",
-   "en": ""
+   "en": "Let's talk some other time."
   },
   {
    "id": "s1_626_3c4",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_626_3d8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "行こう",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_626_3fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

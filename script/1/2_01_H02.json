@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなでもないよ",
-   "en": ""
+   "en": "We're not that close."
   },
   {
    "id": "s1_68_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_68_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いや。　普通っていうか……[n]ほら、そのまだ昨日デートしただけっていうか",
-   "en": ""
+   "en": "N-No, I mean, we're doing okay... It's just, you[n]know, we only had our first date yesterday."
   },
   {
    "id": "s1_68_117",
    "speaker": "世界",
    "box": "sub",
    "jp": "何焦ってんの",
-   "en": ""
+   "en": "What's got you so flustered?"
   },
   {
    "id": "s1_68_149",
    "speaker": "誠",
    "box": "log",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_68_15f",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

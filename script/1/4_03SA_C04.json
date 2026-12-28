@@ -21,70 +21,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "わかったよ",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s1_732_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "……行けばいいんだろ",
-   "en": ""
+   "en": "...You want me to go, right?"
   },
   {
    "id": "s1_732_a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_732_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は……俺の気持ちなんて、どうでもいいんだな",
-   "en": ""
+   "en": "Sekai... You don't care how I feel, do you?"
   },
   {
    "id": "s1_732_140",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうじゃない……よ",
-   "en": ""
+   "en": "That's not... true."
   },
   {
    "id": "s1_732_17e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺のことより、言葉の気持ちが大事なんだろっ",
-   "en": ""
+   "en": "You care more about how Kotonoha[n]feels than you do about me!"
   },
   {
    "id": "s1_732_1ea",
    "speaker": "世界",
    "box": "sub",
    "jp": "違……",
-   "en": ""
+   "en": "No, I—"
   },
   {
    "id": "s1_732_210",
    "speaker": "誠",
    "box": "sub",
    "jp": "行くよ",
-   "en": ""
+   "en": "I'll go."
   },
   {
    "id": "s1_732_234",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_732_24a",
    "speaker": "世界",
    "box": "log",
    "jp": "あぁ……っ",
-   "en": ""
+   "en": "Ah...!"
   }
  ]
 }

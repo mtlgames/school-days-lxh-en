@@ -21,42 +21,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……帰るか",
-   "en": ""
+   "en": "*sigh*... Guess I'll head home."
   },
   {
    "id": "s2_539_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠っ！",
-   "en": ""
+   "en": "Makoto!"
   },
   {
    "id": "s2_539_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_539_b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日、ピュアバーガー寄ってかない？",
-   "en": ""
+   "en": "Wanna stop by Pure Burger on the way home today?"
   },
   {
    "id": "s2_539_112",
    "speaker": "誠",
    "box": "sub",
    "jp": "えー",
-   "en": ""
+   "en": "Aww..."
   },
   {
    "id": "s2_539_132",
    "speaker": "世界",
    "box": "sub",
    "jp": "いーじゃない。　新作ライチシェイク飲んだことある？",
-   "en": ""
+   "en": "Come on. Have you tried their new lychee shake?"
   },
   {
    "id": "s2_539_1b0",
@@ -64,112 +64,112 @@
    "box": "sub",
    "jp": "つーか、ライチシェイクは復刻だろ。[next]完全新作は、たしかランプータンシェイクで[n]夏に終わってたよな",
    "whole": "つーか、ライチシェイクは復刻だろ。　完全新作は、たしかランプータンシェイクで、夏に終わってたよな",
-   "en": ""
+   "en": "Actually, they're bringing the lychee shake back.[next]The new one was the rambutan shake, I think.[n]They stopped selling it this summer, right?"
   },
   {
    "id": "s2_539_299",
    "speaker": "世界",
    "box": "sub",
    "jp": "ライチもおいしいって",
-   "en": ""
+   "en": "The lychee one's good too, you know."
   },
   {
    "id": "s2_539_2db",
    "speaker": "誠",
    "box": "sub",
    "jp": "確かに、あれは好きだったなぁ…うん、飲みたいな",
-   "en": ""
+   "en": "Yeah, I did like that one... You know what? I could go for one."
   },
   {
    "id": "s2_539_34f",
    "speaker": "世界",
    "box": "sub",
    "jp": "でしょでしょっ！　行こうよ",
-   "en": ""
+   "en": "Right? Right? Let's go!"
   },
   {
    "id": "s2_539_39d",
    "speaker": "誠",
    "box": "sub",
    "jp": "しょーがないな。　行くか",
-   "en": ""
+   "en": "Oh, all right. Let's go."
   },
   {
    "id": "s2_539_3e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うんっ！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s2_539_40f",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界……頑張れっ！",
-   "en": ""
+   "en": "Sekai... You can do it!"
   },
   {
    "id": "s2_539_44d",
    "speaker": "光",
    "box": "sub",
    "jp": "がんばっ！",
-   "en": ""
+   "en": "Go for it!"
   },
   {
    "id": "s2_539_479",
    "speaker": "泰介",
    "box": "log",
    "jp": "ぐすっ……ぐすぐすっ",
-   "en": ""
+   "en": "*sniff*... *sniff sniff*"
   },
   {
    "id": "s2_539_49d",
    "speaker": "七海",
    "box": "sub",
    "jp": "澤永はいーかげん泣きやめってば",
-   "en": ""
+   "en": "Sawanaga, will you quit crying already?"
   },
   {
    "id": "s2_539_4f3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だってよぉ……うぅ",
-   "en": ""
+   "en": "But come on... Ugh..."
   },
   {
    "id": "s2_539_531",
    "speaker": "七海",
    "box": "sub",
    "jp": "私らが一緒に遊んであげるから",
-   "en": ""
+   "en": "We'll hang out with you."
   },
   {
    "id": "s2_539_583",
    "speaker": "泰介",
    "box": "sub",
    "jp": "遊ぶ？",
-   "en": ""
+   "en": "Hang out?"
   },
   {
    "id": "s2_539_5a9",
    "speaker": "七海",
    "box": "sub",
    "jp": "なっ。　光？",
-   "en": ""
+   "en": "Right, Hikari?"
   },
   {
    "id": "s2_539_5db",
    "speaker": "光",
    "box": "sub",
    "jp": "えっ……あ、うん。　遊ぼう",
-   "en": ""
+   "en": "Huh...? Oh, yeah. Let's hang out."
   },
   {
    "id": "s2_539_627",
    "speaker": "泰介",
    "box": "sub",
    "jp": "黒田とかよ……",
-   "en": ""
+   "en": "With Kuroda...?"
   },
   {
    "id": "s2_539_65d",
@@ -177,35 +177,35 @@
    "box": "sub",
    "jp": "なっ、何よー！[n]そんなこと言うなら、遊んでやんないから！",
    "whole": "なっ、何よー！　そんなこと言うなら、遊んでやんないから！",
-   "en": ""
+   "en": "Wh-What's that supposed to mean?! If you're[n]gonna be like that, I won't hang out with you!"
   },
   {
    "id": "s2_539_6e4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "言わない。　言わないって…",
-   "en": ""
+   "en": "I'll stop. I said I'll stop..."
   },
   {
    "id": "s2_539_732",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃあ、いい",
-   "en": ""
+   "en": "Okay, then."
   },
   {
    "id": "s2_539_762",
    "speaker": "七海",
    "box": "sub",
    "jp": "じゃ、折角だし、光の家に行くか",
-   "en": ""
+   "en": "Well, while we're at it, let's go over to Hikari's."
   },
   {
    "id": "s2_539_7b8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "黒田の家？",
-   "en": ""
+   "en": "Kuroda's place?"
   },
   {
    "id": "s2_539_7e6",
@@ -213,28 +213,28 @@
    "box": "sub",
    "jp": "えーーーーっ！！？[n]な、な、なんで、うちなのようっ！",
    "whole": "えーーーーっ！！？　な、な、なんで、うちなのようっ！",
-   "en": ""
+   "en": "Whaaaat?! Wh-Wh-Why my place?!"
   },
   {
    "id": "s2_539_865",
    "speaker": "七海",
    "box": "sub",
    "jp": "光の家、うちから近いから、遅くなってもすぐ帰れるし",
-   "en": ""
+   "en": "Your place is close to mine, Hikari. Even[n]if it gets late, I can get home in no time."
   },
   {
    "id": "s2_539_8e3",
    "speaker": "光",
    "box": "sub",
    "jp": "そんなことで、安直に決めるなー！",
-   "en": ""
+   "en": "You can't just pick my place because it's convenient for you!"
   },
   {
    "id": "s2_539_93b",
    "speaker": "七海",
    "box": "sub",
    "jp": "澤永、知ってる？　光の家",
-   "en": ""
+   "en": "Sawanaga, do you know where Hikari lives?"
   },
   {
    "id": "s2_539_985",
@@ -242,49 +242,49 @@
    "box": "sub",
    "jp": "そういや、お前引っ越したんだっけな。[n]中学のころは、うちの近所だったっけ",
    "whole": "そういや、お前引っ越したんだっけな。　中学のころは、うちの近所だったっけ",
-   "en": ""
+   "en": "Oh yeah, you moved, didn't you? You used[n]to live near me back in middle school."
   },
   {
    "id": "s2_539_a2e",
    "speaker": "光",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_539_a56",
    "speaker": "七海",
    "box": "sub",
    "jp": "新築だよ。　木の香りがとっても素敵な黒田ハウスっ！",
-   "en": ""
+   "en": "It's brand-new! Welcome to the Kuroda[n]house, where the wood smells just lovely!"
   },
   {
    "id": "s2_539_ad4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へぇ…",
-   "en": ""
+   "en": "Oh, yeah...?"
   },
   {
    "id": "s2_539_afa",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいでしょ？",
-   "en": ""
+   "en": "Sounds nice, huh?"
   },
   {
    "id": "s2_539_b2c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "見てみたい……気はする",
-   "en": ""
+   "en": "I'd kinda like to... see it."
   },
   {
    "id": "s2_539_b72",
    "speaker": "七海",
    "box": "sub",
    "jp": "じゃ、光の家へれっつごー！",
-   "en": ""
+   "en": "Then off to Hikari's we go!"
   },
   {
    "id": "s2_539_bc0",
@@ -292,21 +292,21 @@
    "box": "sub",
    "jp": "おう。　んじゃ、泣いてばっかいられないな。[n]帰り支度するか",
    "whole": "おう。　んじゃ、泣いてばっかいられないな。　帰り支度するか",
-   "en": ""
+   "en": "Yeah! Well, I can't sit here crying all[n]day. Guess I'll get my stuff together."
   },
   {
    "id": "s2_539_c4d",
    "speaker": "七海",
    "box": "sub",
    "jp": "光",
-   "en": ""
+   "en": "Hikari."
   },
   {
    "id": "s2_539_c6b",
    "speaker": "光",
    "box": "sub",
    "jp": "七海ぃっ！　なんで、いきなりウチなのよぅっ！",
-   "en": ""
+   "en": "Nanamiii! What's this about going[n]to my place all of a sudden?!"
   },
   {
    "id": "s2_539_cdb",
@@ -314,14 +314,14 @@
    "box": "sub",
    "jp": "澤永、失恋のショックで、今一番落ち込んでるじゃん。[n]チャンスチャンスー♪",
    "whole": "澤永、失恋のショックで、今一番落ち込んでるじゃん。　チャンスチャンスー♪",
-   "en": ""
+   "en": "Sawanaga's heartbroken. He's about as low[n]as he can get right now. Here's your chance! ♪"
   },
   {
    "id": "s2_539_d84",
    "speaker": "光",
    "box": "sub",
    "jp": "そーだけどっ！",
-   "en": ""
+   "en": "I know, but...!"
   },
   {
    "id": "s2_539_db8",
@@ -329,35 +329,35 @@
    "box": "sub",
    "jp": "私、適当なところで先に消えるから[n]明日結果報告してね",
    "whole": "私、適当なところで先に消えるから、明日結果報告してね",
-   "en": ""
+   "en": "I'll slip out when the time's right,[n]so tell me how it went tomorrow."
   },
   {
    "id": "s2_539_e39",
    "speaker": "光",
    "box": "sub",
    "jp": "け、結果って……",
-   "en": ""
+   "en": "H-How what went...?"
   },
   {
    "id": "s2_539_e71",
    "speaker": "泰介",
    "box": "sub",
    "jp": "準備出来たぞ",
-   "en": ""
+   "en": "I'm ready."
   },
   {
    "id": "s2_539_ea3",
    "speaker": "光",
    "box": "sub",
    "jp": "どわぁぁぁっ！",
-   "en": ""
+   "en": "Gyaaah!"
   },
   {
    "id": "s2_539_ed7",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何驚いてんだよ？",
-   "en": ""
+   "en": "What are you so jumpy for?"
   },
   {
    "id": "s2_539_f11",
@@ -365,28 +365,28 @@
    "box": "sub",
    "jp": "あーんたねぇっ！[n]い、いきなり後ろから声かけないでよっ！",
    "whole": "あーんたねぇっ！　い、いきなり後ろから声かけないでよっ！",
-   "en": ""
+   "en": "You...! D-Don't sneak up behind me and start talking like that!"
   },
   {
    "id": "s2_539_f98",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうか。　悪い",
-   "en": ""
+   "en": "Oh. Sorry."
   },
   {
    "id": "s2_539_fce",
    "speaker": "七海",
    "box": "sub",
    "jp": "さっ。　行こう",
-   "en": ""
+   "en": "Okay, let's go."
   },
   {
    "id": "s2_539_1004",
    "speaker": "光",
    "box": "sub",
    "jp": "むー……",
-   "en": ""
+   "en": "Hmph..."
   }
  ]
 }

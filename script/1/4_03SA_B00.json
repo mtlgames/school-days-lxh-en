@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "お姫様？",
-   "en": ""
+   "en": "A princess?"
   },
   {
    "id": "s1_713_38",
    "speaker": "世界",
    "box": "log",
    "jp": "わ……",
-   "en": ""
+   "en": "Wow..."
   },
   {
    "id": "s1_713_4e",
    "speaker": "光",
    "box": "sub",
    "jp": "くさっ",
-   "en": ""
+   "en": "So cheesy!"
   },
   {
    "id": "s1_713_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっ。　うるさいっ",
-   "en": ""
+   "en": "Ugh. Shut up!"
   },
   {
    "id": "s1_713_ae",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "誰か助けてくださーい。[n]ここにノロケてるバカップルがいまーす",
    "whole": "誰か助けてくださーい。　ここにノロケてるバカップルがいまーす",
-   "en": ""
+   "en": "Somebody heeelp! We've got a couple of[n]idiots getting all lovey-dovey over here!"
   },
   {
    "id": "s1_713_13d",
    "speaker": "世界",
    "box": "sub",
    "jp": "もぉ。　光っ",
-   "en": ""
+   "en": "Oh, come on, Hikari!"
   },
   {
    "id": "s1_713_16f",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   }
  ]
 }

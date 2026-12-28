@@ -5,63 +5,63 @@
    "speaker": "校内放送",
    "box": "sub",
    "jp": "後夜祭準備ができました……[n]後夜祭に参加する人はグランドに集合して下さい……[next]また、残る生徒は、校舎から……",
-   "en": ""
+   "en": "We're ready for the after-party... Anyone[n]attending, please gather on the field...[next]All other students, please leave the school building..."
   },
   {
    "id": "s1_807_113",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、学祭もおしまいかぁ……",
-   "en": ""
+   "en": "So the festival's already over, huh..."
   },
   {
    "id": "s1_807_165",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっという間だったな",
-   "en": ""
+   "en": "It sure went by fast."
   },
   {
    "id": "s1_807_1a5",
    "speaker": "世界",
    "box": "sub",
    "jp": "だけど……ちょっと満足した",
-   "en": ""
+   "en": "But... I did get a little of what I wanted."
   },
   {
    "id": "s1_807_1f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？",
-   "en": ""
+   "en": "You did?"
   },
   {
    "id": "s1_807_21b",
    "speaker": "世界",
    "box": "sub",
    "jp": "知ってる？　学祭一緒に回る男女は、[n]カップル認定なんだよ",
-   "en": ""
+   "en": "You know, if a guy and a girl go around the[n]festival together, they're officially a couple."
   },
   {
    "id": "s1_807_2a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "カップルなのか",
-   "en": ""
+   "en": "We're a couple, huh?"
   },
   {
    "id": "s1_807_2d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日だけでも、カップル気分満喫だよ",
-   "en": ""
+   "en": "At least for today, I got to enjoy[n]what it feels like to be a couple."
   },
   {
    "id": "s1_807_333",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_807_345",
@@ -69,7 +69,7 @@
    "box": "sub",
    "jp": "あはは。　ホントは、このまま[n]後夜祭のフォークダンスまで、行きたいところだけど[next]さすがにそれはマズいし",
    "whole": "あはは。　ホントは、このまま後夜祭のフォークダンスまで行きたいところだけど、さすがにそれはマズいし",
-   "en": ""
+   "en": "Ahaha. I'd really love to go straight to the[n]folk dance at the after-party with you, too...[next]But that'd be pushing it."
   },
   {
    "id": "s1_807_438",
@@ -77,14 +77,14 @@
    "box": "sub",
    "jp": "知ってる？[next]後夜祭で一緒にフォークダンス踊ったカップルは、[n]その年、絶対別れないってジンクスがあるんだって",
    "whole": "知ってる？　後夜祭で一緒にフォークダンス踊ったカップルは、その年、絶対別れないってジンクスがあるんだって",
-   "en": ""
+   "en": "You know what?[next]They say couples who do the folk dance together[n]at the after-party won't break up that year."
   },
   {
    "id": "s1_807_535",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_807_547",
@@ -92,7 +92,7 @@
    "box": "sub",
    "jp": "その年ってのが、妙なリアリティだよねー。[n]誠はどう思う？",
    "whole": "その年ってのが、妙なリアリティだよねー。　誠はどう思う？",
-   "en": ""
+   "en": "That \"that year\" part makes it sound oddly[n]believable, huh? What do you think, Makoto?"
   },
   {
    "id": "s1_807_5d0",
@@ -115,7 +115,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   }
  ]
 }

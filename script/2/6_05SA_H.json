@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_720_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_720_5e",
@@ -35,42 +35,42 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "澤永さんに、住所教えて貰って",
-   "en": ""
+   "en": "Sawanaga-san gave me your address."
   },
   {
    "id": "s2_720_12e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃなくて……どうして来たんだよ",
-   "en": ""
+   "en": "That's not what I meant... Why'd you come here?"
   },
   {
    "id": "s2_720_18e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "朝、約束しました。　…今日、つき合うって",
-   "en": ""
+   "en": "You promised me this morning... that[n]you'd spend some time with me today."
   },
   {
    "id": "s2_720_1f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "……そんなの",
-   "en": ""
+   "en": "...But that's..."
   },
   {
    "id": "s2_720_228",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大事な約束です",
-   "en": ""
+   "en": "It's an important promise."
   },
   {
    "id": "s2_720_25e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_720_270",
@@ -94,7 +94,7 @@
    "box": "sub",
    "jp": "うちと一緒です。[next]うちも、帰りが遅かったり、帰ってこなかったり……[n]仕事ばっかりですよ",
    "whole": "うちと一緒です。　うちも、帰りが遅かったり、帰ってこなかったり……仕事ばっかりですよ",
-   "en": ""
+   "en": "It's the same at my house.[next]They come home late or don't come[n]home at all... All they do is work."
   },
   {
    "id": "s2_720_3d3",
@@ -156,14 +156,14 @@
    "id": "s2_720_73b.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Okay",
    "dup": "s2_720_73b"
   },
   {
    "id": "s2_720_73b.1",
    "box": "choice",
    "jp": "駄目だ",
-   "en": "",
+   "en": "No",
    "dup": "s2_720_73b"
   }
  ]

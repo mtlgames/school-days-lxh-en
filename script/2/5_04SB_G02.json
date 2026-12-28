@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_269_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "向こうか？　第二理科室……？",
-   "en": ""
+   "en": "Over there? Science Lab 2...?"
   },
   {
    "id": "s2_269_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_269_96",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だっ……だめですっ……澤永さんっ……",
-   "en": ""
+   "en": "N... No, you can't... Sawanaga-san..."
   },
   {
    "id": "s2_269_f8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いいから……",
-   "en": ""
+   "en": "Come on..."
   },
   {
    "id": "s2_269_12a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう……やめて下さい……",
-   "en": ""
+   "en": "Please... Stop it already..."
   },
   {
    "id": "s2_269_174",
@@ -48,7 +48,7 @@
    "box": "sub",
    "jp": "いいじゃないか、俺たち付き合ってるんだろ？[n]だったら、こうして抱きしめるくらい",
    "whole": "いいじゃないか、俺たち付き合ってるんだろ？　だったら、こうして抱きしめるくらい",
-   "en": ""
+   "en": "What's the big deal? We're going out,[n]right? So I can at least hold you like this."
   },
   {
    "id": "s2_269_229",
@@ -56,56 +56,56 @@
    "box": "sub",
    "jp": "それに桂さんだって、[n]ホントはこうしてると落ち着くんだろ？[next]姉ちゃんが読んでるマンガにだって描いてあるし",
    "whole": "それに桂さんだって、ホントはこうしてると落ち着くんだろ？　姉ちゃんが読んでるマンガにだって描いてあるし",
-   "en": ""
+   "en": "Besides, you actually feel more at ease[n]like this too, don't you, Katsura-san?[next]It even says so in the manga my sister reads."
   },
   {
    "id": "s2_269_322",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっ……違いますっ……",
-   "en": ""
+   "en": "N-No... I don't..."
   },
   {
    "id": "s2_269_368",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はふぅ、桂さん柔らけぇ～……それに、[n]スーハー……シャンプーのいい香りが",
-   "en": ""
+   "en": "Ahh, you're so soft, Katsura-san... And...[n]Mmm... Your shampoo smells so good."
   },
   {
    "id": "s2_269_40f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いや……いやぁ……",
-   "en": ""
+   "en": "No... No..."
   },
   {
    "id": "s2_269_44d",
    "speaker": "",
    "box": "sub",
    "jp": "く……",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "s2_269_46f",
    "speaker": "",
    "box": "sub",
    "jp": "泰介が……言葉と……？",
-   "en": ""
+   "en": "Taisuke's... with Kotonoha...?"
   },
   {
    "id": "s2_269_4b1",
    "speaker": "",
    "box": "sub",
    "jp": "…もしかしたら、そうなってる可能性も[n]あるとは思ったけど……まさか……こんな……",
-   "en": ""
+   "en": "...I thought they might've gotten[n]that far... But I never imagined... this..."
   },
   {
    "id": "s2_269_564",
    "speaker": "誠",
    "box": "sub",
    "jp": "くっ……",
-   "en": ""
+   "en": "Ngh..."
   }
  ]
 }

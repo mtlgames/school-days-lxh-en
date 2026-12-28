@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "しょうがないだろ",
-   "en": ""
+   "en": "What can I do about it?"
   },
   {
    "id": "s1_805_48",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがなくない……私、誠のこと好きだもん",
-   "en": ""
+   "en": "You could do something... I like you, Makoto."
   },
   {
    "id": "s1_805_b6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_805_c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "なーんて。　困らせちゃった。　えへへ",
-   "en": ""
+   "en": "Just kidding! I put you on the spot there. Hehe."
   },
   {
    "id": "s1_805_12a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、困らせてるのは俺だから",
-   "en": ""
+   "en": "No, I'm the one putting you on the spot."
   },
   {
    "id": "s1_805_17a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_805_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんな",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "s1_805_1b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

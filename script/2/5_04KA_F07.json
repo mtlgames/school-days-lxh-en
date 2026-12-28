@@ -6,42 +6,42 @@
    "box": "sub",
    "jp": "なぁ。　清浦。[n]これ、自分の班終わったら、どうすんの？",
    "whole": "なぁ。　清浦。　これ、自分の班終わったら、どうすんの？",
-   "en": ""
+   "en": "Hey, Kiyoura. What do we do once our group's done?"
   },
   {
    "id": "s2_33_95",
    "speaker": "刹那",
    "box": "sub",
    "jp": "各自担当部分の片づけが終わったら、帰ってもいい",
-   "en": ""
+   "en": "Once you're done cleaning up your[n]assigned area, you can go home."
   },
   {
    "id": "s2_33_10b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へいへーいっと",
-   "en": ""
+   "en": "All righty!"
   },
   {
    "id": "s2_33_141",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ。　こっち、終わったけど",
-   "en": ""
+   "en": "Oh. We're done over here."
   },
   {
    "id": "s2_33_18d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃ、お疲れ様",
-   "en": ""
+   "en": "Okay. Thanks for your help."
   },
   {
    "id": "s2_33_1c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　お疲れ",
-   "en": ""
+   "en": "Yeah. You too."
   }
  ]
 }

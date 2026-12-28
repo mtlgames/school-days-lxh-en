@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_738_28",
    "speaker": "七海",
    "box": "sub",
    "jp": "ほらっ。　ぼーっとしてないで、行く行く！",
-   "en": ""
+   "en": "Come on! Quit spacing out and get moving!"
   },
   {
    "id": "s2_738_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　うわ。　押すな！",
-   "en": ""
+   "en": "Hey! Whoa! Quit pushing!"
   },
   {
    "id": "s2_738_da",
    "speaker": "光",
    "box": "sub",
    "jp": "いーからいーからっ",
-   "en": ""
+   "en": "Come on, come on!"
   }
  ]
 }

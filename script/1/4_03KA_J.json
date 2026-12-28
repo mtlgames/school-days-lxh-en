@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_469_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……？",
-   "en": ""
+   "en": "Makoto-kun...?"
   },
   {
    "id": "s1_469_54",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さん",
-   "en": ""
+   "en": "Katsura-san."
   },
   {
    "id": "s1_469_7a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　はいっ",
-   "en": ""
+   "en": "Oh! Yes?"
   },
   {
    "id": "s1_469_b0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤と私は、これからクラスの打ち合わせがありますから",
-   "en": ""
+   "en": "Itou and I have a class meeting to get to now."
   },
   {
    "id": "s1_469_132",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そうなんですか。　すみません",
-   "en": ""
+   "en": "O-oh, you do? I'm sorry."
   },
   {
    "id": "s1_469_18c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "いえ",
-   "en": ""
+   "en": "It's fine."
   },
   {
    "id": "s1_469_1ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、失礼します……",
-   "en": ""
+   "en": "I'll be going, then..."
   },
   {
    "id": "s1_469_1f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_469_218",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんと何か約束してた？",
-   "en": ""
+   "en": "Did you have plans with Katsura-san?"
   },
   {
    "id": "s1_469_262",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に",
-   "en": ""
+   "en": "Not really."
   },
   {
    "id": "s1_469_282",
@@ -83,14 +83,14 @@
    "box": "sub",
    "jp": "さあ、教室に戻ろ[next]早く説明すませないと、お昼休み終る",
    "whole": "さあ、教室に戻ろ。　早く説明すませないと、お昼休み終る",
-   "en": ""
+   "en": "Come on, let's get back to the classroom.[next]I'd better hurry up and explain[n]everything to you before lunch is over."
   },
   {
    "id": "s1_469_318",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yeah, yeah."
   }
  ]
 }

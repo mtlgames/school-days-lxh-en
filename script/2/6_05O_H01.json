@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の見舞いだよ",
-   "en": ""
+   "en": "I'm going to check on Sekai."
   },
   {
    "id": "s2_682_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_682_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "それでもついてくる？",
-   "en": ""
+   "en": "Still wanna come along?"
   },
   {
    "id": "s2_682_aa",
@@ -42,21 +42,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ついて行きたいです",
-   "en": ""
+   "en": "Yes, I'd like to."
   },
   {
    "id": "s2_682_124",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きにすれば？",
-   "en": ""
+   "en": "Do what you want."
   },
   {
    "id": "s2_682_158",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きにします",
-   "en": ""
+   "en": "I will."
   }
  ]
 }

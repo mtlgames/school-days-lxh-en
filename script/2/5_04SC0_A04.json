@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が嫌いだから",
-   "en": ""
+   "en": "Because I hate you, Kotonoha."
   },
   {
    "id": "s2_312_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "What..."
   },
   {
    "id": "s2_312_72",
@@ -20,49 +20,49 @@
    "box": "sub",
    "jp": "嫌なんだよ。　そういうところ。[n]今まで黙ってたけど……もう我慢できない。[next]だから、もうこれまでにしよう",
    "whole": "嫌なんだよ。　そういうところ。　今まで黙ってたけど……もう我慢できない。　だから、もうこれまでにしよう",
-   "en": ""
+   "en": "That's what I hate about you. I've kept quiet[n]until now... but I can't take it anymore.[next]So let's just end it here."
   },
   {
    "id": "s2_312_167",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？　だって……",
-   "en": ""
+   "en": "What...? But..."
   },
   {
    "id": "s2_312_1a9",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰ってくれ",
-   "en": ""
+   "en": "Go home."
   },
   {
    "id": "s2_312_1d5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "な、直します……どんなところが嫌かわかれば……",
-   "en": ""
+   "en": "I-I'll change... If you tell me what you hate about me..."
   },
   {
    "id": "s2_312_24b",
    "speaker": "誠",
    "box": "sub",
    "jp": "……さよなら",
-   "en": ""
+   "en": "...Goodbye."
   },
   {
    "id": "s2_312_27b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うぅ……っく……あぁ……っ",
-   "en": ""
+   "en": "Uhh... Hic... Ah...!"
   },
   {
    "id": "s2_312_2c9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

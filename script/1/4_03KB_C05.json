@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……見つからない",
-   "en": ""
+   "en": "Man... I can't find her."
   },
   {
    "id": "s1_574_50",
@@ -13,91 +13,91 @@
    "box": "sub",
    "jp": "泰介に、今日は世界と回る！[next]なんて大見得きっといてこれかよ……",
    "whole": "泰介に、今日は世界と回る！　なんて大見得きっといてこれかよ……",
-   "en": ""
+   "en": "I told Taisuke, \"I'm going around with Sekai today!\"[next]All that big talk, and look at me now..."
   },
   {
    "id": "s1_574_f6",
    "speaker": "誠",
    "box": "sub",
    "jp": "とてつもなく、恥ずかしいな……",
-   "en": ""
+   "en": "This is so embarrassing..."
   },
   {
    "id": "s1_574_14a",
    "speaker": "誠",
    "box": "sub",
    "jp": "むしろ、あいつは喜ぶんだろうけど……",
-   "en": ""
+   "en": "If anything, he'll probably be thrilled..."
   },
   {
    "id": "s1_574_1aa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_574_1cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界見なかったか？",
-   "en": ""
+   "en": "Have you seen Sekai?"
   },
   {
    "id": "s1_574_208",
    "speaker": "刹那",
    "box": "sub",
    "jp": "一緒じゃないの？",
-   "en": ""
+   "en": "She's not with you?"
   },
   {
    "id": "s1_574_242",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_574_262",
    "speaker": "刹那",
    "box": "sub",
    "jp": "一緒に回ってると思ってた。　誘われたんでしょ？",
-   "en": ""
+   "en": "I thought you two were going around[n]together. She asked you, right?"
   },
   {
    "id": "s1_574_2d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "誘われてないって",
-   "en": ""
+   "en": "I'm telling you, she didn't."
   },
   {
    "id": "s1_574_310",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_574_332",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだよ",
-   "en": ""
+   "en": "W-what?"
   },
   {
    "id": "s1_574_362",
    "speaker": "刹那",
    "box": "sub",
    "jp": "グランド",
-   "en": ""
+   "en": "The field."
   },
   {
    "id": "s1_574_38c",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_574_3ac",
@@ -105,49 +105,49 @@
    "box": "sub",
    "jp": "そろそろ終わりでしょ[next]後夜祭は、グランドでフォークダンス",
    "whole": "そろそろ終わりでしょ。　後夜祭は、グランドでフォークダンス",
-   "en": ""
+   "en": "The festival's almost over, right?[next]The folk dance at the after-party's out on the field."
   },
   {
    "id": "s1_574_44a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　そうだったな",
-   "en": ""
+   "en": "O-oh, yeah. That's right."
   },
   {
    "id": "s1_574_492",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界はそっち行くと思うから",
-   "en": ""
+   "en": "I think Sekai'll be there."
   },
   {
    "id": "s1_574_4e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなのか？",
-   "en": ""
+   "en": "You do?"
   },
   {
    "id": "s1_574_510",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行かなかったら、無理矢理引っ張っていくから",
-   "en": ""
+   "en": "If she doesn't go, I'll drag her there."
   },
   {
    "id": "s1_574_57e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか……任せた",
-   "en": ""
+   "en": "O-okay... I'm counting on you."
   },
   {
    "id": "s1_574_5be",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "止、ちょっと待ってな",
-   "en": ""
+   "en": "Hang on a sec, Itaru."
   },
   {
    "id": "s2_183_50",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_183_70",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Hello?"
   },
   {
    "id": "s2_183_90",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……桂です",
-   "en": ""
+   "en": "Um... It's Katsura."
   },
   {
    "id": "s2_183_c6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_183_d8",
@@ -41,27 +41,27 @@
    "box": "sub",
    "jp": "夜分遅くに電話してごめんなさい[next]寝てました？",
    "whole": "夜分遅くに電話してごめんなさい。　寝てました？",
-   "en": ""
+   "en": "I'm sorry to call so late.[next]Were you asleep?"
   },
   {
    "id": "s2_183_15e",
    "speaker": "誠",
    "box": "sub",
    "jp": "寝るって時間じゃないし……[next]部屋でのんびりしてたところ",
-   "en": ""
+   "en": "It's a little early for bed...[next]I was just relaxing in my room."
   },
   {
    "id": "s2_183_1f2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……今、いいですか？",
-   "en": ""
+   "en": "...Is now a good time?"
   },
   {
    "id": "s2_183_395.0",
    "box": "choice",
    "jp": "いい",
-   "en": ""
+   "en": "Yeah"
   }
  ]
 }

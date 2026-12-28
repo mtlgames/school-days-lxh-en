@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "誰から聞いたんだよ",
-   "en": ""
+   "en": "Who told you that?"
   },
   {
    "id": "s1_580_4c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誰って……う、噂だよ",
-   "en": ""
+   "en": "Who...? I-It's just a rumor."
   },
   {
    "id": "s1_580_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちのクラスの女子かよ",
-   "en": ""
+   "en": "The girls in our class told you?"
   },
   {
    "id": "s1_580_d2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "まあ、そんなところ……かな",
-   "en": ""
+   "en": "Well, something like that... I guess."
   },
   {
    "id": "s1_580_120",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "ったく、あいつら[next]適当なことばっかり、いつもいつも……",
    "whole": "ったく、あいつら、適当なことばっかり、いつもいつも……",
-   "en": ""
+   "en": "Jeez, those girls...[next]They're always making stuff up..."
   },
   {
    "id": "s1_580_1b6",
    "speaker": "泰介",
    "box": "log",
    "jp": "はは",
-   "en": ""
+   "en": "Haha."
   }
  ]
 }

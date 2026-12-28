@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "窮屈だな",
-   "en": ""
+   "en": "Boxed in."
   },
   {
    "id": "s1_44_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "窮屈……？",
-   "en": ""
+   "en": "Boxed in...?"
   },
   {
    "id": "s1_44_66",
@@ -20,28 +20,28 @@
    "box": "sub",
    "jp": "俺、桂と付き合っても[n]世界とはずっと友達だと思ってた",
    "whole": "俺、桂と付き合っても、世界とはずっと友達だと思ってた",
-   "en": ""
+   "en": "I thought even if I started going out with[n]Katsura, you and I'd still be friends, Sekai."
   },
   {
    "id": "s1_44_e5",
    "speaker": "世界",
    "box": "sub",
    "jp": "友達だよ",
-   "en": ""
+   "en": "We are friends."
   },
   {
    "id": "s1_44_10f",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど、今までみたく一緒に昼飯は食えないんだろ",
-   "en": ""
+   "en": "But we can't have lunch together like we used to, right?"
   },
   {
    "id": "s1_44_183",
    "speaker": "世界",
    "box": "sub",
    "jp": "そ、そうよ",
-   "en": ""
+   "en": "Th-that's right."
   },
   {
    "id": "s1_44_1b1",
@@ -49,35 +49,35 @@
    "box": "sub",
    "jp": "友達と一緒に昼飯も食えなくなるなんて[next]何だか窮屈だよ",
    "whole": "友達と一緒に昼飯も食えなくなるなんて、何だか窮屈だよ",
-   "en": ""
+   "en": "If I can't even have lunch with my friends anymore...[next]I kinda feel boxed in."
   },
   {
    "id": "s1_44_243",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_44_271",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、友達だったら一緒に昼飯ぐらい[n]食えるんじゃないか",
-   "en": ""
+   "en": "Hey, if we're friends, we can at[n]least have lunch together, can't we?"
   },
   {
    "id": "s1_44_2f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "まあ、確かにそうかな……",
-   "en": ""
+   "en": "Well, I guess you've got a point..."
   },
   {
    "id": "s1_44_33c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ？　じゃ、行こうぜ",
-   "en": ""
+   "en": "Right? Then let's go."
   }
  ]
 }

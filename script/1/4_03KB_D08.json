@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が好きなんだ",
-   "en": ""
+   "en": "I like Sekai."
   },
   {
    "id": "s1_584_48",
    "speaker": "泰介",
    "box": "log",
    "jp": "は……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s1_584_5e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_584_70",
@@ -27,55 +27,55 @@
    "box": "sub",
    "jp": "そ、そっか[next]そうだよな……やっぱり、つきあって……",
    "whole": "そ、そっか。　そうだよな……やっぱり、つきあって……",
-   "en": ""
+   "en": "O-Oh.[next]Right... So you two are going out after all..."
   },
   {
    "id": "s1_584_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "つきあってはない……んだけど",
-   "en": ""
+   "en": "We're not going out... though."
   },
   {
    "id": "s1_584_152",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_584_17c",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が、一方的に好きなだけで……[next]世界は、俺が好きって言っても[n]とりあってくれないから",
-   "en": ""
+   "en": "It's just a one-sided crush...[next]Even when I tell Sekai I like her, she won't take me seriously."
   },
   {
    "id": "s1_584_249",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だから、他の子とつきあったのか？",
-   "en": ""
+   "en": "Is that why you started going out with another girl?"
   },
   {
    "id": "s1_584_2a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_584_438.0",
    "box": "choice",
    "jp": "そうだ",
-   "en": "",
+   "en": "Yeah.",
    "dup": "s1_584_438"
   },
   {
    "id": "s1_584_438.1",
    "box": "choice",
    "jp": "違う",
-   "en": "",
+   "en": "No.",
    "dup": "s1_584_438"
   }
  ]

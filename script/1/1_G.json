@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……なぁ",
-   "en": ""
+   "en": "...Hey."
   },
   {
    "id": "s1_17_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_17_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱ、いいよ",
-   "en": ""
+   "en": "Actually, forget it."
   },
   {
    "id": "s1_17_8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、ここまで来たら、観念しなさい！",
-   "en": ""
+   "en": "Come on, you've come this far. Give in already!"
   },
   {
    "id": "s1_17_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "もう諦めるし",
-   "en": ""
+   "en": "I'm ready to give up anyway."
   },
   {
    "id": "s1_17_120",
    "speaker": "世界",
    "box": "sub",
    "jp": "何言ってんの",
-   "en": ""
+   "en": "What are you talking about?"
   },
   {
    "id": "s1_17_152",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　そういえば、物理のレポートやってない",
-   "en": ""
+   "en": "Oh. I just remembered. I haven't done my physics report."
   },
   {
    "id": "s1_17_1c2",
@@ -55,63 +55,63 @@
    "box": "sub",
    "jp": "今言うな！[next]てゆーか、ブッチしていい。　それは",
    "whole": "今言うな！　てゆーか、ブッチしていい。　それは",
-   "en": ""
+   "en": "Now you bring that up?![next]You know what? You can blow that one off."
   },
   {
    "id": "s1_17_24a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、でも……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
    "id": "s1_17_27e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、そうそう。　桂さんの好きな人について、聞いたよ",
-   "en": ""
+   "en": "Oh, right. I asked Katsura-san who she likes."
   },
   {
    "id": "s1_17_2fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "知りたい？",
-   "en": ""
+   "en": "Wanna know?"
   },
   {
    "id": "s1_17_32a",
    "speaker": "誠",
    "box": "log",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_17_33e",
    "speaker": "世界",
    "box": "sub",
    "jp": "知りたければ、進め！",
-   "en": ""
+   "en": "Then get moving!"
   },
   {
    "id": "s1_17_380",
    "speaker": "誠",
    "box": "log",
    "jp": "うー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_17_396",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんね、特に付き合ってる彼氏とか居ないって",
-   "en": ""
+   "en": "Katsura-san says she isn't seeing anyone."
   },
   {
    "id": "s1_17_408",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジで！？",
-   "en": ""
+   "en": "Seriously?!"
   },
   {
    "id": "s1_17_434",
@@ -119,14 +119,14 @@
    "box": "sub",
    "jp": "ホント。　凄く厳しい家らしくて、お父さんが[n]男の子と付き合うなんて絶対許さん！って人らしいよ[next]大変だね",
    "whole": "ホント。　凄く厳しい家らしくて、お父さんが男の子と付き合うなんて絶対許さん！って人らしいよ。　大変だね",
-   "en": ""
+   "en": "Yeah. Her family's really strict. Her dad's the[n]type to say, \"No way are you dating boys!\"[next]She's got it rough."
   },
   {
    "id": "s1_17_52b",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうか……",
-   "en": ""
+   "en": "O-Oh, yeah...?"
   },
   {
    "id": "s1_17_55f",
@@ -134,14 +134,14 @@
    "box": "sub",
    "jp": "それで、気になる人はいるけど[n]好きとかそういうところまで行くような人はいないって",
    "whole": "それで、気になる人はいるけど、好きとかそういうところまで行くような人はいないって",
-   "en": ""
+   "en": "She said there's someone she's interested in, but[n]she wouldn't go so far as to say she likes him."
   },
   {
    "id": "s1_17_618",
    "speaker": "誠",
    "box": "sub",
    "jp": "気になる人はいるのか……",
-   "en": ""
+   "en": "So there is someone she's interested in..."
   },
   {
    "id": "s1_17_660",
@@ -149,70 +149,70 @@
    "box": "sub",
    "jp": "いちいちヘコむな[n]だから、誠も頑張れば、チャンスあるよ",
    "whole": "いちいちヘコむな。　だから、誠も頑張れば、チャンスあるよ",
-   "en": ""
+   "en": "Quit letting every little thing get you down.[n]You've got a shot too if you try, Makoto."
   },
   {
    "id": "s1_17_6e7",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、それだけわかればもう本望かも……",
-   "en": ""
+   "en": "You know, just knowing that might be enough for me..."
   },
   {
    "id": "s1_17_74b",
    "speaker": "世界",
    "box": "sub",
    "jp": "もー！　つべこべいわずに、来なさいっ！",
-   "en": ""
+   "en": "Oh, come on! Quit making excuses and come with me!"
   },
   {
    "id": "s1_17_7b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、いいって俺は…うわっ。　引っ張るなって！",
-   "en": ""
+   "en": "I-I'm fine, really... Whoa! Quit pulling me!"
   },
   {
    "id": "s1_17_821",
    "speaker": "世界",
    "box": "sub",
    "jp": "おまたせ！",
-   "en": ""
+   "en": "Here we are!"
   },
   {
    "id": "s1_17_84f",
    "speaker": "世界",
    "box": "sub",
    "jp": "ゴメンゴメン。　待った？",
-   "en": ""
+   "en": "Sorry, sorry. Been waiting long?"
   },
   {
    "id": "s1_17_899",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_17_8bb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうも……初めまして。　桂です",
-   "en": ""
+   "en": "Hello... It's nice to meet you. I'm Katsura."
   },
   {
    "id": "s1_17_911",
    "speaker": "世界",
    "box": "sub",
    "jp": "……おい！",
-   "en": ""
+   "en": "...Hey!"
   },
   {
    "id": "s1_17_93f",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？　あ、ああ！　ど、どうも伊藤です",
-   "en": ""
+   "en": "Huh? Oh, right! H-Hi, I'm Itou."
   },
   {
    "id": "s1_17_9a3",
@@ -220,14 +220,14 @@
    "box": "sub",
    "jp": "あー。　ほらほら、かしこまらない！[next]さあ、お昼にしよっ",
    "whole": "あー。　ほらほら、かしこまらない！　さあ、お昼にしよっ",
-   "en": ""
+   "en": "Oh, come on, you two. No need to be so formal![next]Let's eat!"
   },
   {
    "id": "s1_17_a3b",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s1_17_a63",
@@ -235,7 +235,7 @@
    "box": "sub",
    "jp": "こうして……俺は、電車の中でだけの[next]遠くから眺める存在だった桂と[next]初めて話すことが出来た",
    "whole": "こうして……俺は、電車の中でだけの、遠くから眺める存在だった桂と、初めて話すことが出来た",
-   "en": ""
+   "en": "Until then... I'd only ever seen her on the train.[next]I'd always watched Katsura from a distance.[next]And that's how I got to talk to her for the very first time."
   },
   {
    "id": "s1_17_b4d",
@@ -243,7 +243,7 @@
    "box": "sub",
    "jp": "正直、この時の俺は、あまりにも舞い上がっていて[next]一体何を食べたかすら覚えていない有様だったけれど……",
    "whole": "正直、この時の俺は、あまりにも舞い上がっていて、一体何を食べたかすら覚えていない有様だったけれど……",
-   "en": ""
+   "en": "Honestly, I was so excited at the time[next]that I can't even remember what I ate..."
   },
   {
    "id": "s1_17_c3d",
@@ -251,7 +251,7 @@
    "box": "sub",
    "jp": "その日から、俺と世界と桂は[next]毎日一緒に昼飯を食べるようになった",
    "whole": "その日から、俺と世界と桂は、毎日一緒に昼飯を食べるようになった",
-   "en": ""
+   "en": "From that day on, Sekai, Katsura and I[next]started having lunch together every day."
   }
  ]
 }

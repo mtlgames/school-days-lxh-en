@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_196_24",
    "speaker": "世界",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_196_3c",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "はは……おまじない効いてるんだか[n]効いてないんだかわかんないよね……",
    "whole": "はは……おまじない効いてるんだか、効いてないんだかわかんないよね……",
-   "en": ""
+   "en": "Ha ha... I can't tell if the charm's working or not..."
   },
   {
    "id": "s1_196_dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "これ消したら、誠は私のこと構わなくなるかな……[next]そうしたら……",
-   "en": ""
+   "en": "If I delete this, I wonder if Makoto'll[n]stop paying attention to me...[next]And then..."
   },
   {
    "id": "s1_196_183",
@@ -50,56 +50,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界っ！",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s1_196_1d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……！？",
-   "en": ""
+   "en": "Huh...?!"
   },
   {
    "id": "s1_196_209",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁっ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_196_221",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_196_247",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ぁにやってんだよ",
-   "en": ""
+   "en": "...What're you doing?"
   },
   {
    "id": "s1_196_283",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、あのさ……",
-   "en": ""
+   "en": "U-um, well..."
   },
   {
    "id": "s1_196_2b9",
    "speaker": "誠",
    "box": "sub",
    "jp": "何やってんだよ！　こんなところで！！",
-   "en": ""
+   "en": "What are you doing out here?!"
   },
   {
    "id": "s1_196_319",
    "speaker": "世界",
    "box": "sub",
    "jp": "お昼…",
-   "en": ""
+   "en": "Having lunch..."
   },
   {
    "id": "s1_196_33f",
@@ -107,7 +107,7 @@
    "box": "sub",
    "jp": "清浦たちにも内緒で！　俺にも教えないで[next]こっそり何ひとりで、昼飯くってんだよ！",
    "whole": "清浦たちにも内緒で！　俺にも教えないで、こっそり何ひとりで、昼飯くってんだよ！",
-   "en": ""
+   "en": "You kept it a secret from Kiyoura and[n]the others! You wouldn't even tell me![next]Why are you sneaking off to eat lunch all by yourself?!"
   },
   {
    "id": "s1_196_405",
@@ -115,49 +115,49 @@
    "box": "sub",
    "jp": "刹那たちには……言いにくいんだって[next]あの子たち、なーぜか[n]私と誠がつき合ってると誤解しててさ[next]一日だけお昼したんだけど、色々心配されちゃって",
    "whole": "刹那たちには……言いにくいんだって。　あの子たち、なーぜか、私と誠がつき合ってると誤解しててさ。　一日だけお昼したんだけど、色々心配されちゃって",
-   "en": ""
+   "en": "It's... kind of hard to tell Setsuna and the others.[next]For some reason, they've got it in their[n]heads that you and I are dating, Makoto.[next]I had lunch with them just one day,[n]and they got all worried about me."
   },
   {
    "id": "s1_196_55e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_196_570",
    "speaker": "世界",
    "box": "sub",
    "jp": "ケンカしたのかとか、別れたのかとか……[next]光なんて、私と誠がつき合うのは絶対認めん！[n]なんて怒り出す始末で……",
-   "en": ""
+   "en": "They kept asking if we'd had a fight, if we'd broken up...[next]Hikari even got all mad and went, \"I'll[n]never be okay with you dating Makoto!\"..."
   },
   {
    "id": "s1_196_66f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_196_681",
    "speaker": "世界",
    "box": "sub",
    "jp": "私たち、つき合ってなんていないのにねえ",
-   "en": ""
+   "en": "And we're not even dating, are we?"
   },
   {
    "id": "s1_196_681_log",
    "speaker": "世界",
    "box": "log",
    "jp": "はは。　私たち、つき合ってなんていないのにねえ",
-   "en": ""
+   "en": "Ha ha. And we're not even dating, are we?"
   },
   {
    "id": "s1_196_6ef",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_196_701",
@@ -165,14 +165,14 @@
    "box": "sub",
    "jp": "それに、ほら[n]誠と桂さんはうまくいってるって言ってたでしょ[next]私が行っても、お邪魔かなー……[n]なんて、私なりに気を遣ってみた",
    "whole": "それに、ほら、誠と桂さんはうまくいってるって言ってたでしょ。　私が行っても、お邪魔かなー……なんて、私なりに気を遣ってみた",
-   "en": ""
+   "en": "Besides, Makoto, you said things were[n]going well with Katsura-san, right?[next]I figured I'd just be in the way if I came[n]along... I was trying to be considerate."
   },
   {
    "id": "s1_196_81f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_196_831",
@@ -180,42 +180,42 @@
    "box": "sub",
    "jp": "しっかし、よくココ、判ったねえ[next]私ってさ、屋上もそうだったんだけど[n]穴場を見つけるのは得意でね[next]ここだって……",
    "whole": "しっかし、よくココ、判ったねえ。　私ってさ、屋上もそうだったんだけど、穴場を見つけるのは得意でね。　ここだって……",
-   "en": ""
+   "en": "Still, I'm impressed you found me here.[next]I've got a knack for finding spots nobody[n]knows about. Like the roof, remember?[next]Even this place..."
   },
   {
    "id": "s1_196_94e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_196_974",
    "speaker": "誠",
    "box": "sub",
    "jp": "……好きだ",
-   "en": ""
+   "en": "...I love you."
   },
   {
    "id": "s1_196_9a0",
    "speaker": "世界",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_196_9b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだ",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s1_196_9d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "ま、誠……",
-   "en": ""
+   "en": "M-Makoto..."
   },
   {
    "id": "s1_196_a04",
@@ -223,34 +223,34 @@
    "box": "sub",
    "jp": "俺、気づいたんだ[next]やっぱり、世界のことが好きだ",
    "whole": "俺、気づいたんだ。　やっぱり、世界のことが好きだ",
-   "en": ""
+   "en": "I finally realized something.[next]I really do love you, Sekai."
   },
   {
    "id": "s1_196_a8c",
    "speaker": "世界",
    "box": "sub",
    "jp": "だめだよ。　誠は、桂さんと……",
-   "en": ""
+   "en": "You can't, Makoto. You and Katsura-san..."
   },
   {
    "id": "s1_196_ae2",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が好きなんだ",
-   "en": ""
+   "en": "It's you I love, Sekai."
   },
   {
    "id": "s1_196_b1a",
    "speaker": "世界",
    "box": "sub",
    "jp": "私も……",
-   "en": ""
+   "en": "Me too..."
   },
   {
    "id": "s1_196_1796",
    "box": "title",
    "jp": "2話｢ほんとうの気持ち｣",
-   "en": ""
+   "en": "Episode 2: True Feelings"
   }
  ]
 }

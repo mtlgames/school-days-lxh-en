@@ -5,14 +5,14 @@
    "speaker": "止",
    "box": "sub",
    "jp": "はっんばーぐっ♪　はっんばーぐっ♪[n]おにーちゃっのっはんばーぐっはおーいしぃなっ♪",
-   "en": ""
+   "en": "Hamburger steak♪ Hamburger steak♪ Big[n]Bro's hamburger steak is oh so yummy♪"
   },
   {
    "id": "s2_648_10_log",
    "speaker": "止",
    "box": "log",
    "jp": "はっんばーぐっ♪　はっんばーぐっ♪　おにーちゃっのっはんばーぐっはおーいしぃなっ♪　くふふぅ",
-   "en": ""
+   "en": "Hamburger steak♪ Hamburger steak♪ Big Bro's hamburger steak is oh so yummy♪ Heehee!"
   },
   {
    "id": "s2_648_d5",
@@ -20,154 +20,154 @@
    "box": "sub",
    "jp": "ああ……うん。　今、止はこっちにいる。[n]うん。　ハンバーグ食べさせてるよ [next]え？　ああ。　判ってる。[n]落ち着かせたら、明日にも家に帰すから",
    "whole": "ああ……うん。　今、止はこっちにいる。　うん。　ハンバーグ食べさせてるよ。　え？　ああ。　判ってる。　落ち着かせたら、明日にも家に帰すから",
-   "en": ""
+   "en": "Yeah... Uh-huh. Itaru's over here right[n]now. Yeah. She's having hamburger steak.[next]Huh? Yeah, I know. Once she's calmed down,[n]I'll send her home as soon as tomorrow."
   },
   {
    "id": "s2_648_210",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ！",
-   "en": ""
+   "en": "Big Bro!"
   },
   {
    "id": "s2_648_240",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ。　止が呼んでる。　それじゃ",
-   "en": ""
+   "en": "Oh, Itaru's calling me. See you."
   },
   {
    "id": "s2_648_294",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ。　ごちそうさま！",
-   "en": ""
+   "en": "Big Bro! Thanks for dinner!"
   },
   {
    "id": "s2_648_2e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あーあ。　口の周りこんなに汚して",
-   "en": ""
+   "en": "Oh, boy. Look at the mess you made all over your mouth."
   },
   {
    "id": "s2_648_33c",
    "speaker": "止",
    "box": "sub",
    "jp": "くふふぅ。　えらい？",
-   "en": ""
+   "en": "Heehee. Was I good?"
   },
   {
    "id": "s2_648_37c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね。　全部食べて偉い",
-   "en": ""
+   "en": "You sure were. You ate every last bite."
   },
   {
    "id": "s2_648_3c8",
    "speaker": "止",
    "box": "sub",
    "jp": "ほめられちゃった",
-   "en": ""
+   "en": "Big Bro said I was good!"
   },
   {
    "id": "s2_648_400",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　洋服にもソースかかってるし……[n]止、風呂入るぞ",
-   "en": ""
+   "en": "Whoa, you got sauce on your clothes,[n]too... Itaru, time for a bath."
   },
   {
    "id": "s2_648_481",
    "speaker": "止",
    "box": "sub",
    "jp": "えー。　あそぶのう",
-   "en": ""
+   "en": "Aww. I wanna play!"
   },
   {
    "id": "s2_648_4bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ。　すぐつけおきして、洗わないと",
-   "en": ""
+   "en": "Nope. I've gotta get those clothes[n]soaking right away and wash them."
   },
   {
    "id": "s2_648_521",
    "speaker": "止",
    "box": "sub",
    "jp": "んー……いやぁ",
-   "en": ""
+   "en": "Mmm... Don't wanna."
   },
   {
    "id": "s2_648_555",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に入ってやるから",
-   "en": ""
+   "en": "I'll take a bath with you."
   },
   {
    "id": "s2_648_595",
    "speaker": "止",
    "box": "sub",
    "jp": "ホント？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_648_5bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_648_5dd",
    "speaker": "止",
    "box": "sub",
    "jp": "ぅわーい！",
-   "en": ""
+   "en": "Yay!"
   },
   {
    "id": "s2_648_609",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ",
-   "en": ""
+   "en": "Big Bro?"
   },
   {
    "id": "s2_648_635",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_648_655",
    "speaker": "止",
    "box": "sub",
    "jp": "ごめんね……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_648_685",
    "speaker": "誠",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "What for?"
   },
   {
    "id": "s2_648_6a9",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃ、げんきないのに……いたるきちゃって",
-   "en": ""
+   "en": "You're feeling down, Big Bro... and I came over anyway."
   },
   {
    "id": "s2_648_71d",
    "speaker": "誠",
    "box": "sub",
    "jp": "バーカ。　元気いっぱいだよ",
-   "en": ""
+   "en": "Silly. I'm doing great."
   },
   {
    "id": "s2_648_769",
@@ -175,42 +175,42 @@
    "box": "sub",
    "jp": "ううん。　おにーちゃ、げんきないのわかるよ。[n]いたるだから……",
    "whole": "ううん。　おにーちゃ、げんきないのわかるよ。　いたるだから……",
-   "en": ""
+   "en": "Uh-uh. I can tell you're feeling[n]down, Big Bro. 'Cause I'm Itaru..."
   },
   {
    "id": "s2_648_7fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……止だもんな。　うん",
-   "en": ""
+   "en": "Oh, right... You are Itaru, after all. Yeah."
   },
   {
    "id": "s2_648_84c",
    "speaker": "止",
    "box": "sub",
    "jp": "なやみごとある？",
-   "en": ""
+   "en": "Is something bothering you?"
   },
   {
    "id": "s2_648_884",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_648_8ac",
    "speaker": "止",
    "box": "sub",
    "jp": "いたる、なやみごとそうだんしてあげる",
-   "en": ""
+   "en": "Itaru'll give you advice about your problems."
   },
   {
    "id": "s2_648_90c",
    "speaker": "誠",
    "box": "sub",
    "jp": "悩み事相談室？",
-   "en": ""
+   "en": "Like one of those advice shows?"
   },
   {
    "id": "s2_648_940",
@@ -218,63 +218,63 @@
    "box": "sub",
    "jp": "うん。　テレビでやってるやつ[n]くもりガラスごしに、おねえさんがそうだんするんだよ",
    "whole": "うん。　テレビでやってるやつ。　くもりガラスごしに、おねえさんがそうだんするんだよ",
-   "en": ""
+   "en": "Yeah! The one on TV where a lady talks about[n]her problems from behind frosted glass."
   },
   {
    "id": "s2_648_9f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……あれか",
-   "en": ""
+   "en": "Haha... Oh, that one."
   },
   {
    "id": "s2_648_a2d",
    "speaker": "止",
    "box": "sub",
    "jp": "おにーちゃも、なやみごといって",
-   "en": ""
+   "en": "Tell me what's bothering you too, Big Bro."
   },
   {
    "id": "s2_648_a81",
    "speaker": "誠",
    "box": "sub",
    "jp": "悩み事ねえ",
-   "en": ""
+   "en": "What's bothering me, huh?"
   },
   {
    "id": "s2_648_aad",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Uh-huh."
   },
   {
    "id": "s2_648_acd",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな……話すだけでも、気が楽になるか",
-   "en": ""
+   "en": "Well... Maybe just talking about it would make me feel better."
   },
   {
    "id": "s2_648_b35",
    "speaker": "止",
    "box": "sub",
    "jp": "ほえ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_648_b59",
    "speaker": "誠",
    "box": "sub",
    "jp": "止",
-   "en": ""
+   "en": "Itaru."
   },
   {
    "id": "s2_648_b75",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_648_b95",
@@ -282,56 +282,56 @@
    "box": "sub",
    "jp": "深く考えなくていいからな。[n]聞いてくれるだけで気が楽になることもある[next]だから、聞くだけ聞いていてくれよ",
    "whole": "深く考えなくていいからな。　聞いてくれるだけで気が楽になることもある。　だから、聞くだけ聞いていてくれよ",
-   "en": ""
+   "en": "You don't have to think too hard about it.[n]Sometimes it helps just to have someone listen.[next]So just hear me out, okay?"
   },
   {
    "id": "s2_648_c8c",
    "speaker": "止",
    "box": "sub",
    "jp": "うん。　きく",
-   "en": ""
+   "en": "Okay. I'll listen."
   },
   {
    "id": "s2_648_cbc",
    "speaker": "誠",
    "box": "sub",
    "jp": "兄ちゃんな、好きな女の子がいたんだ",
-   "en": ""
+   "en": "You know, there was this girl I liked."
   },
   {
    "id": "s2_648_d18",
    "speaker": "止",
    "box": "sub",
    "jp": "いたる？",
-   "en": ""
+   "en": "Itaru?"
   },
   {
    "id": "s2_648_d40",
    "speaker": "誠",
    "box": "sub",
    "jp": "止も好きだけど、違う女の子",
-   "en": ""
+   "en": "I like you too, Itaru, but I meant another girl."
   },
   {
    "id": "s2_648_d8c",
    "speaker": "止",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s2_648_db0",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど、何でか、その子じゃない子とつき合ってた……[n]その子も嫌いじゃなかったし、元々憧れてた子だったんだ",
-   "en": ""
+   "en": "But somehow I was dating someone else...[n]I did like her. I'd had a crush on her first."
   },
   {
    "id": "s2_648_e95",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Uh-huh."
   },
   {
    "id": "s2_648_eb5",
@@ -339,14 +339,14 @@
    "box": "sub",
    "jp": "それで、そんなんじゃダメだとおもって[n]自分に素直になることにした",
    "whole": "それで、そんなんじゃダメだとおもって、自分に素直になることにした",
-   "en": ""
+   "en": "And I figured I couldn't go on like that,[n]so I decided to be honest with myself."
   },
   {
    "id": "s2_648_f4c",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Uh-huh."
   },
   {
    "id": "s2_648_f6c",
@@ -354,28 +354,28 @@
    "box": "sub",
    "jp": "だけど……兄ちゃんの好きな人は[next]やっぱり元々憧れてた子とつき合うほうがいいって[n]言ってたんだ……[next]兄ちゃんのこと好きじゃないんだって思ったよ",
    "whole": "だけど……兄ちゃんの好きな人は、やっぱり元々憧れてた子とつき合うほうがいいって、言ってたんだ……兄ちゃんのこと好きじゃないんだって思ったよ",
-   "en": ""
+   "en": "But... the girl I liked...[next]said I'd be better off dating the girl[n]I'd had a crush on in the first place...[next]I figured she didn't like me."
   },
   {
    "id": "s2_648_10bd",
    "speaker": "止",
    "box": "sub",
    "jp": "きらい？",
-   "en": ""
+   "en": "She hates you?"
   },
   {
    "id": "s2_648_10e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "だと思ったんだけどな……よく判らない",
-   "en": ""
+   "en": "That's what I thought, but... I don't really know."
   },
   {
    "id": "s2_648_1145",
    "speaker": "止",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Uh-huh."
   },
   {
    "id": "s2_648_1165",
@@ -383,14 +383,14 @@
    "box": "sub",
    "jp": "迷ってるうちに[n]違う子からも好きって言われちゃうし……[next]止、覚えてるか？　加藤のこと",
    "whole": "迷ってるうちに、違う子からも好きって言われちゃうし……止、覚えてるか？　加藤のこと",
-   "en": ""
+   "en": "And while I was trying to figure it out,[n]another girl told me she liked me, too...[next]Itaru, do you remember Katou?"
   },
   {
    "id": "s2_648_1234",
    "speaker": "止",
    "box": "sub",
    "jp": "かとう……？",
-   "en": ""
+   "en": "Katou...?"
   },
   {
    "id": "s2_648_1264",
@@ -398,35 +398,35 @@
    "box": "sub",
    "jp": "ほら、兄ちゃんが中学生のときに[n]よくうちに遊びに来てた友達の一人で[next]……ポニーテールの女の子",
    "whole": "ほら、兄ちゃんが中学生のときに、よくうちに遊びに来てた友達の一人で……ポニーテールの女の子",
-   "en": ""
+   "en": "You know, one of the friends who used to[n]come over a lot when I was in middle school.[next]...The girl with the ponytail."
   },
   {
    "id": "s2_648_1343",
    "speaker": "止",
    "box": "sub",
    "jp": "うん。　しってる",
-   "en": ""
+   "en": "Uh-huh. I know her."
   },
   {
    "id": "s2_648_137b",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつだよ",
-   "en": ""
+   "en": "That's her."
   },
   {
    "id": "s2_648_13a7",
    "speaker": "止",
    "box": "sub",
    "jp": "かとう……",
-   "en": ""
+   "en": "Katou..."
   },
   {
    "id": "s2_648_13d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

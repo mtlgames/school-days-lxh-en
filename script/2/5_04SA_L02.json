@@ -5,35 +5,35 @@
    "speaker": "光",
    "box": "sub",
    "jp": "……ねえ",
-   "en": ""
+   "en": "...Hey."
   },
   {
    "id": "s2_195_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_195_5a",
    "speaker": "光",
    "box": "sub",
    "jp": "４組の子だよね",
-   "en": ""
+   "en": "That girl's in Class 4, right?"
   },
   {
    "id": "s2_195_8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ああ。　桂さん？",
-   "en": ""
+   "en": "Oh, Katsura-san?"
   },
   {
    "id": "s2_195_c8",
    "speaker": "光",
    "box": "sub",
    "jp": "桂って言うんだ",
-   "en": ""
+   "en": "So her name's Katsura."
   },
   {
    "id": "s2_195_fc",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "大丈夫。　彼女なら、私の知り合いだから[n]ちゃんと泰介と引き離して私と話すようにしておくし",
    "whole": "大丈夫。　彼女なら、私の知り合いだから、ちゃんと泰介と引き離して私と話すようにしておくし",
-   "en": ""
+   "en": "Don't worry. I know her. I'll keep her away[n]from Taisuke and get her talking to me."
   },
   {
    "id": "s2_195_1c5",
    "speaker": "光",
    "box": "sub",
    "jp": "そう……？",
-   "en": ""
+   "en": "You will...?"
   },
   {
    "id": "s2_195_1f1",
@@ -56,7 +56,7 @@
    "box": "sub",
    "jp": "知らない子だったらともかく[n]知り合いなら話せば判ってくれるもんだよ",
    "whole": "知らない子だったらともかく、知り合いなら話せば判ってくれるもんだよ",
-   "en": ""
+   "en": "It'd be different if I didn't know her,[n]but I do. She'll understand if I explain."
   },
   {
    "id": "s2_195_28e",
@@ -64,28 +64,28 @@
    "box": "sub",
    "jp": "でも、あの子……澤永に気があるんじゃない？[n]プールについてくるぐらいだし",
    "whole": "でも、あの子……澤永に気があるんじゃない？　プールについてくるぐらいだし",
-   "en": ""
+   "en": "But doesn't she... have a thing for Sawanaga?[n]She came all the way to the pool with him."
   },
   {
    "id": "s2_195_335",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、絶対にないから",
-   "en": ""
+   "en": "There's absolutely no way."
   },
   {
    "id": "s2_195_37b",
    "speaker": "光",
    "box": "sub",
    "jp": "そうなの？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_195_3a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　絶対、大丈夫",
-   "en": ""
+   "en": "Yeah. You've got nothing to worry about."
   },
   {
    "id": "s2_195_3e9",
@@ -93,189 +93,189 @@
    "box": "sub",
    "jp": "じゃ、行こうぜ！　まずは流水プール？[n]それともウォータースライダー？[next]いやいや、ここは渋くサウナとか……",
    "whole": "じゃ、行こうぜ！　まずは流水プール？　それともウォータースライダー？　いやいや、ここは渋くサウナとか……",
-   "en": ""
+   "en": "All right, let's go! Lazy river first? Or the water slide?[next]No, no, let's play it cool and hit the sauna..."
   },
   {
    "id": "s2_195_4e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は、ウォータースライダーに行ってみたいです！",
-   "en": ""
+   "en": "I'd like to try the water slide!"
   },
   {
    "id": "s2_195_55a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ＯＫっ！　そうしよう！",
-   "en": ""
+   "en": "Okay! Let's do it!"
   },
   {
    "id": "s2_195_5a0",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……桂さん",
-   "en": ""
+   "en": "Oh... Katsura-san."
   },
   {
    "id": "s2_195_5d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_195_5f8",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、いい？",
-   "en": ""
+   "en": "Got a minute?"
   },
   {
    "id": "s2_195_632",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_195_658",
    "speaker": "世界",
    "box": "sub",
    "jp": "澤永",
-   "en": ""
+   "en": "Sawanaga."
   },
   {
    "id": "s2_195_67a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_195_69c",
    "speaker": "世界",
    "box": "sub",
    "jp": "私と桂さん話あるから、光と先行っててくれない？",
-   "en": ""
+   "en": "Katsura-san and I need to talk.[n]Can you go on ahead with Hikari?"
   },
   {
    "id": "s2_195_712",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あー……わかった。　早く来いよ",
-   "en": ""
+   "en": "Uh... Sure. Hurry up, though."
   },
   {
    "id": "s2_195_768",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかってる。　ほら、光",
-   "en": ""
+   "en": "I know. Go on, Hikari."
   },
   {
    "id": "s2_195_7ae",
    "speaker": "光",
    "box": "sub",
    "jp": "う、うんっ",
-   "en": ""
+   "en": "O-Okay!"
   },
   {
    "id": "s2_195_7da",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_195_7ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……何かお話があったんじゃ？",
-   "en": ""
+   "en": "Um... Didn't you want to talk to me about something?"
   },
   {
    "id": "s2_195_848",
    "speaker": "世界",
    "box": "sub",
    "jp": "ないよ",
-   "en": ""
+   "en": "Nope."
   },
   {
    "id": "s2_195_86e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_195_894",
    "speaker": "世界",
    "box": "sub",
    "jp": "私の友達……さっきの光って言うんだけど……[n]あの子が、澤永のこと好きだから、連れてきたの",
-   "en": ""
+   "en": "My friend... That girl just now, Hikari...[n]She likes Sawanaga, so I brought her along."
   },
   {
    "id": "s2_195_95b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか……[n]じゃ、私たちは、邪魔しちゃいけませんね",
-   "en": ""
+   "en": "Oh, I see... Then we'd better stay out of their way."
   },
   {
    "id": "s2_195_9ee",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　そういうこと",
-   "en": ""
+   "en": "Yeah. That's the idea."
   },
   {
    "id": "s2_195_a30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ……なるほど……",
-   "en": ""
+   "en": "Oh... Now I get it..."
   },
   {
    "id": "s2_195_a72",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんて……澤永のこと、好き？",
-   "en": ""
+   "en": "Katsura-san... Do you like Sawanaga?"
   },
   {
    "id": "s2_195_ac8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きっていうか……友達です",
-   "en": ""
+   "en": "Like him? Well... We're friends."
   },
   {
    "id": "s2_195_b16",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s2_195_b44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "学祭のとき、知り合ったんです",
-   "en": ""
+   "en": "We met at the festival."
   },
   {
    "id": "s2_195_b96",
    "speaker": "世界",
    "box": "sub",
    "jp": "なるほどね……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_195_bcc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それが何か？",
-   "en": ""
+   "en": "Why do you ask?"
   },
   {
    "id": "s2_195_bfe",
@@ -283,7 +283,7 @@
    "box": "sub",
    "jp": "澤永に誘われてプールに来たぐらいだから[n]澤永のこと、好きなのかなー……って思ったから",
    "whole": "澤永に誘われてプールに来たぐらいだから、澤永のこと、好きなのかなー……って思ったから",
-   "en": ""
+   "en": "Sawanaga asked you to the pool and you[n]came, so I thought maybe... you liked him."
   },
   {
    "id": "s2_195_cbf",
@@ -291,28 +291,28 @@
    "box": "sub",
    "jp": "そんなことありません。[n]……私が好きなのは、誠くんですから",
    "whole": "そんなことありません。　……私が好きなのは、誠くんですから",
-   "en": ""
+   "en": "No, I don't. ...It's Makoto-kun I like."
   },
   {
    "id": "s2_195_d4c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_195_d60",
    "speaker": "言葉",
    "box": "sub",
    "jp": "せっかくだから、聞いてくれますか？",
-   "en": ""
+   "en": "Since we're here, would you mind hearing me out?"
   },
   {
    "id": "s2_195_dbe",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいよ。　時間は、たっぷりあるし",
-   "en": ""
+   "en": "Sure. We've got plenty of time."
   },
   {
    "id": "s2_195_e18",
@@ -320,56 +320,56 @@
    "box": "sub",
    "jp": "……というわけで、私が怖がってるうちに[n]誠くんも段々疎遠になっちゃって……",
    "whole": "……というわけで、私が怖がってるうちに、誠くんも段々疎遠になっちゃって……",
-   "en": ""
+   "en": "...So while I was still too scared, Makoto-kun[n]started drifting away from me..."
   },
   {
    "id": "s2_195_ec5",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_195_eef",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんって、もしかしたら……[n]３組のクラス委員の子のこと好きなんじゃないでしょうか",
-   "en": ""
+   "en": "Do you think Makoto-kun might... like[n]the girl who's the class rep for Class 3?"
   },
   {
    "id": "s2_195_faa",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇっ？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_195_fd4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、嫌われちゃったかもしれないから……",
-   "en": ""
+   "en": "He might not like me anymore..."
   },
   {
    "id": "s2_195_103a",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那に限って、そんなことあるわけないって",
-   "en": ""
+   "en": "There's no way anything's going on with Setsuna."
   },
   {
    "id": "s2_195_10a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうでしょうか",
-   "en": ""
+   "en": "Are you sure?"
   },
   {
    "id": "s2_195_10da",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_195_10fc",
@@ -377,21 +377,21 @@
    "box": "sub",
    "jp": "でも、学祭のとき、すごく仲良さそうでした。[next]私、誠くんを誘ったんですけど、断られちゃって……[n]その間、ずっとその子といたし……",
    "whole": "でも、学祭のとき、すごく仲良さそうでした。　私、誠くんを誘ったんですけど、断られちゃって……その間、ずっとその子といたし……",
-   "en": ""
+   "en": "But they seemed so close at the festival.[next]I asked Makoto-kun to go with me, but he turned[n]me down... He was with her the whole time..."
   },
   {
    "id": "s2_195_1221",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんな訳ないの。　刹那は、生まれたときから[n]ずっと一緒の幼なじみだったから、私には判る",
-   "en": ""
+   "en": "No way. Setsuna and I have been[n]friends since we were born. I'd know."
   },
   {
    "id": "s2_195_12e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   }
  ]
 }

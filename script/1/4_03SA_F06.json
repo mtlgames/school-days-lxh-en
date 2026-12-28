@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_756_22",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よう。　誠っ！　これ、何の集まり？",
-   "en": ""
+   "en": "Hey, Makoto! What's everyone gathered here for?"
   },
   {
    "id": "s1_756_80",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_756_94",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤！？",
-   "en": ""
+   "en": "Itou?!"
   },
   {
    "id": "s1_756_be",
    "speaker": "誠",
    "box": "log",
    "jp": "あう……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_756_d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

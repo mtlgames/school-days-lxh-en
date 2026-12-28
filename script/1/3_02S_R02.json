@@ -5,41 +5,41 @@
    "speaker": "",
    "box": "sub",
    "jp": "世界は……ずっと、俺のことを好きでいてくれて",
-   "en": ""
+   "en": "Sekai's been in love with me... all this time."
   },
   {
    "id": "s1_368_7e",
    "speaker": "",
    "box": "sub",
    "jp": "俺も、自分の気持ちに素直になろうって、決めたんだ",
-   "en": ""
+   "en": "And I decided I'd be honest about my feelings, too."
   },
   {
    "id": "s1_368_f4",
    "speaker": "",
    "box": "sub",
    "jp": "なのに、まだ言葉にそれを伝えることができなくて……",
-   "en": ""
+   "en": "But I still haven't been able to tell Kotonoha..."
   },
   {
    "id": "s1_368_16e",
    "speaker": "",
    "box": "sub",
    "jp": "俺は……俺は……",
-   "en": ""
+   "en": "I... I..."
   },
   {
    "id": "s1_368_34b.0",
    "box": "choice",
    "jp": "世界が好きじゃないのか",
-   "en": "",
+   "en": "Is it that I don't love Sekai?",
    "dup": "s1_368_34b"
   },
   {
    "id": "s1_368_34b.1",
    "box": "choice",
    "jp": "言葉に嫌われたくないのか",
-   "en": "",
+   "en": "Am I afraid Kotonoha[n]will hate me?",
    "dup": "s1_368_34b"
   }
  ]

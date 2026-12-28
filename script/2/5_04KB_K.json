@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁ……",
-   "en": ""
+   "en": "Haaah..."
   },
   {
    "id": "s2_94_26",
@@ -28,35 +28,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "おはようございます",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "s2_94_b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "…おはよう",
-   "en": ""
+   "en": "...Morning."
   },
   {
    "id": "s2_94_de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、いつもより遅いんですね",
-   "en": ""
+   "en": "You're a little later than usual today."
   },
   {
    "id": "s2_94_134",
    "speaker": "誠",
    "box": "sub",
    "jp": "待ってたの？",
-   "en": ""
+   "en": "Were you waiting for me?"
   },
   {
    "id": "s2_94_164",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい。　ちょっと早くに目が覚めたので",
-   "en": ""
+   "en": "Oh... Yes. I woke up a little early."
   },
   {
    "id": "s2_94_1d2",
@@ -79,35 +79,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…寝てないんだ",
-   "en": ""
+   "en": "...You didn't sleep, did you?"
   },
   {
    "id": "s2_94_22c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえっ。　明け方に、ちょっとだけまどろみましたから",
-   "en": ""
+   "en": "I did! I dozed off for a little while around dawn."
   },
   {
    "id": "s2_94_2aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_94_2ca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s2_94_2f4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

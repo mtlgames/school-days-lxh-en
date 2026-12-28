@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "こっちからかけてみるか",
-   "en": ""
+   "en": "Maybe I'll try calling her."
   },
   {
    "id": "s2_338_54",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_338_66",
    "speaker": "留守電",
    "box": "sub",
    "jp": "メッセージセンターへ接続します。　こちらは…",
-   "en": ""
+   "en": "Connecting you to the message center. You've reached..."
   },
   {
    "id": "s2_338_da",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……寝たかな？",
-   "en": ""
+   "en": "*sigh*... Is she asleep?"
   }
  ]
 }

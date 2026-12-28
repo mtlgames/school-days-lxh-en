@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ＯＫすると思うよ",
-   "en": ""
+   "en": "I think she'll say yes."
   },
   {
    "id": "s1_594_48",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そうか？",
-   "en": ""
+   "en": "Y-You think so?"
   },
   {
    "id": "s1_594_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　泰介なら、大丈夫だよ",
-   "en": ""
+   "en": "Yeah. You'll do fine, Taisuke."
   },
   {
    "id": "s1_594_ca",
@@ -27,42 +27,42 @@
    "box": "sub",
    "jp": "はは。[next]西園寺と仲のいいお前に言われると、すげえ、安心する",
    "whole": "はは。　西園寺と仲のいいお前に言われると、すげえ、安心する",
-   "en": ""
+   "en": "Haha.[next]You and Saionji are so close, I feel a[n]whole lot better hearing you say that."
   },
   {
    "id": "s1_594_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_594_18a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、明日な",
-   "en": ""
+   "en": "See you tomorrow, then."
   },
   {
    "id": "s1_594_1bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_594_1dc",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_594_1f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "これで……いいんだ",
-   "en": ""
+   "en": "This is... for the best."
   }
  ]
 }

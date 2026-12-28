@@ -5,35 +5,35 @@
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_551_24",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那ーっ",
-   "en": ""
+   "en": "Setsuna!"
   },
   {
    "id": "s1_551_4e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_551_70",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねっねっ。　今、男子に絡まれてたんだって！？",
-   "en": ""
+   "en": "Hey, hey! I heard some guys were[n]giving you a hard time just now!"
   },
   {
    "id": "s1_551_e2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "大丈夫",
-   "en": ""
+   "en": "I'm fine."
   },
   {
    "id": "s1_551_108",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "ホント？　山県さんが、[n]心配して私に教えてくれたんだけど[next]なんか体育会系っぽい大きいのとかに囲まれてたって[n]言ってたよ。　慌てて助けに来たんだから！",
    "whole": "ホント？　山県さんが、心配して私に教えてくれたんだけど、なんか体育会系っぽい大きいのとかに囲まれてたって言ってたよ。　慌てて助けに来たんだから！",
-   "en": ""
+   "en": "Really? Yamagata-san was worried, so she came and told me.[next]She said a bunch of big guys who looked like[n]jocks had you surrounded. I ran over to help!"
   },
   {
    "id": "s1_551_256",
    "speaker": "刹那",
    "box": "sub",
    "jp": "でも、大丈夫だったから",
-   "en": ""
+   "en": "But I was fine."
   },
   {
    "id": "s1_551_29c",
@@ -56,63 +56,63 @@
    "box": "sub",
    "jp": "そっかぁ。　やっぱり、流石刹那だね。[n]おっきな男子でも、全然怖くないよね。[next]私なんて全然ダメだなー",
    "whole": "そっかぁ。　やっぱり、流石刹那だね。　おっきな男子でも、全然怖くないよね。　私なんて全然ダメだなー",
-   "en": ""
+   "en": "Oh, good. That's our Setsuna! Even those[n]big guys don't scare you one bit, huh?[next]I'd be a total wreck."
   },
   {
    "id": "s1_551_38b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうじゃなくて……助けてくれたから",
-   "en": ""
+   "en": "It's not that... Someone helped me."
   },
   {
    "id": "s1_551_3e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "助けてくれたって？　誰が？",
-   "en": ""
+   "en": "Someone helped you? Who?"
   },
   {
    "id": "s1_551_437",
    "speaker": "刹那",
    "box": "sub",
    "jp": "同じクラスの男子みたい",
-   "en": ""
+   "en": "I think he's in our class."
   },
   {
    "id": "s1_551_47d",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……いい人もいるんだねえ。　何てやつ？",
-   "en": ""
+   "en": "Oh... I guess there are some nice[n]guys out there. What's his name?"
   },
   {
    "id": "s1_551_4f7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤って言ってた",
-   "en": ""
+   "en": "...He said it was Itou."
   },
   {
    "id": "s1_551_539",
    "speaker": "世界",
    "box": "sub",
    "jp": "へぇ。　伊藤ね[n]じゃ、ちょっと調べてくるね",
-   "en": ""
+   "en": "Oh, Itou, huh? I'll go see what I can find out."
   },
   {
    "id": "s1_551_539_log",
    "speaker": "世界",
    "box": "log",
    "jp": "へぇ。　伊藤ね。　えへへ。　じゃ、ちょっと調べてくるね",
-   "en": ""
+   "en": "Oh, Itou, huh? Hehe. I'll go see what I can find out."
   },
   {
    "id": "s1_551_5b2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ。　あ……世界……",
-   "en": ""
+   "en": "Huh? Oh... Sekai..."
   }
  ]
 }

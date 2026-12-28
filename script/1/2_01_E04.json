@@ -5,56 +5,56 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんと何かあったんですか？",
-   "en": ""
+   "en": "Did something happen between you and Saionji-san?"
   },
   {
    "id": "s1_51_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうわけじゃないけど……アイツ、変なんだよ",
-   "en": ""
+   "en": "It's not like that, but... she's acting weird."
   },
   {
    "id": "s1_51_de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "変？",
-   "en": ""
+   "en": "Weird?"
   },
   {
    "id": "s1_51_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "行かないの一点張りでさ。　俺嫌われたかな？",
-   "en": ""
+   "en": "All she'll say is she's not coming. You[n]think she doesn't like me anymore?"
   },
   {
    "id": "s1_51_16c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなことないと思いますよ",
-   "en": ""
+   "en": "I'm sure that's not it."
   },
   {
    "id": "s1_51_1ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_51_1e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんはきっと……",
-   "en": ""
+   "en": "I'm sure Saionji-san..."
   },
   {
    "id": "s1_51_228",
    "speaker": "誠",
    "box": "log",
    "jp": "？",
-   "en": ""
+   "en": "?"
   }
  ]
 }

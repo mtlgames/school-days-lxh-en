@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……澤永さんが戻ってきました。　替わりますか？",
-   "en": ""
+   "en": "Oh... Sawanaga-san's back. Would you like to talk to him?"
   },
   {
    "id": "s2_126_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、いいよ",
-   "en": ""
+   "en": "No, that's okay."
   },
   {
    "id": "s2_126_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、切りますね。　誠くん、お大事に",
-   "en": ""
+   "en": "Well, I'll let you go. Feel better, Makoto-kun."
   },
   {
    "id": "s2_126_11c",
@@ -42,42 +42,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん？",
-   "en": ""
+   "en": "Katsura-san?"
   },
   {
    "id": "s2_126_178",
    "speaker": "誠",
    "box": "sub",
    "jp": "…ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_126_19c",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱり、桂さんに、心配かけさせちゃったね",
-   "en": ""
+   "en": "We ended up making Katsura-san worry after all, huh?"
   },
   {
    "id": "s2_126_20a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_126_232",
    "speaker": "世界",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   },
   {
    "id": "s2_126_25c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界にも、悪いと思ってるよ……俺、こんな……",
-   "en": ""
+   "en": "I feel bad about what I'm doing to[n]you too, Sekai... I mean, here I am..."
   },
   {
    "id": "s2_126_2cc",
@@ -85,56 +85,56 @@
    "box": "sub",
    "jp": "い、いいのっ！　私は。[n]私が誠と一緒にいたかっただけだし",
    "whole": "い、いいのっ！　私は。　私が誠と一緒にいたかっただけだし",
-   "en": ""
+   "en": "D-Don't worry about me! I just[n]wanted to be with you, Makoto."
   },
   {
    "id": "s2_126_355",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_126_37d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　誠と一緒にいると、なんだかホッとする",
-   "en": ""
+   "en": "Yeah. There's something about being[n]with you that puts me at ease, Makoto."
   },
   {
    "id": "s2_126_3ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、すげぇ落ち着く",
-   "en": ""
+   "en": "I feel really relaxed around you, too."
   },
   {
    "id": "s2_126_42f",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、いいじゃない。　二人とも同じなんだから",
-   "en": ""
+   "en": "Then what's wrong with that? We both feel the same way."
   },
   {
    "id": "s2_126_4a5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　でも……",
-   "en": ""
+   "en": "Yeah. But..."
   },
   {
    "id": "s2_126_4dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "私はさ、いいよ。　こういう関係でも",
-   "en": ""
+   "en": "You know, I'm okay with what we have. Even if it's just this."
   },
   {
    "id": "s2_126_53b",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_126_55f",
@@ -142,112 +142,112 @@
    "box": "sub",
    "jp": "誠、桂さんと親密になれなくて、[n]ストレスたまってるじゃない。[next]誠が桂さんとそうなるまで、私が代わりでいてあげる",
    "whole": "誠、桂さんと親密になれなくて、ストレスたまってるじゃない。　誠が桂さんとそうなるまで、私が代わりでいてあげる",
-   "en": ""
+   "en": "Makoto, you're getting frustrated because you[n]can't get intimate with Katsura-san, right?[next]Until you and Katsura-san get[n]there, Makoto, I'll fill in for her."
   },
   {
    "id": "s2_126_664",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、誠に恋愛のレクチャーするって約束だったし",
-   "en": ""
+   "en": "Remember, Makoto? I promised I'd give you lessons in love."
   },
   {
    "id": "s2_126_6da",
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ、世界が……",
-   "en": ""
+   "en": "But then, Sekai, you'd be..."
   },
   {
    "id": "s2_126_71a",
    "speaker": "世界",
    "box": "sub",
    "jp": "私だって、そのうち好きな相手を見つけるかも[n]しれないから、そのときはそれまでってことで！",
-   "en": ""
+   "en": "I might find someone I like one of these[n]days, too. And when I do, that'll be it!"
   },
   {
    "id": "s2_126_7e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_126_809",
    "speaker": "世界",
    "box": "log",
    "jp": "にひひ",
-   "en": ""
+   "en": "Hee hee hee."
   },
   {
    "id": "s2_126_81f",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、そういう相手が世界に出来たら……[n]俺、すげえ嫉妬しちゃうんだろうなあ",
-   "en": ""
+   "en": "But if you did find someone like that,[n]Sekai... I bet I'd get really jealous."
   },
   {
    "id": "s2_126_8c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_126_8ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "こいつが、世界と[n]あんなことやこんなことしちゃうんだ……って",
-   "en": ""
+   "en": "I'd be thinking, \"So this guy gets to[n]do all kinds of stuff with Sekai...\""
   },
   {
    "id": "s2_126_97b",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_126_9a5",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……俺、すげー身勝手なこと言ってるよな",
-   "en": ""
+   "en": "Ha ha... That's a pretty selfish thing for me to say, huh?"
   },
   {
    "id": "s2_126_a11",
    "speaker": "世界",
    "box": "sub",
    "jp": "そーだよ。　刺されるよー。　そのうち",
-   "en": ""
+   "en": "It sure is. Someone's gonna stab you one of these days."
   },
   {
    "id": "s2_126_a73",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわ。　ヤベ",
-   "en": ""
+   "en": "Whoa. I'm in trouble."
   },
   {
    "id": "s2_126_aa3",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha!"
   },
   {
    "id": "s2_126_ac9",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……[next]じゃ、そろそろ帰る",
-   "en": ""
+   "en": "Ha ha...[next]Well, I should get going."
   },
   {
    "id": "s2_126_b29",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　送ってく",
-   "en": ""
+   "en": "Okay. I'll see you off."
   }
  ]
 }

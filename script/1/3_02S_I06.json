@@ -5,105 +5,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "あーっ。　レモネードおいしそうだねっ",
-   "en": ""
+   "en": "Ooh! That lemonade looks good!"
   },
   {
    "id": "s1_325_72",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんも、是非",
-   "en": ""
+   "en": "Please have some too, Saionji-san."
   },
   {
    "id": "s1_325_b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　私も、一杯頂いちゃおうかな",
-   "en": ""
+   "en": "Yeah, I think I'll have a cup, too."
   },
   {
    "id": "s1_325_10e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Here you go."
   },
   {
    "id": "s1_325_130",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー。　いい香り",
-   "en": ""
+   "en": "Mmm. Smells good."
   },
   {
    "id": "s1_325_16a",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hee hee."
   },
   {
    "id": "s1_325_180",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ん……おいしい！",
-   "en": ""
+   "en": "...Mmm... It's delicious!"
   },
   {
    "id": "s1_325_180_log",
    "speaker": "世界",
    "box": "log",
    "jp": "ふぅーふぅー……ん……おいしい！",
-   "en": ""
+   "en": "Hoo, hoo... Mmm... It's delicious!"
   },
   {
    "id": "s1_325_1ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当ですか？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_325_200",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん！　甘くて、レモンの香りがすっごくいい",
-   "en": ""
+   "en": "Yeah! It's sweet, and the lemon smells so good!"
   },
   {
    "id": "s1_325_26e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ですよね",
-   "en": ""
+   "en": "Doesn't it?"
   },
   {
    "id": "s1_325_298",
    "speaker": "世界",
    "box": "sub",
    "jp": "今日の天気にもぴったり合うし、最高だね！",
-   "en": ""
+   "en": "And it's just the thing for weather like this. It's perfect!"
   },
   {
    "id": "s1_325_302",
    "speaker": "言葉",
    "box": "sub",
    "jp": "このレモネードって[n]お母さんの直伝なんですよ",
-   "en": ""
+   "en": "My mom taught me how to make this lemonade herself."
   },
   {
    "id": "s1_325_302_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ。　このレモネードって、お母さんの直伝なんですよ",
-   "en": ""
+   "en": "Hee hee. My mom taught me how to make this lemonade herself."
   },
   {
    "id": "s1_325_37d",
    "speaker": "世界",
    "box": "sub",
    "jp": "へぇ！　そうなんだ",
-   "en": ""
+   "en": "Oh, wow! She did?"
   },
   {
    "id": "s1_325_3bb",
@@ -111,14 +111,14 @@
    "box": "sub",
    "jp": "実はですね……お母さんに誠くんのこと話したら[next]これを持っていけって",
    "whole": "実はですね……お母さんに誠くんのこと話したら、これを持っていけって",
-   "en": ""
+   "en": "Actually... when I told my mom about Makoto-kun,[next]she told me to bring some along."
   },
   {
    "id": "s1_325_46b",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……お母さんが",
-   "en": ""
+   "en": "Oh... Your mom did?"
   },
   {
    "id": "s1_325_4b5",
@@ -126,84 +126,84 @@
    "box": "sub",
    "jp": "お母さんが、お父さんとデートしたときに持っていって[next]これで射止めたのよって",
    "whole": "お母さんが、お父さんとデートしたときに持っていって、これで射止めたのよって",
-   "en": ""
+   "en": "She took some along on a date with my dad.[next]She said, \"That's how I won him over.\""
   },
   {
    "id": "s1_325_575",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、効果あるんじゃない？",
-   "en": ""
+   "en": "Then I bet it's working, don't you?"
   },
   {
    "id": "s1_325_5c7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうでしょうか",
-   "en": ""
+   "en": "Do you think so?"
   },
   {
    "id": "s1_325_5fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、喜んでると思うよ",
-   "en": ""
+   "en": "I think Makoto's pretty happy about it."
   },
   {
    "id": "s1_325_63f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も、そうかなって思います",
-   "en": ""
+   "en": "I think he might be, too."
   },
   {
    "id": "s1_325_68d",
    "speaker": "誠",
    "box": "sub",
    "jp": "なぁ、何話してんの？",
-   "en": ""
+   "en": "Hey, what are you talking about?"
   },
   {
    "id": "s1_325_6cd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わわっ。　何でもないです",
-   "en": ""
+   "en": "Oh! N-nothing!"
   },
   {
    "id": "s1_325_717",
    "speaker": "誠",
    "box": "log",
    "jp": "？",
-   "en": ""
+   "en": "?"
   },
   {
    "id": "s1_325_727",
    "speaker": "世界",
    "box": "sub",
    "jp": "女の子の内緒話だもんね。　桂さん",
-   "en": ""
+   "en": "It's just between us girls. Right, Katsura-san?"
   },
   {
    "id": "s1_325_781",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Right."
   },
   {
    "id": "s1_325_7a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふーん……？",
-   "en": ""
+   "en": "Oh, yeah...?"
   },
   {
    "id": "s1_325_7d3",
    "speaker": "世界",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   }
  ]
 }

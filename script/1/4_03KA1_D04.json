@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "好きかも……しれない",
-   "en": ""
+   "en": "Maybe... I do."
   },
   {
    "id": "s1_519_50",
    "speaker": "刹那",
    "box": "sub",
    "jp": "かも？",
-   "en": ""
+   "en": "Maybe?"
   },
   {
    "id": "s1_519_76",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ、好きかどうか……自信ない",
-   "en": ""
+   "en": "I'm not sure... if I still like her."
   },
   {
    "id": "s1_519_ca",
    "speaker": "刹那",
    "box": "sub",
    "jp": "桂さんを好きになったから？",
-   "en": ""
+   "en": "Because you fell for Katsura-san?"
   },
   {
    "id": "s1_519_118",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う！",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s1_519_13c",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_519_150",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_519_164",
    "speaker": "刹那",
    "box": "sub",
    "jp": "続けて",
-   "en": ""
+   "en": "Go on."
   }
  ]
 }

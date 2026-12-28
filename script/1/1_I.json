@@ -5,126 +5,126 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "桂！",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s1_21_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……伊藤くん。　おはようございます",
-   "en": ""
+   "en": "Oh... Itou-kun. Good morning."
   },
   {
    "id": "s1_21_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_21_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くんも同じ電車だったんですね",
-   "en": ""
+   "en": "So you were on the same train too, Itou-kun."
   },
   {
    "id": "s1_21_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_21_134",
    "speaker": "言葉",
    "box": "sub",
    "jp": "同じ路線ですもんね",
-   "en": ""
+   "en": "We do take the same line, after all."
   },
   {
    "id": "s1_21_134_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ。　同じ路線ですもんね",
-   "en": ""
+   "en": "Hehe. We do take the same line, after all."
   },
   {
    "id": "s1_21_17c",
    "speaker": "誠",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_21_1a0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くん？",
-   "en": ""
+   "en": "Itou-kun?"
   },
   {
    "id": "s1_21_1ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ……今日の放課後、一緒に榊野町に行かない？",
-   "en": ""
+   "en": "Hey, uh... Wanna go to Sakakino[n]Town with me after school today?"
   },
   {
    "id": "s1_21_246",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_21_26c",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂、本好きだって言ってたし……[next]榊野町の本屋街回って、その後榊野ヒルズとか、どうかな",
-   "en": ""
+   "en": "You said you liked books, Katsura, so...[next]How about we check out the bookstores in Sakakino[n]Town, then go to Sakakino Hills or something?"
   },
   {
    "id": "s1_21_33c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいですね",
-   "en": ""
+   "en": "That sounds nice."
   },
   {
    "id": "s1_21_36a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ホントに？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_21_396",
    "speaker": "言葉",
    "box": "sub",
    "jp": "委員会があるから、少し遅くなりますけど",
-   "en": ""
+   "en": "I have a committee meeting, so I'll be a little late."
   },
   {
    "id": "s1_21_3fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　待つし",
-   "en": ""
+   "en": "That's fine. I'll wait."
   },
   {
    "id": "s1_21_434",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……でも",
-   "en": ""
+   "en": "Oh... But..."
   },
   {
    "id": "s1_21_462",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah?"
   },
   {
    "id": "s1_21_48a",
@@ -132,63 +132,63 @@
    "box": "sub",
    "jp": "西園寺さん、今日は用事があるって[n]昨日メールに書いてました",
    "whole": "西園寺さん、今日は用事があるって、昨日メールに書いてました",
-   "en": ""
+   "en": "Saionji-san said in her text[n]yesterday that she had plans today."
   },
   {
    "id": "s1_21_517",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_21_529",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くん？",
-   "en": ""
+   "en": "Itou-kun?"
   },
   {
    "id": "s1_21_557",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふたりきりで……なんだけど",
-   "en": ""
+   "en": "I was thinking... just the two of us."
   },
   {
    "id": "s1_21_5a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_21_5cd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメかな？",
-   "en": ""
+   "en": "Would that be okay?"
   },
   {
    "id": "s1_21_5f9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それって……デートですか？",
-   "en": ""
+   "en": "Do you mean... a date?"
   },
   {
    "id": "s1_21_647",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_21_667",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_21_67b",
@@ -196,77 +196,77 @@
    "box": "sub",
    "jp": "いやっ！　ダメなら、それはそれでいいんだけど……[next]なんていうか、その……ほら[next]俺は……つまり……いや、だから……",
    "whole": "いやっ！　ダメなら、それはそれでいいんだけど……なんていうか、その……ほら、俺は……つまり……いや、だから……",
-   "en": ""
+   "en": "Hey! If you don't want to, that's fine too...[next]It's just, uh... you know...[next]I... I mean... No, what I'm saying is..."
   },
   {
    "id": "s1_21_795",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……私でいいんですか？",
-   "en": ""
+   "en": "Um... Are you sure you're okay with me?"
   },
   {
    "id": "s1_21_7e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいっ",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s1_21_807",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当に？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_21_831",
    "speaker": "誠",
    "box": "sub",
    "jp": "良いから、誘ってます",
-   "en": ""
+   "en": "I'm okay with you. That's why I'm asking."
   },
   {
    "id": "s1_21_871",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_21_885",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s1_21_8a9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…宜しくお願いします",
-   "en": ""
+   "en": "...I'd love to."
   },
   {
    "id": "s1_21_8eb",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s1_21_913",
    "speaker": "言葉",
    "box": "sub",
    "jp": "放課後。　楽しみにしてます",
-   "en": ""
+   "en": "After school, then. I'll be looking forward to it."
   },
   {
    "id": "s1_21_961",
    "speaker": "誠",
    "box": "sub",
    "jp": "は、はいっ！",
-   "en": ""
+   "en": "Y-Yes!"
   }
  ]
 }

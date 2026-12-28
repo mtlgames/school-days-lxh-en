@@ -5,7 +5,7 @@
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_527_24",
@@ -13,41 +13,41 @@
    "box": "sub",
    "jp": "はぁ……やっと終わったな。[n]世界、今日はどこで食う？",
    "whole": "はぁ……やっと終わったな。　世界、今日はどこで食う？",
-   "en": ""
+   "en": "Whew... Finally over. Where do you wanna eat today, Sekai?"
   },
   {
    "id": "s2_527_a3",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーとねえ…",
-   "en": ""
+   "en": "Let's see..."
   },
   {
    "id": "s2_527_d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s2_527_f5",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_527_528.0",
    "box": "choice",
    "jp": "呼ぶ",
-   "en": "",
+   "en": "Call her over",
    "dup": "s2_527_528"
   },
   {
    "id": "s2_527_528.1",
    "box": "choice",
    "jp": "行ってくる",
-   "en": "",
+   "en": "Go talk to her",
    "dup": "s2_527_528"
   }
  ]

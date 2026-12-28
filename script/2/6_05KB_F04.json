@@ -5,7 +5,7 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "宇宙の車窓からってやつ",
-   "en": ""
+   "en": "It's called \"From a Train Window in Space.\""
   },
   {
    "id": "s2_473_56",
@@ -13,83 +13,83 @@
    "box": "sub",
    "jp": "なんか、壮大な曲がかかって[n]毎日色んな角度から地球や星空を写してるやつ？",
    "whole": "なんか、壮大な曲がかかって、毎日色んな角度から地球や星空を写してるやつ？",
-   "en": ""
+   "en": "The one with the epic music that shows Earth[n]and the stars from different angles every day?"
   },
   {
    "id": "s2_473_fd",
    "speaker": "七海",
    "box": "sub",
    "jp": "そう！　それっ",
-   "en": ""
+   "en": "Yeah! That's the one!"
   },
   {
    "id": "s2_473_133",
    "speaker": "誠",
    "box": "sub",
    "jp": "あんなの見てたら、３秒で寝る",
-   "en": ""
+   "en": "That'd put me to sleep in three seconds."
   },
   {
    "id": "s2_473_183",
    "speaker": "七海",
    "box": "sub",
    "jp": "そんなことない。　面白いって。　ねっ、光",
-   "en": ""
+   "en": "No, it wouldn't. It's really good. Right, Hikari?"
   },
   {
    "id": "s2_473_1ed",
    "speaker": "光",
    "box": "sub",
    "jp": "なっ、何で私に振るのよう！",
-   "en": ""
+   "en": "Wh-why are you asking me?!"
   },
   {
    "id": "s2_473_239",
    "speaker": "七海",
    "box": "sub",
    "jp": "アンタも会話しなさいよっ",
-   "en": ""
+   "en": "You're supposed to be talking, too!"
   },
   {
    "id": "s2_473_283",
    "speaker": "光",
    "box": "sub",
    "jp": "どうして、私が伊藤なんかに……",
-   "en": ""
+   "en": "Why should I have to talk to a guy like Itou...?"
   },
   {
    "id": "s2_473_2d7",
    "speaker": "七海",
    "box": "sub",
    "jp": "ほらっ",
-   "en": ""
+   "en": "Come on!"
   },
   {
    "id": "s2_473_2fd",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃ……昨日の夜、何してた？",
-   "en": ""
+   "en": "So... what'd you do last night?"
   },
   {
    "id": "s2_473_34d",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日ねえ……",
-   "en": ""
+   "en": "Last night, huh..."
   },
   {
    "id": "s2_473_555.0",
    "box": "choice",
    "jp": "言葉が来てた",
-   "en": "",
+   "en": "Kotonoha came over",
    "dup": "s2_473_555"
   },
   {
    "id": "s2_473_555.1",
    "box": "choice",
    "jp": "世界と電話してた",
-   "en": "",
+   "en": "I was on the phone with Sekai",
    "dup": "s2_473_555"
   }
  ]

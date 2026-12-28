@@ -5,139 +5,139 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の家に来るの……久しぶりだ",
-   "en": ""
+   "en": "It's been a while... since I was last at your place, Sekai."
   },
   {
    "id": "s2_122_64",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_122_86",
    "speaker": "誠",
    "box": "sub",
    "jp": "覚えてるか？　俺が、世界の家に最初に来たときのこと",
-   "en": ""
+   "en": "Remember the first time I came over to your place, Sekai?"
   },
   {
    "id": "s2_122_102",
    "speaker": "世界",
    "box": "sub",
    "jp": "覚えてる",
-   "en": ""
+   "en": "I remember."
   },
   {
    "id": "s2_122_12c",
    "speaker": "誠",
    "box": "sub",
    "jp": "悶々としてた俺に、[n]練習台になってやるって世界が言って……",
-   "en": ""
+   "en": "I was all worked up, and you said[n]you'd let me practice on you, Sekai..."
   },
   {
    "id": "s2_122_1b5",
    "speaker": "世界",
    "box": "sub",
    "jp": "練習してるつもりが、[n]なし崩しにキスしちゃってたもんね",
-   "en": ""
+   "en": "We thought we were just practicing, but one[n]thing led to another and we ended up kissing."
   },
   {
    "id": "s2_122_238",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の匂い嗅いでるうちに……[n]歯止めがきかなくなるんだよな。　俺",
-   "en": ""
+   "en": "Once I start breathing in your scent,[n]Sekai... I just can't stop myself."
   },
   {
    "id": "s2_122_2cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうそう。　練習って言っても、[n]結局私としかしてないんだったら全然…",
-   "en": ""
+   "en": "Right, right. We call it practice, but if I'm[n]the only one you ever do it with, it's hardly..."
   },
   {
    "id": "s2_122_36c",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_122_390",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もしもし、誠くん？",
-   "en": ""
+   "en": "Hello? Makoto-kun?"
   },
   {
    "id": "s2_122_3ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s2_122_3fa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "具合悪いって、メールにあったから心配してっ",
-   "en": ""
+   "en": "Your text said you weren't feeling well, so I got worried!"
   },
   {
    "id": "s2_122_468",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……今、横になってたから",
-   "en": ""
+   "en": "Y-Yeah... I was just lying down."
   },
   {
    "id": "s2_122_4c0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか。　もう大丈夫なんですか？",
-   "en": ""
+   "en": "Oh, I see. Are you feeling better now?"
   },
   {
    "id": "s2_122_52a",
    "speaker": "誠",
    "box": "sub",
    "jp": "う、うん。　大丈夫",
-   "en": ""
+   "en": "Y-Yeah. I'm fine."
   },
   {
    "id": "s2_122_566",
    "speaker": "言葉",
    "box": "sub",
    "jp": "良かった……そうだ。　西園寺さんも、具合悪いって[n]先に帰ったんですよ。　聞きました？",
-   "en": ""
+   "en": "I'm glad... Oh, did you hear? Saionji-san went[n]home early, too. She wasn't feeling well."
   },
   {
    "id": "s2_122_625",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_122_64d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしちゃったんですかね……",
-   "en": ""
+   "en": "I wonder what's wrong with her..."
   },
   {
    "id": "s2_122_a3b.0",
    "box": "choice",
    "jp": "一緒にいるんだ",
-   "en": "",
+   "en": "She's here with me.",
    "dup": "s2_122_a3b"
   },
   {
    "id": "s2_122_a3b.1",
    "box": "choice",
    "jp": "知らないよ",
-   "en": "",
+   "en": "I don't know.",
    "dup": "s2_122_a3b"
   }
  ]

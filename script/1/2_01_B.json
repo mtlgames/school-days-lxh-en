@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おはよう",
-   "en": ""
+   "en": "G-Good morning."
   },
   {
    "id": "s1_26_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_26_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……あのさっ！",
-   "en": ""
+   "en": "Uh... Hey, listen!"
   },
   {
    "id": "s1_26_280.0",
    "box": "choice",
    "jp": "どうしてキスしたの？",
-   "en": "",
+   "en": "Why'd you kiss me?",
    "dup": "s1_26_280"
   },
   {
    "id": "s1_26_280.1",
    "box": "choice",
    "jp": "昨日のこと…",
-   "en": "",
+   "en": "About yesterday...",
    "dup": "s1_26_280"
   }
  ]

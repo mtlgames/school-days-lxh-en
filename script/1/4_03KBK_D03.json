@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_689_22",
    "speaker": "泰介",
    "box": "sub",
    "jp": "な、なんだよ。　急に黙って",
-   "en": ""
+   "en": "Wh-what's up? Why'd you go all quiet on me?"
   },
   {
    "id": "s1_689_70",
    "speaker": "泰介",
    "box": "sub",
    "jp": "な、なんだ？　なんだろね、あいつ",
-   "en": ""
+   "en": "Wh-what the...? What's with him, huh?"
   },
   {
    "id": "s1_689_ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

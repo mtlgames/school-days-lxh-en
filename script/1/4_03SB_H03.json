@@ -5,77 +5,77 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は？",
-   "en": ""
+   "en": "How about you, Kotonoha?"
   },
   {
    "id": "s1_851_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_851_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉の行きたいところ。　どこかある？",
-   "en": ""
+   "en": "Anywhere you wanna go, Kotonoha?"
   },
   {
    "id": "s1_851_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わ、私ですか？",
-   "en": ""
+   "en": "M-me?"
   },
   {
    "id": "s1_851_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_851_110",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……そうですね。　そこの占いとか",
-   "en": ""
+   "en": "Well, I... Let's see. Maybe that[n]fortune-telling booth over there."
   },
   {
    "id": "s1_851_172",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　目の前の教室の",
-   "en": ""
+   "en": "Oh, the one in the classroom right in front of us?"
   },
   {
    "id": "s1_851_1b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_851_1d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "占いとか、好きなほう？",
-   "en": ""
+   "en": "Are you into fortune-telling?"
   },
   {
    "id": "s1_851_21c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それほどでもないですけど……普通に好きかな",
-   "en": ""
+   "en": "I'm not that into it, but... I guess[n]I like it about as much as anyone."
   },
   {
    "id": "s1_851_28a",
    "speaker": "誠",
    "box": "sub",
    "jp": "普段どんな占いとかする？",
-   "en": ""
+   "en": "What kind of fortune-telling do you usually do?"
   },
   {
    "id": "s1_851_2d2",
@@ -83,21 +83,21 @@
    "box": "sub",
    "jp": "するっていうか……見て貰ったりするのは[next]グレーベル交霊術占いとか[n]超真理守護聖占いとか……普通です",
    "whole": "するっていうか……見て貰ったりするのは、グレーベル交霊術占いとか、超真理守護聖占いとか……普通です",
-   "en": ""
+   "en": "Well, I don't do it myself... The readings I get are things like...[next]Greber seances and Super Truth[n]Guardian Saint readings... Just the usual."
   },
   {
    "id": "s1_851_3c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "よ、よくわからないけど、普通なのかな",
-   "en": ""
+   "en": "I-I have no idea what those are, but I guess that's normal?"
   },
   {
    "id": "s1_851_421",
    "speaker": "言葉",
    "box": "sub",
    "jp": "女の子なら、みんな普通に占ってもらってますよ",
-   "en": ""
+   "en": "All the girls get readings like that. It's perfectly normal."
   },
   {
    "id": "s1_851_493",
@@ -105,14 +105,14 @@
    "box": "sub",
    "jp": "まあ、女子は占い好きだし[n]そういうものかもしれない……[next]それじゃ、占ってもらってみる？",
    "whole": "まあ、女子は占い好きだし、そういうものかもしれない……それじゃ、占ってもらってみる？",
-   "en": ""
+   "en": "Well, girls do like fortune-telling. I guess that's how it is...[next]So, wanna try getting our fortunes told?"
   },
   {
    "id": "s1_851_566",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   }
  ]
 }

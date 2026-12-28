@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もうやめよう。　こんなこと……",
-   "en": ""
+   "en": "Let's stop doing this..."
   },
   {
    "id": "s2_303_64",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだよ……",
-   "en": ""
+   "en": "I don't want to..."
   },
   {
    "id": "s2_303_92",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺たち、クラスの仲のいい友達でいるべきだったんだ",
-   "en": ""
+   "en": "We should've just stayed good friends in the same class."
   },
   {
    "id": "s2_303_10a",
    "speaker": "世界",
    "box": "sub",
    "jp": "それだけじゃ嫌なの……",
-   "en": ""
+   "en": "I want more than that..."
   },
   {
    "id": "s2_303_150",
    "speaker": "誠",
    "box": "sub",
    "jp": "……仲のいい友達に、戻ろう？",
-   "en": ""
+   "en": "...Can we go back to being good friends?"
   },
   {
    "id": "s2_303_1a0",
@@ -56,41 +56,41 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……言葉",
-   "en": ""
+   "en": "Oh... Kotonoha."
   },
   {
    "id": "s2_303_1f2",
    "speaker": "世界",
    "box": "log",
    "jp": "っ！？",
-   "en": ""
+   "en": "!?"
   },
   {
    "id": "s2_303_208",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_303_21c",
    "speaker": "誠",
    "box": "sub",
    "jp": "行こう。　言葉",
-   "en": ""
+   "en": "Let's go, Kotonoha."
   },
   {
    "id": "s2_303_250",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_303_715",
    "box": "title",
    "jp": "5話｢友達に戻ろう｣",
-   "en": ""
+   "en": "Episode 5: Let's Be Friends Again"
   }
  ]
 }

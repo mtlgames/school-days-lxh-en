@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "七海、光",
-   "en": ""
+   "en": "Nanami, Hikari."
   },
   {
    "id": "s2_330_3a",
    "speaker": "光",
    "box": "sub",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s2_330_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ、あのね……その……",
-   "en": ""
+   "en": "Um, you see... Well..."
   },
   {
    "id": "s2_330_b0",
    "speaker": "光",
    "box": "sub",
    "jp": "何よぅ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_330_d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "頼みがあるんだけど……",
-   "en": ""
+   "en": "I have a favor to ask..."
   }
  ]
 }

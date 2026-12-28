@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_216_22",
@@ -13,63 +13,63 @@
    "box": "sub",
    "jp": "そ、そうですよね。[n]変ですよね……そういうことって",
    "whole": "そ、そうですよね。　変ですよね……そういうことって",
-   "en": ""
+   "en": "Y-You're right. It is strange... asking something like that."
   },
   {
    "id": "s2_216_9f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "恋人なら、訊かなくても[n]わかってあげられなくちゃいけないのに……",
-   "en": ""
+   "en": "As your girlfriend, I should be able to tell without asking..."
   },
   {
    "id": "s2_216_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_216_156",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私も、そんなこといきなり訊かれたら、困ると思います",
-   "en": ""
+   "en": "I think I'd be at a loss, too, if you[n]asked me that out of the blue."
   },
   {
    "id": "s2_216_1d4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_216_1e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "実際、触られたりしたら、もっと困ると思います",
-   "en": ""
+   "en": "I'd be even more at a loss if you actually touched me."
   },
   {
    "id": "s2_216_258",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_216_26a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、前に誠くんに迷惑をかけちゃってますし……",
-   "en": ""
+   "en": "I've already caused you trouble[n]over that before, Makoto-kun..."
   },
   {
    "id": "s2_216_2e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_216_304",
@@ -77,27 +77,27 @@
    "box": "sub",
    "jp": "だけど……ホントは、勇気を出して[n]応えたいって思ったりもするわけで……[next]すみません。　何言ってるか判らないですよね",
    "whole": "だけど……ホントは、勇気を出して、応えたいって思ったりもするわけで……すみません。　何言ってるか判らないですよね",
-   "en": ""
+   "en": "But... sometimes I do want to work[n]up the courage to respond in kind...[next]I'm sorry. I'm not making much sense, am I?"
   },
   {
    "id": "s2_216_411",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_216_684.0",
    "box": "choice",
    "jp": "謝りたいんだろ",
-   "en": "",
+   "en": "You want to apologize, right?",
    "dup": "s2_216_684"
   },
   {
    "id": "s2_216_684.1",
    "box": "choice",
    "jp": "言葉も望んでるんだろ",
-   "en": "",
+   "en": "You want it too,[n]right, Kotonoha?",
    "dup": "s2_216_684"
   }
  ]

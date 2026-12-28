@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_344_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしたんですか？",
-   "en": ""
+   "en": "Is something wrong?"
   },
   {
    "id": "s1_344_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_344_84",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤？",
-   "en": ""
+   "en": "Itou?"
   },
   {
    "id": "s1_344_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦",
-   "en": ""
+   "en": "Kiyoura."
   },
   {
    "id": "s1_344_ca",
    "speaker": "刹那",
    "box": "sub",
    "jp": "こんな時間まで残って、何してるの？",
-   "en": ""
+   "en": "What are you doing here so late?"
   },
   {
    "id": "s1_344_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前に、聞きたいことがあって",
-   "en": ""
+   "en": "I wanted to ask you something."
   },
   {
    "id": "s1_344_178",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私？",
-   "en": ""
+   "en": "Me?"
   },
   {
    "id": "s1_344_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_344_1ba",
@@ -69,14 +69,14 @@
    "box": "sub",
    "jp": "あ……そ、そうですよね[next]クラスの用事ですよね",
    "whole": "あ……そ、そうですよね。　クラスの用事ですよね",
-   "en": ""
+   "en": "Oh... O-of course.[next]It's about something for your class, isn't it?"
   },
   {
    "id": "s1_344_240",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_344_252",
@@ -84,21 +84,21 @@
    "box": "sub",
    "jp": "いいんです。　私、先に帰ります[next]それじゃ",
    "whole": "いいんです。　私、先に帰ります。　それじゃ",
-   "en": ""
+   "en": "It's all right. I'll go on home.[next]Goodbye, then."
   },
   {
    "id": "s1_344_2d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "４組の子と仲いいの？",
-   "en": ""
+   "en": "Are you close with that girl from Class 4?"
   },
   {
    "id": "s1_344_312",
    "speaker": "誠",
    "box": "sub",
    "jp": "関係ないだろ",
-   "en": ""
+   "en": "That's none of your business."
   },
   {
    "id": "s1_344_342",
@@ -106,70 +106,70 @@
    "box": "sub",
    "jp": "そうかもね[next]じゃ、関わらないから、帰る",
    "whole": "そうかもね。　じゃ、関わらないから、帰る",
-   "en": ""
+   "en": "Maybe you're right.[next]I'll mind my own business, then. I'm going home."
   },
   {
    "id": "s1_344_3bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、待てよ。　聞きたいことあるって言ったろ",
-   "en": ""
+   "en": "Hey, wait! I told you I wanted to ask you something."
   },
   {
    "id": "s1_344_42c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "関係ないから",
-   "en": ""
+   "en": "It's none of my business."
   },
   {
    "id": "s1_344_45e",
    "speaker": "誠",
    "box": "log",
    "jp": "っ…",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s1_344_470",
    "speaker": "誠",
    "box": "sub",
    "jp": "わ、悪かったよ。　言い方良くなかった",
-   "en": ""
+   "en": "S-sorry. I shouldn't have put it like that."
   },
   {
    "id": "s1_344_4d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_344_4e2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_344_504",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_344_524",
    "speaker": "刹那",
    "box": "sub",
    "jp": "聞きたいことって",
-   "en": ""
+   "en": "What did you want to ask me?"
   },
   {
    "id": "s1_344_55e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ……",
-   "en": ""
+   "en": "Oh, right..."
   }
  ]
 }

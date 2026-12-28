@@ -5,27 +5,27 @@
    "speaker": "みなみ",
    "box": "sub",
    "jp": "な、何よ",
-   "en": ""
+   "en": "W-what?"
   },
   {
    "id": "s1_757_3c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_757_4e",
    "speaker": "夏美",
    "box": "sub",
    "jp": "……桂に会いに来たの？",
-   "en": ""
+   "en": "...Did you come to see Katsura?"
   },
   {
    "id": "s1_757_119.0",
    "box": "choice",
    "jp": "そうだ",
-   "en": ""
+   "en": "Yeah, I did."
   }
  ]
 }

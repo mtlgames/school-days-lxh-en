@@ -5,98 +5,98 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "さあ、食おうか",
-   "en": ""
+   "en": "Well, let's eat."
   },
   {
    "id": "s2_495_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_495_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "いただきまーすっ。　ぱく",
-   "en": ""
+   "en": "Let's eat! Chomp."
   },
   {
    "id": "s2_495_ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…どうですか？",
-   "en": ""
+   "en": "...How is it?"
   },
   {
    "id": "s2_495_e4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_495_f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "むわ",
-   "en": ""
+   "en": "Blech!"
   },
   {
    "id": "s2_495_118",
    "speaker": "誠",
    "box": "sub",
    "jp": "ぷっ……ははははっ",
-   "en": ""
+   "en": "Pfft... Hahahaha!"
   },
   {
    "id": "s2_495_154",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何これぇ……",
-   "en": ""
+   "en": "What is this...?"
   },
   {
    "id": "s2_495_186",
    "speaker": "誠",
    "box": "sub",
    "jp": "砂糖と塩間違えたんだよ……はは……",
-   "en": ""
+   "en": "You mixed up the salt and sugar... Haha..."
   },
   {
    "id": "s2_495_1e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ってことは、昨日のも？",
-   "en": ""
+   "en": "Does that mean I did it yesterday, too?"
   },
   {
    "id": "s2_495_228",
    "speaker": "誠",
    "box": "sub",
    "jp": "４組の女子に感謝だな",
-   "en": ""
+   "en": "Guess I owe the girls in Class 4 a thank-you."
   },
   {
    "id": "s2_495_268",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もー。　そういうこと言わないで下さい……[n]あっ。　誠くん、そのこと知って……？",
-   "en": ""
+   "en": "Oh, please don't say that... Oh![n]Makoto-kun, you knew about that...?"
   },
   {
    "id": "s2_495_31b",
    "speaker": "誠",
    "box": "sub",
    "jp": "弁当は、これから少しずつうまくなればいいよ",
-   "en": ""
+   "en": "You can get better at making lunches a little at a time."
   },
   {
    "id": "s2_495_387",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_495_3b1",
@@ -104,147 +104,147 @@
    "box": "sub",
    "jp": "俺たち、まだまだ時間あるだろ。[n]弁当が、このくらいおいしくなるぐらい",
    "whole": "俺たち、まだまだ時間あるだろ。　弁当が、このくらいおいしくなるぐらい",
-   "en": ""
+   "en": "We've got plenty of time, right? Enough[n]for your lunches to get this good."
   },
   {
    "id": "s2_495_450",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……うわぁ、おいしいっ！",
-   "en": ""
+   "en": "...Wow, this is delicious!"
   },
   {
    "id": "s2_495_450_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "はむ……うわぁ、おいしいっ！",
-   "en": ""
+   "en": "Mmm... Wow, this is delicious!"
   },
   {
    "id": "s2_495_49e",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうだ",
-   "en": ""
+   "en": "How's that?"
   },
   {
    "id": "s2_495_4c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うぅ……それに比べて……",
-   "en": ""
+   "en": "Ugh... And mine, by comparison..."
   },
   {
    "id": "s2_495_50c",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、いじけんな！",
-   "en": ""
+   "en": "I told you, don't get so down on yourself!"
   },
   {
    "id": "s2_495_54c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ…いじけないで、頑張ります！",
-   "en": ""
+   "en": "Then... I'll keep my chin up and do my best!"
   },
   {
    "id": "s2_495_5aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_495_5ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "うまい",
-   "en": ""
+   "en": "That's good."
   },
   {
    "id": "s2_495_5ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_495_614",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_495_634",
    "speaker": "言葉",
    "box": "sub",
    "jp": "間接キス……",
-   "en": ""
+   "en": "An indirect kiss..."
   },
   {
    "id": "s2_495_666",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s2_495_68e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_495_6a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "こっちのほうも、気が長そうだな……",
-   "en": ""
+   "en": "Looks like I'll have to be patient about this, too..."
   },
   {
    "id": "s2_495_6fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Sorry?"
   },
   {
    "id": "s2_495_724",
    "speaker": "誠",
    "box": "sub",
    "jp": "何でもない。　こっちの話",
-   "en": ""
+   "en": "Nothing. Just talking to myself."
   },
   {
    "id": "s2_495_76c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何ですか？　教えて下さいっ",
-   "en": ""
+   "en": "What is it? Please tell me!"
   },
   {
    "id": "s2_495_7ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "間接じゃない話",
-   "en": ""
+   "en": "I was thinking about something a little more direct."
   },
   {
    "id": "s2_495_7ee",
    "speaker": "言葉",
    "box": "sub",
    "jp": "間接じゃない……？",
-   "en": ""
+   "en": "A more direct...?"
   },
   {
    "id": "s2_495_82c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "んっ！？",
-   "en": ""
+   "en": "Mmph!?"
   },
   {
    "id": "s2_495_aa9",

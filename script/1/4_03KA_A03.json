@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_398_22",
@@ -13,42 +13,42 @@
    "box": "sub",
    "jp": "あ。　友達が全然いないわけじゃないんですよ！[next]ただ、家に来るほど、親しい友達はいないってだけで",
    "whole": "あ。　友達が全然いないわけじゃないんですよ！　ただ、家に来るほど、親しい友達はいないってだけで",
-   "en": ""
+   "en": "Oh! It's not that I don't have any friends at all![next]I just don't have any I'm close enough to invite over."
   },
   {
    "id": "s1_398_10a",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_398_12a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに、今は誠くんがいるから",
-   "en": ""
+   "en": "Besides, now I have you, Makoto-kun."
   },
   {
    "id": "s1_398_17c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, you do."
   },
   {
    "id": "s1_398_1a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_398_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   }
  ]
 }

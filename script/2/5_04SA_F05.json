@@ -5,41 +5,41 @@
    "speaker": "",
    "box": "sub",
    "jp": "しょうがない。　事情を話すか……",
-   "en": ""
+   "en": "Guess I've got no choice. I'll tell them what happened..."
   },
   {
    "id": "s2_165_66",
    "speaker": "世界",
    "box": "sub",
    "jp": "泰介が何だって？",
-   "en": ""
+   "en": "What'd Taisuke say?"
   },
   {
    "id": "s2_165_a0",
    "speaker": "",
    "box": "sub",
    "jp": "とはいえ、黒田にありのままを話すのは残酷すぎる……",
-   "en": ""
+   "en": "Still, it'd be way too cruel to tell Kuroda the whole story..."
   },
   {
    "id": "s2_165_11a",
    "speaker": "光",
    "box": "sub",
    "jp": "何黙ってんのよぅ",
-   "en": ""
+   "en": "Why'd you go all quiet on us?"
   },
   {
    "id": "s2_165_152",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_165_27e.0",
    "box": "choice",
    "jp": "世界にだけ話す",
-   "en": ""
+   "en": "Just tell Sekai"
   }
  ]
 }

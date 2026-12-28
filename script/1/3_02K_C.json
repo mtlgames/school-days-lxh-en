@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Here you go."
   },
   {
    "id": "s1_201_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thank you."
   },
   {
    "id": "s1_201_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょうど、始まるところだね",
-   "en": ""
+   "en": "Looks like it's just about to start."
   },
   {
    "id": "s1_201_aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントですね",
-   "en": ""
+   "en": "It sure is."
   },
   {
    "id": "s1_201_dc",
    "speaker": "アルダリス",
    "box": "log",
    "jp": "そのような振る舞い、枢機卿が許すとでも……",
-   "en": ""
+   "en": "Do you really think the Cardinal would condone such behavior...?"
   },
   {
    "id": "s1_201_11c",
    "speaker": "ケリガン",
    "box": "log",
    "jp": "待って！　誤解よ！　それは、デュークが……！",
-   "en": ""
+   "en": "Wait! You've got it all wrong! It was Duke who...!"
   },
   {
    "id": "s1_201_15c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_201_16e",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   }
  ]
 }

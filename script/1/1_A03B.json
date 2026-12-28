@@ -5,20 +5,20 @@
    "speaker": "浜口",
    "box": "log",
    "jp": "ここの訳文は……甘露寺、読んでみろ",
-   "en": ""
+   "en": "Let's hear the translation for this part... Kanroji, read yours out loud."
   },
   {
    "id": "s1_5_361.0",
    "box": "choice",
    "jp": "だったら？",
-   "en": "",
+   "en": "What if I do?",
    "dup": "s1_5_361"
   },
   {
    "id": "s1_5_361.1",
    "box": "choice",
    "jp": "違う",
-   "en": "",
+   "en": "I don't.",
    "dup": "s1_5_361"
   }
  ]

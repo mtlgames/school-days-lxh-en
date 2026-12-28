@@ -5,62 +5,62 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "よーっ。　おはよう",
-   "en": ""
+   "en": "Hey! Morning!"
   },
   {
    "id": "s2_148_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_148_76",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なあ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s2_148_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうした？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s2_148_c4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠って、女子の知り合い多いよな？",
-   "en": ""
+   "en": "You know a lot of girls, don't you, Makoto?"
   },
   {
    "id": "s2_148_11e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな……？",
-   "en": ""
+   "en": "Do I...?"
   },
   {
    "id": "s2_148_152",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そう思うんだけど",
-   "en": ""
+   "en": "I'd say so."
   },
   {
    "id": "s2_148_414.0",
    "box": "choice",
    "jp": "そうかも",
-   "en": "",
+   "en": "Maybe I do.",
    "dup": "s2_148_414"
   },
   {
    "id": "s2_148_414.1",
    "box": "choice",
    "jp": "そんなことない",
-   "en": "",
+   "en": "Not really.",
    "dup": "s2_148_414"
   }
  ]

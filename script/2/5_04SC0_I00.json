@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "っ！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s2_315_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ！",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s2_315_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "だめだ……",
-   "en": ""
+   "en": "I can't..."
   },
   {
    "id": "s2_315_86",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s2_315_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "駄目だ",
-   "en": ""
+   "en": "I can't."
   },
   {
    "id": "s2_315_d8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうして",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_315_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……実は……",
-   "en": ""
+   "en": "I... The truth is..."
   },
   {
    "id": "s2_315_136",
@@ -55,14 +55,14 @@
    "box": "sub",
    "jp": "知ってます！　西園寺さんとのことっ！[n]それでもいいんですっ！　私っ！[next]誠くんが私のこと好きならっ！",
    "whole": "知ってます！　西園寺さんとのことっ！　それでもいいんですっ！　私っ！　誠くんが私のこと好きならっ！",
-   "en": ""
+   "en": "I know! About you and Saionji-san! I'm okay with it! I am![next]As long as you love me, Makoto-kun!"
   },
   {
    "id": "s2_315_225",
    "speaker": "誠",
    "box": "sub",
    "jp": "く……",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "s2_315_249",
@@ -70,56 +70,56 @@
    "box": "sub",
    "jp": "私がっ……したいんです！[n]誠くんに抱きしめて欲しいんですっ！",
    "whole": "私がっ……したいんです！　誠くんに抱きしめて欲しいんですっ！",
-   "en": ""
+   "en": "I'm the one who... wants to! I[n]want you to hold me, Makoto-kun!"
   },
   {
    "id": "s2_315_2da",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんっ！",
-   "en": ""
+   "en": "I'm sorry!"
   },
   {
    "id": "s2_315_306",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！",
-   "en": ""
+   "en": "Makoto-kun!"
   },
   {
    "id": "s2_315_334",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！　開けてっ！　開けて下さいっ！",
-   "en": ""
+   "en": "Makoto-kun! Open up! Please open the door!"
   },
   {
    "id": "s2_315_39e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！　誠くんっ！",
-   "en": ""
+   "en": "Makoto-kun! Makoto-kun!"
   },
   {
    "id": "s2_315_3e4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_315_3f6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんっ！　誠くん……誠くん……うぅ……",
-   "en": ""
+   "en": "Makoto-kun! Makoto-kun... Makoto-kun... Ungh..."
   },
   {
    "id": "s2_315_460",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まこと……くん……っく……うぁ……あぁぁ……っ！！",
-   "en": ""
+   "en": "Makoto... kun... Hic... Ah... Aaaah...!!"
   }
  ]
 }

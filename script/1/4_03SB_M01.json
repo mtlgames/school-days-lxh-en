@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから来い！",
-   "en": ""
+   "en": "Just come here!"
   },
   {
    "id": "s1_873_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "行かない！",
-   "en": ""
+   "en": "I'm not coming!"
   },
   {
    "id": "s1_873_72",
@@ -35,14 +35,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……わかったよ",
-   "en": ""
+   "en": "...All right, then."
   },
   {
    "id": "s1_873_cc",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

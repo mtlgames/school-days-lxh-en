@@ -5,98 +5,98 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_511_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... hey."
   },
   {
    "id": "s2_511_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日……驚いたか",
-   "en": ""
+   "en": "Yesterday... Did that surprise you?"
   },
   {
    "id": "s2_511_9e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_511_c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんな。　ちょっとびっくりさせた",
-   "en": ""
+   "en": "Sorry. I gave you a bit of a shock."
   },
   {
    "id": "s2_511_124",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっとどころじゃなかったよ……",
-   "en": ""
+   "en": "More than a bit..."
   },
   {
    "id": "s2_511_17e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_511_1a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、ずっと私たちのこと知ってたんだね",
-   "en": ""
+   "en": "Katsura-san's known about us for a long time, huh?"
   },
   {
    "id": "s2_511_20c",
    "speaker": "誠",
    "box": "sub",
    "jp": "…みたいだな",
-   "en": ""
+   "en": "...Looks that way."
   },
   {
    "id": "s2_511_23c",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠も、桂さんと一緒に私のことからかってたの？",
-   "en": ""
+   "en": "Were you in on it too, Makoto? Were[n]you and Katsura-san messing with me?"
   },
   {
    "id": "s2_511_2ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "違うよ。　俺も、教えられたのは最近",
-   "en": ""
+   "en": "No. She only told me recently, too."
   },
   {
    "id": "s2_511_30a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_511_334",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は、一言も責めないんだ",
-   "en": ""
+   "en": "Kotonoha hasn't said one word blaming me."
   },
   {
    "id": "s2_511_380",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_394",
@@ -104,14 +104,14 @@
    "box": "sub",
    "jp": "私が悪かったからって、いじましく笑って……[n]全部赦すって言って……[next]正直、後ろめたい気持ちはあったから[n]言葉のことばは、胸に響いたよ",
    "whole": "私が悪かったからって、いじましく笑って……全部赦すって言って……正直、後ろめたい気持ちはあったから、言葉のことばは、胸に響いたよ",
-   "en": ""
+   "en": "She gave me this sad little smile and said it was[n]her fault... Said she forgave me for everything...[next]Honestly, I'd been feeling guilty, so[n]what Kotonoha said really got to me."
   },
   {
    "id": "s2_511_4c0",
    "speaker": "世界",
    "box": "sub",
    "jp": "それが、桂さんの手なんじゃない",
-   "en": ""
+   "en": "Maybe that's Katsura-san's little trick."
   },
   {
    "id": "s2_511_516",
@@ -119,42 +119,42 @@
    "box": "sub",
    "jp": "手って……そういう見方するなよ。[n]あいつより俺たちのほうがよっぽど酷いことしてたんだぞ",
    "whole": "手って……そういう見方するなよ。　あいつより、俺たちのほうがよっぽど酷いことしてたんだぞ",
-   "en": ""
+   "en": "Trick...? Don't look at it that way. What we did[n]was a hell of a lot worse than anything she did."
   },
   {
    "id": "s2_511_5db",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_5ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから……言葉が言うことが正しいって思うんだ",
-   "en": ""
+   "en": "So... I think Kotonoha's right."
   },
   {
    "id": "s2_511_65f",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_511_689",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、言葉が嫌いな訳じゃないし……世界も好きだ",
-   "en": ""
+   "en": "It's not like I don't like Kotonoha... And I love you too, Sekai."
   },
   {
    "id": "s2_511_6fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん……",
-   "en": ""
+   "en": "Y-Yeah..."
   },
   {
    "id": "s2_511_72f",
@@ -162,21 +162,21 @@
    "box": "sub",
    "jp": "言葉の言うように[n]３人でずっとこのままいられるのもいいかなって……",
    "whole": "言葉の言うように、３人でずっとこのままいられるのもいいかなって……",
-   "en": ""
+   "en": "I was thinking maybe it'd be nice if the three[n]of us could stay like this, like Kotonoha said..."
   },
   {
    "id": "s2_511_7ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "何言ってるの、誠……？",
-   "en": ""
+   "en": "What are you talking about, Makoto...?"
   },
   {
    "id": "s2_511_810",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界は嫌か？",
-   "en": ""
+   "en": "You don't want to, Sekai?"
   },
   {
    "id": "s2_511_840",
@@ -184,21 +184,21 @@
    "box": "sub",
    "jp": "嫌に決まってるよ。[n]だって、桂さんと３人でなんて……普通じゃない",
    "whole": "嫌に決まってるよ。　だって、桂さんと３人でなんて……普通じゃない",
-   "en": ""
+   "en": "Of course I don't. I mean, the three of us,[n]with Katsura-san... That's not normal."
   },
   {
    "id": "s2_511_8d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……じゃ、しょうがないよな",
-   "en": ""
+   "en": "Oh... Well, then I guess that's that."
   },
   {
    "id": "s2_511_931",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがないって……？",
-   "en": ""
+   "en": "That's that...?"
   },
   {
    "id": "s2_511_977",
@@ -206,63 +206,63 @@
    "box": "sub",
    "jp": "俺も、言葉も、このままがいいって思ってる……[next]だけど、世界が嫌なら[n]世界が離れていくのを止めたりはできないだろ",
    "whole": "俺も、言葉も、このままがいいって思ってる……だけど、世界が嫌なら、世界が離れていくのを止めたりはできないだろ",
-   "en": ""
+   "en": "Kotonoha and I both want things to stay the way they are...[next]But if you don't, Sekai, I can't stop[n]you from walking away, can I?"
   },
   {
    "id": "s2_511_a7a",
    "speaker": "世界",
    "box": "sub",
    "jp": "待ってよ……どうしてそうなるの！？",
-   "en": ""
+   "en": "Wait... How do you get that out of what I said?!"
   },
   {
    "id": "s2_511_ad8",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、今言った通りだよ",
-   "en": ""
+   "en": "I just told you."
   },
   {
    "id": "s2_511_b20",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかんないよ。　そんなの……[n]誠は、私だけを好きじゃダメなの？",
-   "en": ""
+   "en": "I don't get it... Can't you love just me, Makoto?"
   },
   {
    "id": "s2_511_bb3",
    "speaker": "誠",
    "box": "sub",
    "jp": "…それを、言葉に言えるのか",
-   "en": ""
+   "en": "...Could you say that to Kotonoha?"
   },
   {
    "id": "s2_511_bff",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_c13",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界だって、言葉には何も言えないのに……[n]俺だけ責めるのか",
-   "en": ""
+   "en": "You can't say a thing to Kotonoha either,[n]Sekai... So how come I'm the only one you blame?"
   },
   {
    "id": "s2_511_c9c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_cb0",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　もう",
-   "en": ""
+   "en": "Forget it. I'm done."
   },
   {
    "id": "s2_511_ce4",
@@ -285,7 +285,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ…",
-   "en": ""
+   "en": "Hah..."
   },
   {
    "id": "s2_511_d42",
@@ -308,189 +308,189 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "昼、屋上行くけど……来る？",
-   "en": ""
+   "en": "I'm going up to the roof at lunch... Wanna come?"
   },
   {
    "id": "s2_511_dd0",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……うん",
-   "en": ""
+   "en": "Huh...? Yeah."
   },
   {
    "id": "s2_511_dfe",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉も一緒だけど",
-   "en": ""
+   "en": "Kotonoha'll be there, too."
   },
   {
    "id": "s2_511_e36",
    "speaker": "世界",
    "box": "sub",
    "jp": "行く",
-   "en": ""
+   "en": "I'll come."
   },
   {
    "id": "s2_511_e58",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼飯だけじゃないかも知れないけど……それでも来る？",
-   "en": ""
+   "en": "We might do more than just eat lunch... Still wanna come?"
   },
   {
    "id": "s2_511_ed4",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_511_f02",
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌ならいいし……",
-   "en": ""
+   "en": "You don't have to if you don't want to..."
   },
   {
    "id": "s2_511_f3a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_f4e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "西園寺まだここにいたのか？",
-   "en": ""
+   "en": "Saionji, you're still here?"
   },
   {
    "id": "s2_511_f9c",
    "speaker": "世界",
    "box": "sub",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s2_511_fc6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや誠がさ、隣のクラスの桂さん誘ってたから、[n]てっきり西園寺も一緒なのかと思って",
-   "en": ""
+   "en": "Well, Makoto invited Katsura-san from the class[n]next door, so I figured you'd be there too, Saionji."
   },
   {
    "id": "s2_511_107d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_511_10a7",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_10bb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あのさ……誠とつきあってるのって、西園寺だよな？",
-   "en": ""
+   "en": "Hey... You're the one dating Makoto, right, Saionji?"
   },
   {
    "id": "s2_511_1135",
    "speaker": "世界",
    "box": "sub",
    "jp": "……どういうこと？",
-   "en": ""
+   "en": "...What do you mean?"
   },
   {
    "id": "s2_511_1173",
    "speaker": "泰介",
    "box": "sub",
    "jp": "う～ん、なんかさ、誠見てたら、[n]つきあってるのって桂さんみたいに見えたから",
-   "en": ""
+   "en": "Well, I dunno, watching Makoto just now, it[n]kinda looked like he was dating Katsura-san."
   },
   {
    "id": "s2_511_121e",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことないっ！",
-   "en": ""
+   "en": "He's not!"
   },
   {
    "id": "s2_511_125c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、いや、悪い。[n]誠は西園寺とつきあってるんだよな、うん",
-   "en": ""
+   "en": "Oh, hey, sorry. Makoto's dating you, Saionji. Right."
   },
   {
    "id": "s2_511_12e3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "みょうに誠が桂さんと親しかったから、[n]ちょっとそう見えただけだから……そのぉ……",
-   "en": ""
+   "en": "It's just, Makoto seemed awfully close to[n]Katsura-san, so that's how it looked... Uh..."
   },
   {
    "id": "s2_511_139a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_511_13ae",
    "speaker": "泰介",
    "box": "sub",
    "jp": "悪気があったわけじゃないんだ、スマン",
-   "en": ""
+   "en": "I didn't mean anything by it. Sorry."
   },
   {
    "id": "s2_511_1410",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠とつきあってるのは、私だよ。桂さんなんかじゃない",
-   "en": ""
+   "en": "I'm the one dating Makoto. Not Katsura-san."
   },
   {
    "id": "s2_511_148e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠はただ優しいだけ……だから、同情して桂さんと",
-   "en": ""
+   "en": "Makoto's just too nice... He feels[n]sorry for Katsura-san, so he..."
   },
   {
    "id": "s2_511_1504",
    "speaker": "泰介",
    "box": "sub",
    "jp": "い、いや、よくわかんないけど、そうなの？",
-   "en": ""
+   "en": "Uh, I don't really get it, but... is that it?"
   },
   {
    "id": "s2_511_156e",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、もう行く。私も誠と約束あるから",
-   "en": ""
+   "en": "I'm going now. I've got plans with Makoto, too."
   },
   {
    "id": "s2_511_15cc",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へ？　あ、あぁ",
-   "en": ""
+   "en": "Huh? Oh, okay."
   },
   {
    "id": "s2_511_1602",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   }
  ]
 }

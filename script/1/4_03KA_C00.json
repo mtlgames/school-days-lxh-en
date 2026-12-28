@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "女子の委員は誰だっけ？",
-   "en": ""
+   "en": "Who's the girls' rep again?"
   },
   {
    "id": "s1_413_54",
    "speaker": "光",
    "box": "sub",
    "jp": "刹那",
-   "en": ""
+   "en": "Setsuna."
   },
   {
    "id": "s1_413_74",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　クラス委員か",
-   "en": ""
+   "en": "Oh, right. The class rep."
   },
   {
    "id": "s1_413_b4",
    "speaker": "光",
    "box": "sub",
    "jp": "クラス委員が、学祭の実行委員も兼任するの",
-   "en": ""
+   "en": "The class reps are on the festival committee, too."
   },
   {
    "id": "s1_413_11c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだったか",
-   "en": ""
+   "en": "Oh, are they?"
   },
   {
    "id": "s1_413_14c",
@@ -41,91 +41,91 @@
    "box": "sub",
    "jp": "アンタ、クラスのことに全然興味ないのね[next]隣ばっか見て、バカになってんじゃないの",
    "whole": "アンタ、クラスのことに全然興味ないのね。　隣ばっか見て、バカになってんじゃないの",
-   "en": ""
+   "en": "You don't care what goes on in our class, do you?[next]Has staring at the seat next to you all day fried your brain?"
   },
   {
    "id": "s1_413_214",
    "speaker": "誠",
    "box": "sub",
    "jp": "うるさい",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s1_413_23c",
    "speaker": "光",
    "box": "sub",
    "jp": "あ、そうだ。　アンタが、やんなさい。　田中の代わり",
-   "en": ""
+   "en": "Oh, I know. You do it. Fill in for Tanaka."
   },
   {
    "id": "s1_413_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "やだよ",
-   "en": ""
+   "en": "No way."
   },
   {
    "id": "s1_413_2dc",
    "speaker": "光",
    "box": "sub",
    "jp": "田中が退院するまで。　そのくらいいいでしょ",
-   "en": ""
+   "en": "Just till Tanaka gets out of the hospital.[n]You can do that much, can't you?"
   },
   {
    "id": "s1_413_348",
    "speaker": "誠",
    "box": "sub",
    "jp": "うえ",
-   "en": ""
+   "en": "Ugh."
   },
   {
    "id": "s1_413_368",
    "speaker": "光",
    "box": "sub",
    "jp": "刹那にポイント稼いどかないと、世界の心証悪いわよぅ",
-   "en": ""
+   "en": "You'd better score some points with[n]Setsuna, or Sekai's gonna think less of you."
   },
   {
    "id": "s1_413_3e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "知るか。　そんなの…",
-   "en": ""
+   "en": "Like I care what she thinks..."
   },
   {
    "id": "s1_413_424",
    "speaker": "",
    "box": "sub",
    "jp": "とはいえ、言葉も実行委員か……一緒にいられるよな",
-   "en": ""
+   "en": "Then again, Kotonoha's on the committee,[n]too... We'd get to spend time together."
   },
   {
    "id": "s1_413_49a",
    "speaker": "光",
    "box": "sub",
    "jp": "何よー！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_413_4c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……やってやってもいいぜ",
-   "en": ""
+   "en": "Uh... I guess I could do you a favor."
   },
   {
    "id": "s1_413_512",
    "speaker": "光",
    "box": "sub",
    "jp": "マジ！？",
-   "en": ""
+   "en": "Seriously?!"
   },
   {
    "id": "s1_413_53a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ただし、田中が退院するまでな",
-   "en": ""
+   "en": "But only till Tanaka gets out of the hospital."
   },
   {
    "id": "s1_413_58a",
@@ -133,21 +133,21 @@
    "box": "sub",
    "jp": "もちろん！　ありがと[next]じゃあ、ちょっとだけ世界と話すのは許してあげる[next]刹那ーっ。　伊藤がやるって！",
    "whole": "もちろん！　ありがと。　じゃあ、ちょっとだけ世界と話すのは許してあげる。　刹那ーっ。　伊藤がやるって！",
-   "en": ""
+   "en": "Of course! Thanks![next]Okay, I'll let you talk to Sekai for a little bit.[next]Setsuna! Itou says he'll do it!"
   },
   {
    "id": "s1_413_68e",
    "speaker": "誠",
    "box": "sub",
    "jp": "話すのに、お前の許可がいるかよ……",
-   "en": ""
+   "en": "Since when do I need your permission to talk to her...?"
   },
   {
    "id": "s1_413_6ea",
    "speaker": "誠",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   }
  ]
 }

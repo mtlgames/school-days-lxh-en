@@ -5,21 +5,21 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前、何か知らないか？",
-   "en": ""
+   "en": "You know anything about this?"
   },
   {
    "id": "s2_535_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "知らない",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s2_535_7e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "嘘だぁ～！　お前と西園寺が何かからんでるんだぁ～っ！",
-   "en": ""
+   "en": "Liar! You and Saionji had something to do with it!"
   },
   {
    "id": "s2_535_100",
@@ -27,35 +27,35 @@
    "box": "sub",
    "jp": "そんなこと言われたって……[next]だいたい、お前が言葉とつき合うって言いに来たとき[n]俺も世界もびっくりしてただろうが！",
    "whole": "そんなこと言われたって……だいたい、お前が言葉とつき合うって言いに来たとき、俺も世界もびっくりしてただろうが！",
-   "en": ""
+   "en": "What do you want me to say...?[next]When you told us you were dating Kotonoha,[n]you saw how surprised Sekai and I were!"
   },
   {
    "id": "s2_535_207",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そういえばそうだけど、何か納得できないんだよぉ～！",
-   "en": ""
+   "en": "Yeah, I guess you're right, but it still doesn't add up!"
   },
   {
    "id": "s2_535_285",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前なぁ……",
-   "en": ""
+   "en": "Man, you..."
   },
   {
    "id": "s2_535_2b5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うぁぁぁぁぁーーん！",
-   "en": ""
+   "en": "Waaaaaah!"
   },
   {
    "id": "s2_535_2f7",
    "speaker": "誠",
    "box": "sub",
    "jp": "やれやれ……",
-   "en": ""
+   "en": "Give me a break..."
   }
  ]
 }

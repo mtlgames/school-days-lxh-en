@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_663_18",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ん？　どうした？　ぼーっとして",
-   "en": ""
+   "en": "Hm? What's up? You're spacing out."
   },
   {
    "id": "s2_663_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s2_663_96",
    "speaker": "光",
    "box": "sub",
    "jp": "泰介　早く食べよ",
-   "en": ""
+   "en": "Taisuke, come on, let's eat."
   },
   {
    "id": "s2_663_ce",
    "speaker": "泰介",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_663_f0",
    "speaker": "光",
    "box": "sub",
    "jp": "え？　じゃないでしょ。　折角お弁当作ってきたのに",
-   "en": ""
+   "en": "What do you mean, \"Huh?\" I went to[n]all the trouble of making you lunch."
   }
  ]
 }

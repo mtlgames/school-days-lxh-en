@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_741_3a",
    "speaker": "光",
    "box": "sub",
    "jp": "おはよー！",
-   "en": ""
+   "en": "Morning!"
   },
   {
    "id": "s2_741_66",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界、顔色悪くない？",
-   "en": ""
+   "en": "Sekai, you look kinda pale. You okay?"
   },
   {
    "id": "s2_741_a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　ちょっと、具合悪くて",
-   "en": ""
+   "en": "Yeah, I'm feeling a little sick."
   },
   {
    "id": "s2_741_fa",
    "speaker": "光",
    "box": "sub",
    "jp": "大丈夫？",
-   "en": ""
+   "en": "Are you okay?"
   },
   {
    "id": "s2_741_122",
@@ -41,147 +41,147 @@
    "box": "sub",
    "jp": "学祭のとき、たっぷり休んでたから、無理しても行け！[n]なんてお母さんに無理矢理送り出されちゃった",
    "whole": "学祭のとき、たっぷり休んでたから、無理しても行け！　なんてお母さんに無理矢理送り出されちゃった",
-   "en": ""
+   "en": "Mom made me come. \"You took plenty of time[n]off during the festival! Tough it out and go!\""
   },
   {
    "id": "s2_741_1f7",
    "speaker": "七海",
    "box": "sub",
    "jp": "無理しないほうがいいよ",
-   "en": ""
+   "en": "You'd better take it easy."
   },
   {
    "id": "s2_741_23d",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　わかってる",
-   "en": ""
+   "en": "Yeah, I know."
   },
   {
    "id": "s2_741_27b",
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_741_2a3",
    "speaker": "世界",
    "box": "sub",
    "jp": "…おはよう",
-   "en": ""
+   "en": "...Morning."
   },
   {
    "id": "s2_741_2d1",
    "speaker": "世界",
    "box": "sub",
    "jp": "…今日、イブだね",
-   "en": ""
+   "en": "...It's Christmas Eve today, huh?"
   },
   {
    "id": "s2_741_30b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_741_32b",
    "speaker": "世界",
    "box": "sub",
    "jp": "行くんだよね",
-   "en": ""
+   "en": "You're going, right?"
   },
   {
    "id": "s2_741_35d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_741_36f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_741_38f",
    "speaker": "世界",
    "box": "sub",
    "jp": "向こうで待ち合わせてるんだ",
-   "en": ""
+   "en": "So you're meeting her there."
   },
   {
    "id": "s2_741_3dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_741_3fd",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか…",
-   "en": ""
+   "en": "Oh, okay..."
   },
   {
    "id": "s2_741_427",
    "speaker": "誠",
    "box": "sub",
    "jp": "むちゃな条件だと思ったんだけど……[n]約束したことだしな。　しかたないよ",
-   "en": ""
+   "en": "I thought that was a pretty crazy condition to set, but...[n]I did promise. I can't back out now."
   },
   {
    "id": "s2_741_4c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、桂さんが……",
-   "en": ""
+   "en": "Was it Katsura-san who..."
   },
   {
    "id": "s2_741_50a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が？",
-   "en": ""
+   "en": "Kotonoha?"
   },
   {
    "id": "s2_741_532",
    "speaker": "世界",
    "box": "sub",
    "jp": "…なんでもない",
-   "en": ""
+   "en": "...It's nothing."
   },
   {
    "id": "s2_741_568",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_741_57a",
    "speaker": "世界",
    "box": "sub",
    "jp": "行くんだよね",
-   "en": ""
+   "en": "You're going, right?"
   },
   {
    "id": "s2_741_5ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s2_741_5d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s2_741_5fa",
@@ -204,105 +204,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "私、バカだ……",
-   "en": ""
+   "en": "I'm such an idiot..."
   },
   {
    "id": "s2_741_656",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きって言ってくれてたのに……",
-   "en": ""
+   "en": "You told me you loved me..."
   },
   {
    "id": "s2_741_6ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "私だって、誠のこと好きだったのに……",
-   "en": ""
+   "en": "And I loved you too, Makoto..."
   },
   {
    "id": "s2_741_70e",
    "speaker": "世界",
    "box": "sub",
    "jp": "遠慮して、逃げて……",
-   "en": ""
+   "en": "I held back... I ran away..."
   },
   {
    "id": "s2_741_750",
    "speaker": "世界",
    "box": "sub",
    "jp": "なのに、こんなに哀しくて……悔しくて……",
-   "en": ""
+   "en": "And now it hurts so much... I'm so mad at myself..."
   },
   {
    "id": "s2_741_7ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "後悔してるのに……もうどうにもならないなんて……",
-   "en": ""
+   "en": "I regret it so much... How can it be[n]too late to do anything about it...?"
   },
   {
    "id": "s2_741_834",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のこと……こんなに好きなのに……",
-   "en": ""
+   "en": "When I love you... so much, Makoto..."
   },
   {
    "id": "s2_741_892",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きなのに……好きなのに……",
-   "en": ""
+   "en": "I love you... I love you..."
   },
   {
    "id": "s2_741_8e4",
    "speaker": "七海",
    "box": "sub",
    "jp": "…世界？",
-   "en": ""
+   "en": "...Sekai?"
   },
   {
    "id": "s2_741_90e",
    "speaker": "七海",
    "box": "sub",
    "jp": "先生！",
-   "en": ""
+   "en": "Sensei!"
   },
   {
    "id": "s2_741_934",
    "speaker": "情報教師",
    "box": "sub",
    "jp": "あ、ああ……誰か、保健室に",
-   "en": ""
+   "en": "Oh, uh... Somebody take her to the nurse's office."
   },
   {
    "id": "s2_741_986",
    "speaker": "七海",
    "box": "sub",
    "jp": "私が……いや、伊藤っ！",
-   "en": ""
+   "en": "I'll... No, Itou!"
   },
   {
    "id": "s2_741_9cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺！？",
-   "en": ""
+   "en": "Me!?"
   },
   {
    "id": "s2_741_9f0",
    "speaker": "七海",
    "box": "sub",
    "jp": "保健室っ！　連れていきなさい",
-   "en": ""
+   "en": "The nurse's office! Take her there!"
   },
   {
    "id": "s2_741_a42",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   }
  ]
 }

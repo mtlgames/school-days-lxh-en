@@ -5,140 +5,140 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、知ってますよ",
-   "en": ""
+   "en": "I know her number."
   },
   {
    "id": "s1_617_4a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ホント？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_617_74",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私が呼びましょうか？",
-   "en": ""
+   "en": "Shall I call her over?"
   },
   {
    "id": "s1_617_b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "すっげえ助かる",
-   "en": ""
+   "en": "That'd be a huge help!"
   },
   {
    "id": "s1_617_ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、電話します",
-   "en": ""
+   "en": "All right, I'll call her."
   },
   {
    "id": "s1_617_126",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……もしもし。　桂です",
-   "en": ""
+   "en": "Oh... Hello. It's Katsura."
   },
   {
    "id": "s1_617_170",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　えっと……西園寺さん、今どちらですか？",
-   "en": ""
+   "en": "Yes. Um... Saionji-san, where are you right now?"
   },
   {
    "id": "s1_617_1e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "コンビニ……？",
-   "en": ""
+   "en": "The convenience store...?"
   },
   {
    "id": "s1_617_21c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あのですね。　西園寺さんは、本日お暇でしょうか？",
-   "en": ""
+   "en": "Well, I was wondering... Saionji-san,[n]do you have any free time today?"
   },
   {
    "id": "s1_617_296",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……午後からは、クラスの模擬店ですか",
-   "en": ""
+   "en": "Oh... You're working at your class booth this afternoon?"
   },
   {
    "id": "s1_617_2fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……どなたかと一緒に見て回る約束とか",
-   "en": ""
+   "en": "No... I meant, do you have plans to[n]go around the festival with anyone?"
   },
   {
    "id": "s1_617_366",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ないですか……そうですよね……",
-   "en": ""
+   "en": "You don't...? That's what I thought..."
   },
   {
    "id": "s1_617_3bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……私は……はぁ……",
-   "en": ""
+   "en": "Oh... Me...? Oh..."
   },
   {
    "id": "s1_617_402",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、そうでした。　今日、[n]終わりに後夜祭あるの知ってますか？",
-   "en": ""
+   "en": "Oh, that's right. Did you know there's an[n]after-party at the end of the day today?"
   },
   {
    "id": "s1_617_491",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうです。　キャンプファイヤーみたく、[n]フォークダンスを踊る……はい",
-   "en": ""
+   "en": "That's right. There's a folk dance, like[n]you'd have around a campfire... Yes."
   },
   {
    "id": "s1_617_530",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに、一緒に踊る相手とか……[n]もしいないのであれば、ですけど",
-   "en": ""
+   "en": "Do you have someone to dance with...?[n]This is only if you don't, of course."
   },
   {
    "id": "s1_617_5c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんと踊りたいっていう人がいて……[n]よろしければ、お会いして……はぁ",
-   "en": ""
+   "en": "Someone would like to dance with you,[n]Saionji-san... If you'd be willing to meet him... Oh."
   },
   {
    "id": "s1_617_66e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……わかりました。　そう、伝えますので",
-   "en": ""
+   "en": "...I understand. I'll let him know."
   },
   {
    "id": "s1_617_6d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……どうも。　それじゃ",
-   "en": ""
+   "en": "No... Thank you. Goodbye, then."
   },
   {
    "id": "s1_617_722",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ど、どうだって？",
-   "en": ""
+   "en": "W-What'd she say?"
   },
   {
    "id": "s1_617_75c",
@@ -146,217 +146,217 @@
    "box": "sub",
    "jp": "えっとですね。[next]まず、学祭を一緒に回るのは無理でした。[n]午前中空いてたけれど、買い出しに行ってたそうです",
    "whole": "えっとですね。　まず、学祭を一緒に回るのは無理でした。　午前中空いてたけれど、買い出しに行ってたそうです",
-   "en": ""
+   "en": "Well, let's see.[next]First, she can't go around the festival with you.[n]She was free this morning but had to shop."
   },
   {
    "id": "s1_617_857",
    "speaker": "泰介",
    "box": "sub",
    "jp": "それは、聞いてたからわかる",
-   "en": ""
+   "en": "Yeah, I got that much from listening."
   },
   {
    "id": "s1_617_8a5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "午後からは模擬店があるので、終わりまで埋まってるとか",
-   "en": ""
+   "en": "She has to work at the booth all[n]afternoon, right up until the festival ends."
   },
   {
    "id": "s1_617_927",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "O-Okay."
   },
   {
    "id": "s1_617_951",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それで、後夜祭にお誘いしてみたんですけど……",
-   "en": ""
+   "en": "So I tried inviting her to the after-party, but..."
   },
   {
    "id": "s1_617_9c3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "けど？　ダメだって？",
-   "en": ""
+   "en": "But? She said no?"
   },
   {
    "id": "s1_617_a05",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうじゃないですけど……もし、そういう人がいるなら、[n]後夜祭には出るからそこで声かけるようにって……",
-   "en": ""
+   "en": "Well, no... She'll be at the after-party, so if[n]someone wants to dance, he can ask her there..."
   },
   {
    "id": "s1_617_ae4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "他には？",
-   "en": ""
+   "en": "Anything else?"
   },
   {
    "id": "s1_617_b0e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "他には……いえ、何でもないです",
-   "en": ""
+   "en": "Anything else... No, never mind."
   },
   {
    "id": "s1_617_b64",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何か言ってたの？",
-   "en": ""
+   "en": "Did she say something?"
   },
   {
    "id": "s1_617_b9e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_617_bb2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "言ってくれ",
-   "en": ""
+   "en": "Tell me."
   },
   {
    "id": "s1_617_be0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい。　西園寺さんを誤解させちゃったかも……",
-   "en": ""
+   "en": "I'm sorry. I may have given Saionji-san the wrong idea..."
   },
   {
    "id": "s1_617_c62",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だから、何て？",
-   "en": ""
+   "en": "So what'd she say?"
   },
   {
    "id": "s1_617_c98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "女の子の口を借りて告白しようとする人には興味ないって",
-   "en": ""
+   "en": "She said she's not interested in a guy[n]who gets a girl to tell her he likes her."
   },
   {
    "id": "s1_617_d1a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ぐあぁ……",
-   "en": ""
+   "en": "Augh..."
   },
   {
    "id": "s1_617_d48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさいっ！　後でちゃんと誤解を解いておきます！",
-   "en": ""
+   "en": "I'm so sorry! I'll be sure to clear things up with her later!"
   },
   {
    "id": "s1_617_dca",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや、いいよ",
-   "en": ""
+   "en": "Nah, it's okay."
   },
   {
    "id": "s1_617_dfc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "澤永さんっ",
-   "en": ""
+   "en": "Sawanaga-san!"
   },
   {
    "id": "s1_617_e2a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はは……",
-   "en": ""
+   "en": "Ha ha..."
   },
   {
    "id": "s1_617_e54",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの！　じゃあ、私の携帯使って下さい！",
-   "en": ""
+   "en": "Oh! Why don't you use my phone, then?"
   },
   {
    "id": "s1_617_eba",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_617_edc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんに、直接電話でお話すれば、[n]わかって貰える……かも",
-   "en": ""
+   "en": "If you call Saionji-san and talk to her[n]yourself, she'll understand... maybe."
   },
   {
    "id": "s1_617_f6b",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうかな？",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s1_617_f99",
    "speaker": "言葉",
    "box": "sub",
    "jp": "きっとそうです。　西園寺さん、[n]いい人ですから、話せばわかってくれます",
-   "en": ""
+   "en": "I'm sure of it. Saionji-san's a nice person.[n]If you talk to her, she'll understand."
   },
   {
    "id": "s1_617_103c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃ、一応……",
-   "en": ""
+   "en": "Well, I guess I'll give it a shot..."
   },
   {
    "id": "s1_617_1072",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Here you go."
   },
   {
    "id": "s1_617_1094",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_617_10b2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_617_10d8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠も登録されてるんだ",
-   "en": ""
+   "en": "You've got Makoto in here, too."
   },
   {
    "id": "s1_617_111a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_617_113c",
@@ -364,14 +364,14 @@
    "box": "sub",
    "jp": "じゃ、ちょっと誠にもかけてもいい？[n]そろそろ交代時間なんだ",
    "whole": "じゃ、ちょっと誠にもかけてもいい？　そろそろ交代時間なんだ",
-   "en": ""
+   "en": "Hey, can I give Makoto a quick call, too?[n]It's almost time for us to switch shifts."
   },
   {
    "id": "s1_617_11c9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいですけど……",
-   "en": ""
+   "en": "You can, but..."
   },
   {
    "id": "s1_617_1203",
@@ -379,56 +379,56 @@
    "box": "sub",
    "jp": "あっ。　嫌なら別にいいって。[next]俺の携帯教室に置きっぱなしだから、[n]もし使えればって思っただけ",
    "whole": "あっ。　嫌なら別にいいって。　俺の携帯教室に置きっぱなしだから、もし使えればって思っただけ",
-   "en": ""
+   "en": "Oh! It's fine if you'd rather I didn't.[next]I left my phone in the classroom, so I[n]just thought I'd use yours if I could."
   },
   {
    "id": "s1_617_12e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん。　きっと、私の携帯からだと[n]出てくれないと思います",
-   "en": ""
+   "en": "...Makoto-kun. I don't think he'll[n]pick up if he sees it's my number."
   },
   {
    "id": "s1_617_1377",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_617_1399",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_617_13ad",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……もしかして、桂さんのケンカしてる彼氏って……誠？",
-   "en": ""
+   "en": "...Katsura-san, that boyfriend[n]you're fighting with... Is it Makoto?"
   },
   {
    "id": "s1_617_142f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうだったんだ……わかった",
-   "en": ""
+   "en": "Oh, so that's it... Okay."
   },
   {
    "id": "s1_617_147d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、誠をつれてくるから",
-   "en": ""
+   "en": "I'll go get Makoto."
   },
   {
    "id": "s1_617_14c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "s1_617_14f1",
@@ -436,14 +436,14 @@
    "box": "sub",
    "jp": "ちょうど、誠は俺と交代だからさ。[n]ここに引っ張ってくる",
    "whole": "ちょうど、誠は俺と交代だからさ。　ここに引っ張ってくる",
-   "en": ""
+   "en": "It's about time I took over for Makoto[n]anyway. I'll drag him over here."
   },
   {
    "id": "s1_617_1576",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、いいですよ。　ご迷惑に……",
-   "en": ""
+   "en": "N-No, that's all right. I don't want to put you out..."
   },
   {
    "id": "s1_617_15cc",
@@ -451,42 +451,42 @@
    "box": "sub",
    "jp": "西園寺のことで、協力して貰ってるじゃない。[n]俺にも何か手伝わせてよ",
    "whole": "西園寺のことで、協力して貰ってるじゃない。　俺にも何か手伝わせてよ",
-   "en": ""
+   "en": "You're helping me out with Saionji, aren't[n]you? Let me do something for you, too."
   },
   {
    "id": "s1_617_1669",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、ありがとうございます",
-   "en": ""
+   "en": "Th-Thank you very much."
   },
   {
    "id": "s1_617_16b3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "つれてくるのまではやるけど、[n]仲直りするのは桂さんの仕事だからね",
-   "en": ""
+   "en": "I'll get him over here, but it's up to[n]you to make up with him, Katsura-san."
   },
   {
    "id": "s1_617_174a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それはもう",
-   "en": ""
+   "en": "Of course."
   },
   {
    "id": "s1_617_1778",
    "speaker": "泰介",
    "box": "sub",
    "jp": "んじゃ、行ってくる",
-   "en": ""
+   "en": "All right, I'll be right back."
   },
   {
    "id": "s1_617_17b6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

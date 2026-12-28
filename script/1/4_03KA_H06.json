@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_454_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "言いよどむような仲なんだ",
-   "en": ""
+   "en": "So you're close enough to have to think twice about answering."
   },
   {
    "id": "s1_454_6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ",
-   "en": ""
+   "en": "Hey!"
   },
   {
    "id": "s1_454_90",
    "speaker": "刹那",
    "box": "sub",
    "jp": "冗談よ",
-   "en": ""
+   "en": "I'm kidding."
   },
   {
    "id": "s1_454_b6",
    "speaker": "誠",
    "box": "log",
    "jp": "むぅ……",
-   "en": ""
+   "en": "Hmph..."
   }
  ]
 }

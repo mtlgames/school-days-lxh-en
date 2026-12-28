@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "今じゃ、声かけるだけで、驚いて後ずさるんだぜ？",
-   "en": ""
+   "en": "Now all I have to do is say hi, and[n]she jumps and backs away from me."
   },
   {
    "id": "s1_522_84",
    "speaker": "刹那",
    "box": "sub",
    "jp": "後ずさるようなこと……したの？",
-   "en": ""
+   "en": "Did you do something... to make her back away?"
   },
   {
    "id": "s1_522_da",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_522_25b.0",
    "box": "choice",
    "jp": "したけど",
-   "en": "",
+   "en": "I did, but...",
    "dup": "s1_522_25b"
   },
   {
    "id": "s1_522_25b.1",
    "box": "choice",
    "jp": "してない！",
-   "en": "",
+   "en": "No, I didn't!",
    "dup": "s1_522_25b"
   }
  ]

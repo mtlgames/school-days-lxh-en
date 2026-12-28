@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…これって、どんな映画なのかな",
-   "en": ""
+   "en": "...I wonder what kind of movie this is."
   },
   {
    "id": "s1_159_62",
    "speaker": "言葉",
    "box": "sub",
    "jp": "１９世紀の終わりにイギリスの[n]言語学の教授が書いた小説が原作なんですよ",
-   "en": ""
+   "en": "It's based on a novel a British linguistics[n]professor wrote in the late 1800s."
   },
   {
    "id": "s1_159_103",
    "speaker": "誠",
    "box": "sub",
    "jp": "詳しいんだ",
-   "en": ""
+   "en": "You know a lot about it."
   },
   {
    "id": "s1_159_12d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょうど、この間、原作の小説を読んだんです",
-   "en": ""
+   "en": "I just read the novel the other day."
   },
   {
    "id": "s1_159_12d_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ。　ちょうど、この間、原作の小説を読んだんです",
-   "en": ""
+   "en": "Hehe. I just read the novel the other day."
   },
   {
    "id": "s1_159_1a3",
    "speaker": "誠",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_159_1c1",
@@ -48,49 +48,49 @@
    "box": "sub",
    "jp": "誠くんと知り合う直前[n]なんだか、縁結びの小説だったのかな",
    "whole": "誠くんと知り合う直前。　なんだか、縁結びの小説だったのかな",
-   "en": ""
+   "en": "It was right before I met you, Makoto-kun.[n]I wonder if that book brought us together."
   },
   {
    "id": "s1_159_24a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_159_26c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "映画も、面白いですよ。　きっと",
-   "en": ""
+   "en": "I'm sure the movie will be good, too."
   },
   {
    "id": "s1_159_2c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　そうだね",
-   "en": ""
+   "en": "Yeah. I bet it will."
   },
   {
    "id": "s1_159_2f6",
    "speaker": "妖精Ａ",
    "box": "log",
    "jp": "竜と冥王が、僕らに害を与えようとするだろうか…",
-   "en": ""
+   "en": "Would the dragon and the Dark Lord seek to harm us...?"
   },
   {
    "id": "s1_159_335",
    "speaker": "妖精Ｂ",
    "box": "log",
    "jp": "君はどう思う",
-   "en": ""
+   "en": "What do you think?"
   },
   {
    "id": "s1_159_352",
    "speaker": "妖精Ａ",
    "box": "log",
    "jp": "そうだな……僕は……",
-   "en": ""
+   "en": "Well... I..."
   }
  ]
 }

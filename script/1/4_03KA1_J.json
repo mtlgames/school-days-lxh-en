@@ -5,42 +5,42 @@
    "speaker": "刹那",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_544_26",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうだ",
-   "en": ""
+   "en": "What do you think?"
   },
   {
    "id": "s1_544_4a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "屋上……",
-   "en": ""
+   "en": "The roof..."
   },
   {
    "id": "s1_544_74",
    "speaker": "誠",
    "box": "sub",
    "jp": "すごいだろ。　一般開放されてないんだ",
-   "en": ""
+   "en": "Pretty cool, huh? They don't let just anyone up here."
   },
   {
    "id": "s1_544_d4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "天文部として、世界が鍵借りてるんだよね？",
-   "en": ""
+   "en": "Sekai borrows the key for the astronomy club, right?"
   },
   {
    "id": "s1_544_13e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……そうか。　清浦は知ってるんだっけ",
-   "en": ""
+   "en": "Oh... right. You knew about that, Kiyoura."
   },
   {
    "id": "s1_544_1a2",
@@ -48,196 +48,196 @@
    "box": "sub",
    "jp": "１学期頃に、１、２度世界や七海たちと[next]ここでご飯食べただけ",
    "whole": "１学期頃に、１、２度世界や七海たちと、ここでご飯食べただけ",
-   "en": ""
+   "en": "I just came up here once or twice around[n]first term with Sekai, Nanami and the others[next]to have lunch."
   },
   {
    "id": "s1_544_242",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_544_266",
    "speaker": "刹那",
    "box": "sub",
    "jp": "久しぶりだけど……いい景色",
-   "en": ""
+   "en": "It's been a while... Nice view."
   },
   {
    "id": "s1_544_2b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "s1_544_2d4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界の景色……",
-   "en": ""
+   "en": "Sekai's view..."
   },
   {
    "id": "s1_544_30a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_544_32a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何でもない",
-   "en": ""
+   "en": "Nothing."
   },
   {
    "id": "s1_544_358",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ……言いにくいんだけど",
-   "en": ""
+   "en": "Hey... This is kinda hard to say, but..."
   },
   {
    "id": "s1_544_3a8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_544_3ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日のこと……誰にも内緒な",
-   "en": ""
+   "en": "What happened yesterday... Let's keep it between us, okay?"
   },
   {
    "id": "s1_544_416",
    "speaker": "刹那",
    "box": "sub",
    "jp": "昨日……",
-   "en": ""
+   "en": "Yesterday..."
   },
   {
    "id": "s1_544_440",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦なら、誰にも言わないだろうと思うけど……一応",
-   "en": ""
+   "en": "I figured you wouldn't tell anyone, Kiyoura, but... just in case."
   },
   {
    "id": "s1_544_4b8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "言わない",
-   "en": ""
+   "en": "I won't."
   },
   {
    "id": "s1_544_4e2",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_544_50e",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_522",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いい天気だよな",
-   "en": ""
+   "en": "...Nice day, huh?"
   },
   {
    "id": "s1_544_522_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……いい天気だよな",
-   "en": ""
+   "en": "Ahh... Nice day, huh?"
   },
   {
    "id": "s1_544_562",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_544_58c",
    "speaker": "誠",
    "box": "sub",
    "jp": "このままこうしていたいよ……昼寝でもして",
-   "en": ""
+   "en": "I wish we could just stay like this... Maybe take a nap."
   },
   {
    "id": "s1_544_5f4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_544_61e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_630",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤",
-   "en": ""
+   "en": "...Itou."
   },
   {
    "id": "s1_544_65a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だ？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_544_67e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "覚えてる？　入学式のこと",
-   "en": ""
+   "en": "Do you remember? The entrance ceremony?"
   },
   {
    "id": "s1_544_6c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_544_6ec",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_700",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……入学式ね。　確か……",
-   "en": ""
+   "en": "Oh... The entrance ceremony. Let's see..."
   },
   {
    "id": "s1_544_750",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_764",
@@ -245,161 +245,161 @@
    "box": "sub",
    "jp": "そうそう。　お前、ちっこいからって[next]遠山や松平にからかわれてたよな",
    "whole": "そうそう。　お前、ちっこいからって、遠山や松平にからかわれてたよな",
-   "en": ""
+   "en": "Oh, right! You were so tiny,[next]Toyama and Matsudaira were teasing you about it, right?"
   },
   {
    "id": "s1_544_812",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん。　そこで、伊藤が助けてくれた",
-   "en": ""
+   "en": "Yeah. That's when you came to my rescue, Itou."
   },
   {
    "id": "s1_544_870",
    "speaker": "誠",
    "box": "sub",
    "jp": "助けたってほどじゃないって",
-   "en": ""
+   "en": "I wouldn't call it a rescue."
   },
   {
    "id": "s1_544_8bc",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ううん。　助けてくれた",
-   "en": ""
+   "en": "No. You did come to my rescue."
   },
   {
    "id": "s1_544_902",
    "speaker": "誠",
    "box": "sub",
    "jp": "遠山と松平は小学校の時に同じクラスだったから[next]昔なじみが、女の子に絡んでバカやってんのは[n]見たくなかっただけだって",
-   "en": ""
+   "en": "Toyama and Matsudaira were in my class in elementary school.[next]I just didn't want to see a couple of old[n]friends acting like idiots, picking on a girl."
   },
   {
    "id": "s1_544_a0b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それでも……嬉しかった",
-   "en": ""
+   "en": "Even so... I was happy."
   },
   {
    "id": "s1_544_a51",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか。　じゃあ、感謝されておこう",
-   "en": ""
+   "en": "Yeah? Then I guess I'll take the thanks."
   },
   {
    "id": "s1_544_aad",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん。　感謝する",
-   "en": ""
+   "en": "Okay. Thank you."
   },
   {
    "id": "s1_544_ae7",
    "speaker": "誠",
    "box": "sub",
    "jp": "……変なの",
-   "en": ""
+   "en": "...You're weird."
   },
   {
    "id": "s1_544_ae7_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……変なの",
-   "en": ""
+   "en": "Haha... You're weird."
   },
   {
    "id": "s1_544_b17",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_b2b",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦って変わってると思ってたけどさ……[next]まさか、入学式までさかのぼって[next]感謝されるとは思わなかったよ",
-   "en": ""
+   "en": "I always thought you were a little different, Kiyoura, but...[next]I never thought you'd go all the[n]way back to the entrance ceremony[next]just to thank me."
   },
   {
    "id": "s1_544_c2b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_544_c4d",
    "speaker": "誠",
    "box": "sub",
    "jp": "入学式にさかのぼるってことは[next]次は卒業より前にお別れでも言われそうだよ……",
-   "en": ""
+   "en": "If you're going all the way back to the entrance ceremony,[next]next thing I know, you'll be saying[n]goodbye before we even graduate..."
   },
   {
    "id": "s1_544_c4d_log",
    "speaker": "誠",
    "box": "log",
    "jp": "入学式にさかのぼるってことは、次は卒業より前にお別れでも言われそうだよ……はは",
-   "en": ""
+   "en": "If you're going all the way back to the entrance ceremony, next thing I know, you'll be saying goodbye before we even graduate... Haha."
   },
   {
    "id": "s1_544_d0f",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_d23",
    "speaker": "誠",
    "box": "sub",
    "jp": "……食ったら、眠くなりそう[next]昨日、寝付きよくなくて、あんまり寝てないんだよ",
-   "en": ""
+   "en": "...I'm gonna get sleepy once I eat.[next]I had trouble falling asleep last[n]night, so I didn't get much sleep."
   },
   {
    "id": "s1_544_d23_log",
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁ……食ったら、眠くなりそう。　昨日、寝付きよくなくて、あんまり寝てないんだよ",
-   "en": ""
+   "en": "Ahh... I'm gonna get sleepy once I eat. I had trouble falling asleep last night, so I didn't get much sleep."
   },
   {
    "id": "s1_544_de7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……伊藤",
-   "en": ""
+   "en": "...Itou."
   },
   {
    "id": "s1_544_e11",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_544_e35",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_544_e5b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_544_e7b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "その……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_544_ea5",
@@ -422,35 +422,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、何だよ",
-   "en": ""
+   "en": "Come on, what is it?"
   },
   {
    "id": "s1_544_eff",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_f13",
    "speaker": "誠",
    "box": "sub",
    "jp": "……清浦？",
-   "en": ""
+   "en": "...Kiyoura?"
   },
   {
    "id": "s1_544_f3f",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_544_f53",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのー……？",
-   "en": ""
+   "en": "Um...?"
   },
   {
    "id": "s1_544_f83",
@@ -481,14 +481,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "…戻るか？",
-   "en": ""
+   "en": "...Should we head back?"
   },
   {
    "id": "s1_544_fe9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah."
   }
  ]
 }

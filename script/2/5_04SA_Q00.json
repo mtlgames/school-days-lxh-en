@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　誠くん",
-   "en": ""
+   "en": "Here you go, Makoto-kun."
   },
   {
    "id": "s2_234_46",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……さんきゅ",
-   "en": ""
+   "en": "Oh... Thanks."
   },
   {
    "id": "s2_234_7a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ん？　どうしたんだ。　誠",
-   "en": ""
+   "en": "Hm? What's up, Makoto?"
   },
   {
    "id": "s2_234_c4",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤だけ、別なの？",
-   "en": ""
+   "en": "How come only Itou's got a different one?"
   },
   {
    "id": "s2_234_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ほら、人数が予定より一人多かっただろ",
-   "en": ""
+   "en": "Oh... Remember how we had one[n]more person than we planned on?"
   },
   {
    "id": "s2_234_16c",
@@ -41,7 +41,7 @@
    "box": "sub",
    "jp": "うちのお父さん、ここにコネがあるので[n]１枚都合して貰ったんです",
    "whole": "うちのお父さん、ここにコネがあるので、１枚都合して貰ったんです",
-   "en": ""
+   "en": "My dad has connections here, so[n]I asked him to get me a ticket."
   }
  ]
 }

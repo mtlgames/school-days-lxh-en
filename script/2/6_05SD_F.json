@@ -5,35 +5,35 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃあ……明日も",
-   "en": ""
+   "en": "See you... tomorrow, too."
   },
   {
    "id": "s2_828_4a",
    "speaker": "誠",
    "box": "sub",
    "jp": "判ってるよ。　じゃな",
-   "en": ""
+   "en": "I know. See ya."
   },
   {
    "id": "s2_828_8a",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那",
-   "en": ""
+   "en": "Setsuna."
   },
   {
    "id": "s2_828_ac",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界？",
-   "en": ""
+   "en": "Sekai?"
   },
   {
    "id": "s2_828_d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

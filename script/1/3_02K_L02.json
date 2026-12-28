@@ -5,7 +5,7 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*"
   },
   {
    "id": "s1_262_28",
@@ -13,14 +13,14 @@
    "box": "sub",
    "jp": "うん……そうだよね[next]触りたいんだよね。　誠くん……",
    "whole": "うん……そうだよね。　触りたいんだよね。　誠くん……",
-   "en": ""
+   "en": "Yeah... I know.[next]You want to touch me, don't you, Makoto-kun...?"
   },
   {
    "id": "s1_262_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "頑張らなくちゃ……",
-   "en": ""
+   "en": "I've got to try harder..."
   }
  ]
 }

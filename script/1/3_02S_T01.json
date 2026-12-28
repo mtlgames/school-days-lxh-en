@@ -5,28 +5,28 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "いいね",
-   "en": ""
+   "en": "Sounds nice."
   },
   {
    "id": "s1_377_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_377_5a",
    "speaker": "世界",
    "box": "sub",
    "jp": "行ってきなよ。　誠",
-   "en": ""
+   "en": "Go on, Makoto. Go with her."
   },
   {
    "id": "s1_377_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いや",
-   "en": ""
+   "en": "Oh... well..."
   },
   {
    "id": "s1_377_c4",
@@ -34,7 +34,7 @@
    "box": "sub",
    "jp": "この映画ってさ、今テレビでＣＭやってたよね[n]ピアノのせつないメロディで綺麗な感じの",
    "whole": "この映画ってさ、今テレビでＣＭやってたよね。　ピアノのせつないメロディで綺麗な感じの",
-   "en": ""
+   "en": "I've seen the ad for this movie on TV. It's the[n]pretty one with that sad piano tune, right?"
   },
   {
    "id": "s1_377_183",
@@ -42,7 +42,7 @@
    "box": "sub",
    "jp": "そうなんですよ[next]古い映画のリメイクらしいんですけど[n]すっごく良い話だって、お母さんが",
    "whole": "そうなんですよ。　古い映画のリメイクらしいんですけど、すっごく良い話だって、お母さんが",
-   "en": ""
+   "en": "That's the one![next]Apparently it's a remake of an old movie.[n]My mom says it's a really good story."
   },
   {
    "id": "s1_377_258",
@@ -50,7 +50,7 @@
    "box": "sub",
    "jp": "桂さんのお母さんって[n]誠とのこと応援してくれてるんだね",
    "whole": "桂さんのお母さんって、誠とのこと応援してくれてるんだね",
-   "en": ""
+   "en": "Your mom's really rooting for you[n]and Makoto, huh, Katsura-san?"
   },
   {
    "id": "s1_377_2dd",
@@ -73,35 +73,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ほらほら、何迷ってんの。　土日暇なんでしょ",
-   "en": ""
+   "en": "Come on, what's there to think about?[n]You're free Saturday and Sunday, right?"
   },
   {
    "id": "s1_377_37f",
    "speaker": "誠",
    "box": "sub",
    "jp": "暇……だけど",
-   "en": ""
+   "en": "I am... but..."
   },
   {
    "id": "s1_377_3af",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、いいじゃない。　決まり",
-   "en": ""
+   "en": "Then what's the problem? It's settled."
   },
   {
    "id": "s1_377_401",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_377_421",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_377_437",
@@ -109,153 +109,153 @@
    "box": "sub",
    "jp": "あっ。　いけない[next]次、ホームルームだから早く戻らないといけないのに！[next]じゃ、私先に戻りますね",
    "whole": "あっ。　いけない。　次、ホームルームだから早く戻らないといけないのに！　じゃ、私先に戻りますね",
-   "en": ""
+   "en": "Oh! I forgot![next]I've got homeroom next. I have to hurry back![next]Well, I'll head back ahead of you."
   },
   {
    "id": "s1_377_52f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_377_54f",
    "speaker": "世界",
    "box": "sub",
    "jp": "あわただしいね、桂さん",
-   "en": ""
+   "en": "Katsura-san's sure in a hurry."
   },
   {
    "id": "s1_377_54f_log",
    "speaker": "世界",
    "box": "log",
    "jp": "ふー。　あわただしいね、桂さん",
-   "en": ""
+   "en": "Phew. Katsura-san's sure in a hurry."
   },
   {
    "id": "s1_377_59d",
    "speaker": "誠",
    "box": "sub",
    "jp": "……何でだよ",
-   "en": ""
+   "en": "...Why'd you do that?"
   },
   {
    "id": "s1_377_5cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_377_5f3",
    "speaker": "誠",
    "box": "sub",
    "jp": "何で、デートに行けなんて",
-   "en": ""
+   "en": "Why'd you tell me to go on a date with her?"
   },
   {
    "id": "s1_377_63b",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_377_64f",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺が、本当に好きなのは",
-   "en": ""
+   "en": "The one I really love is—"
   },
   {
    "id": "s1_377_693",
    "speaker": "世界",
    "box": "sub",
    "jp": "言っちゃダメ",
-   "en": ""
+   "en": "Don't say it."
   },
   {
    "id": "s1_377_6c5",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界！",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s1_377_6e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、言っちゃダメだよ……",
-   "en": ""
+   "en": "Don't say any more..."
   },
   {
    "id": "s1_377_737",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_377_757",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、本当に心から誠のこと好きなんだもん……[next]私が後から誠のこととったりしちゃいけないよ",
-   "en": ""
+   "en": "Katsura-san really does love you with all her heart, Makoto...[next]I can't just come along now and steal you away from her."
   },
   {
    "id": "s1_377_835",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_377_85d",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、朝からずっと迷ってたじゃない",
-   "en": ""
+   "en": "Makoto, you've been going back and forth on this all morning."
   },
   {
    "id": "s1_377_8b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなこと……",
-   "en": ""
+   "en": "That's not..."
   },
   {
    "id": "s1_377_8eb",
    "speaker": "世界",
    "box": "sub",
    "jp": "本当は、まだ桂さんのこと好きなんだよ",
-   "en": ""
+   "en": "Deep down, you still like Katsura-san."
   },
   {
    "id": "s1_377_94d",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_377_95f",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから……やっぱりダメだよ……私たち",
-   "en": ""
+   "en": "So... I guess we really can't... be together."
   },
   {
    "id": "s1_377_9c1",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……！？",
-   "en": ""
+   "en": "Huh...?!"
   },
   {
    "id": "s1_377_12f0",
    "box": "title",
    "jp": "3話｢無垢｣",
-   "en": ""
+   "en": "Episode 3: Innocence"
   }
  ]
 }

@@ -5,84 +5,84 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "つーか、そいつを学祭に誘いたいっていうか",
-   "en": ""
+   "en": "I mean, I kinda wanna ask her to the festival."
   },
   {
    "id": "s1_579_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "校外の女か？",
-   "en": ""
+   "en": "She go to another school?"
   },
   {
    "id": "s1_579_aa",
    "speaker": "泰介",
    "box": "sub",
    "jp": "いや、同じ学校",
-   "en": ""
+   "en": "No, she goes to ours."
   },
   {
    "id": "s1_579_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺らのクラス？",
-   "en": ""
+   "en": "In our class?"
   },
   {
    "id": "s1_579_114",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……ああ",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_579_13e",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰だよ。　聞かせろって",
-   "en": ""
+   "en": "Who is it? Come on, tell me."
   },
   {
    "id": "s1_579_182",
    "speaker": "泰介",
    "box": "log",
    "jp": "んー……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_579_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "な？",
-   "en": ""
+   "en": "Come on."
   },
   {
    "id": "s1_579_1ba",
    "speaker": "泰介",
    "box": "sub",
    "jp": "……西園寺だよ",
-   "en": ""
+   "en": "...It's Saionji."
   },
   {
    "id": "s1_579_1f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_579_210",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、お前が西園寺とつきあってるって[n]聞いてたから……[next]誘えないと思ってたんだけど",
-   "en": ""
+   "en": "I heard you were going out with Saionji, so...[next]I figured I couldn't ask her."
   },
   {
    "id": "s1_579_2d7",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_579_2f7",
@@ -90,27 +90,27 @@
    "box": "sub",
    "jp": "だけど、お前はどうも西園寺とはつきあってなくて[n]他につきあってる彼女がいるらしいって……",
    "whole": "だけど、お前はどうも西園寺とはつきあってなくて、他につきあってる彼女がいるらしいって……",
-   "en": ""
+   "en": "But now I hear you're not actually going out[n]with Saionji, and you're dating someone else..."
   },
   {
    "id": "s1_579_3c0",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_579_5a8.0",
    "box": "choice",
    "jp": "誰から聞いたんだよ",
-   "en": "",
+   "en": "Who told you that?",
    "dup": "s1_579_5a8"
   },
   {
    "id": "s1_579_5a8.1",
    "box": "choice",
    "jp": "そんなことないって！",
-   "en": "",
+   "en": "That's not true!",
    "dup": "s1_579_5a8"
   }
  ]

@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめん……なさい……",
-   "en": ""
+   "en": "I'm... sorry..."
   },
   {
    "id": "s2_746_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいから、寝てろって",
-   "en": ""
+   "en": "It's okay. Just get some sleep."
   },
   {
    "id": "s2_746_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   },
   {
    "id": "s2_746_bc",
@@ -42,35 +42,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_746_114",
    "speaker": "世界",
    "box": "sub",
    "jp": "寝るね",
-   "en": ""
+   "en": "I'm gonna go to sleep now."
   },
   {
    "id": "s2_746_13a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうしたほうがいい",
-   "en": ""
+   "en": "Yeah, you should."
   },
   {
    "id": "s2_746_176",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "So..."
   },
   {
    "id": "s2_746_1a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_746_1c4",
@@ -93,35 +93,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "…寝るまで、手を握ってて",
-   "en": ""
+   "en": "...Hold my hand till I fall asleep."
   },
   {
    "id": "s2_746_246",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s2_746_26a",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s2_746_298",
    "speaker": "世界",
    "box": "log",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_746_2b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

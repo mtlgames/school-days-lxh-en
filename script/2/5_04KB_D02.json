@@ -21,28 +21,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s2_82_58",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_82_6a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日ですね……と、友達から聞いたんですけど",
-   "en": ""
+   "en": "Yesterday... I heard something from a f-friend of mine."
   },
   {
    "id": "s2_82_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "友達？",
-   "en": ""
+   "en": "A friend?"
   },
   {
    "id": "s2_82_fc",
@@ -50,7 +50,7 @@
    "box": "sub",
    "jp": "はい。　その……友達が言うにはですね。[n]西園寺さんって、つき合ってる人がいるらしいですよ。[next]多分、この間もプールで一緒だった澤永さんとか",
    "whole": "はい。　その……友達が言うにはですね。　西園寺さんって、つき合ってる人がいるらしいですよ。　多分、この間もプールで一緒だった澤永さんとか",
-   "en": ""
+   "en": "Yes. Um... According to my friend,[n]Saionji-san's seeing someone.[next]Probably Sawanaga-san, the one who[n]was at the pool with us the other day."
   },
   {
    "id": "s2_82_237",
@@ -58,7 +58,7 @@
    "box": "sub",
    "jp": "そんなわけないだろ。[n]泰介のことなら、俺のほうがよく知ってるよ",
    "whole": "そんなわけないだろ。　泰介のことなら、俺のほうがよく知ってるよ",
-   "en": ""
+   "en": "No way. I know Taisuke better than you do."
   },
   {
    "id": "s2_82_2ca",
@@ -66,70 +66,70 @@
    "box": "sub",
    "jp": "じゃ、じゃあ、違う人ですね。[next]その……知らない西園寺さんの彼氏さんと西園寺さん[n]って、結構アツアツのカップルらしいですよ",
    "whole": "じゃ、じゃあ、違う人ですね。　その……知らない西園寺さんの彼氏さんと西園寺さんって、結構アツアツのカップルらしいですよ",
-   "en": ""
+   "en": "Th-Then it must be someone else.[next]Um... I don't know who her boyfriend is, but I[n]hear he and Saionji-san are quite the lovebirds."
   },
   {
    "id": "s2_82_3e3",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_82_3f5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "噂じゃ、榊野町で、キ、キスしてたって[n]……そういう話も聞きました",
-   "en": ""
+   "en": "I also heard a rumor that they were k-kissing in Sakakino..."
   },
   {
    "id": "s2_82_48c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界がそういう奴じゃないのは、俺が一番知ってるよ",
-   "en": ""
+   "en": "I know better than anyone that Sekai's not like that."
   },
   {
    "id": "s2_82_504",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一番……？",
-   "en": ""
+   "en": "Better than anyone...?"
   },
   {
    "id": "s2_82_532",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_82_556",
    "speaker": "言葉",
    "box": "sub",
    "jp": "み、見間違えかもしれないですね……",
-   "en": ""
+   "en": "M-maybe whoever saw them was mistaken..."
   },
   {
    "id": "s2_82_5b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだろうな",
-   "en": ""
+   "en": "Yeah, probably."
   },
   {
    "id": "s2_82_5e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "で、でも……それじゃですね、つまり……",
-   "en": ""
+   "en": "B-but... well, then, what I'm saying is..."
   },
   {
    "id": "s2_82_64a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_82_65c",
@@ -137,14 +137,14 @@
    "box": "sub",
    "jp": "西園寺さんは、色んな男の人とつき合ってて、[n]大変なんです。[next]だから、誠くんが好きになっても、[n]西園寺さんは誠くんとはつき合……",
    "whole": "西園寺さんは、色んな男の人とつき合ってて、大変なんです。　だから、誠くんが好きになっても、西園寺さんは誠くんとはつき合……",
-   "en": ""
+   "en": "Saionji-san has her hands full dating all those different guys.[next]So even if you fall for her, Makoto-kun,[n]Saionji-san won't go out with—"
   },
   {
    "id": "s2_82_77e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いい加減にしろよっ！",
-   "en": ""
+   "en": "I've had enough of this!"
   },
   {
    "id": "s2_82_7be",
@@ -167,35 +167,35 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "次は……下原増～……下原増～……",
-   "en": ""
+   "en": "Next stop... Shimoharamasu... Shimoharamasu..."
   },
   {
    "id": "s2_82_82c",
    "speaker": "誠",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s2_82_83c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……っ",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s2_82_852",
    "speaker": "言葉",
    "box": "log",
    "jp": "うぅ……っく……う……",
-   "en": ""
+   "en": "Uhh... hic... uhh..."
   },
   {
    "id": "s2_82_878",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂……？",
-   "en": ""
+   "en": "Katsura...?"
   }
  ]
 }

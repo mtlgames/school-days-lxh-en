@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もういい",
-   "en": ""
+   "en": "That's enough."
   },
   {
    "id": "s2_676_38",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_676_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、今そんなこと聞いていい立場じゃないから",
-   "en": ""
+   "en": "I'm in no position to be hearing this right now."
   },
   {
    "id": "s2_676_ce",
    "speaker": "乙女",
    "box": "sub",
    "jp": "立場とか、そういうのは関係ないよ",
-   "en": ""
+   "en": "What position you're in has nothing to do with it."
   },
   {
    "id": "s2_676_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_676_154",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_676_168",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤の気持ちは嬉しいけど……",
-   "en": ""
+   "en": "I'm glad you feel that way, Katou, but..."
   },
   {
    "id": "s2_676_1b8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s2_79_26",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん、ちょっと元気出たみたいですね",
-   "en": ""
+   "en": "Saionji-san seems to have cheered up a little."
   },
   {
    "id": "s2_79_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_79_b0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんを、信頼してるみたい",
-   "en": ""
+   "en": "She seems to really trust you, Makoto-kun."
   },
   {
    "id": "s2_79_fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_79_126",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "ええ。　なんだか、妬けちゃいます。[n]そういうのじゃないって判ってても",
    "whole": "ええ。　なんだか、妬けちゃいます。　そういうのじゃないって判ってても",
-   "en": ""
+   "en": "Yes. It makes me a little jealous, even[n]though I know it's nothing like that."
   },
   {
    "id": "s2_79_1c7",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

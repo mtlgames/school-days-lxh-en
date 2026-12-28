@@ -5,21 +5,21 @@
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "ひゃー。　チョーやらしくない？",
-   "en": ""
+   "en": "Whoa! Isn't this, like, super dirty?"
   },
   {
    "id": "s2_1_68",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "これさあ、３組の子だよね？　彼氏誰？",
-   "en": ""
+   "en": "Hey, that's the girl from Class 3, right? Who's her boyfriend?"
   },
   {
    "id": "s2_1_cc",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "３年の花山院先輩だよね。　この人",
-   "en": ""
+   "en": "That's Kasanoin-senpai, the third-year, right?"
   },
   {
    "id": "s2_1_128",
@@ -27,7 +27,7 @@
    "box": "sub",
    "jp": "うわぁ～、休憩所が逢引現場になってんじゃん。[n]ヤバイよこれ",
    "whole": "うわぁ～、休憩所が逢引現場になってんじゃん。　ヤバイよこれ",
-   "en": ""
+   "en": "Wow, the rest area's turned into a hookup spot. This is wild!"
   },
   {
    "id": "s2_1_1b7",
@@ -35,21 +35,21 @@
    "box": "sub",
    "jp": "なに言ってんの。[next]こういうことするために作ったんじゃん[n]アタシら",
    "whole": "なに言ってんの。　こういうことするために作ったんじゃん、アタシら",
-   "en": ""
+   "en": "What are you talking about?[next]That's exactly what we set it up for."
   },
   {
    "id": "s2_1_264",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "きゃはは、それもそっか",
-   "en": ""
+   "en": "Ahaha! Oh, yeah, I guess we did."
   },
   {
    "id": "s2_1_2ac",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "何？　隠し撮りしてたの！？",
-   "en": ""
+   "en": "What? You were secretly filming them?!"
   },
   {
    "id": "s2_1_2fc",
@@ -57,7 +57,7 @@
    "box": "sub",
    "jp": "人聞き悪いなぁ。[next]一応こういう部屋作った手前、[n]犯罪とか起きたらマズいじゃん？",
    "whole": "人聞き悪いなぁ。　一応こういう部屋作った手前、犯罪とか起きたらマズいじゃん？",
-   "en": ""
+   "en": "You make it sound so bad.[next]We set up a room like this, so we'd be in[n]trouble if a crime happened in there, right?"
   },
   {
    "id": "s2_1_3c3",
@@ -65,14 +65,14 @@
    "box": "sub",
    "jp": "だから念のために、[n]教室中にカメラ設置しといたワケ。[next]３年の足利先輩の指示でさ",
    "whole": "だから念のために、教室中にカメラ設置しといたワケ。　３年の足利先輩の指示でさ",
-   "en": ""
+   "en": "So we put cameras all over the classroom, just in case.[next]Ashikaga-senpai, the third-year, told us to."
   },
   {
    "id": "s2_1_48a",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "ふぅ～ん、そうなんだ",
-   "en": ""
+   "en": "Ohhh, I see."
   },
   {
    "id": "s2_1_4ce",
@@ -80,7 +80,7 @@
    "box": "sub",
    "jp": "でも……大胆だよねぇ、コイツら……。[n]学校内でこういうことするか？",
    "whole": "でも……大胆だよねぇ、コイツら……。　学校内でこういうことするか？",
-   "en": ""
+   "en": "Still... These two are pretty bold...[n]Who does that kind of thing at school?"
   },
   {
    "id": "s2_1_56d",
@@ -88,56 +88,56 @@
    "box": "sub",
    "jp": "なにキスくらいで赤くなってんのよ？[n]路夏って、まだ？？",
    "whole": "なにキスくらいで赤くなってんのよ？　路夏って、まだ？？",
-   "en": ""
+   "en": "Why are you blushing over a little[n]kiss? Roka, have you still never...?"
   },
   {
    "id": "s2_1_5f4",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "うっさい！",
-   "en": ""
+   "en": "Shut up!"
   },
   {
    "id": "s2_1_624",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "でもコレ……すごく生々しいよね……",
-   "en": ""
+   "en": "But this... It feels so real..."
   },
   {
    "id": "s2_1_684",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "だって、演技じゃないし",
-   "en": ""
+   "en": "Well, they're not acting."
   },
   {
    "id": "s2_1_6cc",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "彼氏に見せる演技ってのは入ってるけどね",
-   "en": ""
+   "en": "Though she is putting on a bit of an act for her boyfriend."
   },
   {
    "id": "s2_1_734",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "や、やっぱ、そういうのはするんだ",
-   "en": ""
+   "en": "S-so you really do that, huh?"
   },
   {
    "id": "s2_1_790",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "当たり前。　可愛くみせたいじゃん",
-   "en": ""
+   "en": "Of course. You wanna look cute, don't you?"
   },
   {
    "id": "s2_1_7ec",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s2_1_824",
@@ -145,28 +145,28 @@
    "box": "sub",
    "jp": "あーあ。　いいよな。　彼氏持ちは。[next]私ら、設営でくたびれただけで、[n]こういう楽しみなかったじゃない",
    "whole": "あーあ。　いいよな。　彼氏持ちは。　私ら、設営でくたびれただけで、こういう楽しみなかったじゃない",
-   "en": ""
+   "en": "Man, it must be nice to have a boyfriend.[next]All we got out of setting the place up was sore[n]feet. We didn't get to have any fun like this."
   },
   {
    "id": "s2_1_913",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "だよねー。　手伝ってくれた子たちも、言ってた",
-   "en": ""
+   "en": "I know, right? The girls who helped us said the same thing."
   },
   {
    "id": "s2_1_987",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "でも、伝統なんだから、しょうがないんじゃない？",
-   "en": ""
+   "en": "But it's a tradition, so what can you do?"
   },
   {
    "id": "s2_1_9ff",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "そうなのかな…",
-   "en": ""
+   "en": "I guess..."
   },
   {
    "id": "s2_1_a37",
@@ -174,14 +174,14 @@
    "box": "sub",
    "jp": "けどアホだよねー、コイツら。[next]カメラ回ってるってのに、[n]堂々とこんなことしてさ",
    "whole": "けどアホだよねー、コイツら。　カメラ回ってるってのに、堂々とこんなことしてさ",
-   "en": ""
+   "en": "These two are such idiots, though.[next]Doing all that right out in the open with the cameras rolling."
   },
   {
    "id": "s2_1_afe",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "これじゃ、私たちの秘め事を見てください、[n]って言ってるようなもんじゃん",
-   "en": ""
+   "en": "It's like they're saying, \"Please,[n]come watch our private moments.\""
   },
   {
    "id": "s2_1_ba3",
@@ -189,35 +189,35 @@
    "box": "sub",
    "jp": "しかたないよ。[next]カメラの存在知ってるのって[n]限られたヤツだけだし",
    "whole": "しかたないよ。　カメラの存在知ってるのって、限られたヤツだけだし",
-   "en": ""
+   "en": "You can't blame them.[next]Only a handful of people know about the cameras."
   },
   {
    "id": "s2_1_c50",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "きゃはは、監視の意味ねェー",
-   "en": ""
+   "en": "Ahaha! So much for keeping watch!"
   },
   {
    "id": "s2_1_ca0",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "ねえ、みんなで見ちゃおうか",
-   "en": ""
+   "en": "Hey, how about we all watch it together?"
   },
   {
    "id": "s2_1_cf0",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "Watch what?"
   },
   {
    "id": "s2_1_d18",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "コレ",
-   "en": ""
+   "en": "This."
   },
   {
    "id": "s2_1_d3c",
@@ -225,49 +225,49 @@
    "box": "sub",
    "jp": "あ、いいねぇ。[n]これってちょっとしたドッキリ？",
    "whole": "あ、いいねぇ。　これってちょっとしたドッキリ？",
-   "en": ""
+   "en": "Ooh, good idea. Is this like a little hidden camera prank?"
   },
   {
    "id": "s2_1_db3",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "そうだ、手伝ってくれた子と[n]写ってる子たち限定で上映会ってどう？",
-   "en": ""
+   "en": "Hey, how about a screening just for the kids[n]who helped out and the ones on camera?"
   },
   {
    "id": "s2_1_e4c",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "なんか、面白そう",
-   "en": ""
+   "en": "That sounds kinda fun."
   },
   {
    "id": "s2_1_e88",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "私も……見てみたいかも",
-   "en": ""
+   "en": "I think... I'd like to see it, too."
   },
   {
    "id": "s2_1_ed0",
    "speaker": "部員Ｃ",
    "box": "sub",
    "jp": "じゃ、顧問いないときにさ、[n]視聴覚室借りて、上映会やっちゃおうぜ",
-   "en": ""
+   "en": "Then let's borrow the audiovisual room[n]when our advisor's out and have a screening!"
   },
   {
    "id": "s2_1_f69",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "本格的ぃ",
-   "en": ""
+   "en": "Ooh, the real deal!"
   },
   {
    "id": "s2_1_f95",
    "speaker": "部員Ｄ",
    "box": "sub",
    "jp": "私知らないよ",
-   "en": ""
+   "en": "Don't blame me if you get in trouble."
   },
   {
    "id": "s2_1_fc9",
@@ -275,21 +275,21 @@
    "box": "sub",
    "jp": "先輩たちも巻き込むから、麦もつき合いなよ。[next]…あっ、そうだ。[n]場所貸してくれた４組の子とかも呼ばないとね",
    "whole": "先輩たちも巻き込むから、麦もつき合いなよ。　…あっ、そうだ。　場所貸してくれた４組の子とかも呼ばないとね",
-   "en": ""
+   "en": "I'll get our senpai in on it, too, so come on, Mugi.[next]...Oh, right. We should invite the kids[n]from Class 4 who lent us the room, too."
   },
   {
    "id": "s2_1_10c6",
    "speaker": "部員Ａ",
    "box": "sub",
    "jp": "何だか、楽しくなりそう",
-   "en": ""
+   "en": "This is starting to sound like fun."
   },
   {
    "id": "s2_1_110e",
    "speaker": "部員Ｂ",
    "box": "sub",
    "jp": "うんっ",
-   "en": ""
+   "en": "Yeah!"
   }
  ]
 }

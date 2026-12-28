@@ -5,84 +5,84 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……？",
-   "en": ""
+   "en": "U-Um...?"
   },
   {
    "id": "s1_115_46",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... yeah."
   },
   {
    "id": "s1_115_73",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……何か？",
-   "en": ""
+   "en": "...Did you need something?"
   },
   {
    "id": "s1_115_a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、その……特に用って訳じゃなかったんだけど",
-   "en": ""
+   "en": "No, well... I didn't really need anything in particular."
   },
   {
    "id": "s1_115_115",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ",
-   "en": ""
+   "en": "Oh."
   },
   {
    "id": "s1_115_137",
    "speaker": "誠",
    "box": "sub",
    "jp": "つまり……えと……[n]ちょっと声が聞きたくなったというか……",
-   "en": ""
+   "en": "I mean... um... I guess I just kinda wanted to hear your voice..."
   },
   {
    "id": "s1_115_1c0",
    "speaker": "言葉",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s1_115_1d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　もう寝る。　悪かったよ",
-   "en": ""
+   "en": "Sorry. I'm going to bed. Sorry to bother you."
   },
   {
    "id": "s1_115_22e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　伊藤くん",
-   "en": ""
+   "en": "Oh! Itou-kun!"
   },
   {
    "id": "s1_115_268",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_115_288",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとう……おやすみなさい",
-   "en": ""
+   "en": "Thank you... Good night."
   },
   {
    "id": "s1_115_2da",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ。　あ、うん。　おやすみなさい",
-   "en": ""
+   "en": "Huh? Oh, yeah. Good night."
   }
  ]
 }

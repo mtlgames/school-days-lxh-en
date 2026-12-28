@@ -5,55 +5,55 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "No way."
   },
   {
    "id": "s1_846_34",
    "speaker": "七海",
    "box": "sub",
    "jp": "そこをなんとか",
-   "en": ""
+   "en": "Come on, can't you make it work?"
   },
   {
    "id": "s1_846_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメに決まってんだろ",
-   "en": ""
+   "en": "Of course I can't!"
   },
   {
    "id": "s1_846_aa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうしても？",
-   "en": ""
+   "en": "No matter what?"
   },
   {
    "id": "s1_846_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしてもっていうか……",
-   "en": ""
+   "en": "Well, I wouldn't say that..."
   },
   {
    "id": "s1_846_124",
    "speaker": "刹那",
    "box": "sub",
    "jp": "困ってるの",
-   "en": ""
+   "en": "We're in a bind."
   },
   {
    "id": "s1_846_152",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_846_276.0",
    "box": "choice",
    "jp": "わかったよ",
-   "en": ""
+   "en": "Okay, fine."
   }
  ]
 }

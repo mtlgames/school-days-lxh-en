@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい。　それじゃ…",
-   "en": ""
+   "en": "Y-Yes. Well, then..."
   },
   {
    "id": "s1_315_56",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_315_6a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふぅ……っ",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s1_315_98",
    "speaker": "誠",
    "box": "sub",
    "jp": "暖まるよね",
-   "en": ""
+   "en": "Really warms you up, huh?"
   },
   {
    "id": "s1_315_c4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい。　暖かい……です",
-   "en": ""
+   "en": "Y-Yes. It's nice and... warm."
   }
  ]
 }

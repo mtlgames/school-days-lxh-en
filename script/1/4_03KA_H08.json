@@ -6,49 +6,49 @@
    "box": "sub",
    "jp": "今日は無理！[next]実行委員のこと、全然判ってなくて[next]まだ打ち合わせがあるんだ……ごめんな",
    "whole": "今日は無理！　実行委員のこと、全然判ってなくて、まだ打ち合わせがあるんだ……ごめんな",
-   "en": ""
+   "en": "I can't today![next]I have no idea what I'm supposed to do on the committee.[next]We still have some things to go over... Sorry."
   },
   {
    "id": "s1_456_f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　わかりました。　それじゃ",
-   "en": ""
+   "en": "No, it's all right. I understand. See you, then."
   },
   {
    "id": "s1_456_14e",
    "speaker": "誠",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   },
   {
    "id": "s1_456_164",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今日は……って、桂さんと何かしてるの？",
-   "en": ""
+   "en": "\"Today\"...? Is there something[n]you usually do with Katsura-san?"
   },
   {
    "id": "s1_456_1ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……気にするな",
-   "en": ""
+   "en": "Uh... Don't worry about it."
   },
   {
    "id": "s1_456_206",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……じゃ、説明するから、教室戻りましょ",
-   "en": ""
+   "en": "...Well, let's go back to the classroom so I can explain."
   },
   {
    "id": "s1_456_26c",
    "speaker": "誠",
    "box": "sub",
    "jp": "了解",
-   "en": ""
+   "en": "Got it."
   }
  ]
 }

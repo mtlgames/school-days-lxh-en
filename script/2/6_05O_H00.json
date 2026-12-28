@@ -5,69 +5,69 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_681_38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一緒に帰りませんか？",
-   "en": ""
+   "en": "Would you like to walk home together?"
   },
   {
    "id": "s2_681_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "……今日は、用事があるから",
-   "en": ""
+   "en": "...I've got something to do today."
   },
   {
    "id": "s2_681_c6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "用事ですか？",
-   "en": ""
+   "en": "Something to do?"
   },
   {
    "id": "s2_681_f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_681_118",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どんな用事ですか？",
-   "en": ""
+   "en": "What do you have to do?"
   },
   {
    "id": "s2_681_156",
    "speaker": "誠",
    "box": "sub",
    "jp": "…そんなの、聞いてどうするんだよ",
-   "en": ""
+   "en": "...What good's it gonna do you to know that?"
   },
   {
    "id": "s2_681_1ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一緒に行ける用事なら、ご一緒したいです",
-   "en": ""
+   "en": "If it's something I can come along for, I'd like to join you."
   },
   {
    "id": "s2_681_214",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなの……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "s2_681_643.0",
    "box": "choice",
    "jp": "世界の家だよ",
-   "en": ""
+   "en": "I'm going to Sekai's."
   }
  ]
 }

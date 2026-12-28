@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "無理にはしたくないんだ",
-   "en": ""
+   "en": "I don't want to force you into anything."
   },
   {
    "id": "s2_214_54",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですよね",
-   "en": ""
+   "en": "Of course."
   },
   {
    "id": "s2_214_86",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_214_98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、私が触って欲しいって思えば……[n]触りたくなりますか？",
-   "en": ""
+   "en": "Then, if I wanted you to touch[n]me... would you want to touch me?"
   },
   {
    "id": "s2_214_127",
    "speaker": "誠",
    "box": "sub",
    "jp": "触って欲しい？",
-   "en": ""
+   "en": "You want me to touch you?"
   },
   {
    "id": "s2_214_15b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そうじゃないですけど……例えばです",
-   "en": ""
+   "en": "N-No, that's not what I meant... I was just giving an example."
   },
   {
    "id": "s2_214_1c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "わからないけど……そう思うかもしれない",
-   "en": ""
+   "en": "I don't know... I guess I might."
   },
   {
    "id": "s2_214_225",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですよね",
-   "en": ""
+   "en": "I thought so."
   }
  ]
 }

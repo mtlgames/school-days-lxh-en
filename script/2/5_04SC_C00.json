@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Yeah, we are."
   },
   {
    "id": "s2_294_34",
@@ -28,14 +28,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ、何でもないです……",
-   "en": ""
+   "en": "Oh, it's nothing..."
   },
   {
    "id": "s2_294_e4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

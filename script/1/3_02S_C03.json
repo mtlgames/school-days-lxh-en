@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言いにくいよ",
-   "en": ""
+   "en": "It's hard to tell her."
   },
   {
    "id": "s1_299_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだけど",
-   "en": ""
+   "en": "I know, but..."
   },
   {
    "id": "s1_299_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、じゃあ……さ",
-   "en": ""
+   "en": "W-Well, then... uh..."
   },
   {
    "id": "s1_299_aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_299_cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Then..."
   },
   {
    "id": "s1_299_250.0",
    "box": "choice",
    "jp": "一緒に言おうか",
-   "en": "",
+   "en": "Should we tell her together?",
    "dup": "s1_299_250"
   },
   {
    "id": "s1_299_250.1",
    "box": "choice",
    "jp": "世界が言えよ",
-   "en": "",
+   "en": "You tell her, Sekai.",
    "dup": "s1_299_250"
   }
  ]

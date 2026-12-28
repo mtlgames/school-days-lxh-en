@@ -5,49 +5,49 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……ようやく落ち着いたね",
-   "en": ""
+   "en": "Whew... Things finally quieted down, huh?"
   },
   {
    "id": "s1_729_62",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そろそろ、終了時間だから",
-   "en": ""
+   "en": "It's almost closing time."
   },
   {
    "id": "s1_729_ac",
    "speaker": "七海",
    "box": "sub",
    "jp": "後は、後夜祭だけっ！",
-   "en": ""
+   "en": "All that's left is the after-party!"
   },
   {
    "id": "s1_729_ee",
    "speaker": "世界",
    "box": "sub",
    "jp": "あーっ！　七海っ！　アンタ、サボってたでしょ",
-   "en": ""
+   "en": "Hey! Nanami! You've been slacking off, haven't you?"
   },
   {
    "id": "s1_729_160",
    "speaker": "七海",
    "box": "sub",
    "jp": "彼氏と盛り上がっちゃって",
-   "en": ""
+   "en": "I got a little carried away with my boyfriend."
   },
   {
    "id": "s1_729_160_log",
    "speaker": "七海",
    "box": "log",
    "jp": "えへへー。　彼氏と盛り上がっちゃって",
-   "en": ""
+   "en": "Hehehe. I got a little carried away with my boyfriend."
   },
   {
    "id": "s1_729_1b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "何だとう！",
-   "en": ""
+   "en": "You what?!"
   },
   {
    "id": "s1_729_1e4",
@@ -55,14 +55,14 @@
    "box": "sub",
    "jp": "世界だって、盛り上がるようなこと[n]してたんじゃないのぉ？",
    "whole": "世界だって、盛り上がるようなこと、してたんじゃないのぉ？",
-   "en": ""
+   "en": "I bet you two got a little carried away yourselves, huh, Sekai?"
   },
   {
    "id": "s1_729_26d",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_729_283",
@@ -70,28 +70,28 @@
    "box": "sub",
    "jp": "どこの休憩所使った？[n]私はねえ、隣の４組にあるやつ",
    "whole": "どこの休憩所使った？　私はねえ、隣の４組にあるやつ",
-   "en": ""
+   "en": "Which rest area did you use? I[n]used the one next door in Class 4."
   },
   {
    "id": "s1_729_300",
    "speaker": "世界",
    "box": "sub",
    "jp": "休憩所？",
-   "en": ""
+   "en": "Rest area?"
   },
   {
    "id": "s1_729_32a",
    "speaker": "七海",
    "box": "sub",
    "jp": "休憩所じゃないの？",
-   "en": ""
+   "en": "You didn't use a rest area?"
   },
   {
    "id": "s1_729_368",
    "speaker": "世界",
    "box": "sub",
    "jp": "休憩所って何？",
-   "en": ""
+   "en": "What's a rest area?"
   },
   {
    "id": "s1_729_39e",
@@ -99,77 +99,77 @@
    "box": "sub",
    "jp": "展示の壁で仕切った小部屋が仕込んであって[n]そこに彼氏を呼ぶの",
    "whole": "展示の壁で仕切った小部屋が仕込んであって、そこに彼氏を呼ぶの",
-   "en": ""
+   "en": "There's a little room hidden behind the display[n]panels. You invite your boyfriend in there."
   },
   {
    "id": "s1_729_42f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うわ！　そんなのが学校にっ！",
-   "en": ""
+   "en": "Whoa! They have those at school?!"
   },
   {
    "id": "s1_729_481",
    "speaker": "七海",
    "box": "sub",
    "jp": "しっ！　声が大きい",
-   "en": ""
+   "en": "Shh! Keep your voice down!"
   },
   {
    "id": "s1_729_4bf",
    "speaker": "世界",
    "box": "sub",
    "jp": "ご、ごめん",
-   "en": ""
+   "en": "S-sorry."
   },
   {
    "id": "s1_729_4ed",
    "speaker": "七海",
    "box": "sub",
    "jp": "で、世界は、どちらで？",
-   "en": ""
+   "en": "So, where'd you two go, Sekai?"
   },
   {
    "id": "s1_729_533",
    "speaker": "世界",
    "box": "sub",
    "jp": "……内緒",
-   "en": ""
+   "en": "...It's a secret."
   },
   {
    "id": "s1_729_55d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そろそろ片づけるから、世界も七海も行っていいよ",
-   "en": ""
+   "en": "I'm about to start cleaning up. Sekai, Nanami, you two can go."
   },
   {
    "id": "s1_729_5d3",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　片づけるんでしょ？　片づけ手伝うよ",
-   "en": ""
+   "en": "Huh? You're cleaning up, right? I'll help."
   },
   {
    "id": "s1_729_63d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "片づけの後、すぐに後夜祭だから",
-   "en": ""
+   "en": "The after-party starts right after cleanup."
   },
   {
    "id": "s1_729_693",
    "speaker": "光",
    "box": "sub",
    "jp": "彼氏持ちにゃ、さっさと彼氏と待ち合わせて[n]行きやがれってことでございますよ",
-   "en": ""
+   "en": "Those of you with boyfriends can kindly hurry[n]up and get the hell out of here to meet them."
   },
   {
    "id": "s1_729_73c",
    "speaker": "七海",
    "box": "sub",
    "jp": "うわ。　光",
-   "en": ""
+   "en": "Whoa. Hikari."
   },
   {
    "id": "s1_729_76a",
@@ -177,14 +177,14 @@
    "box": "sub",
    "jp": "七海のせいで、すごく大変だったんだからねーっ。[n]今度おごってもらう",
    "whole": "七海のせいで、すごく大変だったんだからねーっ。　今度おごってもらう",
-   "en": ""
+   "en": "You made things really tough on us,[n]Nanami! You're treating me next time."
   },
   {
    "id": "s1_729_805",
    "speaker": "七海",
    "box": "sub",
    "jp": "判ってるよ",
-   "en": ""
+   "en": "I know, I know."
   },
   {
    "id": "s1_729_833",
@@ -192,119 +192,119 @@
    "box": "sub",
    "jp": "マジ？　何おごってもらおうかなっ[n]じっくり考えなくちゃ……",
    "whole": "マジ？　何おごってもらおうかなっ。　じっくり考えなくちゃ……",
-   "en": ""
+   "en": "Seriously? What should I have you buy[n]me? I'll have to give this some thought..."
   },
   {
    "id": "s1_729_8c0",
    "speaker": "七海",
    "box": "sub",
    "jp": "おいおい～",
-   "en": ""
+   "en": "Hey, now..."
   },
   {
    "id": "s1_729_8ee",
    "speaker": "光",
    "box": "sub",
    "jp": "じゃ、行っていいよ",
-   "en": ""
+   "en": "Okay, you can go."
   },
   {
    "id": "s1_729_8ee_log",
    "speaker": "光",
    "box": "log",
    "jp": "えへへ。　じゃ、行っていいよ",
-   "en": ""
+   "en": "Hehe. Okay, you can go."
   },
   {
    "id": "s1_729_934",
    "speaker": "七海",
    "box": "sub",
    "jp": "じゃ、私先行くね。　世界は？",
-   "en": ""
+   "en": "Well, I'm heading out. How about you, Sekai?"
   },
   {
    "id": "s1_729_986",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は、ちょっと待ってようかな",
-   "en": ""
+   "en": "I think I'll wait here a little longer."
   },
   {
    "id": "s1_729_9d8",
    "speaker": "七海",
    "box": "sub",
    "jp": "そう。　じゃね",
-   "en": ""
+   "en": "Okay. See you."
   },
   {
    "id": "s1_729_a0e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_729_a30",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は？",
-   "en": ""
+   "en": "Where's Itou?"
   },
   {
    "id": "s1_729_a5a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そろそろ来ると思う",
-   "en": ""
+   "en": "I think he'll be here soon."
   },
   {
    "id": "s1_729_a98",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ちゃんと、約束した？",
-   "en": ""
+   "en": "Did you two make definite plans?"
   },
   {
    "id": "s1_729_ada",
    "speaker": "世界",
    "box": "sub",
    "jp": "したよ。　後夜祭、一緒に踊ってくれる",
-   "en": ""
+   "en": "We did. He's gonna dance with me at the after-party."
   },
   {
    "id": "s1_729_b3c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "良かった",
-   "en": ""
+   "en": "I'm glad."
   },
   {
    "id": "s1_729_b66",
    "speaker": "世界",
    "box": "sub",
    "jp": "心配性だな。　刹那は",
-   "en": ""
+   "en": "You're such a worrier, Setsuna."
   },
   {
    "id": "s1_729_ba8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_729_bca",
    "speaker": "世界",
    "box": "sub",
    "jp": "何だろう？　ちょっと見てくるね",
-   "en": ""
+   "en": "What's going on? I'm gonna go take a look."
   },
   {
    "id": "s1_729_c20",
    "speaker": "刹那",
    "box": "sub",
    "jp": "行ってらっしゃい",
-   "en": ""
+   "en": "See you in a bit."
   }
  ]
 }

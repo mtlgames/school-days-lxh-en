@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……その、無理に勧めたわけじゃないですから",
-   "en": ""
+   "en": "Oh... Um, I didn't mean to push you into it."
   },
   {
    "id": "s1_56_82",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_56_96",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい",
-   "en": ""
+   "en": "I'm sorry."
   },
   {
    "id": "s1_56_c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_56_f0",
    "speaker": "世界",
    "box": "sub",
    "jp": "何、気を遣い合ってんの",
-   "en": ""
+   "en": "What's with you two tiptoeing around each other?"
   },
   {
    "id": "s1_56_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "うるさいな",
-   "en": ""
+   "en": "Oh, shut up."
   },
   {
    "id": "s1_56_162",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

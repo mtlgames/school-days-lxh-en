@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ……星が綺麗ですね",
-   "en": ""
+   "en": "Ah... The stars are beautiful, aren't they?"
   },
   {
    "id": "s2_510_56",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_6a",
@@ -20,84 +20,84 @@
    "box": "sub",
    "jp": "西園寺さんは、門限とか大丈夫ですか？[n]私は、今日両親いないので、大丈夫ですけど",
    "whole": "西園寺さんは、門限とか大丈夫ですか？　私は、今日両親いないので、大丈夫ですけど",
-   "en": ""
+   "en": "Saionji-san, what about your curfew?[n]My parents are out today, so I'm fine."
   },
   {
    "id": "s2_510_11f",
    "speaker": "世界",
    "box": "sub",
    "jp": "……桂さん",
-   "en": ""
+   "en": "...Katsura-san."
   },
   {
    "id": "s2_510_14d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s2_510_16f",
    "speaker": "世界",
    "box": "sub",
    "jp": "……知ってたの？",
-   "en": ""
+   "en": "...Did you know?"
   },
   {
    "id": "s2_510_1a9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "何がですか？",
-   "en": ""
+   "en": "Know what?"
   },
   {
    "id": "s2_510_1db",
    "speaker": "世界",
    "box": "sub",
    "jp": "私と、誠のこと",
-   "en": ""
+   "en": "About me and Makoto."
   },
   {
    "id": "s2_510_211",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_510_233",
    "speaker": "世界",
    "box": "sub",
    "jp": "……いつから？",
-   "en": ""
+   "en": "...Since when?"
   },
   {
    "id": "s2_510_269",
    "speaker": "言葉",
    "box": "sub",
    "jp": "さあ",
-   "en": ""
+   "en": "Hmm, let's see..."
   },
   {
    "id": "s2_510_28b",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_29f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "最初からじゃないですよ",
-   "en": ""
+   "en": "I didn't know from the start."
   },
   {
    "id": "s2_510_2e5",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_2f9",
@@ -105,42 +105,42 @@
    "box": "sub",
    "jp": "私も、西園寺さんが誠くんを誘惑してるって知ったときは[n]すごくショックでしたから",
    "whole": "私も、西園寺さんが誠くんを誘惑してるって知ったときは、すごくショックでしたから",
-   "en": ""
+   "en": "I was pretty shocked myself when I found out[n]you were seducing Makoto-kun, Saionji-san."
   },
   {
    "id": "s2_510_3ae",
    "speaker": "世界",
    "box": "sub",
    "jp": "誘惑だなんて…",
-   "en": ""
+   "en": "Seducing him? That's..."
   },
   {
    "id": "s2_510_3e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "違うんですか？",
-   "en": ""
+   "en": "Wasn't that what you were doing?"
   },
   {
    "id": "s2_510_41a",
    "speaker": "世界",
    "box": "sub",
    "jp": "違う……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_510_444",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まさか、誠くんを好きだからなんて言わないですよね",
-   "en": ""
+   "en": "You're not going to tell me it's[n]because you love Makoto-kun, are you?"
   },
   {
    "id": "s2_510_4be",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_510_4e4",
@@ -148,175 +148,175 @@
    "box": "sub",
    "jp": "私が、誠くんとつきあうきっかけになったのも[next]誠くんとのおつき合いで悩んでいたときに[n]相談にのってくれたのも西園寺さんですよ",
    "whole": "私が、誠くんとつきあうきっかけになったのも、誠くんとのおつき合いで悩んでいたときに相談にのってくれたのも西園寺さんですよ",
-   "en": ""
+   "en": "You're the one who got Makoto-kun[n]and me together, Saionji-san.[next]And you're the one I turned to for advice[n]when I was having trouble with Makoto-kun."
   },
   {
    "id": "s2_510_601",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだけど……",
-   "en": ""
+   "en": "Yeah, but..."
   },
   {
    "id": "s2_510_637",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それが、実は私も好きでした、誠くん貰いますなんて……",
-   "en": ""
+   "en": "And now you say, \"Actually, I loved[n]him too, so I'll take Makoto-kun\"..."
   },
   {
    "id": "s2_510_6b9",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_6cd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "通りません",
-   "en": ""
+   "en": "You can't do that."
   },
   {
    "id": "s2_510_6fb",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってる……",
-   "en": ""
+   "en": "I know..."
   },
   {
    "id": "s2_510_72d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私を傷つけたくて、やってるんなら、やめて欲しいです",
-   "en": ""
+   "en": "If you're doing this to hurt me, I'd like you to stop."
   },
   {
    "id": "s2_510_7ab",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうつもりじゃないの……私、本当に誠のこと……",
-   "en": ""
+   "en": "I'm not trying to hurt you... The way[n]I feel about Makoto... I really do..."
   },
   {
    "id": "s2_510_829",
    "speaker": "言葉",
    "box": "sub",
    "jp": "好きって言うんですか？",
-   "en": ""
+   "en": "Are you saying you love him?"
   },
   {
    "id": "s2_510_86f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……好きなの……",
-   "en": ""
+   "en": "Yeah... I love him..."
   },
   {
    "id": "s2_510_8b1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……別に、いいですよ",
-   "en": ""
+   "en": "...That's fine with me."
   },
   {
    "id": "s2_510_8f3",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_510_915",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、約束してくれましたから……[next]どれだけ他の子のことを好きになったとしても、[n]私を一番好きでいてくれるって",
-   "en": ""
+   "en": "Makoto-kun promised me...[next]No matter how much he falls for another[n]girl, he'll always love me the most."
   },
   {
    "id": "s2_510_a18",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_a2c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、西園寺さんもつきあいたいんなら、[n]つきあってもいいです。　誠くんが望むんなら",
-   "en": ""
+   "en": "So if you want to date Makoto-kun too,[n]Saionji-san, you may. If that's what he wants."
   },
   {
    "id": "s2_510_aeb",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなのって……",
-   "en": ""
+   "en": "But that's..."
   },
   {
    "id": "s2_510_b25",
    "speaker": "言葉",
    "box": "sub",
    "jp": "認められないなら、誠くんに近づかないで下さいね",
-   "en": ""
+   "en": "If you can't accept that, please stay[n]away from Makoto-kun, all right?"
   },
   {
    "id": "s2_510_b9b",
    "speaker": "世界",
    "box": "sub",
    "jp": "く……",
-   "en": ""
+   "en": "Ngh..."
   },
   {
    "id": "s2_510_bc1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は、誠くんがしたいようにさせてあげます",
-   "en": ""
+   "en": "I'll let Makoto-kun do whatever he wants."
   },
   {
    "id": "s2_510_c2b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日みたく３人がいいって言われたら、[n]従いますし……他のことだって、何でも",
-   "en": ""
+   "en": "If he wants all three of us together like today,[n]I'll go along with it... Anything else, too."
   },
   {
    "id": "s2_510_cd6",
    "speaker": "世界",
    "box": "sub",
    "jp": "私だって……何でもできる",
-   "en": ""
+   "en": "I could do anything for him, too..."
   },
   {
    "id": "s2_510_d20",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、お好きに",
-   "en": ""
+   "en": "Then do as you please."
   },
   {
    "id": "s2_510_d5a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_d6e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ、誠くんの唇の温もりが残ってます……[n]私、体中が火照っているみたいですね。　うふふ",
-   "en": ""
+   "en": "I can still feel the warmth of Makoto-kun's[n]lips... I feel hot all over. Hee hee."
   },
   {
    "id": "s2_510_e31",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_510_e45",
@@ -324,28 +324,28 @@
    "box": "sub",
    "jp": "醒ましながら、海岸道路を道づたいに歩いて帰ります。[n]西園寺さんは電車ですよね",
    "whole": "醒ましながら、海岸道路を道づたいに歩いて帰ります。　西園寺さんは電車ですよね",
-   "en": ""
+   "en": "I'll walk home along the coast road to cool off.[n]You're taking the train, right, Saionji-san?"
   },
   {
    "id": "s2_510_ef6",
    "speaker": "世界",
    "box": "sub",
    "jp": "ええ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_510_f18",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ…ここで。　おやすみなさい",
-   "en": ""
+   "en": "Well... I'll leave you here. Good night."
   },
   {
    "id": "s2_510_f6e",
    "speaker": "世界",
    "box": "sub",
    "jp": "…おやすみなさい",
-   "en": ""
+   "en": "...Good night."
   }
  ]
 }

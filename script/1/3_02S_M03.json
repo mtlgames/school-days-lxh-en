@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "私、誠のこと好きなの",
-   "en": ""
+   "en": "I'm in love with you, Makoto."
   },
   {
    "id": "s1_349_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_349_72",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が、他の人を好きでも……好きなの",
-   "en": ""
+   "en": "Even if you're in love with someone[n]else, Makoto... I still love you."
   },
   {
    "id": "s1_349_d0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_349_e2",
    "speaker": "世界",
    "box": "sub",
    "jp": "好きなの",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s1_349_10c",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_349_134",
@@ -48,42 +48,42 @@
    "box": "sub",
    "jp": "不安にさせたよな[next]……ごめん",
    "whole": "不安にさせたよな。　……ごめん",
-   "en": ""
+   "en": "I made you worry, didn't I?[next]...I'm sorry."
   },
   {
    "id": "s1_349_198",
    "speaker": "世界",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_349_1ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きだよ",
-   "en": ""
+   "en": "I love you."
   },
   {
    "id": "s1_349_1d6",
    "speaker": "世界",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_349_1ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のこと、好きだから",
-   "en": ""
+   "en": "I do love you, Sekai."
   },
   {
    "id": "s1_349_230",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

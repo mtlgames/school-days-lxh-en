@@ -5,42 +5,42 @@
    "speaker": "",
    "box": "sub",
    "jp": "別れ話！？",
-   "en": ""
+   "en": "She wants to break up!?"
   },
   {
    "id": "s1_62_3a",
    "speaker": "",
    "box": "sub",
    "jp": "確かに、昨日のデートはぎこちないというか……[next]うまく話せなかったし……",
-   "en": ""
+   "en": "I guess our date yesterday was kinda awkward, or...[next]I mean, I had trouble talking to her..."
   },
   {
    "id": "s1_62_ec",
    "speaker": "",
    "box": "sub",
    "jp": "しかも、門限に遅れて怒られたって言ってたよな",
-   "en": ""
+   "en": "Plus, she said she got in trouble[n]for getting home past curfew."
   },
   {
    "id": "s1_62_15a",
    "speaker": "",
    "box": "sub",
    "jp": "もしかしたら、お父さんに[next]”そんな男とのつきあいは許さん！”とか[next]反対されていたり……",
-   "en": ""
+   "en": "Maybe her dad told her something like...[next]\"I won't let you date a guy like that!\"[next]Maybe he's against us going out..."
   },
   {
    "id": "s1_62_23c",
    "speaker": "",
    "box": "sub",
    "jp": "い、いや。　落ち着け……[next]いきなり、初デートまで親に相談するか？　しないだろ",
-   "en": ""
+   "en": "N-no, calm down...[next]Would she really ask her parents for[n]advice even about our first date? No way."
   },
   {
    "id": "s1_62_2fa",
    "speaker": "",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_62_30c",
@@ -48,21 +48,21 @@
    "box": "sub",
    "jp": "でも、そういうのが積み重なって[next]嫌になったってのはあるかもな",
    "whole": "でも、そういうのが積み重なって、嫌になったってのはあるかもな",
-   "en": ""
+   "en": "But maybe all that stuff added up...[next]and she got sick of it."
   },
   {
    "id": "s1_62_3ac",
    "speaker": "",
    "box": "sub",
    "jp": "だとしたら……[next]やっぱり、別れ話を切り出そうとしてたのかな……",
-   "en": ""
+   "en": "If that's it...[next]Maybe she really was trying to[n]tell me she wanted to break up..."
   },
   {
    "id": "s1_62_44f",
    "speaker": "",
    "box": "sub",
    "jp": "とにかく、放課後になったら桂に聞いてみよう",
-   "en": ""
+   "en": "Anyway, I'll ask Katsura after school."
   }
  ]
 }

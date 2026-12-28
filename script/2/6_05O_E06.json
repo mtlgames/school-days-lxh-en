@@ -5,49 +5,49 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "s2_660_3a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あ。　乙女。　おはよう！",
-   "en": ""
+   "en": "Oh, Otome! Morning!"
   },
   {
    "id": "s2_660_86",
    "speaker": "夏美",
    "box": "sub",
    "jp": "おはよ",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_660_ac",
    "speaker": "来実",
    "box": "sub",
    "jp": "おはよう。　乙女ちゃん",
-   "en": ""
+   "en": "Good morning, Otome-chan."
   },
   {
    "id": "s2_660_f2",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ねえねえ。　聞いてよ。　３組の話っ！",
-   "en": ""
+   "en": "Hey, hey! Wait till you hear what happened in Class 3!"
   },
   {
    "id": "s2_660_156",
    "speaker": "乙女",
    "box": "sub",
    "jp": "もしかして……西園寺さんと伊藤の？",
-   "en": ""
+   "en": "Is this about... Saionji-san and Itou?"
   },
   {
    "id": "s2_660_1b4",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_660_1d8",
@@ -55,7 +55,7 @@
    "box": "sub",
    "jp": "何か、私が浮気相手ってことになってるんでしょ？[n]困ったよね……",
    "whole": "何か、私が浮気相手ってことになってるんでしょ？　困ったよね……",
-   "en": ""
+   "en": "Somehow I'm supposed to be the girl[n]he's cheating with, right? What a mess..."
   },
   {
    "id": "s2_660_26d",
@@ -63,21 +63,21 @@
    "box": "sub",
    "jp": "それは、昨日のお昼の話。[n]その後、また進展あったんだって",
    "whole": "それは、昨日のお昼の話。　その後、また進展あったんだって",
-   "en": ""
+   "en": "That was yesterday at lunch. I[n]heard there's been more since then."
   },
   {
    "id": "s2_660_2f8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "どんな？",
-   "en": ""
+   "en": "Like what?"
   },
   {
    "id": "s2_660_322",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "放課後、伊藤が西園寺を屋上に呼んで話をしたんだけど[n]……あの学食の騒動の後でしょ",
-   "en": ""
+   "en": "After school, Itou asked Saionji up to the roof to[n]talk... After that scene in the cafeteria, right?"
   },
   {
    "id": "s2_660_3db",
@@ -85,14 +85,14 @@
    "box": "sub",
    "jp": "こっそり何人かついていった人がいたらしくて[n]その人らに聞いたんだけど",
    "whole": "こっそり何人かついていった人がいたらしくて、その人らに聞いたんだけど",
-   "en": ""
+   "en": "Apparently a few people followed them[n]without letting them see. I heard it from them."
   },
   {
    "id": "s2_660_47e",
    "speaker": "来実",
    "box": "sub",
    "jp": "私も見たかったなー",
-   "en": ""
+   "en": "I wish I could've seen it too!"
   },
   {
    "id": "s2_660_4bc",
@@ -100,70 +100,70 @@
    "box": "sub",
    "jp": "それで、言い争いになって[n]伊藤と西園寺が険悪になってたところに、桂が来たの！",
    "whole": "それで、言い争いになって、伊藤と西園寺が険悪になってたところに、桂が来たの！",
-   "en": ""
+   "en": "So Itou and Saionji got into a fight, and just[n]when it was getting nasty, Katsura showed up!"
   },
   {
    "id": "s2_660_56f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_660_59d",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "びっくりしたでしょ？",
-   "en": ""
+   "en": "Surprised, huh?"
   },
   {
    "id": "s2_660_5e1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "した",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_660_603",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "しかも、来るなり、西園寺を押しのけて[n]桂が、伊藤に告白したのっ！　みんなびっくり",
-   "en": ""
+   "en": "And right away, Katsura shoved Saionji aside and[n]told Itou she liked him! Everyone was stunned."
   },
   {
    "id": "s2_660_6bc",
    "speaker": "来実",
    "box": "sub",
    "jp": "びっくりだねー！",
-   "en": ""
+   "en": "What a shock!"
   },
   {
    "id": "s2_660_6f6",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "それで、どうなったと思う？",
-   "en": ""
+   "en": "So what do you think happened next?"
   },
   {
    "id": "s2_660_746",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そうだな……どっちを取るかだよね",
-   "en": ""
+   "en": "Let's see... It comes down to which one he picked, right?"
   },
   {
    "id": "s2_660_7a0",
    "speaker": "来実",
    "box": "sub",
    "jp": "……西園寺かなあ。　桂ムカつくし",
-   "en": ""
+   "en": "...Maybe Saionji. Katsura's so annoying."
   },
   {
    "id": "s2_660_7fa",
    "speaker": "夏美",
    "box": "sub",
    "jp": "じゃ、私は桂かな。　アイツ、男受けいいもん",
-   "en": ""
+   "en": "Then I'll go with Katsura. Guys love her."
   },
   {
    "id": "s2_660_868",
@@ -171,7 +171,7 @@
    "box": "sub",
    "jp": "ところが！　伊藤、どっちも選ばないで帰っちゃったの。",
    "whole": "ところが！　伊藤、どっちも選ばないで帰っちゃったの",
-   "en": ""
+   "en": "Well, guess what! Itou just went[n]home without picking either one!"
   },
   {
    "id": "s2_660_8ea",
@@ -179,21 +179,21 @@
    "box": "sub",
    "jp": "振られた二人は呆然としてたし[next]ギャラリーもみんなどういう解釈すればいいのか[n]悩んじゃって[next]それもあって、今朝からみんな騒然だよ",
    "whole": "振られた二人は呆然としてたし、ギャラリーもみんなどういう解釈すればいいのか悩んじゃって、それもあって、今朝からみんな騒然だよ",
-   "en": ""
+   "en": "Both girls were stunned he'd turned them down...[next]and nobody watching could figure[n]out what to make of it, either.[next]That's part of why everyone's[n]been in such an uproar all morning."
   },
   {
    "id": "s2_660_a23",
    "speaker": "夏美",
    "box": "sub",
    "jp": "どっちも選ばないとは思わなかったな……",
-   "en": ""
+   "en": "I never thought he'd turn them both down..."
   },
   {
    "id": "s2_660_a89",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "でしょ。　すごかったんだから",
-   "en": ""
+   "en": "Right? It was wild."
   },
   {
    "id": "s2_660_add",
@@ -201,14 +201,14 @@
    "box": "sub",
    "jp": "ってことはさ……[n]伊藤は、どっちともつき合わないんだったら[next]乙女が候補にあがってくるんじゃない？",
    "whole": "ってことはさ……伊藤は、どっちともつき合わないんだったら、乙女が候補にあがってくるんじゃない？",
-   "en": ""
+   "en": "So that means... if Itou's not gonna date either of them...[next]doesn't that put you in the running, Otome?"
   },
   {
    "id": "s2_660_bc6",
    "speaker": "来実",
    "box": "sub",
    "jp": "乙女ちゃん。　伊藤とつき合うんだ",
-   "en": ""
+   "en": "Otome-chan, you're gonna go out with Itou!"
   },
   {
    "id": "s2_660_c20",
@@ -216,21 +216,21 @@
    "box": "sub",
    "jp": "違うっ！[n]……多分、私はそういう候補の中には入ってないと思う",
    "whole": "違うっ！　……多分、私はそういう候補の中には入ってないと思う",
-   "en": ""
+   "en": "No, I'm not! ...I don't think I'm even in the running."
   },
   {
    "id": "s2_660_cb1",
    "speaker": "夏美",
    "box": "sub",
    "jp": "判ってないな",
-   "en": ""
+   "en": "You're missing the point."
   },
   {
    "id": "s2_660_ce3",
    "speaker": "来実",
    "box": "sub",
    "jp": "何が？",
-   "en": ""
+   "en": "What point?"
   },
   {
    "id": "s2_660_d09",
@@ -238,28 +238,28 @@
    "box": "sub",
    "jp": "昨日の昼[n]西園寺が浮気相手は乙女だって断言してたんでしょ",
    "whole": "昨日の昼、西園寺が浮気相手は乙女だって断言してたんでしょ",
-   "en": ""
+   "en": "Yesterday at lunch, Saionji flat out said[n]Itou was cheating on her with Otome, right?"
   },
   {
    "id": "s2_660_d92",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "してた",
-   "en": ""
+   "en": "She did."
   },
   {
    "id": "s2_660_dba",
    "speaker": "夏美",
    "box": "sub",
    "jp": "ってことは、彼女だった西園寺が嫉妬するぐらい[n]仲良く見えてたわけじゃない",
-   "en": ""
+   "en": "So you two looked close enough to make[n]Saionji jealous, and she was his girlfriend."
   },
   {
    "id": "s2_660_e61",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そ、そうかな……",
-   "en": ""
+   "en": "Y-You think so...?"
   },
   {
    "id": "s2_660_e9b",
@@ -267,14 +267,14 @@
    "box": "sub",
    "jp": "加えて、西園寺に言われたせいで[n]伊藤だって意識しちゃうだろうから、チャンスだよね",
    "whole": "加えて、西園寺に言われたせいで、伊藤だって意識しちゃうだろうから、チャンスだよね",
-   "en": ""
+   "en": "Plus, now that Saionji's said it, Itou's bound[n]to think of you that way. Here's your chance!"
   },
   {
    "id": "s2_660_f54",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんな、失恋の痛手につけいるようなことできないよ",
-   "en": ""
+   "en": "I can't just take advantage of him[n]when he's heartbroken like that."
   },
   {
    "id": "s2_660_fce",
@@ -282,77 +282,77 @@
    "box": "sub",
    "jp": "失恋っていうか[n]伊藤が二人を拒んだわけで、関係ないでしょ",
    "whole": "失恋っていうか、伊藤が二人を拒んだわけで、関係ないでしょ",
-   "en": ""
+   "en": "Heartbroken? Itou's the one who turned them[n]both down. What's that got to do with it?"
   },
   {
    "id": "s2_660_1057",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そう……なのかな",
-   "en": ""
+   "en": "I guess... maybe you're right."
   },
   {
    "id": "s2_660_1091",
    "speaker": "夏美",
    "box": "sub",
    "jp": "乙女、行っちゃえ！",
-   "en": ""
+   "en": "Go for it, Otome!"
   },
   {
    "id": "s2_660_10cf",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "乙女っ！",
-   "en": ""
+   "en": "Otome!"
   },
   {
    "id": "s2_660_10fb",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私が……？",
-   "en": ""
+   "en": "Me...?"
   },
   {
    "id": "s2_660_1129",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_660_113d",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s2_660_1165",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_660_1179",
    "speaker": "誠",
    "box": "sub",
    "jp": "さて……",
-   "en": ""
+   "en": "Well then..."
   },
   {
    "id": "s2_660_11a1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ。　誠、飯か？",
-   "en": ""
+   "en": "Oh, hey, Makoto. Going to lunch?"
   },
   {
    "id": "s2_660_11db",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_660_11fb",
@@ -360,27 +360,27 @@
    "box": "sub",
    "jp": "一緒に、コンビニ行かないか？[n]新作のカップ麺出たんだぜ",
    "whole": "一緒に、コンビニ行かないか？　新作のカップ麺出たんだぜ",
-   "en": ""
+   "en": "Wanna hit the convenience store with me?[n]There's a new kind of cup noodles out!"
   },
   {
    "id": "s2_660_1280",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ…",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_660_1fd4.0",
    "box": "choice",
    "jp": "行く",
-   "en": "",
+   "en": "Go",
    "dup": "s2_660_1fd4"
   },
   {
    "id": "s2_660_1fd4.1",
    "box": "choice",
    "jp": "行かない",
-   "en": "",
+   "en": "Don't go",
    "dup": "s2_660_1fd4"
   }
  ]

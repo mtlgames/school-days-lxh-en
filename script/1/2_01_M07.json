@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと、肌寒いよね",
-   "en": ""
+   "en": "It's a little chilly, huh?"
   },
   {
    "id": "s1_96_50",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It is."
   },
   {
    "id": "s1_96_7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_96_a8",
    "speaker": "誠",
    "box": "log",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_96_ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日のことなんですけど",
-   "en": ""
+   "en": "About yesterday..."
   },
   {
    "id": "s1_96_100",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日……って",
-   "en": ""
+   "en": "Yesterday...?"
   },
   {
    "id": "s1_96_130",
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、お昼に言いかけてたこと",
-   "en": ""
+   "en": "What I started to tell you at lunch yesterday."
   },
   {
    "id": "s1_96_182",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　いいんだよ。　それはもう",
-   "en": ""
+   "en": "Oh, yeah. It's okay. You can forget about that."
   },
   {
    "id": "s1_96_1e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……やっぱり、聞いて欲しいんです",
-   "en": ""
+   "en": "No... I really do want you to hear it."
   },
   {
    "id": "s1_96_244",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   }
  ]
 }

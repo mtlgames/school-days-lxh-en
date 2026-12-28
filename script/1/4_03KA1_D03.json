@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "もう判らないんだ",
-   "en": ""
+   "en": "I don't know anymore."
   },
   {
    "id": "s1_518_48",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_518_5c",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、世界のこと好きで……[next]世界も俺のこと好きだと思ってた",
-   "en": ""
+   "en": "I liked Sekai...[next]And I thought Sekai liked me, too."
   },
   {
    "id": "s1_518_f8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界は……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_518_126",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "世界は、強引に好きだって言う[n]俺に合わせてくれてただけで……[next]言葉が俺のことを想ってるのを見て[next]俺には言葉が合ってるって……",
    "whole": "世界は、強引に好きだって言う俺に合わせてくれてただけで……言葉が俺のことを想ってるのを見て、俺には言葉が合ってるって……",
-   "en": ""
+   "en": "I was so pushy about liking her that[n]Sekai was just going along with it...[next]Then she saw how much Kotonoha cared about me...[next]And she said Kotonoha was right for me..."
   },
   {
    "id": "s1_518_255",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

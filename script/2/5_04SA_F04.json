@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "さて、帰るか……",
-   "en": ""
+   "en": "Well, guess I'll head home..."
   },
   {
    "id": "s2_164_48",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おーい。　誠っ",
-   "en": ""
+   "en": "Hey! Makoto!"
   },
   {
    "id": "s2_164_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんだよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_164_a6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "朝頼んだプールの件なっ！",
-   "en": ""
+   "en": "About that favor I asked you this morning, for the pool!"
   },
   {
    "id": "s2_164_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "アレか。　安心しろ。　ちゃんと誘っておいた",
-   "en": ""
+   "en": "Oh, that. Relax. I already asked her."
   },
   {
    "id": "s2_164_15c",
@@ -41,42 +41,42 @@
    "box": "sub",
    "jp": "いや、西園寺の予定じゃなくて[n]頼んでた女の子の件なんだけどさ",
    "whole": "いや、西園寺の予定じゃなくて、頼んでた女の子の件なんだけどさ",
-   "en": ""
+   "en": "No, I don't mean whether Saionji can make[n]it. I mean the girl I asked you to find me."
   },
   {
    "id": "s2_164_1ed",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　それも大丈……",
-   "en": ""
+   "en": "Oh, yeah. That's all taken care of, t—"
   },
   {
    "id": "s2_164_231",
    "speaker": "泰介",
    "box": "sub",
    "jp": "アレ、やっぱいいわ",
-   "en": ""
+   "en": "You can forget about that after all."
   },
   {
    "id": "s2_164_26f",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_164_28f",
    "speaker": "泰介",
    "box": "sub",
    "jp": "女の子は、誘えたから",
-   "en": ""
+   "en": "I got a girl to come with me."
   },
   {
    "id": "s2_164_2d1",
    "speaker": "誠",
    "box": "sub",
    "jp": "誘えたって……？",
-   "en": ""
+   "en": "You got a girl...?"
   },
   {
    "id": "s2_164_309",
@@ -84,14 +84,14 @@
    "box": "sub",
    "jp": "たまたま……いや、運命の出会い？[next]まあ、ダメモトで誘ってみたら、ＯＫしてくれたんだよ",
    "whole": "たまたま……いや、運命の出会い？　まあ、ダメモトで誘ってみたら、ＯＫしてくれたんだよ",
-   "en": ""
+   "en": "We met by chance... Or was it fate?[next]Anyway, I figured it was a long shot,[n]but I asked her and she said yes!"
   },
   {
    "id": "s2_164_3dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ。　それじゃ、俺や世界たちはどうなるんだよっ！",
-   "en": ""
+   "en": "Hey! Then what about me and Sekai and everybody?!"
   },
   {
    "id": "s2_164_45d",
@@ -99,69 +99,69 @@
    "box": "sub",
    "jp": "大丈夫だって。　チケットは４枚あるんだから[n]誠は安心して西園寺を誘ってくれ。　んじゃなっ！",
    "whole": "大丈夫だって。　チケットは４枚あるんだから、誠は安心して西園寺を誘ってくれ。　んじゃなっ！",
-   "en": ""
+   "en": "Relax! I've got four tickets, so go[n]ahead and ask Saionji, Makoto. See ya!"
   },
   {
    "id": "s2_164_52a",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ！　泰介っ！！",
-   "en": ""
+   "en": "Hey! Taisuke!!"
   },
   {
    "id": "s2_164_56a",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_164_57c",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジか",
-   "en": ""
+   "en": "Is he serious?"
   },
   {
    "id": "s2_164_5a0",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s2_164_5d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_164_5f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "なんか、モメてたね",
-   "en": ""
+   "en": "Looked like you two were arguing about something."
   },
   {
    "id": "s2_164_634",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_164_c64.0",
    "box": "choice",
    "jp": "事情を話す",
-   "en": "",
+   "en": "Explain what happened",
    "dup": "s2_164_c64"
   },
   {
    "id": "s2_164_c64.1",
    "box": "choice",
    "jp": "しらばっくれる",
-   "en": "",
+   "en": "Play dumb",
    "dup": "s2_164_c64"
   }
  ]

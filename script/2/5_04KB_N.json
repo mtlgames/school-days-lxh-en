@@ -5,14 +5,14 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "光、そういえば、今どうなの？",
-   "en": ""
+   "en": "Hey, Hikari, how's it going these days?"
   },
   {
    "id": "s2_96_74",
    "speaker": "光",
    "box": "sub",
    "jp": "どうって……何が？",
-   "en": ""
+   "en": "How's what going...?"
   },
   {
    "id": "s2_96_b0",
@@ -20,35 +20,35 @@
    "box": "sub",
    "jp": "決まってんじゃん。[n]ほら、光の愛しい愛しい人のことさっ",
    "whole": "決まってんじゃん。　ほら、光の愛しい愛しい人のことさっ",
-   "en": ""
+   "en": "What do you think? You know, with[n]that dear, dear boy you love so much!"
   },
   {
    "id": "s2_96_135",
    "speaker": "光",
    "box": "sub",
    "jp": "なっ、何よう。　いいでしょ。　どうでもっ！",
-   "en": ""
+   "en": "W-what's it to you? Just drop it, okay?!"
   },
   {
    "id": "s2_96_1a1",
    "speaker": "七海",
    "box": "sub",
    "jp": "何？　まだ何にも進展ないの？",
-   "en": ""
+   "en": "What? Still no progress at all?"
   },
   {
    "id": "s2_96_1f3",
    "speaker": "光",
    "box": "sub",
    "jp": "うっさい！",
-   "en": ""
+   "en": "Shut up!"
   },
   {
    "id": "s2_96_21f",
    "speaker": "七海",
    "box": "sub",
    "jp": "光、アレやってたでしょ。　おまじない。　効果ない？",
-   "en": ""
+   "en": "Hikari, you tried that thing,[n]right? That charm. Didn't it work?"
   },
   {
    "id": "s2_96_29d",
@@ -56,230 +56,230 @@
    "box": "sub",
    "jp": "あー、携帯の待ち受けに写真入れるやつでしょ？[n]そんなの中学のときからやってる",
    "whole": "あー、携帯の待ち受けに写真入れるやつでしょ？　そんなの中学のときからやってる",
-   "en": ""
+   "en": "Oh, the one where you set his photo as your phone[n]wallpaper? I've done that since middle school."
   },
   {
    "id": "s2_96_34c",
    "speaker": "七海",
    "box": "sub",
    "jp": "うわ。　そーだったんだ",
-   "en": ""
+   "en": "Whoa. You have?"
   },
   {
    "id": "s2_96_392",
    "speaker": "光",
    "box": "sub",
    "jp": "あいつ、女の子と見れば片っ端から好きになるくせに、[n]私は絶対眼中にないもん。　いっつも同じクラスなのに…",
-   "en": ""
+   "en": "He falls for every girl he sees, but he never[n]notices me. We're always in the same class, too..."
   },
   {
    "id": "s2_96_477",
    "speaker": "七海",
    "box": "sub",
    "jp": "そっか。　効果ないかー",
-   "en": ""
+   "en": "Oh. So it doesn't work, huh?"
   },
   {
    "id": "s2_96_4bd",
    "speaker": "光",
    "box": "sub",
    "jp": "あのおまじないって効果ないと思う！",
-   "en": ""
+   "en": "I don't think that charm works at all!"
   },
   {
    "id": "s2_96_519",
    "speaker": "七海",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s2_96_53f",
    "speaker": "世界",
    "box": "sub",
    "jp": "…効果あるよ",
-   "en": ""
+   "en": "...It works."
   },
   {
    "id": "s2_96_571",
    "speaker": "七海",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_96_597",
    "speaker": "世界",
    "box": "sub",
    "jp": "効果ある……",
-   "en": ""
+   "en": "It works..."
   },
   {
    "id": "s2_96_5c9",
    "speaker": "光",
    "box": "sub",
    "jp": "世界……やってたの？",
-   "en": ""
+   "en": "Sekai... You tried it?"
   },
   {
    "id": "s2_96_609",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_96_62b",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, you did?"
   },
   {
    "id": "s2_96_659",
    "speaker": "世界",
    "box": "sub",
    "jp": "絶対、無理だと思ってたけど……かないそうだから",
-   "en": ""
+   "en": "I thought there was no way it'd ever happen...[n]but I think my wish might come true."
   },
   {
    "id": "s2_96_6cf",
    "speaker": "光",
    "box": "sub",
    "jp": "かないそうって……？",
-   "en": ""
+   "en": "What do you mean, it might come true...?"
   },
   {
    "id": "s2_96_70f",
    "speaker": "七海",
    "box": "sub",
    "jp": "もしかして、伊藤のこと……？",
-   "en": ""
+   "en": "Wait, are you talking about Itou...?"
   },
   {
    "id": "s2_96_761",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_96_783",
    "speaker": "光",
    "box": "sub",
    "jp": "えー。　伊藤？　折角、世界と伊藤が別れたっぽいって[n]噂でほっとしてたのにぃ…",
-   "en": ""
+   "en": "What? Itou? And I was so relieved when I[n]heard you and Itou might've broken up, Sekai..."
   },
   {
    "id": "s2_96_830",
    "speaker": "七海",
    "box": "sub",
    "jp": "光は、黙る",
-   "en": ""
+   "en": "Hikari, quiet."
   },
   {
    "id": "s2_96_85e",
    "speaker": "光",
    "box": "sub",
    "jp": "うー",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_96_87e",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……桂さんのこと好きだと思ってたから、諦めなくちゃ[n]って……ずっと自分に言い聞かせてたんだ",
-   "en": ""
+   "en": "I thought Makoto... liked Katsura-san, so[n]I kept telling myself... I had to give up."
   },
   {
    "id": "s2_96_94d",
    "speaker": "七海",
    "box": "sub",
    "jp": "ええっ！？　桂って、あの？",
-   "en": ""
+   "en": "What?! You mean that Katsura?"
   },
   {
    "id": "s2_96_99b",
    "speaker": "光",
    "box": "sub",
    "jp": "隣のクラスの子だよね？",
-   "en": ""
+   "en": "The girl in the next class, right?"
   },
   {
    "id": "s2_96_9df",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_96_a01",
    "speaker": "七海",
    "box": "sub",
    "jp": "あいつ、伊藤にちょっかいかけてんのか……[n]うん。　世界、私らに任せてよ",
-   "en": ""
+   "en": "So she's been making moves on[n]Itou... Okay. Sekai, leave it to us."
   },
   {
    "id": "s2_96_aa4",
    "speaker": "光",
    "box": "sub",
    "jp": "私ら？　私らって、私も含まれてる？",
-   "en": ""
+   "en": "Us? When you say \"us,\" does that include me?"
   },
   {
    "id": "s2_96_b00",
    "speaker": "七海",
    "box": "sub",
    "jp": "そっ。　私らで、ちょっかい出さないように言っとくから",
-   "en": ""
+   "en": "Yep. We'll tell her to quit making moves on him."
   },
   {
    "id": "s2_96_b82",
    "speaker": "光",
    "box": "sub",
    "jp": "えー。　面倒くさい",
-   "en": ""
+   "en": "Aww, what a pain."
   },
   {
    "id": "s2_96_bbe",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいから！",
-   "en": ""
+   "en": "Just do it!"
   },
   {
    "id": "s2_96_bec",
    "speaker": "光",
    "box": "sub",
    "jp": "しょうがないなぁ……",
-   "en": ""
+   "en": "Oh, fine..."
   },
   {
    "id": "s2_96_c2c",
    "speaker": "世界",
    "box": "sub",
    "jp": "大丈夫だよ。　私、自分で何とか頑張ってみる",
-   "en": ""
+   "en": "It's okay. I'll do my best to work it out on my own."
   },
   {
    "id": "s2_96_c9a",
    "speaker": "七海",
    "box": "sub",
    "jp": "うーん。　でもねー、私たち世界のこと応援してるから",
-   "en": ""
+   "en": "Hmm. Well, just so you know, Sekai, we're rooting for you."
   },
   {
    "id": "s2_96_d18",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがとう……",
-   "en": ""
+   "en": "Thanks..."
   },
   {
    "id": "s2_96_151d",
    "box": "title",
    "jp": "5話｢着信拒否｣",
-   "en": ""
+   "en": "Episode 5: Calls Blocked"
   }
  ]
 }

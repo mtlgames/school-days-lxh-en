@@ -5,41 +5,41 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が来てたぐらいかな……",
-   "en": ""
+   "en": "Kotonoha came over. That's about it, I guess..."
   },
   {
    "id": "s2_474_62",
    "speaker": "七海",
    "box": "sub",
    "jp": "えーっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_474_90",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いや、あのな",
-   "en": ""
+   "en": "Oh... No, listen..."
   },
   {
    "id": "s2_474_cc",
    "speaker": "七海",
    "box": "sub",
    "jp": "夜に、遊びに来るんだ",
-   "en": ""
+   "en": "So she comes over to hang out at night, huh?"
   },
   {
    "id": "s2_474_10e",
    "speaker": "誠",
    "box": "sub",
    "jp": "だからな……",
-   "en": ""
+   "en": "Look, I..."
   },
   {
    "id": "s2_474_383.0",
    "box": "choice",
    "jp": "追い返した",
-   "en": ""
+   "en": "I sent her away"
   }
  ]
 }

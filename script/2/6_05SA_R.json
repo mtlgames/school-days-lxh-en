@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "大事な話があるって……何？",
-   "en": ""
+   "en": "You said you had something important to tell me... What is it?"
   },
   {
    "id": "s2_727_5e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あのですね……",
-   "en": ""
+   "en": "Well, you see..."
   },
   {
    "id": "s2_727_94",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah...?"
   },
   {
    "id": "s2_727_be",
@@ -27,28 +27,28 @@
    "box": "sub",
    "jp": "やっぱり、誠くんは私とつき合ってるんだから[n]西園寺さんがちょっかいかけるのはおかしいと思います",
    "whole": "やっぱり、誠くんは私とつき合ってるんだから、西園寺さんがちょっかいかけるのはおかしいと思います",
-   "en": ""
+   "en": "I still think it's wrong for you to hit on[n]Makoto-kun, Saionji-san. He's dating me."
   },
   {
    "id": "s2_727_193",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは……どうかな",
-   "en": ""
+   "en": "Well... I don't know about that."
   },
   {
    "id": "s2_727_1d1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんも……私が好きですし",
-   "en": ""
+   "en": "And Makoto-kun... loves me, too."
   },
   {
    "id": "s2_727_21f",
    "speaker": "世界",
    "box": "sub",
    "jp": "それも……わかんないと思うけど",
-   "en": ""
+   "en": "I don't think... you can be so sure of that, either."
   },
   {
    "id": "s2_727_275",
@@ -56,77 +56,77 @@
    "box": "sub",
    "jp": "判りますよ。[n]誠くんのこと、一番判ってるの、私ですから",
    "whole": "判りますよ。　誠くんのこと、一番判ってるの、私ですから",
-   "en": ""
+   "en": "I can. I know Makoto-kun better than anyone."
   },
   {
    "id": "s2_727_2fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことはないと思う",
-   "en": ""
+   "en": "I don't think you do."
   },
   {
    "id": "s2_727_340",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんは、誠くんが西園寺さんのことを好きだって[n]思ってるみたいですけど、それって勘違いですから",
-   "en": ""
+   "en": "Saionji-san, you seem to think Makoto-kun's[n]in love with you, but you're mistaken."
   },
   {
    "id": "s2_727_41b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……どういう意味？",
-   "en": ""
+   "en": "...What do you mean?"
   },
   {
    "id": "s2_727_459",
    "speaker": "言葉",
    "box": "sub",
    "jp": "言葉のままです",
-   "en": ""
+   "en": "Just what I said."
   },
   {
    "id": "s2_727_48f",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_727_4a3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さん、誠くんとどこまで進んでましたか？",
-   "en": ""
+   "en": "Saionji-san, how far did you get with Makoto-kun?"
   },
   {
    "id": "s2_727_515",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_727_529",
    "speaker": "言葉",
    "box": "sub",
    "jp": "こっそりキスするのが精一杯ですよね",
-   "en": ""
+   "en": "The most you could do was sneak a kiss, wasn't it?"
   },
   {
    "id": "s2_727_587",
    "speaker": "世界",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "...!"
   },
   {
    "id": "s2_727_599",
    "speaker": "言葉",
    "box": "sub",
    "jp": "知ってるんですよ。　私、誠くんの彼女だから",
-   "en": ""
+   "en": "I know these things. I'm Makoto-kun's girlfriend, after all."
   },
   {
    "id": "s2_727_607",
@@ -134,140 +134,140 @@
    "box": "sub",
    "jp": "じゃあっ！　誠に触られるの嫌がって[n]誠を傷つけてた自分はどうだっていうのっ！",
    "whole": "じゃあっ！　誠に触られるの嫌がって、誠を傷つけてた自分はどうだっていうのっ！",
-   "en": ""
+   "en": "Then what about you?! You hurt Makoto every[n]time you pulled away when he touched you!"
   },
   {
    "id": "s2_727_6b8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな昔のこと……誠くんは、許してくれます",
-   "en": ""
+   "en": "That was so long ago... Makoto-kun will forgive me."
   },
   {
    "id": "s2_727_726",
    "speaker": "世界",
    "box": "sub",
    "jp": "自信あるんだ",
-   "en": ""
+   "en": "You're pretty sure of yourself."
   },
   {
    "id": "s2_727_758",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありますよ",
-   "en": ""
+   "en": "I am."
   },
   {
    "id": "s2_727_786",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が、桂さんを許すとも思えないけど",
-   "en": ""
+   "en": "I don't see Makoto forgiving you, Katsura-san."
   },
   {
    "id": "s2_727_7e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "許してくれてますよ……だって、私に……",
-   "en": ""
+   "en": "He's already forgiven me... After all, he..."
   },
   {
    "id": "s2_727_84a",
    "speaker": "世界",
    "box": "sub",
    "jp": "私に……？",
-   "en": ""
+   "en": "He...?"
   },
   {
    "id": "s2_727_878",
    "speaker": "言葉",
    "box": "sub",
    "jp": "キスしてくれました",
-   "en": ""
+   "en": "He kissed me."
   },
   {
    "id": "s2_727_8b6",
    "speaker": "世界",
    "box": "sub",
    "jp": "キスぐらい……",
-   "en": ""
+   "en": "It's just a kiss..."
   },
   {
    "id": "s2_727_8ec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いっぱいですよ",
-   "en": ""
+   "en": "Lots of kisses."
   },
   {
    "id": "s2_727_922",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなの……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "s2_727_954",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに誠くん、私のことギュッと抱きしめてくれました",
-   "en": ""
+   "en": "And Makoto-kun held me tight in his arms."
   },
   {
    "id": "s2_727_9d2",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_727_9f8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私のこと、もう離したくないって[n]力いっぱい抱きしめてくれながら、[next]いっぱいいっぱい口づけしてくれました",
-   "en": ""
+   "en": "He held me as tight as he could, saying[n]he never wanted to let me go again,[next]and kissed me over and over and over."
   },
   {
    "id": "s2_727_aeb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "証拠だってあるんですよ",
-   "en": ""
+   "en": "I even have proof."
   },
   {
    "id": "s2_727_b31",
    "speaker": "世界",
    "box": "sub",
    "jp": "証拠……？",
-   "en": ""
+   "en": "Proof...?"
   },
   {
    "id": "s2_727_b5f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ほら",
-   "en": ""
+   "en": "Look."
   },
   {
    "id": "s2_727_b81",
    "speaker": "世界",
    "box": "sub",
    "jp": "昨日の……？",
-   "en": ""
+   "en": "From yesterday...?"
   },
   {
    "id": "s2_727_bb3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_727_bd5",
    "speaker": "世界",
    "box": "sub",
    "jp": "うそ……",
-   "en": ""
+   "en": "No way..."
   },
   {
    "id": "s2_727_bff",
@@ -275,14 +275,14 @@
    "box": "sub",
    "jp": "嘘じゃないですよ。[n]だから、この写真があるんじゃないですか",
    "whole": "嘘じゃないですよ。　だから、この写真があるんじゃないですか",
-   "en": ""
+   "en": "It's true. How else would I have this picture?"
   },
   {
    "id": "s2_727_c8c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_727_ca0",
@@ -290,14 +290,14 @@
    "box": "sub",
    "jp": "大変だったんですよ。[next]誠くん、何度も何度もしてくれるから、[n]私、立っていられなくなっちゃって",
    "whole": "大変だったんですよ。　誠くん、何度も何度もしてくれるから、私、立っていられなくなっちゃって",
-   "en": ""
+   "en": "It was hard to keep up.[next]Makoto-kun did it so many times,[n]I couldn't even stand up anymore."
   },
   {
    "id": "s2_727_d81",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘よ……誠が……そんなこと……",
-   "en": ""
+   "en": "That's a lie... Makoto would never... do that..."
   },
   {
    "id": "s2_727_dd7",
@@ -305,42 +305,42 @@
    "box": "sub",
    "jp": "そして、やさしく囁いてくれるんです。[n]好きだよって言って……誠くん、いつも私のこと……",
    "whole": "そして、やさしく囁いてくれるんです。　好きだよって言って……誠くん、いつも私のこと……",
-   "en": ""
+   "en": "And he whispers so softly to me. He[n]says, \"I love you\"... Makoto-kun always..."
   },
   {
    "id": "s2_727_e9c",
    "speaker": "世界",
    "box": "sub",
    "jp": "やめてよっ！！",
-   "en": ""
+   "en": "Stop it!!"
   },
   {
    "id": "s2_727_ed2",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_727_ee6",
    "speaker": "世界",
    "box": "sub",
    "jp": "聞きたくないっ",
-   "en": ""
+   "en": "I don't want to hear it!"
   },
   {
    "id": "s2_727_f1c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s2_727_f4a",
    "speaker": "世界",
    "box": "sub",
    "jp": "聞きたくないぃっ……！",
-   "en": ""
+   "en": "I don't wanna hear it...!"
   },
   {
    "id": "s2_727_f90",
@@ -363,7 +363,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "…もう、誠くんにちょっかい出さないで下さいね",
-   "en": ""
+   "en": "...Please leave Makoto-kun alone from now on, okay?"
   }
  ]
 }

@@ -5,69 +5,69 @@
    "speaker": "誠の母",
    "box": "sub",
    "jp": "あら？",
-   "en": ""
+   "en": "Oh?"
   },
   {
    "id": "s2_402_38",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_402_5c",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "今日は、あの子来てないのね",
-   "en": ""
+   "en": "That girl's not here today, huh?"
   },
   {
    "id": "s2_402_ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_402_cc",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "いい子そうじゃない？　誠の彼女",
-   "en": ""
+   "en": "Your girlfriend seems like a nice girl, doesn't she, Makoto?"
   },
   {
    "id": "s2_402_124",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……？",
-   "en": ""
+   "en": "Kotonoha...?"
   },
   {
    "id": "s2_402_150",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "そう。　言葉さん",
-   "en": ""
+   "en": "Yes. Kotonoha-san."
   },
   {
    "id": "s2_402_18c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉は……",
-   "en": ""
+   "en": "Kotonoha's..."
   },
   {
    "id": "s2_402_385.0",
    "box": "choice",
    "jp": "彼女じゃない",
-   "en": "",
+   "en": "She's not my girlfriend.",
    "dup": "s2_402_385"
   },
   {
    "id": "s2_402_385.1",
    "box": "choice",
    "jp": "いい子だよ",
-   "en": "",
+   "en": "She's a nice girl.",
    "dup": "s2_402_385"
   }
  ]

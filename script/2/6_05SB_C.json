@@ -5,14 +5,14 @@
    "speaker": "光",
    "box": "sub",
    "jp": "世界、元気ないよねー",
-   "en": ""
+   "en": "Sekai seems pretty down, huh?"
   },
   {
    "id": "s2_734_50",
    "speaker": "七海",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_734_72",
@@ -20,7 +20,7 @@
    "box": "sub",
    "jp": "刹那が転校したとき[n]すっごい落ち込んでたじゃない？[next]だけど、その後ちょっと元気になったよね？",
    "whole": "刹那が転校したとき、すっごい落ち込んでたじゃない？　だけど、その後ちょっと元気になったよね？",
-   "en": ""
+   "en": "Remember how upset she was when Setsuna transferred?[next]But she cheered up a little after that, didn't she?"
   },
   {
    "id": "s2_734_153",
@@ -28,49 +28,49 @@
    "box": "sub",
    "jp": "だと思ったんだけどなー……[next]でも、刹那と世界って[n]そのぐらい絆深かったみたいだしね",
    "whole": "だと思ったんだけどなー……でも、刹那と世界って、そのぐらい絆深かったみたいだしね",
-   "en": ""
+   "en": "That's what I thought...[next]But I guess Setsuna and Sekai really were that close."
   },
   {
    "id": "s2_734_220",
    "speaker": "光",
    "box": "sub",
    "jp": "私、思うんだけど、刹那のことだけじゃないんじゃない？",
-   "en": ""
+   "en": "You know, I'm starting to think[n]there's more to it than Setsuna."
   },
   {
    "id": "s2_734_2a0",
    "speaker": "七海",
    "box": "sub",
    "jp": "また、伊藤が悪い！　ってやつ？",
-   "en": ""
+   "en": "Are we back to \"It's all Itou's fault\" again?"
   },
   {
    "id": "s2_734_2f6",
    "speaker": "光",
    "box": "sub",
    "jp": "そう！　絶対、伊藤だって！",
-   "en": ""
+   "en": "Yeah! I'm telling you, it's gotta be Itou!"
   },
   {
    "id": "s2_734_342",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうかなー……",
-   "en": ""
+   "en": "I don't know..."
   },
   {
    "id": "s2_734_378",
    "speaker": "光",
    "box": "sub",
    "jp": "アイツ、世界を誘惑して食い物にして[n]酷いことしてるに違いないのよぅっ！",
-   "en": ""
+   "en": "I bet he seduced Sekai, and now he's[n]using her and doing awful things to her!"
   },
   {
    "id": "s2_734_419",
    "speaker": "七海",
    "box": "sub",
    "jp": "考えすぎだと思うけど",
-   "en": ""
+   "en": "I think you're reading too much into it."
   },
   {
    "id": "s2_734_45b",
@@ -78,14 +78,14 @@
    "box": "sub",
    "jp": "そんなことないっ！[n]昼だって、伊藤に話しかけようとしてたじゃん",
    "whole": "そんなことないっ！　昼だって、伊藤に話しかけようとしてたじゃん",
-   "en": ""
+   "en": "I'm not! You saw her trying to talk to Itou at lunch, too!"
   },
   {
    "id": "s2_734_4ee",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうかー？　光の気のせいじゃない？",
-   "en": ""
+   "en": "Did I? Are you sure you weren't imagining it, Hikari?"
   },
   {
    "id": "s2_734_54c",
@@ -93,35 +93,35 @@
    "box": "sub",
    "jp": "気のせいじゃないっ。[n]伊藤が世界をたぶらかしてるんだからっ！",
    "whole": "気のせいじゃないっ。　伊藤が世界をたぶらかしてるんだからっ！",
-   "en": ""
+   "en": "I wasn't imagining it! Itou's leading Sekai on!"
   },
   {
    "id": "s2_734_5db",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうかもしれないけど、私らにはどうしようもないしー",
-   "en": ""
+   "en": "Maybe he is, but there's nothing we can do about it."
   },
   {
    "id": "s2_734_659",
    "speaker": "光",
    "box": "sub",
    "jp": "投げやりねー。　私、ひとつ考えたんだけど……",
-   "en": ""
+   "en": "You give up so easily. Well, I've got an idea..."
   },
   {
    "id": "s2_734_6c9",
    "speaker": "七海",
    "box": "sub",
    "jp": "何を？",
-   "en": ""
+   "en": "What kind of idea?"
   },
   {
    "id": "s2_734_6ef",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤が原因だってことを証明する方法",
-   "en": ""
+   "en": "A way to prove Itou's the reason she's like this."
   }
  ]
 }

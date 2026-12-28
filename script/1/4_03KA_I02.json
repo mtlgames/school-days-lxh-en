@@ -5,160 +5,160 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉。　悪いな。　ポスターやるから",
-   "en": ""
+   "en": "Sorry, Kotonoha. I'm gonna work on the poster."
   },
   {
    "id": "s1_461_6c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　いえ……",
-   "en": ""
+   "en": "Oh. That's all right..."
   },
   {
    "id": "s1_461_a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "さ。　やろうぜ",
-   "en": ""
+   "en": "Come on. Let's get to it."
   },
   {
    "id": "s1_461_d6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……いいの？",
-   "en": ""
+   "en": "...You sure?"
   },
   {
    "id": "s1_461_108",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前が、やれって言ったんだろ",
-   "en": ""
+   "en": "You're the one who told me to do it."
   },
   {
    "id": "s1_461_158",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_461_182",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、どこをどう塗るって？",
-   "en": ""
+   "en": "So, what am I painting where?"
   },
   {
    "id": "s1_461_1ce",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そこの塗り分けまで、まっすぐ赤",
-   "en": ""
+   "en": "Paint straight across in red up to that line there."
   },
   {
    "id": "s1_461_224",
    "speaker": "誠",
    "box": "sub",
    "jp": "ＯＫ",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_461_244",
    "speaker": "誠",
    "box": "sub",
    "jp": "よし、次は白……っと。　ハケは洗って",
-   "en": ""
+   "en": "All right, white's next... Gotta rinse out the brush."
   },
   {
    "id": "s1_461_2a4",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_461_2c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー。　なんだ？",
-   "en": ""
+   "en": "Hmm? What is it?"
   },
   {
    "id": "s1_461_2c6_log",
    "speaker": "誠",
    "box": "log",
    "jp": "んー。　なんだ？　ざぶざぶざぶ……",
-   "en": ""
+   "en": "Hmm? What is it? Swish, swish, swish..."
   },
   {
    "id": "s1_461_310",
    "speaker": "刹那",
    "box": "sub",
    "jp": "４組の桂さんって、伊藤のこと",
-   "en": ""
+   "en": "Itou, does Katsura-san from Class 4..."
   },
   {
    "id": "s1_461_362",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何だよ",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s1_461_38e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……誠くんって呼ぶの？",
-   "en": ""
+   "en": "...call you Makoto-kun?"
   },
   {
    "id": "s1_461_3d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな",
-   "en": ""
+   "en": "Yeah, she does."
   },
   {
    "id": "s1_461_3fc",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_461_410",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_461_434",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s1_461_462",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしてって、それは……",
-   "en": ""
+   "en": "Why? Well, that's..."
   },
   {
    "id": "s1_461_6ea.0",
    "box": "choice",
    "jp": "仲いいから",
-   "en": "",
+   "en": "Because we're close",
    "dup": "s1_461_6ea"
   },
   {
    "id": "s1_461_6ea.1",
    "box": "choice",
    "jp": "世界だってそうだろ",
-   "en": "",
+   "en": "Sekai does, too, doesn't she?",
    "dup": "s1_461_6ea"
   }
  ]

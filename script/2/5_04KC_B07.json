@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_106_24",
@@ -36,21 +36,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "えと…あの……その……",
-   "en": ""
+   "en": "Um... Well... I..."
   },
   {
    "id": "s2_106_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ごめん",
-   "en": ""
+   "en": "...Sorry."
   },
   {
    "id": "s2_106_f2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……その……私も、つい……反射的にといいますか……",
-   "en": ""
+   "en": "Oh... Well... I just... It was sort of a reflex, I guess..."
   },
   {
    "id": "s2_106_174",
@@ -186,7 +186,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_106_5bc",
@@ -282,35 +282,35 @@
    "box": "sub",
    "jp": "ウブっていうか……なんなんだろうな。[n]あんなに嫌がらなくても……",
    "whole": "ウブっていうか……なんなんだろうな。　あんなに嫌がらなくても……",
-   "en": ""
+   "en": "Is she just shy, or... what? She[n]didn't have to pull away like that..."
   },
   {
    "id": "s2_106_a4c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_106_a60",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s2_106_a88",
    "speaker": "世界",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_106_aaa",
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_106_aca",
@@ -349,14 +349,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠はさ……つらいこと、[n]あんまり表に出して言わなそうだよね",
-   "en": ""
+   "en": "Makoto, you don't seem like the type to come[n]right out and say it when you're hurting..."
   },
   {
    "id": "s2_106_c8e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

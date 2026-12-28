@@ -21,7 +21,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんのこと、傷つけちゃったから……",
-   "en": ""
+   "en": "I hurt Makoto-kun..."
   },
   {
    "id": "s2_202_d2",
@@ -29,7 +29,7 @@
    "box": "sub",
    "jp": "いつも行っていたお昼も、寒くなって[n]屋上では食べなくなったんですけど",
    "whole": "いつも行っていたお昼も、寒くなって、屋上では食べなくなったんですけど",
-   "en": ""
+   "en": "We always used to have lunch on the[n]roof, but we stopped when it got cold."
   },
   {
    "id": "s2_202_173",
@@ -37,63 +37,63 @@
    "box": "sub",
    "jp": "他のどこで食べようって約束しないまま[n]なんとなく一緒には食べなくなっちゃって……",
    "whole": "他のどこで食べようって約束しないまま、なんとなく一緒には食べなくなっちゃって……",
-   "en": ""
+   "en": "We never picked another place to eat, so we[n]just sort of stopped having lunch together..."
   },
   {
    "id": "s2_202_22c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……まだ、誠くんの彼女ですよね",
-   "en": ""
+   "en": "I'm... still Makoto-kun's girlfriend, right?"
   },
   {
    "id": "s2_202_286",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう……じゃないのかな",
-   "en": ""
+   "en": "I... think so."
   },
   {
    "id": "s2_202_2cc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですよね……今日だって、プール来てくれたし",
-   "en": ""
+   "en": "Right... He did come to the pool today, after all."
   },
   {
    "id": "s2_202_342",
    "speaker": "世界",
    "box": "sub",
    "jp": "妹連れとは想像もできなかったけど",
-   "en": ""
+   "en": "Never would've guessed he'd bring his little sister, though."
   },
   {
    "id": "s2_202_39c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "妹さん、可愛かったですね",
-   "en": ""
+   "en": "His little sister was adorable, wasn't she?"
   },
   {
    "id": "s2_202_3e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん！　すごい可愛かったぁー",
-   "en": ""
+   "en": "Yeah! She was sooo cute!"
   },
   {
    "id": "s2_202_438",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私たちも、止ちゃんと遊びに行きましょうか",
-   "en": ""
+   "en": "Shall we go play with Itaru-chan, too?"
   },
   {
    "id": "s2_202_4a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, let's."
   }
  ]
 }

@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　なあ？",
-   "en": ""
+   "en": "We're getting along great. Right?"
   },
   {
    "id": "s1_67_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい。　そうですね",
-   "en": ""
+   "en": "Oh... Yes, we are."
   },
   {
    "id": "s1_67_92",
    "speaker": "世界",
    "box": "sub",
    "jp": "うわ",
-   "en": ""
+   "en": "Wow."
   },
   {
    "id": "s1_67_b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "いちいち、そういうリアクションするなっての",
-   "en": ""
+   "en": "Do you have to react like that every time?"
   },
   {
    "id": "s1_67_120",
    "speaker": "世界",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yeah, yeah."
   },
   {
    "id": "s1_67_120_log",
    "speaker": "世界",
    "box": "log",
    "jp": "あはは。　はいはい",
-   "en": ""
+   "en": "Ahaha. Yeah, yeah."
   }
  ]
 }

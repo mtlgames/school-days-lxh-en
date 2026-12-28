@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が言えよ",
-   "en": ""
+   "en": "You tell her, Sekai."
   },
   {
    "id": "s1_301_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "ええっ！？　私？",
-   "en": ""
+   "en": "What?! Me?"
   },
   {
    "id": "s1_301_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよ。　だ、だって、世界が言葉を紹介したんだし",
-   "en": ""
+   "en": "Yeah. I-I mean, you're the one who[n]introduced me to Kotonoha, Sekai."
   },
   {
    "id": "s1_301_f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ！　ずるい。　私のせい！？",
-   "en": ""
+   "en": "Hey! That's no fair! You're blaming me?!"
   },
   {
    "id": "s1_301_14c",
@@ -34,28 +34,28 @@
    "box": "sub",
    "jp": "お前だけのせいじゃないけど……[n]お前だって、関係あるだろ",
    "whole": "",
-   "en": ""
+   "en": "It's not all your fault, but... you're[n]part of this too, aren't you?"
   },
   {
    "id": "s1_301_19b",
    "speaker": "世界",
    "box": "sub",
    "jp": "だからって、どうして私ひとりで……[next]そ、それに私、桂さんに何て言えばいいか判らないよ",
-   "en": ""
+   "en": "But why do I have to do it all by myself...?[next]B-Besides, I don't know what to say to Katsura-san."
   },
   {
    "id": "s1_301_26e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そんなの判るだろ！",
-   "en": ""
+   "en": "C-Come on, you know what to say!"
   },
   {
    "id": "s1_301_2b2",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかんない！",
-   "en": ""
+   "en": "No, I don't!"
   },
   {
    "id": "s1_301_2e4",
@@ -63,98 +63,98 @@
    "box": "sub",
    "jp": "ほ、ほら。　アレだ[n]俺と世界の気持ちが一緒だって……",
    "whole": "ほ、ほら。　アレだ。　俺と世界の気持ちが一緒だって……",
-   "en": ""
+   "en": "Y-You know, that... that you and I feel[n]the same way about each other, Sekai..."
   },
   {
    "id": "s1_301_365",
    "speaker": "世界",
    "box": "sub",
    "jp": "だったら、誠が言ってもいいじゃない？",
-   "en": ""
+   "en": "Then why don't you tell her, Makoto?"
   },
   {
    "id": "s1_301_3c7",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そう……だけど……",
-   "en": ""
+   "en": "W-Well, yeah... but..."
   },
   {
    "id": "s1_301_40b",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ……",
-   "en": ""
+   "en": "Then..."
   },
   {
    "id": "s1_301_439",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃあ？",
-   "en": ""
+   "en": "Then?"
   },
   {
    "id": "s1_301_461",
    "speaker": "世界",
    "box": "sub",
    "jp": "一緒に……言う？",
-   "en": ""
+   "en": "Should we... tell her together?"
   },
   {
    "id": "s1_301_49b",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒……？",
-   "en": ""
+   "en": "Together...?"
   },
   {
    "id": "s1_301_4c7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_301_4e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒か……",
-   "en": ""
+   "en": "Together, huh..."
   },
   {
    "id": "s1_301_515",
    "speaker": "世界",
    "box": "sub",
    "jp": "私たち、二人の問題だもん",
-   "en": ""
+   "en": "It's our problem. Both of ours."
   },
   {
    "id": "s1_301_55f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……そうだな……",
-   "en": ""
+   "en": "Oh... Yeah, you're right..."
   },
   {
    "id": "s1_301_5a3",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、二人で言おう。　いい？",
-   "en": ""
+   "en": "Then let's tell her together. Okay?"
   },
   {
    "id": "s1_301_5f9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_301_619",
    "speaker": "世界",
    "box": "sub",
    "jp": "決まり",
-   "en": ""
+   "en": "It's settled."
   }
  ]
 }

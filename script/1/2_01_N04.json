@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "電話してみよう",
-   "en": ""
+   "en": "I'll try calling her."
   },
   {
    "id": "s1_104_44",
    "speaker": "誠",
    "box": "sub",
    "jp": "言いたくないことを無理に聞くんじゃなくて……[next]ただ話だけでも出来れば……",
-   "en": ""
+   "en": "I don't want to make her tell me[n]something she doesn't want to...[next]If we could just talk a little..."
   },
   {
    "id": "s1_104_fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   }
  ]
 }

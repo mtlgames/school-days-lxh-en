@@ -5,56 +5,56 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_335_3e",
    "speaker": "現国教師",
    "box": "sub",
    "jp": "ん？　どうした、西園寺",
-   "en": ""
+   "en": "Hm? What's the matter, Saionji?"
   },
   {
    "id": "s1_335_88",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……いえ。　やっ、あはは",
-   "en": ""
+   "en": "Oh... Nothing. Uh, ha ha."
   },
   {
    "id": "s1_335_d6",
    "speaker": "現国教師",
    "box": "sub",
    "jp": "なんだ？　居眠りしてたか？　おい",
-   "en": ""
+   "en": "What, were you dozing off? Huh?"
   },
   {
    "id": "s1_335_134",
    "speaker": "世界",
    "box": "sub",
    "jp": "なんか、悪い夢見ちゃったみたい……です",
-   "en": ""
+   "en": "I guess I had a bad dream... sir."
   },
   {
    "id": "s1_335_134_log",
    "speaker": "世界",
    "box": "log",
    "jp": "やはは。　なんか、悪い夢見ちゃったみたい……です",
-   "en": ""
+   "en": "Ahaha. I guess I had a bad dream... sir."
   },
   {
    "id": "s1_335_1a4",
    "speaker": "現国教師",
    "box": "sub",
    "jp": "ったく。　目ェ、覚めたか？",
-   "en": ""
+   "en": "Honestly. Are you awake now?"
   },
   {
    "id": "s1_335_1f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Uh-huh..."
   },
   {
    "id": "s1_335_220",
@@ -62,28 +62,28 @@
    "box": "sub",
    "jp": "はぁ……覚めたんなら[n]とっとと座って甘露寺の朗読を聞いとけ",
    "whole": "はぁ……覚めたんなら、とっとと座って甘露寺の朗読を聞いとけ",
-   "en": ""
+   "en": "*sigh* Well, if you're awake, sit back[n]down and listen to Kanroji read."
   },
   {
    "id": "s1_335_2b1",
    "speaker": "世界",
    "box": "sub",
    "jp": "はーい……",
-   "en": ""
+   "en": "Okaaay..."
   },
   {
    "id": "s1_335_2df",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_335_2f1",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

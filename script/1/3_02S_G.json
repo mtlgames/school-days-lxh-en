@@ -5,105 +5,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "な、何か、緊張する",
-   "en": ""
+   "en": "I-I'm kinda nervous."
   },
   {
    "id": "s1_308_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界もか。　俺もだよ",
-   "en": ""
+   "en": "You too, Sekai? So am I."
   },
   {
    "id": "s1_308_8e",
    "speaker": "世界",
    "box": "sub",
    "jp": "緊張するよね。　だって……",
-   "en": ""
+   "en": "Of course we're nervous. I mean..."
   },
   {
    "id": "s1_308_dc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　誠くん",
-   "en": ""
+   "en": "Oh! Makoto-kun!"
   },
   {
    "id": "s1_308_112",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_308_126",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、西園寺さんも一緒なんですね",
-   "en": ""
+   "en": "Saionji-san's joining us today, too."
   },
   {
    "id": "s1_308_126_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "今日は、西園寺さんも一緒なんですね。　うふふ",
-   "en": ""
+   "en": "Saionji-san's joining us today, too. Hehe."
   },
   {
    "id": "s1_308_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... yeah."
   },
   {
    "id": "s1_308_1ba",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょうどいいですよ。　今日は",
-   "en": ""
+   "en": "Today's a good day for it."
   },
   {
    "id": "s1_308_1ba_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ。　ちょうどいいですよ。　今日は",
-   "en": ""
+   "en": "Hehe. Today's a good day for it."
   },
   {
    "id": "s1_308_216",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょうどいいって……？",
-   "en": ""
+   "en": "A good day for it...?"
   },
   {
    "id": "s1_308_25a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょっと多めに持ってきたんです",
-   "en": ""
+   "en": "I brought a little extra."
   },
   {
    "id": "s1_308_2b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "持ってきたって……？",
-   "en": ""
+   "en": "You brought...?"
   },
   {
    "id": "s1_308_2f0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホットレモネード。　暖まりますよ",
-   "en": ""
+   "en": "Hot lemonade. It'll warm you right up."
   },
   {
    "id": "s1_308_34a",
    "speaker": "誠",
    "box": "sub",
    "jp": "へぇ",
-   "en": ""
+   "en": "Oh, wow."
   },
   {
    "id": "s1_308_36a",
@@ -111,14 +111,14 @@
    "box": "sub",
    "jp": "昨日、一昨日と寒かったじゃないですか[next]だから、温かい飲み物欲しいかなって",
    "whole": "昨日、一昨日と寒かったじゃないですか。　だから、温かい飲み物欲しいかなって",
-   "en": ""
+   "en": "It was cold yesterday and the day before, wasn't it?[next]So I thought you might like something warm to drink."
   },
   {
    "id": "s1_308_428",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そうだね……",
-   "en": ""
+   "en": "Y-Yeah, it was..."
   },
   {
    "id": "s1_308_460",
@@ -126,35 +126,35 @@
    "box": "sub",
    "jp": "西園寺さんの分も、たっぷりありますから[n]飲んでくださいね",
    "whole": "西園寺さんの分も、たっぷりありますから、飲んでくださいね",
-   "en": ""
+   "en": "There's plenty for you too, Saionji-san. Please have some."
   },
   {
    "id": "s1_308_4e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ。　あ、うん。　ありがとう",
-   "en": ""
+   "en": "Huh? Oh, sure. Thanks."
   },
   {
    "id": "s1_308_53f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、行きましょう",
-   "en": ""
+   "en": "Well, let's go."
   },
   {
    "id": "s1_308_53f_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "ふふ。　じゃ、行きましょう",
-   "en": ""
+   "en": "Hehe. Well, let's go."
   },
   {
    "id": "s1_308_585",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

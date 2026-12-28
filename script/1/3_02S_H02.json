@@ -5,49 +5,49 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_311_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_311_52",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、気にしてるでしょ",
-   "en": ""
+   "en": "You can tell it's on Katsura-san's mind, can't you?"
   },
   {
    "id": "s1_311_9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_311_c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "言ってあげないと",
-   "en": ""
+   "en": "You've gotta tell her."
   },
   {
    "id": "s1_311_102",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何を",
-   "en": ""
+   "en": "T-Tell her what?"
   },
   {
    "id": "s1_311_12a",
    "speaker": "世界",
    "box": "sub",
    "jp": "決まってるでしょ",
-   "en": ""
+   "en": "What do you think?"
   },
   {
    "id": "s1_311_164",
@@ -55,34 +55,34 @@
    "box": "sub",
    "jp": "そ、そっか[next]あ、あのさ。　言葉",
    "whole": "そ、そっか。　あ、あのさ。　言葉",
-   "en": ""
+   "en": "Oh, r-right.[next]H-Hey, Kotonoha."
   },
   {
    "id": "s1_311_1cc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_311_1ee",
    "speaker": "誠",
    "box": "sub",
    "jp": "その……あの……",
-   "en": ""
+   "en": "Well... um..."
   },
   {
    "id": "s1_311_37e.0",
    "box": "choice",
    "jp": "俺は、世界とっ！",
-   "en": "",
+   "en": "Sekai and I—!",
    "dup": "s1_311_37e"
   },
   {
    "id": "s1_311_37e.1",
    "box": "choice",
    "jp": "レモネードおいしいね",
-   "en": "",
+   "en": "This lemonade's good.",
    "dup": "s1_311_37e"
   }
  ]

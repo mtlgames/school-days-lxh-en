@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "考えておくよ",
-   "en": ""
+   "en": "I'll think about it."
   },
   {
    "id": "s1_776_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "もぉ。　そういうはぐらかし方して",
-   "en": ""
+   "en": "Oh, come on. Don't dodge the question like that."
   },
   {
    "id": "s1_776_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "考えるって言ってるだろ",
-   "en": ""
+   "en": "I said I'd think about it, didn't I?"
   },
   {
    "id": "s1_776_de",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "考えるだけじゃ駄目なんだから[next]や・く・そ・く・ですっ！",
    "whole": "考えるだけじゃ駄目なんだから。　や・く・そ・く・ですっ！",
-   "en": ""
+   "en": "Just thinking about it isn't good enough.[next]You. Have. To. Promise!"
   },
   {
    "id": "s1_776_178",
    "speaker": "誠",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Yeah, yeah."
   },
   {
    "id": "s1_776_1a0",
@@ -42,14 +42,14 @@
    "box": "sub",
    "jp": "ぜったいだよ！　ホントに！[n]マジで！　お願いね。　じゃっ",
    "whole": "ぜったいだよ！　ホントに！　マジで！　お願いね。　じゃっ",
-   "en": ""
+   "en": "You better be there! Really! I'm serious! Please, okay? See ya!"
   },
   {
    "id": "s1_776_229",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭ねえ……",
-   "en": ""
+   "en": "The after-party, huh..."
   }
  ]
 }

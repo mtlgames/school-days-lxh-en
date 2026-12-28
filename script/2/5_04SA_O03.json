@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ところで",
-   "en": ""
+   "en": "By the way..."
   },
   {
    "id": "s2_225_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_225_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何で、来なかったんだよ",
-   "en": ""
+   "en": "Why didn't you come?"
   },
   {
    "id": "s2_225_9e",
    "speaker": "世界",
    "box": "sub",
    "jp": "具合悪かったから",
-   "en": ""
+   "en": "I wasn't feeling well."
   },
   {
    "id": "s2_225_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "嘘つくなよ。　今、全然元気だろ",
-   "en": ""
+   "en": "Don't lie. You're perfectly fine now."
   },
   {
    "id": "s2_225_12c",
    "speaker": "世界",
    "box": "sub",
    "jp": "朝は、具合悪かった",
-   "en": ""
+   "en": "I felt sick this morning."
   },
   {
    "id": "s2_225_16a",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、今から行こうぜ",
-   "en": ""
+   "en": "Then let's go now."
   },
   {
    "id": "s2_225_1aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "いい",
-   "en": ""
+   "en": "No thanks."
   },
   {
    "id": "s2_225_1cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "……チケットがないからって、遠慮したんだろ",
-   "en": ""
+   "en": "...You stayed home because there[n]weren't enough tickets, didn't you?"
   },
   {
    "id": "s2_225_238",
    "speaker": "世界",
    "box": "sub",
    "jp": "私は、いなくてもいいし",
-   "en": ""
+   "en": "You guys don't need me there anyway."
   },
   {
    "id": "s2_225_27e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなわけないだろ",
-   "en": ""
+   "en": "Of course we do."
   },
   {
    "id": "s2_225_2ba",
    "speaker": "世界",
    "box": "sub",
    "jp": "澤永と光は、ふたりのためのデートだから必要じゃない",
-   "en": ""
+   "en": "Sawanaga and Hikari have to be there.[n]It's a date for the two of them, right?"
   },
   {
    "id": "s2_225_338",
    "speaker": "誠",
    "box": "sub",
    "jp": "それはそうだ",
-   "en": ""
+   "en": "Well, yeah."
   },
   {
    "id": "s2_225_368",
@@ -97,27 +97,27 @@
    "box": "sub",
    "jp": "それに……誠と桂さんは[n]つき合ってるんだから、一緒にいないと",
    "whole": "それに……誠と桂さんは、つき合ってるんだから、一緒にいないと",
-   "en": ""
+   "en": "And... you and Katsura-san are dating,[n]Makoto, so you two have to be together."
   },
   {
    "id": "s2_225_3f9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_225_7a1.0",
    "box": "choice",
    "jp": "ケンカ中だ",
-   "en": "",
+   "en": "We're fighting.",
    "dup": "s2_225_7a1"
   },
   {
    "id": "s2_225_7a1.1",
    "box": "choice",
    "jp": "つき合ってない",
-   "en": "",
+   "en": "We're not dating.",
    "dup": "s2_225_7a1"
   }
  ]

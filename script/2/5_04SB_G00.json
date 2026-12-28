@@ -5,27 +5,27 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_267_34",
    "speaker": "誠",
    "box": "sub",
    "jp": "……どこに入ったんだ？",
-   "en": ""
+   "en": "...Which room did he go into?"
   },
   {
    "id": "s2_267_78",
    "speaker": "誠",
    "box": "sub",
    "jp": "開けて回るわけにもいかないし……",
-   "en": ""
+   "en": "I can't just go around opening every door..."
   },
   {
    "id": "s2_267_1d6.0",
    "box": "choice",
    "jp": "諦める",
-   "en": ""
+   "en": "Give up"
   }
  ]
 }

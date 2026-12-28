@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒に食うか",
-   "en": ""
+   "en": "Let's eat together."
   },
   {
    "id": "s1_417_40",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_417_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s1_417_86",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_417_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "さあ、俺も食うか……",
-   "en": ""
+   "en": "Well, guess I'll dig in, too..."
   }
  ]
 }

@@ -6,7 +6,7 @@
    "box": "sub",
    "jp": "はぁ。　世界のたのみとは言え[n]伊藤のお守りなんてねー……",
    "whole": "はぁ。　世界のたのみとは言え、伊藤のお守りなんてねー……",
-   "en": ""
+   "en": "*sigh* I know Sekai asked us to,[n]but babysitting Itou? Come on..."
   },
   {
    "id": "s2_333_97",
@@ -14,21 +14,21 @@
    "box": "sub",
    "jp": "ホントは世界の頼みでも、伊藤のことなんて[n]構いたくもないんだけど[next]あ、そういえば、七海、知ってる？[n]次の駅の駅前にさあ……",
    "whole": "ホントは世界の頼みでも、伊藤のことなんて構いたくもないんだけど。　あ、そういえば、七海、知ってる？　次の駅の駅前にさあ……",
-   "en": ""
+   "en": "Honestly, even with Sekai asking, I'd[n]rather have nothing to do with Itou.[next]Oh, hey, Nanami, did you hear?[n]Right outside the next station..."
   },
   {
    "id": "s2_333_1b3",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_333_1c7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   }
  ]
 }

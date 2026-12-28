@@ -5,35 +5,35 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s2_811_32",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして泣くの？",
-   "en": ""
+   "en": "Why are you crying?"
   },
   {
    "id": "s2_811_6c",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那が……っ",
-   "en": ""
+   "en": "Because you... Setsuna...!"
   },
   {
    "id": "s2_811_9e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤と離ればなれになっても[n]しょうがないって言ってたのに",
-   "en": ""
+   "en": "You said if you and Itou had to be apart,[n]there was nothing you could do about it."
   },
   {
    "id": "s2_811_125",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_811_139",
@@ -41,84 +41,84 @@
    "box": "sub",
    "jp": "離ればなれになったら[n]伊藤はきっと世界のこと忘れちゃうし[next]……だったら、私が貰っていいよね？",
    "whole": "離ればなれになったら、伊藤はきっと世界のこと忘れちゃうし……だったら、私が貰っていいよね？",
-   "en": ""
+   "en": "If you two are apart, Itou's bound to forget about you, Sekai.[next]...So I can have him, right?"
   },
   {
    "id": "s2_811_21a",
    "speaker": "世界",
    "box": "sub",
    "jp": "駄目……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_811_244",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_811_272",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうしてもっ！",
-   "en": ""
+   "en": "You just can't!"
   },
   {
    "id": "s2_811_2a8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "覚えてる？　世界が伊藤を好きになったときのこと……",
-   "en": ""
+   "en": "Do you remember when you first fell for Itou, Sekai...?"
   },
   {
    "id": "s2_811_326",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_811_350",
    "speaker": "刹那",
    "box": "sub",
    "jp": "入学式のとき、私が伊藤に助けられて……[n]それから二人で伊藤のこと話すようになってから",
-   "en": ""
+   "en": "It was after Itou helped me at the entrance ceremony...[n]after the two of us started talking about him."
   },
   {
    "id": "s2_811_40f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……覚えてる",
-   "en": ""
+   "en": "Yeah... I remember."
   },
   {
    "id": "s2_811_449",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あのとき、私も好きだったって思わなかった？",
-   "en": ""
+   "en": "Didn't it ever occur to you back then that I liked him, too?"
   },
   {
    "id": "s2_811_4b7",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_811_4e1",
    "speaker": "刹那",
    "box": "sub",
    "jp": "初めて会ったときから、伊藤のこと好きだった",
-   "en": ""
+   "en": "I've liked Itou since the day we met."
   },
   {
    "id": "s2_811_54f",
    "speaker": "世界",
    "box": "sub",
    "jp": "初めて会ったときから……？",
-   "en": ""
+   "en": "Ever since you first met him...?"
   },
   {
    "id": "s2_811_59d",
@@ -126,28 +126,28 @@
    "box": "sub",
    "jp": "男子に囲まれて泣きそうになっても耐えてた私を見て[next]そんなに気が強いんなら[n]クラス委員になっちゃえって伊藤が薦めたんだよ",
    "whole": "男子に囲まれて泣きそうになっても耐えてた私を見て、そんなに気が強いんなら、クラス委員になっちゃえって伊藤が薦めたんだよ",
-   "en": ""
+   "en": "The boys had me surrounded. I was about[n]to cry, but Itou saw me holding my ground.[next]He said if I was that tough, I ought to run for class rep."
   },
   {
    "id": "s2_811_6b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだったの……？",
-   "en": ""
+   "en": "Is that how it happened...?"
   },
   {
    "id": "s2_811_6f2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤が、俺が投票してやるって言ったから……",
-   "en": ""
+   "en": "Itou said he'd vote for me, so..."
   },
   {
    "id": "s2_811_760",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_811_774",
@@ -155,105 +155,105 @@
    "box": "sub",
    "jp": "あのときから、ずっと……クラス委員をしてるだけで[next]伊藤が似合ってるって言ってくれてたから[n]それだけで誇らしいって気がしていて……",
    "whole": "あのときから、ずっと……クラス委員をしてるだけで、伊藤が似合ってるって言ってくれてたから、それだけで誇らしいって気がしていて……",
-   "en": ""
+   "en": "Ever since then... just being class rep...[next]Itou told me it suited me, and[n]that alone made me feel proud..."
   },
   {
    "id": "s2_811_89f",
    "speaker": "世界",
    "box": "sub",
    "jp": "でもっ！　誠はっ……[n]刹那のこと好きって言ったわけじゃないよ",
-   "en": ""
+   "en": "But! Makoto never... said he liked you, Setsuna!"
   },
   {
    "id": "s2_811_92e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "判ってる",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s2_811_958",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の彼女は、私だもん……",
-   "en": ""
+   "en": "I'm Makoto's girlfriend..."
   },
   {
    "id": "s2_811_9a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今の伊藤は、世界のこと好きなのは確かだけど",
-   "en": ""
+   "en": "I'm sure Itou likes you right now, Sekai, but..."
   },
   {
    "id": "s2_811_a10",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_811_a3a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だけど、世界が伊藤のこと諦めてパリに転校するって[n]言ったら……すごく揺れてたから",
-   "en": ""
+   "en": "But when I told Itou you'd given up on him, Sekai,[n]and were moving to Paris... he really wavered."
   },
   {
    "id": "s2_811_af1",
    "speaker": "世界",
    "box": "sub",
    "jp": "諦めてなんて……",
-   "en": ""
+   "en": "I haven't given up on him..."
   },
   {
    "id": "s2_811_b2b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "でも、パリは遠すぎるでしょ",
-   "en": ""
+   "en": "But Paris is too far away, isn't it?"
   },
   {
    "id": "s2_811_b79",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうだけど……頑張れば……",
-   "en": ""
+   "en": "Yeah, but... if we try hard enough..."
   },
   {
    "id": "s2_811_bc7",
    "speaker": "刹那",
    "box": "sub",
    "jp": "無理なのは、世界が一番判ってるのに？",
-   "en": ""
+   "en": "When you know better than anyone it won't work, Sekai?"
   },
   {
    "id": "s2_811_c29",
    "speaker": "世界",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s2_811_c4f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それに、伊藤も世界が自分のことを忘れようとしてるって[n]判ってくれたから",
-   "en": ""
+   "en": "Besides, Itou understands now that[n]you're trying to forget him, Sekai."
   },
   {
    "id": "s2_811_cf2",
    "speaker": "世界",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_811_d14",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤には、転校のこと黙って行っちゃうつもりだった[n]って言ってあるから",
-   "en": ""
+   "en": "I told Itou you were planning to leave[n]without telling him you were transferring."
   },
   {
    "id": "s2_811_db3",
@@ -261,7 +261,7 @@
    "box": "sub",
    "jp": "違うっ！[next]刹那だってお母さんから聞いて知ってるでしょ！[n]仕事の都合で急な話だって",
    "whole": "違うっ！　刹那だってお母さんから聞いて知ってるでしょ！　仕事の都合で急な話だって",
-   "en": ""
+   "en": "That's not true![next]You heard it from Mom too, Setsuna! It all[n]came up so suddenly because of her job!"
   },
   {
    "id": "s2_811_e7e",
@@ -269,112 +269,112 @@
    "box": "sub",
    "jp": "お母さんから聞いてるから……世界の幼なじみだから[n]伊藤はすぐに信じてくれた",
    "whole": "お母さんから聞いてるから……世界の幼なじみだから、伊藤はすぐに信じてくれた",
-   "en": ""
+   "en": "I'd heard it from your mom... and I'm your childhood[n]friend, Sekai. That's why Itou believed me right away."
   },
   {
    "id": "s2_811_f2b",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……まさか……",
-   "en": ""
+   "en": "Setsuna... You didn't..."
   },
   {
    "id": "s2_811_f69",
    "speaker": "刹那",
    "box": "sub",
    "jp": "言ったでしょ。　貰うって",
-   "en": ""
+   "en": "I told you. I'm taking him."
   },
   {
    "id": "s2_811_fb3",
    "speaker": "世界",
    "box": "sub",
    "jp": "やめてよっ！　誠をとらないでっ！",
-   "en": ""
+   "en": "Stop it! Don't take Makoto away from me!"
   },
   {
    "id": "s2_811_100d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "貰わなかったら、他の人にとられちゃうから……[n]それよりはいいから",
-   "en": ""
+   "en": "If I don't take him, someone else will... I'd rather it was me."
   },
   {
    "id": "s2_811_10a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "他の人なんていないっ！　私だけだよっ！",
-   "en": ""
+   "en": "There isn't anyone else! It's just me!"
   },
   {
    "id": "s2_811_110a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "転校しちゃうんだから、しょうがないよ",
-   "en": ""
+   "en": "You're transferring. There's nothing you can do about it."
   },
   {
    "id": "s2_811_116c",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがない……",
-   "en": ""
+   "en": "Nothing I can do..."
   },
   {
    "id": "s2_811_11a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Right."
   },
   {
    "id": "s2_811_11c8",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがなくないよ……だめだよ……",
-   "en": ""
+   "en": "There is something I can do... You can't..."
   },
   {
    "id": "s2_811_1226",
    "speaker": "刹那",
    "box": "sub",
    "jp": "私、もう世界を相手にしてる暇ないから",
-   "en": ""
+   "en": "I don't have time to deal with you anymore, Sekai."
   },
   {
    "id": "s2_811_1288",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_811_12b2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "他にもいるよ",
-   "en": ""
+   "en": "There's someone else."
   },
   {
    "id": "s2_811_12e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "誰……？",
-   "en": ""
+   "en": "Who...?"
   },
   {
    "id": "s2_811_130e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤のこと、チェック入れてる子",
-   "en": ""
+   "en": "A girl who's got her eye on Itou."
   },
   {
    "id": "s2_811_1364",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_811_138e",
@@ -382,91 +382,91 @@
    "box": "sub",
    "jp": "世界、そういうの聞いたら、その子を避けたり[n]嫌ったりするだろうから、誰が好きかは言わないけど。",
    "whole": "世界、そういうの聞いたら、その子を避けたり、嫌ったりするだろうから、誰が好きかは言わないけど。",
-   "en": ""
+   "en": "You'd probably start avoiding her or hating[n]her, Sekai, so I won't tell you who likes him."
   },
   {
    "id": "s2_811_1463",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界、伊藤のことになると一途っていうか……[n]すごく焼き餅妬くでしょ",
-   "en": ""
+   "en": "When it comes to Itou, Sekai, you're[n]devoted... or more like, you get really jealous."
   },
   {
    "id": "s2_811_14fe",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかもしれないけど……でも……",
-   "en": ""
+   "en": "Maybe I do... But..."
   },
   {
    "id": "s2_811_1558",
    "speaker": "刹那",
    "box": "sub",
    "jp": "だから、今のうちに行くの",
-   "en": ""
+   "en": "That's why I'm making my move now."
   },
   {
    "id": "s2_811_15a2",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_811_15b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界がいるから、我慢してただけ……だけど",
-   "en": ""
+   "en": "I was only holding back because[n]you were around, Sekai... but..."
   },
   {
    "id": "s2_811_1620",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_811_1634",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう、伊藤の隣は世界の特別な場所じゃないから",
-   "en": ""
+   "en": "That spot next to Itou isn't just for you anymore, Sekai."
   },
   {
    "id": "s2_811_16a6",
    "speaker": "世界",
    "box": "sub",
    "jp": "……やだ",
-   "en": ""
+   "en": "...No."
   },
   {
    "id": "s2_811_16d0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……諦めて、おとなしく転校したら？",
-   "en": ""
+   "en": "...Why don't you just give up and[n]transfer without making a fuss?"
   },
   {
    "id": "s2_811_172e",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだよぉっ！！",
-   "en": ""
+   "en": "Nooo!!"
   },
   {
    "id": "s2_811_1764",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そう……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_811_178e",
    "speaker": "世界",
    "box": "sub",
    "jp": "やだよ……やだ……",
-   "en": ""
+   "en": "No... No..."
   }
  ]
 }

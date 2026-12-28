@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_174_22",
@@ -44,7 +44,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、当日のお楽しみ",
-   "en": "",
+   "en": "You'll find out this weekend.",
    "same": "s2_145_94a"
   },
   {
@@ -68,7 +68,7 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、帰るね",
-   "en": ""
+   "en": "Well, I'm heading home."
   },
   {
    "id": "s2_174_1b0",
@@ -115,14 +115,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、さよなら",
-   "en": ""
+   "en": "Well, bye."
   },
   {
    "id": "s2_174_342",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　またな",
-   "en": ""
+   "en": "Yeah. See you."
   }
  ]
 }

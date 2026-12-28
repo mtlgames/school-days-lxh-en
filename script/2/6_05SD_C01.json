@@ -5,98 +5,98 @@
    "speaker": "光",
    "box": "sub",
    "jp": "あ……世界",
-   "en": ""
+   "en": "Oh... Sekai."
   },
   {
    "id": "s2_818_3c",
    "speaker": "世界",
    "box": "sub",
    "jp": "光……",
-   "en": ""
+   "en": "Hikari..."
   },
   {
    "id": "s2_818_62",
    "speaker": "光",
    "box": "sub",
    "jp": "どうしたの？　朝来るなり、どっか行ってたんだって？",
-   "en": ""
+   "en": "What's up? I heard you took off somewhere[n]as soon as you got here this morning."
   },
   {
    "id": "s2_818_de",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_818_108",
    "speaker": "光",
    "box": "sub",
    "jp": "欠席扱いになってたけど……先生のとこ、話に行く？",
-   "en": ""
+   "en": "They marked you absent... Want to go talk to Sensei?"
   },
   {
    "id": "s2_818_180",
    "speaker": "世界",
    "box": "sub",
    "jp": "いい……",
-   "en": ""
+   "en": "No, it's okay..."
   },
   {
    "id": "s2_818_1aa",
    "speaker": "光",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_818_1ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s2_818_1f4",
    "speaker": "光",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_818_218",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠、帰っちゃった？",
-   "en": ""
+   "en": "Did Makoto go home already?"
   },
   {
    "id": "s2_818_256",
    "speaker": "光",
    "box": "sub",
    "jp": "ああ。　伊藤ね",
-   "en": ""
+   "en": "Oh, Itou?"
   },
   {
    "id": "s2_818_28a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_818_2b4",
    "speaker": "光",
    "box": "sub",
    "jp": "刹那と、一緒に榊野ヒルズに遊びに行くって言ってたけど",
-   "en": ""
+   "en": "He said he was going to hang out[n]at Sakakino Hills with Setsuna."
   },
   {
    "id": "s2_818_334",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_818_35a",
@@ -104,84 +104,84 @@
    "box": "sub",
    "jp": "刹那も、酷いよね。[n]世界が転校するって聞いた途端に、伊藤狙いだもん",
    "whole": "刹那も、酷いよね。　世界が転校するって聞いた途端に、伊藤狙いだもん",
-   "en": ""
+   "en": "That was pretty low of Setsuna, too. The second[n]she heard you were leaving, she went for Itou."
   },
   {
    "id": "s2_818_3f5",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那が……",
-   "en": ""
+   "en": "Setsuna did...?"
   },
   {
    "id": "s2_818_423",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤のどこがいいんだか……[n]世界も、さっさとあんな男の事は忘れたほうがいいよ？",
-   "en": ""
+   "en": "What do you see in Itou, anyway...? You'd be[n]better off forgetting about a guy like him, Sekai."
   },
   {
    "id": "s2_818_4d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "忘れられないよっ！",
-   "en": ""
+   "en": "I can't forget him!"
   },
   {
    "id": "s2_818_512",
    "speaker": "光",
    "box": "sub",
    "jp": "わ……",
-   "en": ""
+   "en": "Whoa..."
   },
   {
    "id": "s2_818_536",
    "speaker": "世界",
    "box": "sub",
    "jp": "忘れられるわけないよ……うぅ……",
-   "en": ""
+   "en": "How could I ever forget him...? Ugh..."
   },
   {
    "id": "s2_818_590",
    "speaker": "光",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_818_5b8",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のこと……好きなんだもん……忘れたくないよ……",
-   "en": ""
+   "en": "I love... Makoto... I don't want to forget him..."
   },
   {
    "id": "s2_818_632",
    "speaker": "光",
    "box": "sub",
    "jp": "あのさ……私、思うんだけど",
-   "en": ""
+   "en": "You know... I was thinking."
   },
   {
    "id": "s2_818_67e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah...?"
   },
   {
    "id": "s2_818_6a8",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤、まだ世界のこと好きなんじゃない？",
-   "en": ""
+   "en": "Don't you think Itou still likes you, Sekai?"
   },
   {
    "id": "s2_818_70c",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかな……？",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s2_818_742",
@@ -189,70 +189,70 @@
    "box": "sub",
    "jp": "刹那と一緒に帰ったけど……[n]なんか、刹那が無理矢理引っ張っていく感じで[next]伊藤は乗り気じゃないみたいだったし……",
    "whole": "刹那と一緒に帰ったけど……なんか、刹那が無理矢理引っ張っていく感じで、伊藤は乗り気じゃないみたいだったし……",
-   "en": ""
+   "en": "He left with Setsuna, but... it was[n]like Setsuna was dragging him along.[next]Itou didn't seem too into it..."
   },
   {
    "id": "s2_818_845",
    "speaker": "世界",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_818_867",
    "speaker": "光",
    "box": "sub",
    "jp": "世界が戻らないの、気にしてたよ",
-   "en": ""
+   "en": "He was worried when you didn't come back, Sekai."
   },
   {
    "id": "s2_818_8bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "本当？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_818_8e1",
    "speaker": "光",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_818_901",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_818_927",
    "speaker": "光",
    "box": "sub",
    "jp": "でも、しょうがないよね。　転校しちゃうんだもん",
-   "en": ""
+   "en": "But there's not much he can do, huh?[n]You're transferring schools, after all."
   },
   {
    "id": "s2_818_99b",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_818_9c1",
    "speaker": "光",
    "box": "sub",
    "jp": "諦めるしかないよな……なんて、伊藤が言ってるの聞いた",
-   "en": ""
+   "en": "I heard Itou say something like, \"I[n]guess I'll just have to give up...\""
   },
   {
    "id": "s2_818_a41",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇ……いつ？",
-   "en": ""
+   "en": "What...? When?"
   },
   {
    "id": "s2_818_a77",
@@ -260,14 +260,14 @@
    "box": "sub",
    "jp": "休み時間に[n]落ち込んだ伊藤に澤永が話しかけてんの聞いた",
    "whole": "休み時間に、落ち込んだ伊藤に澤永が話しかけてんの聞いた",
-   "en": ""
+   "en": "During break. Itou looked pretty down,[n]and I heard Sawanaga talking to him."
   },
   {
    "id": "s2_818_afa",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_818_b30",
@@ -275,7 +275,7 @@
    "box": "sub",
    "jp": "ね。　聞いてよ。　最近、私、澤永と仲いいんだ。[next]ま、桂さんって強力なライバルがいるから[n]まだまだ先は長いんだけどね。[next]だけどねだけどっ！　昨日も、澤永から……あ、世界……",
    "whole": "ね。　聞いてよ。　最近、私、澤永と仲いいんだ。　ま、桂さんって強力なライバルがいるから、まだまだ先は長いんだけどね。　だけどねだけどっ！　昨日も、澤永から……あ、世界……",
-   "en": ""
+   "en": "Hey, get this. Sawanaga and I have[n]been getting along really well lately.[next]Well, I've got some tough competition in[n]Katsura-san, so I've still got a long way to go.[next]But listen, listen! Just yesterday, Sawanaga... Oh, Sekai..."
   }
  ]
 }

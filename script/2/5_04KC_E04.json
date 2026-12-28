@@ -5,63 +5,63 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒にいるんだ",
-   "en": ""
+   "en": "She's here with me."
   },
   {
    "id": "s2_123_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……っ？",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s2_123_72",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_123_84",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　そうか。　誠くんが具合悪くなって、[n]西園寺さんが付き添ったんですね",
-   "en": ""
+   "en": "Oh! I see. You felt sick, Makoto-kun,[n]so Saionji-san went with you."
   },
   {
    "id": "s2_123_12f",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_123_157",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい。　私、プールに夢中で、[n]誠くんがそんなときに付き添えなくて",
-   "en": ""
+   "en": "I'm sorry, Makoto-kun. I was so caught up in[n]swimming, I wasn't there when you needed me."
   },
   {
    "id": "s2_123_1fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ……",
-   "en": ""
+   "en": "It's okay..."
   },
   {
    "id": "s2_123_22a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "後で、西園寺さんにも謝らなくちゃ……",
-   "en": ""
+   "en": "I'll have to apologize to Saionji-san later, too..."
   },
   {
    "id": "s2_123_28c",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉、俺……",
-   "en": ""
+   "en": "Kotonoha, I..."
   }
  ]
 }

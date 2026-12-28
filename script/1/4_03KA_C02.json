@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_415_22",
    "speaker": "光",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_415_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に…",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s1_415_66",
    "speaker": "光",
    "box": "sub",
    "jp": "そうだ。　アンタがやりなさいよ。　実行委員",
-   "en": ""
+   "en": "I know. You should do it. Join the festival committee."
   },
   {
    "id": "s1_415_d2",
    "speaker": "誠",
    "box": "log",
    "jp": "んあ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_415_e6",
    "speaker": "光",
    "box": "sub",
    "jp": "アンタ、暇そうでしょ",
-   "en": ""
+   "en": "Looks like you've got time on your hands."
   },
   {
    "id": "s1_415_126",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に暇ってワケじゃ……",
-   "en": ""
+   "en": "It's not like I've got nothing to do..."
   },
   {
    "id": "s1_415_16a",
@@ -55,28 +55,28 @@
    "box": "sub",
    "jp": "アンタ、暇だから世界にちょっかいかけんのよぅ！[next]いい、やりなさいよ！",
    "whole": "アンタ、暇だから世界にちょっかいかけんのよぅ！　いい、やりなさいよ！",
-   "en": ""
+   "en": "You've got too much time on your hands![n]That's why you're always bugging Sekai![next]So you're doing it, got it?!"
   },
   {
    "id": "s1_415_21c",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に、いいけど……",
-   "en": ""
+   "en": "Sure, I don't mind..."
   },
   {
    "id": "s1_415_258",
    "speaker": "光",
    "box": "sub",
    "jp": "え……マジ？",
-   "en": ""
+   "en": "Huh... Seriously?"
   },
   {
    "id": "s1_415_288",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー。　ただし、田中が退院するまでだからな",
-   "en": ""
+   "en": "Yeah. But only till Tanaka gets out of the hospital."
   },
   {
    "id": "s1_415_2f4",
@@ -84,7 +84,7 @@
    "box": "sub",
    "jp": "おっけ[next]刹那ーっ。　伊藤が代役やるから！",
    "whole": "おっけ。　刹那ーっ。　伊藤が代役やるから！",
-   "en": ""
+   "en": "Okay![next]Setsuna! Itou's gonna fill in!"
   },
   {
    "id": "s1_415_370",
@@ -92,7 +92,7 @@
    "box": "sub",
    "jp": "ま。　実行委員なら[n]言葉と一緒にいられるしな……いいか",
    "whole": "ま。　実行委員なら、言葉と一緒にいられるしな……いいか",
-   "en": ""
+   "en": "Well, if I'm on the committee, I'll get to[n]spend time with Kotonoha... Why not?"
   }
  ]
 }

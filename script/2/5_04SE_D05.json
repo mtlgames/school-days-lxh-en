@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁ……おはよう……むにゃ",
-   "en": ""
+   "en": "Ahh... Morning... Mmm..."
   },
   {
    "id": "s2_349_5c",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お前、すげえ眠そうな",
-   "en": ""
+   "en": "Man, you look beat."
   },
   {
    "id": "s2_349_9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "昨日に続いて、今日も長電話で[n]夜明けを見てしまった……",
-   "en": ""
+   "en": "Two nights in a row now I've been on the[n]phone so long I saw the sun come up..."
   },
   {
    "id": "s2_349_11f",
@@ -27,97 +27,97 @@
    "box": "sub",
    "jp": "はは。　よく続くな。[n]俺なんか、昨日は帰るなりぐっすり寝たぜ",
    "whole": "はは。　よく続くな。　俺なんか、昨日は帰るなりぐっすり寝たぜ",
-   "en": ""
+   "en": "Ha ha. How do you keep that up? I was out[n]like a light the minute I got home yesterday."
   },
   {
    "id": "s2_349_1b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、そうすれば良かったよ……ふぁ",
-   "en": ""
+   "en": "I should've done that too... Ahh..."
   },
   {
    "id": "s2_349_20c",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_349_22a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁ……うん。　何？",
-   "en": ""
+   "en": "Ahh... Yeah. What is it?"
   },
   {
    "id": "s2_349_26a",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホント、眠そう",
-   "en": ""
+   "en": "You really do look sleepy."
   },
   {
    "id": "s2_349_2a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー……世界電話くれないし",
-   "en": ""
+   "en": "Mmm... Well, you never called, Sekai."
   },
   {
    "id": "s2_349_2ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_349_30e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界の電話待って起きてたんだぞ",
-   "en": ""
+   "en": "I stayed up waiting for you to call, Sekai."
   },
   {
    "id": "s2_349_362",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめん……",
-   "en": ""
+   "en": "Sorry..."
   },
   {
    "id": "s2_349_390",
    "speaker": "誠",
    "box": "sub",
    "jp": "まぁ、長電話は世界のせいじゃないし、気にすんな",
-   "en": ""
+   "en": "Well, it's not your fault I was on the[n]phone so long. Don't worry about it."
   },
   {
    "id": "s2_349_404",
    "speaker": "世界",
    "box": "sub",
    "jp": "誰と電話してたの？",
-   "en": ""
+   "en": "Who were you on the phone with?"
   },
   {
    "id": "s2_349_442",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_349_855.0",
    "box": "choice",
    "jp": "加藤だよ",
-   "en": "",
+   "en": "It was Katou",
    "dup": "s2_349_855"
   },
   {
    "id": "s2_349_855.1",
    "box": "choice",
    "jp": "内緒だよ",
-   "en": "",
+   "en": "It's a secret",
    "dup": "s2_349_855"
   }
  ]

@@ -5,48 +5,48 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠には、元気出して欲しいんだ",
-   "en": ""
+   "en": "I want you to cheer up, Makoto."
   },
   {
    "id": "s2_71_6f",
    "speaker": "誠",
    "box": "sub",
    "jp": "元気ね……",
-   "en": ""
+   "en": "Cheer up, huh..."
   },
   {
    "id": "s2_71_9b",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうしたら元気出るかな",
-   "en": ""
+   "en": "I wonder what would cheer you up."
   },
   {
    "id": "s2_71_e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "さあ……",
-   "en": ""
+   "en": "Beats me..."
   },
   {
    "id": "s2_71_109",
    "speaker": "世界",
    "box": "sub",
    "jp": "私に出来ることがあれば、言って欲しいんだけど",
-   "en": ""
+   "en": "If there's anything I can do, I'd like you to tell me."
   },
   {
    "id": "s2_71_17b",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_71_27e.0",
    "box": "choice",
    "jp": "じゃあ、触りたい……",
-   "en": ""
+   "en": "Then I wanna touch you..."
   }
  ]
 }

@@ -5,55 +5,55 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "びっくりしちゃいました",
-   "en": ""
+   "en": "That was quite a surprise."
   },
   {
    "id": "s1_408_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_408_7a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、実行委員会に選ばれたなんて知らなかったから",
-   "en": ""
+   "en": "I had no idea you'd been picked for[n]the festival committee, Makoto-kun."
   },
   {
    "id": "s1_408_f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　アレね。　先週急に言われて",
-   "en": ""
+   "en": "Yeah, that. They just sprung it on me last week."
   },
   {
    "id": "s1_408_154",
    "speaker": "言葉",
    "box": "sub",
    "jp": "先週決まってたんですか",
-   "en": ""
+   "en": "They decided last week?"
   },
   {
    "id": "s1_408_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_408_44c.0",
    "box": "choice",
    "jp": "びっくりさせたくて",
-   "en": "",
+   "en": "I wanted to surprise you.",
    "dup": "s1_408_44c"
   },
   {
    "id": "s1_408_44c.1",
    "box": "choice",
    "jp": "忘れてた",
-   "en": "",
+   "en": "I forgot.",
    "dup": "s1_408_44c"
   }
  ]

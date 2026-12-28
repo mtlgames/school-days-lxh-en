@@ -5,112 +5,112 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁーいっ！",
-   "en": ""
+   "en": "Coming!"
   },
   {
    "id": "s1_395_42",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あの……お邪魔します",
-   "en": ""
+   "en": "U-um... Thanks for having me."
   },
   {
    "id": "s1_395_8a",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "いらっしゃーいっ！　誠くん",
-   "en": ""
+   "en": "Welcome, Makoto-kun!"
   },
   {
    "id": "s1_395_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "は、はぁ",
-   "en": ""
+   "en": "U-uh, hi."
   },
   {
    "id": "s1_395_104",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　あがって",
-   "en": ""
+   "en": "Makoto-kun, come on in."
   },
   {
    "id": "s1_395_142",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっと……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_395_16e",
    "speaker": "心",
    "box": "sub",
    "jp": "ささ。　あがってくださーいっ！",
-   "en": ""
+   "en": "Come on in, please!"
   },
   {
    "id": "s1_395_1c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……はい",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "s1_395_1ee",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "靴は脱ぐんだぞ",
-   "en": ""
+   "en": "Take your shoes off, young man."
   },
   {
    "id": "s1_395_228",
    "speaker": "心",
    "box": "sub",
    "jp": "お父さん、何当たり前のこと言ってるの",
-   "en": ""
+   "en": "Dad, he knows that! Why even say it?"
   },
   {
    "id": "s1_395_288",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "う、うむ……",
-   "en": ""
+   "en": "Y-yes, well..."
   },
   {
    "id": "s1_395_2be",
    "speaker": "心",
    "box": "sub",
    "jp": "ほら、あがってあがってー！",
-   "en": ""
+   "en": "Come on, come on in!"
   },
   {
    "id": "s1_395_30a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　ごめんね",
-   "en": ""
+   "en": "Makoto-kun. I'm sorry."
   },
   {
    "id": "s1_395_348",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s1_395_35e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うちの家族、会いたいって言い出して……",
-   "en": ""
+   "en": "My family started saying they wanted to meet you..."
   },
   {
    "id": "s1_395_3c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ。　ちょっとびっくりしたというか、緊張したけど",
-   "en": ""
+   "en": "It's okay. I was a little surprised. Well, nervous, I guess."
   },
   {
    "id": "s1_395_444",
@@ -118,7 +118,7 @@
    "box": "sub",
    "jp": "お母さんも、お父さんも、今日仕事あったのに[n]無理矢理休んでまで誠くんに会おうとするんですよ[next]もう……",
    "whole": "お母さんも、お父さんも、今日仕事あったのに、無理矢理休んでまで誠くんに会おうとするんですよ。　もう……",
-   "en": ""
+   "en": "Mom and Dad both had work today, but they insisted[n]on taking the day off to meet you, Makoto-kun.[next]Honestly..."
   },
   {
    "id": "s1_395_539",
@@ -126,7 +126,7 @@
    "box": "sub",
    "jp": "そうなのか……[n]じゃ、何か話しといたほうがいいのかな[next]すぐ言葉の部屋に来ちゃったけど",
    "whole": "そうなのか……じゃ、何か話しといたほうがいいのかな。　すぐ言葉の部屋に来ちゃったけど",
-   "en": ""
+   "en": "Really...? Maybe I should've talked to them a little.[next]I came straight to your room, Kotonoha."
   },
   {
    "id": "s1_395_60a",
@@ -134,14 +134,14 @@
    "box": "sub",
    "jp": "いいんです。　絶対会わせたくないって言ったから[next]お父さんなんてムキになってるだけなんだから",
    "whole": "いいんです。　絶対会わせたくないって言ったから、お父さんなんてムキになってるだけなんだから",
-   "en": ""
+   "en": "It's fine. I told them I absolutely[n]didn't want them meeting you.[next]That's the only reason Dad's so worked up about it."
   },
   {
    "id": "s1_395_6ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ。　言葉のお父さんには、嫌われてるみたいだな",
-   "en": ""
+   "en": "Ugh. I get the feeling your dad doesn't like me, Kotonoha."
   },
   {
    "id": "s1_395_762",
@@ -149,14 +149,14 @@
    "box": "sub",
    "jp": "あっ。　そ、そういうことじゃないんですよ[next]何て言うか、うちのお父さん過保護だから[next]男の子連れてくるなんて言ったら……",
    "whole": "あっ。　そ、そういうことじゃないんですよ。　何て言うか、うちのお父さん過保護だから、男の子連れてくるなんて言ったら……",
-   "en": ""
+   "en": "Oh! I-it's not that![next]How do I put it? My dad's overprotective.[next]So when I told him I was bringing a boy home..."
   },
   {
    "id": "s1_395_88a",
    "speaker": "誠",
    "box": "sub",
    "jp": "みたいだな",
-   "en": ""
+   "en": "Yeah, I can tell."
   },
   {
    "id": "s1_395_8b6",
@@ -164,14 +164,14 @@
    "box": "sub",
    "jp": "お母さんは、お父さんとは逆で[n]私が友達とか誰か連れてくることってないから[next]……嬉しがって",
    "whole": "お母さんは、お父さんとは逆で、私が友達とか誰か連れてくることってないから……嬉しがって",
-   "en": ""
+   "en": "Mom's the opposite. I never bring friends or anyone home, so...[next]...she was really happy."
   },
   {
    "id": "s1_395_98f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだ？",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_395_9bf",
@@ -179,27 +179,27 @@
    "box": "sub",
    "jp": "その……うちに来るほど、親しい友達って[next]なかなか……いないっていうか……",
    "whole": "その……うちに来るほど、親しい友達って、なかなか……いないっていうか……",
-   "en": ""
+   "en": "Well... As far as friends I'm close enough to invite over go...[next]I don't really... have any, I guess..."
   },
   {
    "id": "s1_395_a7b",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_395_111c.0",
    "box": "choice",
    "jp": "俺がいればいいだろ",
-   "en": "",
+   "en": "You've got me, right?",
    "dup": "s1_395_111c"
   },
   {
    "id": "s1_395_111c.1",
    "box": "choice",
    "jp": "寂しいな",
-   "en": "",
+   "en": "That sounds lonely.",
    "dup": "s1_395_111c"
   }
  ]

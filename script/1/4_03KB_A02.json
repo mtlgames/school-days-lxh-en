@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "元気？",
-   "en": ""
+   "en": "How've you been?"
   },
   {
    "id": "s1_558_34",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_558_48",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、聞ける立場じゃないか",
-   "en": ""
+   "en": "I guess I'm in no position to ask you that."
   },
   {
    "id": "s1_558_94",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_558_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_558_cc",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   }
  ]
 }

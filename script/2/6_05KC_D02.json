@@ -5,91 +5,91 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "わわっ！？",
-   "en": ""
+   "en": "Whoa!?"
   },
   {
    "id": "s2_515_3e",
    "speaker": "誠",
    "box": "sub",
    "jp": "……泰介？",
-   "en": ""
+   "en": "...Taisuke?"
   },
   {
    "id": "s2_515_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "何でオマエがこんなとこに……",
-   "en": ""
+   "en": "What are you doing here...?"
   },
   {
    "id": "s2_515_ba",
    "speaker": "泰介",
    "box": "sub",
    "jp": "い、いや、西園寺の様子がおかしかったからさ、[n]ちょっと追いかけてきたんだけど……",
-   "en": ""
+   "en": "W-Well, Saionji was acting kind of[n]weird, so I followed her out here..."
   },
   {
    "id": "s2_515_171",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_515_183",
    "speaker": "誠",
    "box": "sub",
    "jp": "覗いてたってワケか",
-   "en": ""
+   "en": "So you were spying on us."
   },
   {
    "id": "s2_515_1bf",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、いや、その……なんだ……",
-   "en": ""
+   "en": "Uh, no, I was just... You know..."
   },
   {
    "id": "s2_515_211",
    "speaker": "泰介",
    "box": "sub",
    "jp": "お、おい、誠。それよりこれ、どういうことなんだ？",
-   "en": ""
+   "en": "H-Hey, Makoto. More importantly, what's going on here?"
   },
   {
    "id": "s2_515_28b",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんのことだ？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "s2_515_2bf",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何のことだって、オマエさっき……",
-   "en": ""
+   "en": "What do I mean? You just..."
   },
   {
    "id": "s2_515_319",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ、このことか",
-   "en": ""
+   "en": "Oh, you mean this?"
   },
   {
    "id": "s2_515_351",
    "speaker": "誠",
    "box": "sub",
    "jp": "どういうこともなにも、見てのとおりだよ",
-   "en": ""
+   "en": "What's there to explain? It's just what it looks like."
   },
   {
    "id": "s2_515_3b5",
    "speaker": "泰介",
    "box": "sub",
    "jp": "見てのとおりって……",
-   "en": ""
+   "en": "Just what it looks like...?"
   },
   {
    "id": "s2_515_3f7",
@@ -97,7 +97,7 @@
    "box": "sub",
    "jp": "オマエ、西園寺とつきあってるんじゃないのか？[n]なのに、桂さんまで",
    "whole": "オマエ、西園寺とつきあってるんじゃないのか？　なのに、桂さんまで",
-   "en": ""
+   "en": "Aren't you going out with Saionji? And now Katsura-san, too?"
   },
   {
    "id": "s2_515_490",
@@ -105,91 +105,91 @@
    "box": "sub",
    "jp": "別におかしいことじゃないだろ？[next]俺は、世界のことも好きだし、[n]言葉のことだって好きなんだから",
    "whole": "別におかしいことじゃないだろ？　俺は、世界のことも好きだし、言葉のことだって好きなんだから",
-   "en": ""
+   "en": "What's so weird about that?[next]I like Sekai, and I like Kotonoha, too."
   },
   {
    "id": "s2_515_56f",
    "speaker": "誠",
    "box": "sub",
    "jp": "それに、二人とも納得してくれてることなんだよ",
-   "en": ""
+   "en": "Besides, they're both okay with it."
   },
   {
    "id": "s2_515_5df",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_515_5f3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "け、けどなぁ……",
-   "en": ""
+   "en": "B-But, come on..."
   },
   {
    "id": "s2_515_62d",
    "speaker": "誠",
    "box": "sub",
    "jp": "好きな人と付き合うことって、[n]そんなにおかしいことか？",
-   "en": ""
+   "en": "Is it really that weird to go out with someone you like?"
   },
   {
    "id": "s2_515_6ae",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そ、そんなことは……ないと思うけど……",
-   "en": ""
+   "en": "N-No... I guess not, but..."
   },
   {
    "id": "s2_515_714",
    "speaker": "誠",
    "box": "sub",
    "jp": "だったら別にいいじゃないか",
-   "en": ""
+   "en": "Then what's the problem?"
   },
   {
    "id": "s2_515_760",
    "speaker": "誠",
    "box": "sub",
    "jp": "……それに俺、やっとわかったんだよ",
-   "en": ""
+   "en": "...Besides, I finally figured it out."
   },
   {
    "id": "s2_515_7bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "強引にでも自分の気持ちには、[n]素直になった方がいいって",
-   "en": ""
+   "en": "You're better off being honest about how you[n]feel, even if you have to be pushy about it."
   },
   {
    "id": "s2_515_83d",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ご、強引に……",
-   "en": ""
+   "en": "P-Pushy...?"
   },
   {
    "id": "s2_515_873",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、俺たち行くけど、泰介も早く戻れよ",
-   "en": ""
+   "en": "Well, we're taking off. You'd[n]better get back soon, too, Taisuke."
   },
   {
    "id": "s2_515_8d7",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_515_8eb",
    "speaker": "泰介",
    "box": "sub",
    "jp": "はぁ……、そういうモンなんだ……",
-   "en": ""
+   "en": "Huh... So that's how it works..."
   }
  ]
 }

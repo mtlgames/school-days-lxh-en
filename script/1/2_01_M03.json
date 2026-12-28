@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のほうが好きかも……",
-   "en": ""
+   "en": "I might like you more, Sekai..."
   },
   {
    "id": "s1_92_58",
    "speaker": "世界",
    "box": "sub",
    "jp": "バーカ",
-   "en": ""
+   "en": "You idiot."
   },
   {
    "id": "s1_92_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "なっ！？",
-   "en": ""
+   "en": "Wha—?!"
   },
   {
    "id": "s1_92_a6",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうこと言わない",
-   "en": ""
+   "en": "Don't say things like that."
   },
   {
    "id": "s1_92_e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、でも……",
-   "en": ""
+   "en": "B-but..."
   },
   {
    "id": "s1_92_118",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなこと、あるわけないでしょ",
-   "en": ""
+   "en": "There's no way you could feel that way."
   },
   {
    "id": "s1_92_16e",
@@ -48,56 +48,56 @@
    "box": "sub",
    "jp": "あるよ。　俺、気づいたんだ[n]昨日、世界にキスされて……",
    "whole": "あるよ。　俺、気づいたんだ。　昨日、世界にキスされて……",
-   "en": ""
+   "en": "I do. I realized it yesterday when you kissed me, Sekai..."
   },
   {
    "id": "s1_92_1f3",
    "speaker": "世界",
    "box": "sub",
    "jp": "あれは！",
-   "en": ""
+   "en": "That was—!"
   },
   {
    "id": "s1_92_21d",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……っ",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s1_92_249",
    "speaker": "世界",
    "box": "sub",
    "jp": "あれは、悪かったと思ってるよ。　うん",
-   "en": ""
+   "en": "I do feel bad about that. I do."
   },
   {
    "id": "s1_92_2ab",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_92_2bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、からかっただけなんだってば",
-   "en": ""
+   "en": "I was just teasing you a little, that's all."
   },
   {
    "id": "s1_92_31f",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_92_34b",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね。　桂さん、誠のこと好きなんだよ",
-   "en": ""
+   "en": "Listen, Makoto. Katsura-san likes you."
   },
   {
    "id": "s1_92_3b1",
@@ -105,7 +105,7 @@
    "box": "sub",
    "jp": "そんなの判らないって。　俺がデートに誘ったら[next]たまたまＯＫしてくれただけで、元々は俺のことなんて[n]何とも思ってなかったと思う",
    "whole": "そんなの判らないって。　俺がデートに誘ったら、たまたまＯＫしてくれただけで、元々は俺のことなんて何とも思ってなかったと思う",
-   "en": ""
+   "en": "How do you know? I asked her out on a date,[next]and she just happened to say yes. I don't[n]think she felt anything for me before that."
   },
   {
    "id": "s1_92_4d0",
@@ -113,63 +113,63 @@
    "box": "sub",
    "jp": "違うよ。　桂さんは、ずっと[n]誠のこと気になってたって言ってたよ",
    "whole": "違うよ。　桂さんは、ずっと、誠のこと気になってたって言ってたよ",
-   "en": ""
+   "en": "You're wrong, Makoto. Katsura-san told me[n]she'd had her eye on you for a long time."
   },
   {
    "id": "s1_92_565",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_92_577",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_92_597",
    "speaker": "世界",
    "box": "sub",
    "jp": "帰るね",
-   "en": ""
+   "en": "I'm going home now."
   },
   {
    "id": "s1_92_5bd",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界っ",
-   "en": ""
+   "en": "Sekai!"
   },
   {
    "id": "s1_92_5e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう、ああいうこと言っちゃダメだよ",
-   "en": ""
+   "en": "Don't ever say anything like that again, okay?"
   },
   {
    "id": "s1_92_63f",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしてだよ……",
-   "en": ""
+   "en": "Why not...?"
   },
   {
    "id": "s1_92_677",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんの気持ちになってみなよ",
-   "en": ""
+   "en": "Try putting yourself in Katsura-san's shoes."
   },
   {
    "id": "s1_92_6c9",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_92_6dd",
@@ -177,28 +177,28 @@
    "box": "sub",
    "jp": "桂さんだって、誠とどう接していいか判らなくて[n]戸惑ってるんじゃないの",
    "whole": "桂さんだって、誠とどう接していいか判らなくて、戸惑ってるんじゃないの",
-   "en": ""
+   "en": "Maybe Katsura-san's confused, too, Makoto.[n]Maybe she doesn't know how to act around you."
   },
   {
    "id": "s1_92_77e",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂が……",
-   "en": ""
+   "en": "Katsura...?"
   },
   {
    "id": "s1_92_7a6",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ",
-   "en": ""
+   "en": "Bye."
   },
   {
    "id": "s1_92_7c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂が……",
-   "en": ""
+   "en": "Katsura..."
   }
  ]
 }

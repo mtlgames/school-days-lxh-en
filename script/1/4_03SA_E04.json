@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いいよ",
-   "en": ""
+   "en": "Sure."
   },
   {
    "id": "s1_742_34",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーっ！",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_742_5e",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_742_72",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっと……？",
-   "en": ""
+   "en": "Um...?"
   },
   {
    "id": "s1_742_a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん。　やっぱ無理かも",
-   "en": ""
+   "en": "Sorry. Maybe I can't after all."
   },
   {
    "id": "s1_742_ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "かもじゃないでしょ！",
-   "en": ""
+   "en": "What do you mean, \"maybe\"?!"
   },
   {
    "id": "s1_742_12e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-yeah."
   }
  ]
 }

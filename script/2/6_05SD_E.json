@@ -6,105 +6,105 @@
    "box": "sub",
    "jp": "世界ーっ。　ほら、二次会行こっ！[n]主役がいなくちゃ、話にならないよーっ",
    "whole": "世界ーっ。　ほら、二次会行こっ！　主役がいなくちゃ、話にならないよーっ",
-   "en": ""
+   "en": "Sekai! Come on, let's go to the after-party![n]We can't go without the guest of honor!"
   },
   {
    "id": "s2_826_b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん。　ちょっと待ってて…",
-   "en": ""
+   "en": "Y-yeah. Just give me a minute..."
   },
   {
    "id": "s2_826_109",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ…",
-   "en": ""
+   "en": "Well, then..."
   },
   {
    "id": "s2_826_133",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　気をつけてな",
-   "en": ""
+   "en": "Yeah. Take care."
   },
   {
    "id": "s2_826_173",
    "speaker": "世界",
    "box": "sub",
    "jp": "手紙書くし……メールもするっ！",
-   "en": ""
+   "en": "I'll write you letters... and I'll text you, too!"
   },
   {
    "id": "s2_826_1c9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_826_1e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠も、手紙ちょうだい",
-   "en": ""
+   "en": "Write to me too, Makoto."
   },
   {
    "id": "s2_826_22b",
    "speaker": "誠",
    "box": "sub",
    "jp": "きっと書くよ",
-   "en": ""
+   "en": "I will, I promise."
   },
   {
    "id": "s2_826_25b",
    "speaker": "世界",
    "box": "sub",
    "jp": "絶対だよ",
-   "en": ""
+   "en": "You'd better."
   },
   {
    "id": "s2_826_285",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかってるって",
-   "en": ""
+   "en": "I know, I know."
   },
   {
    "id": "s2_826_2b9",
    "speaker": "世界",
    "box": "sub",
    "jp": "約束だよ",
-   "en": ""
+   "en": "You promised."
   },
   {
    "id": "s2_826_2e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "判ってるって",
-   "en": ""
+   "en": "I know, I know."
   },
   {
    "id": "s2_826_313",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……行ってくるね",
-   "en": ""
+   "en": "Makoto... I'm off, then."
   },
   {
    "id": "s2_826_351",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_826_371",
    "speaker": "誠",
    "box": "sub",
    "jp": "さよなら……",
-   "en": ""
+   "en": "Goodbye..."
   }
  ]
 }

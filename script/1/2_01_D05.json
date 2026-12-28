@@ -5,56 +5,56 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……それって、何？",
-   "en": ""
+   "en": "...Makes you feel what?"
   },
   {
    "id": "s1_46_4e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、何でもない",
-   "en": ""
+   "en": "Nah, it's nothing."
   },
   {
    "id": "s1_46_86",
    "speaker": "世界",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_46_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だか、難しいな、付き合うって",
-   "en": ""
+   "en": "This whole dating thing's kinda hard."
   },
   {
    "id": "s1_46_fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうよ。　難しいの",
-   "en": ""
+   "en": "Yeah. It is hard."
   },
   {
    "id": "s1_46_13a",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、行ってくる",
-   "en": ""
+   "en": "Well, I'm off."
   },
   {
    "id": "s1_46_13a_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは。　じゃ、行ってくる",
-   "en": ""
+   "en": "Haha. Well, I'm off."
   },
   {
    "id": "s1_46_17a",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　頑張って",
-   "en": ""
+   "en": "Okay. Good luck."
   }
  ]
 }

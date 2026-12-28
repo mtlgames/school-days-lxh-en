@@ -5,140 +5,140 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "やったねえ。　女子は接戦だったから、ドキドキしたよー",
-   "en": ""
+   "en": "You did it! The girls' vote was so[n]close, my heart was pounding!"
   },
   {
    "id": "s1_553_92",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そんなに、うれしいものでもないけど",
-   "en": ""
+   "en": "I'm not all that thrilled about it."
   },
   {
    "id": "s1_553_f0",
    "speaker": "世界",
    "box": "sub",
    "jp": "えーっ。　刹那、クラス委員に[n]なりたいって言ってたじゃない",
-   "en": ""
+   "en": "What? Setsuna, you said you wanted to be class rep!"
   },
   {
    "id": "s1_553_17b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "言ってない",
-   "en": ""
+   "en": "I didn't."
   },
   {
    "id": "s1_553_1a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "言ってたよ。　クラス委員になりたいって",
-   "en": ""
+   "en": "You did too! You said you wanted to be class rep."
   },
   {
    "id": "s1_553_20f",
    "speaker": "刹那",
    "box": "sub",
    "jp": "なりたいじゃなくて、似合ってるって言われたから…",
-   "en": ""
+   "en": "I didn't say I wanted to. Someone[n]told me I'd make a good one, so..."
   },
   {
    "id": "s1_553_289",
    "speaker": "世界",
    "box": "sub",
    "jp": "誰に？",
-   "en": ""
+   "en": "Who?"
   },
   {
    "id": "s1_553_2af",
    "speaker": "刹那",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "Nobody..."
   },
   {
    "id": "s1_553_2d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_553_2ff",
    "speaker": "誠",
    "box": "sub",
    "jp": "よう",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_553_31f",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……い、伊藤",
-   "en": ""
+   "en": "Oh... I-Itou."
   },
   {
    "id": "s1_553_355",
    "speaker": "誠",
    "box": "sub",
    "jp": "クラス委員おめでとう",
-   "en": ""
+   "en": "Congrats on making class rep."
   },
   {
    "id": "s1_553_395",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... thanks."
   },
   {
    "id": "s1_553_3c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "約束通り、俺も入れたからな。　がんばれよ",
-   "en": ""
+   "en": "I voted for you too, just like I promised. Good luck!"
   },
   {
    "id": "s1_553_42b",
    "speaker": "刹那",
    "box": "sub",
    "jp": "頑張るけど……",
-   "en": ""
+   "en": "I'll do my best, but..."
   },
   {
    "id": "s1_553_461",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは。　じゃな",
-   "en": ""
+   "en": "Haha. See ya."
   },
   {
    "id": "s1_553_495",
    "speaker": "世界",
    "box": "sub",
    "jp": "うわー……伊藤だね",
-   "en": ""
+   "en": "Wow... That was Itou."
   },
   {
    "id": "s1_553_4d3",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_553_4f9",
    "speaker": "世界",
    "box": "sub",
    "jp": "約束って何？　知らないうちに、[n]なんか仲良くなったの！？",
-   "en": ""
+   "en": "What promise? When did you two[n]get so close without me knowing?!"
   },
   {
    "id": "s1_553_580",
    "speaker": "刹那",
    "box": "sub",
    "jp": "違う。　私に一票入れるって言ってただけ",
-   "en": ""
+   "en": "We didn't. He just said he'd vote for me."
   },
   {
    "id": "s1_553_5e6",
@@ -146,42 +146,42 @@
    "box": "sub",
    "jp": "そっか。　でも、びっくりしたねー[n]伊藤が話しかけてくるんだもん[next]私、今朝のことがバレたのかと思ってドキドキしちゃった",
    "whole": "そっか。　でも、びっくりしたねー。　伊藤が話しかけてくるんだもん。　私、今朝のことがバレたのかと思ってドキドキしちゃった",
-   "en": ""
+   "en": "Oh. Still, that was a surprise, huh? Itou[n]coming up and talking to us like that.[next]My heart was pounding. I thought[n]he'd found out about this morning!"
   },
   {
    "id": "s1_553_6fd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今朝のことって？",
-   "en": ""
+   "en": "What happened this morning?"
   },
   {
    "id": "s1_553_737",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね。　写真撮ってきた",
-   "en": ""
+   "en": "Well, I took a picture."
   },
   {
    "id": "s1_553_781",
    "speaker": "刹那",
    "box": "sub",
    "jp": "写真？",
-   "en": ""
+   "en": "A picture?"
   },
   {
    "id": "s1_553_7a7",
    "speaker": "世界",
    "box": "sub",
    "jp": "ほら、知ってるでしょ。　携帯で写真撮るおまじない",
-   "en": ""
+   "en": "You know that charm where you[n]take a picture with your phone?"
   },
   {
    "id": "s1_553_821",
    "speaker": "刹那",
    "box": "sub",
    "jp": "３週間隠したら、想いが叶うっていうやつ？",
-   "en": ""
+   "en": "The one where if you keep it hidden for[n]three weeks, your crush will like you back?"
   },
   {
    "id": "s1_553_88b",
@@ -189,14 +189,14 @@
    "box": "sub",
    "jp": "そう！　朝偶然伊藤を見かけてね[n]撮ってきたんだ。　桜の下で……いいでしょ！",
    "whole": "そう！　朝偶然伊藤を見かけてね、撮ってきたんだ。　桜の下で……いいでしょ！",
-   "en": ""
+   "en": "Yeah! I happened to see Itou this morning, so I[n]took one. Under the cherry blossoms... Nice, huh?"
   },
   {
    "id": "s1_553_938",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それって、人に見せちゃダメなんじゃ……",
-   "en": ""
+   "en": "Aren't you supposed to keep anyone[n]else from seeing that photo...?"
   },
   {
    "id": "s1_553_99e",
@@ -204,21 +204,21 @@
    "box": "sub",
    "jp": "んーん。[next]刹那にも、写真分けてあげようと思って。　ほら、送るね",
    "whole": "んーん。　刹那にも、写真分けてあげようと思って。　ほら、送るね",
-   "en": ""
+   "en": "Uh-uh.[next]I thought I'd give you a copy too,[n]Setsuna. Here, I'll send it to you."
   },
   {
    "id": "s1_553_a46",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... okay."
   },
   {
    "id": "s1_553_a74",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   }
  ]
 }

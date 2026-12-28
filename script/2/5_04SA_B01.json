@@ -5,77 +5,77 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "はいっ！",
-   "en": ""
+   "en": "Hello!"
   },
   {
    "id": "s2_145_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界？",
-   "en": ""
+   "en": "Sekai?"
   },
   {
    "id": "s2_145_5e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うんっ",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s2_145_84",
    "speaker": "誠",
    "box": "sub",
    "jp": "起きてたか？",
-   "en": ""
+   "en": "Were you up?"
   },
   {
    "id": "s2_145_b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "起きてた",
-   "en": ""
+   "en": "Yeah, I was."
   },
   {
    "id": "s2_145_de",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ……ちょっと相談がある",
-   "en": ""
+   "en": "Hey... I need your advice on something."
   },
   {
    "id": "s2_145_12e",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_145_150",
    "speaker": "誠",
    "box": "sub",
    "jp": "実はさ……放課後、[n]言い出しにくかったことがあって",
-   "en": ""
+   "en": "Well... there was something I couldn't[n]quite bring myself to tell you after school."
   },
   {
    "id": "s2_145_1c9",
    "speaker": "世界",
    "box": "sub",
    "jp": "どんなこと？",
-   "en": ""
+   "en": "Like what?"
   },
   {
    "id": "s2_145_1fb",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのな。　ちょっとマズいことになった",
-   "en": ""
+   "en": "See, we've got a bit of a problem."
   },
   {
    "id": "s2_145_25b",
    "speaker": "世界",
    "box": "sub",
    "jp": "マズいこと？",
-   "en": ""
+   "en": "A problem?"
   },
   {
    "id": "s2_145_28d",
@@ -83,28 +83,28 @@
    "box": "sub",
    "jp": "泰介の奴……[n]昼休みに、誰か別の女子を誘ったらしいんだ。[next]そうしたら、いいよって言った女子がいたらしい",
    "whole": "泰介の奴……昼休みに、誰か別の女子を誘ったらしいんだ。　そうしたら、いいよって言った女子がいたらしい",
-   "en": ""
+   "en": "That Taisuke... Apparently, he[n]asked some other girls at lunch.[next]And I guess one of them said yes."
   },
   {
    "id": "s2_145_380",
    "speaker": "世界",
    "box": "sub",
    "jp": "澤永なのに！？",
-   "en": ""
+   "en": "To Sawanaga!?"
   },
   {
    "id": "s2_145_3b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "……やっぱ、お前もそう思うか",
-   "en": ""
+   "en": "...That's what I thought, too."
   },
   {
    "id": "s2_145_406",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　澤永、悪い奴じゃないけど……[next]親しくない女子がナンパされて[n]ホイホイついてくるタイプじゃないもん",
-   "en": ""
+   "en": "Yeah. Sawanaga's a nice enough guy, but...[next]If he asked out a girl he barely knew,[n]I doubt she'd jump at the chance."
   },
   {
    "id": "s2_145_4fd",
@@ -112,14 +112,14 @@
    "box": "sub",
    "jp": "そんなオブラートに包まないで[n]ダイレクトにモテないと言ってやってもいいけど",
    "whole": "そんなオブラートに包まないで、ダイレクトにモテないと言ってやってもいいけど",
-   "en": ""
+   "en": "You don't have to sugarcoat it. You can[n]come right out and say girls aren't into him."
   },
   {
    "id": "s2_145_5a8",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは",
-   "en": ""
+   "en": "Ahaha."
   },
   {
    "id": "s2_145_5ce",
@@ -127,28 +127,28 @@
    "box": "sub",
    "jp": "とにかく……その謎の女子がプールに来ることになって[n]チケットは４枚しかないわけだから……",
    "whole": "とにかく……その謎の女子がプールに来ることになって、チケットは４枚しかないわけだから……",
-   "en": ""
+   "en": "Anyway... now this mystery girl's coming to[n]the pool, and we've only got four tickets, so..."
   },
   {
    "id": "s2_145_695",
    "speaker": "世界",
    "box": "sub",
    "jp": "私やめようか？",
-   "en": ""
+   "en": "Want me to sit this one out?"
   },
   {
    "id": "s2_145_6cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうワケにもいかないだろ",
-   "en": ""
+   "en": "We can't just do that."
   },
   {
    "id": "s2_145_71b",
    "speaker": "世界",
    "box": "sub",
    "jp": "でも、光と泰介をデートさせるのが目的なんだよ",
-   "en": ""
+   "en": "But the whole point is to get Hikari and Taisuke out on a date."
   },
   {
    "id": "s2_145_78d",
@@ -156,133 +156,133 @@
    "box": "sub",
    "jp": "そもそもデートさせるんだったら[n]他の女子が一緒に来る時点でマズいだろ",
    "whole": "そもそもデートさせるんだったら、他の女子が一緒に来る時点でマズいだろ",
-   "en": ""
+   "en": "If we're trying to set them up, isn't having[n]another girl along a problem to begin with?"
   },
   {
    "id": "s2_145_82c",
    "speaker": "世界",
    "box": "sub",
    "jp": "あ……そっか",
-   "en": ""
+   "en": "Oh... Right."
   },
   {
    "id": "s2_145_85e",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから……",
-   "en": ""
+   "en": "So..."
   },
   {
    "id": "s2_145_88a",
    "speaker": "世界",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Got it."
   },
   {
    "id": "s2_145_8b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_145_8d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "私に任せて。　名案がある",
-   "en": ""
+   "en": "Leave it to me. I've got a great idea."
   },
   {
    "id": "s2_145_91e",
    "speaker": "誠",
    "box": "sub",
    "jp": "名案って？",
-   "en": ""
+   "en": "What's your idea?"
   },
   {
    "id": "s2_145_94a",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、当日のお楽しみ",
-   "en": ""
+   "en": "You'll find out this weekend."
   },
   {
    "id": "s2_145_990",
    "speaker": "誠",
    "box": "sub",
    "jp": "秘密か",
-   "en": ""
+   "en": "It's a secret, huh?"
   },
   {
    "id": "s2_145_9b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　秘密",
-   "en": ""
+   "en": "Yep. A secret."
   },
   {
    "id": "s2_145_9e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、切るね",
-   "en": ""
+   "en": "Well, I'm gonna hang up now."
   },
   {
    "id": "s2_145_a18",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……なあ、世界",
-   "en": ""
+   "en": "Yeah... Hey, Sekai."
   },
   {
    "id": "s2_145_a54",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s2_145_a7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "明日からは、ちゃんと出て来れそうか？",
-   "en": ""
+   "en": "Think you can start coming to school again tomorrow?"
   },
   {
    "id": "s2_145_ada",
    "speaker": "世界",
    "box": "sub",
    "jp": "光のこともあるしね。　休んでもいられないよ",
-   "en": ""
+   "en": "Well, there's Hikari to think about,[n]too. I can't keep missing school."
   },
   {
    "id": "s2_145_b48",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_145_b74",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、またね",
-   "en": ""
+   "en": "Well, see you."
   },
   {
    "id": "s2_145_ba6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　またな",
-   "en": ""
+   "en": "Yeah. See you."
   },
   {
    "id": "s2_145_bda",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ばか",
-   "en": ""
+   "en": "...Idiot."
   }
  ]
 }

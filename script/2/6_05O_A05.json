@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "迷惑じゃないよ",
-   "en": ""
+   "en": "You're not a bother."
   },
   {
    "id": "s2_638_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ホント？",
-   "en": ""
+   "en": "...Really?"
   },
   {
    "id": "s2_638_76",
@@ -35,42 +35,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界が、元気になって欲しいと思って来ただけで……[n]迷惑とかそういう気持ちじゃない",
-   "en": ""
+   "en": "I just came because I wanted you to feel[n]better, Sekai... I don't think you're a bother."
   },
   {
    "id": "s2_638_15f",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_638_189",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、世界のことを……",
-   "en": ""
+   "en": "Sekai, I..."
   },
   {
    "id": "s2_638_1c9",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-Yeah?"
   },
   {
    "id": "s2_638_1f3",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_638_205",
    "speaker": "世界",
    "box": "sub",
    "jp": "私のこと……どうって？",
-   "en": ""
+   "en": "What about me...?"
   },
   {
    "id": "s2_638_24b",
@@ -93,42 +93,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……心配してるから",
-   "en": ""
+   "en": "...I'm worried about you."
   },
   {
    "id": "s2_638_2ad",
    "speaker": "世界",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thanks."
   },
   {
    "id": "s2_638_2e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_638_303",
    "speaker": "世界",
    "box": "sub",
    "jp": "……もう横になるね",
-   "en": ""
+   "en": "...I'm gonna go lie down now."
   },
   {
    "id": "s2_638_341",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　悪かったな。　急に来て",
-   "en": ""
+   "en": "O-Okay. Sorry for dropping by out of the blue."
   },
   {
    "id": "s2_638_39d",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　じゃ……",
-   "en": ""
+   "en": "It's okay. See you..."
   }
  ]
 }

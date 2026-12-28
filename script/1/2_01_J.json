@@ -5,56 +5,56 @@
    "speaker": "",
    "box": "sub",
    "jp": "桂は……",
-   "en": ""
+   "en": "Where's Katsura..."
   },
   {
    "id": "s1_78_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……っ",
-   "en": ""
+   "en": "Ah...!"
   },
   {
    "id": "s1_78_5e",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂！",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s1_78_7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤……くん",
-   "en": ""
+   "en": "Itou...-kun."
   },
   {
    "id": "s1_78_b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのさ……",
-   "en": ""
+   "en": "H-hey, um..."
   },
   {
    "id": "s1_78_e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_78_106",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと、話があるんだけどいいかな？",
-   "en": ""
+   "en": "There's something I wanna talk to you about. Got a minute?"
   },
   {
    "id": "s1_78_166",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-yes."
   },
   {
    "id": "s1_78_190",
@@ -62,231 +62,231 @@
    "box": "sub",
    "jp": "昼に、何か言いかけてたでしょ[next]あれって何だったの？",
    "whole": "昼に、何か言いかけてたでしょ。　あれって何だったの？",
-   "en": ""
+   "en": "You started to say something at lunch, right?[next]What was it?"
   },
   {
    "id": "s1_78_220",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……あれは、何でもないんです",
-   "en": ""
+   "en": "...Oh, that was nothing."
   },
   {
    "id": "s1_78_272",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、それ",
-   "en": ""
+   "en": "See? Right there."
   },
   {
    "id": "s1_78_29e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_78_2c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "全然、何でもないって顔してない",
-   "en": ""
+   "en": "That look on your face says it's definitely something."
   },
   {
    "id": "s1_78_314",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなこと……ないです",
-   "en": ""
+   "en": "That's... not true."
   },
   {
    "id": "s1_78_35a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言ってくれよ",
-   "en": ""
+   "en": "Come on, tell me."
   },
   {
    "id": "s1_78_38a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当に、なんでもないですから！",
-   "en": ""
+   "en": "It really is nothing!"
   },
   {
    "id": "s1_78_3e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s1_78_404",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……ご、ごめんなさい……",
-   "en": ""
+   "en": "Oh... I-I'm sorry..."
   },
   {
    "id": "s1_78_452",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのさ……",
-   "en": ""
+   "en": "H-hey, um..."
   },
   {
    "id": "s1_78_486",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_78_4a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_78_4c6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "浜口が呼んでる。　委員会やるって",
-   "en": ""
+   "en": "Hamaguchi's looking for you. Says[n]it's time for the committee meeting."
   },
   {
    "id": "s1_78_520",
    "speaker": "言葉",
    "box": "sub",
    "jp": "すぐ行きます。　伊藤くん、それじゃ……",
-   "en": ""
+   "en": "I'll be right there. Itou-kun, I'll see you..."
   },
   {
    "id": "s1_78_586",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ。　ちょっと！",
-   "en": ""
+   "en": "Hey, wait!"
   },
   {
    "id": "s1_78_5c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂……",
-   "en": ""
+   "en": "Katsura..."
   },
   {
    "id": "s1_78_5e6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤？",
-   "en": ""
+   "en": "Itou?"
   },
   {
    "id": "s1_78_60c",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What do you want?"
   },
   {
    "id": "s1_78_630",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何だよとは何よ",
-   "en": ""
+   "en": "What do you mean, \"What do you want?\""
   },
   {
    "id": "s1_78_666",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー、悪かった。　何かご用ですか、加藤サン",
-   "en": ""
+   "en": "Oh, excuse me. Is there something[n]I can do for you, Katou-san?"
   },
   {
    "id": "s1_78_6d2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何つんけんしてんの",
-   "en": ""
+   "en": "What's with the attitude?"
   },
   {
    "id": "s1_78_710",
    "speaker": "誠",
    "box": "sub",
    "jp": "別に……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s1_78_738",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤って、桂と知り合いなんだっけ",
-   "en": ""
+   "en": "Hey, Itou, you know Katsura, right?"
   },
   {
    "id": "s1_78_792",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_78_7b2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ふーん",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s1_78_7d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂と同じクラスなのか？",
-   "en": ""
+   "en": "You're in the same class as Katsura?"
   },
   {
    "id": "s1_78_81c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうだけど",
-   "en": ""
+   "en": "Yeah, why?"
   },
   {
    "id": "s1_78_84a",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_78_86e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ん？　桂に何か言われた？",
-   "en": ""
+   "en": "Hm? Did Katsura say something to you?"
   },
   {
    "id": "s1_78_8b8",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　何で",
-   "en": ""
+   "en": "Huh? Why?"
   },
   {
    "id": "s1_78_8e4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "落ち込んだ顔してる",
-   "en": ""
+   "en": "You look kinda down."
   },
   {
    "id": "s1_78_922",
    "speaker": "誠",
    "box": "sub",
    "jp": "してねーよ",
-   "en": ""
+   "en": "No, I don't."
   },
   {
    "id": "s1_78_94e",
@@ -294,84 +294,84 @@
    "box": "sub",
    "jp": "何か言われたんなら、アタシがシメとこうか？[next]同じ中学出身のよしみで安くしといてやろう",
    "whole": "何か言われたんなら、アタシがシメとこうか？　同じ中学出身のよしみで安くしといてやろう",
-   "en": ""
+   "en": "If she said something to you, want me to rough her up?[next]I'll give you a discount since we[n]went to the same middle school."
   },
   {
    "id": "s1_78_a22",
    "speaker": "誠",
    "box": "sub",
    "jp": "いらねーよ",
-   "en": ""
+   "en": "No thanks."
   },
   {
    "id": "s1_78_a4e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "You sure?"
   },
   {
    "id": "s1_78_a74",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤",
-   "en": ""
+   "en": "Katou."
   },
   {
    "id": "s1_78_a94",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何よ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_78_ab6",
    "speaker": "誠",
    "box": "sub",
    "jp": "お前、今もバスケ続けてんだろ？",
-   "en": ""
+   "en": "You still play basketball, right?"
   },
   {
    "id": "s1_78_b0a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ……う、うん。　バスケ部だけど。　どうして？",
-   "en": ""
+   "en": "Huh...? Y-yeah, I'm on the team. Why?"
   },
   {
    "id": "s1_78_b84",
    "speaker": "誠",
    "box": "sub",
    "jp": "バスケ部、もうランニング始めてるぞ",
-   "en": ""
+   "en": "The basketball team's already running laps."
   },
   {
    "id": "s1_78_be0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うわぁっ！　ヤバっ",
-   "en": ""
+   "en": "Whoa! Oh, crap!"
   },
   {
    "id": "s1_78_c1e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほれ。　さっさと行け",
-   "en": ""
+   "en": "Well, go on. Get moving."
   },
   {
    "id": "s1_78_c5e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ああ。　じゃあね！",
-   "en": ""
+   "en": "Yeah. See ya!"
   },
   {
    "id": "s1_78_c9c",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう",
-   "en": ""
+   "en": "See ya."
   }
  ]
 }

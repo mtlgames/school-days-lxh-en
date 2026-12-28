@@ -5,20 +5,20 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "アレ……ねえ……",
-   "en": ""
+   "en": "\"That,\" huh...?"
   },
   {
    "id": "s1_125_225.0",
    "box": "choice",
    "jp": "世界とキスしたことかな",
-   "en": "",
+   "en": "Maybe she means when[n]Sekai and I kissed.",
    "dup": "s1_125_225"
   },
   {
    "id": "s1_125_225.1",
    "box": "choice",
    "jp": "昨日のデートのことかな",
-   "en": "",
+   "en": "Maybe she means[n]yesterday's date.",
    "dup": "s1_125_225"
   }
  ]

@@ -5,28 +5,28 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "私……いいんだよね？",
-   "en": ""
+   "en": "It's... okay, right?"
   },
   {
    "id": "s2_652_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_652_72",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤の……彼女になっても……",
-   "en": ""
+   "en": "For me to be... your girlfriend, Itou..."
   },
   {
    "id": "s2_652_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "当たり前だ",
-   "en": ""
+   "en": "Of course it is."
   },
   {
    "id": "s2_652_f0",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "私、あんまりずっと片思いだったから……怖くて[next]……ホントは、伊藤は西園寺さんや桂のことがまだ好きで[n]私のことからかってるんじゃないかって……",
    "whole": "私、あんまりずっと片思いだったから……怖くて……ホントは、伊藤は西園寺さんや桂のことがまだ好きで、私のことからかってるんじゃないかって……",
-   "en": ""
+   "en": "I liked you for so long without you liking me back... I'm scared.[next]...What if you still like Saionji-san or[n]Katsura, Itou, and you're just teasing me...?"
   },
   {
    "id": "s2_652_231",
    "speaker": "誠",
    "box": "sub",
    "jp": "大丈夫……そんなことあるわけない……[n]俺は、もう加藤のことしか見てないよ",
-   "en": ""
+   "en": "It's okay... There's no way I'd do that...[n]I've only got eyes for you now, Katou."
   },
   {
    "id": "s2_652_2d6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "本当……？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "s2_652_304",
@@ -56,77 +56,77 @@
    "box": "sub",
    "jp": "ああ……判ったんだ[next]ずっと側にいて[n]俺のことを判っていてくれた人がいたことを……",
    "whole": "ああ……判ったんだ。　ずっと側にいて、俺のことを判っていてくれた人がいたことを……",
-   "en": ""
+   "en": "Yeah... I finally realized...[next]there was someone who'd been by my[n]side all along and really understood me..."
   },
   {
    "id": "s2_652_3cf",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん……ずっと伊藤のこと好きだった",
-   "en": ""
+   "en": "Yeah... I've always liked you, Itou."
   },
   {
    "id": "s2_652_42d",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、加藤といると落ち着いちゃって……[next]あんまり側にいるのが自然だから……[n]恋愛っぽいこと考えてなかった……ごめんな",
-   "en": ""
+   "en": "I feel so at ease around you, Katou...[next]Having you around felt so natural... I[n]never thought of you that way... I'm sorry."
   },
   {
    "id": "s2_652_536",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ううん。　今はもう……私を見てくれてるから",
-   "en": ""
+   "en": "It's okay. You're looking at me now..."
   },
   {
    "id": "s2_652_5a4",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤のこと……これからずっと見てるから……[n]加藤だけを……見てるから",
-   "en": ""
+   "en": "From now on, Katou... I'll always have[n]eyes for you... Just you, Katou..."
   },
   {
    "id": "s2_652_641",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤……私のこと、名前で呼んで",
-   "en": ""
+   "en": "Itou... Call me by my first name."
   },
   {
    "id": "s2_652_697",
    "speaker": "誠",
    "box": "sub",
    "jp": "乙女……？",
-   "en": ""
+   "en": "Otome...?"
   },
   {
    "id": "s2_652_6c3",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん。　そう呼んで、誠……",
-   "en": ""
+   "en": "Yeah. Call me that, Makoto..."
   },
   {
    "id": "s2_652_711",
    "speaker": "乙女",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s2_652_737",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_652_757",
    "speaker": "乙女",
    "box": "sub",
    "jp": "大好き……",
-   "en": ""
+   "en": "I love you..."
   }
  ]
 }

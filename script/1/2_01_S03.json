@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……しかし",
-   "en": ""
+   "en": "...Still..."
   },
   {
    "id": "s1_138_3c",
    "speaker": "誠",
    "box": "sub",
    "jp": "これはこれで……[n]桂に見られたら、有らぬ誤解を受けそうだ",
-   "en": ""
+   "en": "This could be a problem, too... If Katsura[n]saw us, she'd get the wrong idea."
   },
   {
    "id": "s1_138_c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は、桂と付き合ってるっていうのに……",
-   "en": ""
+   "en": "I'm going out with Katsura..."
   },
   {
    "id": "s1_138_125",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_138_139",
    "speaker": "誠",
    "box": "sub",
    "jp": "なのに……",
-   "en": ""
+   "en": "And yet..."
   }
  ]
 }

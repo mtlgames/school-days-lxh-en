@@ -5,133 +5,133 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだ",
-   "en": ""
+   "en": "No way."
   },
   {
    "id": "s1_401_34",
    "speaker": "心",
    "box": "sub",
    "jp": "えーっ！　ケチ！",
-   "en": ""
+   "en": "What?! Meanie!"
   },
   {
    "id": "s1_401_6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ケチって言われてもな……[next]あのな、これからお姉ちゃんと[n]俺は二人で話したいから、遠慮してくれ",
-   "en": ""
+   "en": "Come on, I'm not being mean...[next]Look, your sister and I want to talk alone[n]for a while, so give us some privacy, okay?"
   },
   {
    "id": "s1_401_149",
    "speaker": "心",
    "box": "sub",
    "jp": "二人で？",
-   "en": ""
+   "en": "Alone?"
   },
   {
    "id": "s1_401_171",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　だよな、言葉",
-   "en": ""
+   "en": "Yeah. Right, Kotonoha?"
   },
   {
    "id": "s1_401_1b1",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……うん",
-   "en": ""
+   "en": "Huh...? Yeah."
   },
   {
    "id": "s1_401_1e3",
    "speaker": "心",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_401_1f5",
    "speaker": "誠",
    "box": "sub",
    "jp": "と、いうことだからさ。　下へ……",
-   "en": ""
+   "en": "So, there you go. Back downstairs..."
   },
   {
    "id": "s1_401_24d",
    "speaker": "心",
    "box": "sub",
    "jp": "えっちなことするんだ",
-   "en": ""
+   "en": "You're gonna do naughty stuff."
   },
   {
    "id": "s1_401_28d",
    "speaker": "誠",
    "box": "sub",
    "jp": "え！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_401_2b1",
    "speaker": "心",
    "box": "sub",
    "jp": "お父さんに、言いつけてくる",
-   "en": ""
+   "en": "I'm telling Dad."
   },
   {
    "id": "s1_401_2fd",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょ、ちょっと待て！",
-   "en": ""
+   "en": "W-wait a second!"
   },
   {
    "id": "s1_401_33d",
    "speaker": "心",
    "box": "sub",
    "jp": "知らないっ",
-   "en": ""
+   "en": "Too bad!"
   },
   {
    "id": "s1_401_369",
    "speaker": "誠",
    "box": "sub",
    "jp": "待てって！　えっちなことはしないっ！",
-   "en": ""
+   "en": "Wait, I said! We're not gonna do anything naughty!"
   },
   {
    "id": "s1_401_3c9",
    "speaker": "心",
    "box": "sub",
    "jp": "するよ。　さっきも、ちゅーってしようとしてた",
-   "en": ""
+   "en": "You are too! You were just about to give her a kiss!"
   },
   {
    "id": "s1_401_439",
    "speaker": "誠",
    "box": "sub",
    "jp": "し、してないっ！",
-   "en": ""
+   "en": "I-I was not!"
   },
   {
    "id": "s1_401_471",
    "speaker": "心",
    "box": "sub",
    "jp": "扉こーっそり開けて、隙間から見てたもん",
-   "en": ""
+   "en": "I opened the door real quiet and peeked through the crack."
   },
   {
    "id": "s1_401_4d5",
    "speaker": "誠",
    "box": "log",
    "jp": "げ",
-   "en": ""
+   "en": "Ack."
   },
   {
    "id": "s1_401_4e5",
    "speaker": "心",
    "box": "log",
    "jp": "ふん",
-   "en": ""
+   "en": "Hmph."
   },
   {
    "id": "s1_401_4f7",
@@ -139,70 +139,70 @@
    "box": "sub",
    "jp": "あ、あのな[next]俺、ものすごーく、心ちゃんと遊びたくなってきた[next]なっ、言葉",
    "whole": "あ、あのな。　俺、ものすごーく、心ちゃんと遊びたくなってきた。　なっ、言葉",
-   "en": ""
+   "en": "H-hey, you know what?[next]All of a sudden, I really, really[n]wanna play with you, Kokoro-chan.[next]Right, Kotonoha?"
   },
   {
    "id": "s1_401_5c3",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_401_5d7",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいだろ。　ちょっとぐらい",
-   "en": ""
+   "en": "Come on. Just for a little while?"
   },
   {
    "id": "s1_401_623",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが……いいなら",
-   "en": ""
+   "en": "If it's okay with you... Makoto-kun."
   },
   {
    "id": "s1_401_665",
    "speaker": "誠",
    "box": "sub",
    "jp": "ということだ。　一緒に、遊ぼ？　心ちゃん",
-   "en": ""
+   "en": "There you have it. Wanna play, Kokoro-chan?"
   },
   {
    "id": "s1_401_6cd",
    "speaker": "心",
    "box": "sub",
    "jp": "判ればいいんだけど。　よろしくね、おにぃちゃん",
-   "en": ""
+   "en": "Well, as long as you get it. Let's play, Big Bro!"
   },
   {
    "id": "s1_401_741",
    "speaker": "誠",
    "box": "sub",
    "jp": "おにぃ……？",
-   "en": ""
+   "en": "Big...?"
   },
   {
    "id": "s1_401_771",
    "speaker": "心",
    "box": "sub",
    "jp": "もしかしたら[next]本当にお義兄ちゃんになるかもしれないしね",
-   "en": ""
+   "en": "Who knows?[next]You might really be my brother-in-law someday!"
   },
   {
    "id": "s1_401_771_log",
    "speaker": "心",
    "box": "log",
    "jp": "もしかしたら、本当にお義兄ちゃんになるかもしれないしね。　えへへ",
-   "en": ""
+   "en": "Who knows? You might really be my brother-in-law someday! Hehe."
   },
   {
    "id": "s1_401_811",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   }
  ]
 }

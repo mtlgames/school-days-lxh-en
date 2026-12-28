@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "って、学校の外に出るのかよ",
-   "en": ""
+   "en": "Wait, we're leaving school?"
   },
   {
    "id": "s2_713_5c",
@@ -13,21 +13,21 @@
    "box": "sub",
    "jp": "しーっ。　コンビニ行くふりしてたら[n]誰も不審に思わないから",
    "whole": "しーっ。　コンビニ行くふりしてたら、誰も不審に思わないから",
-   "en": ""
+   "en": "Shh. If we act like we're going to the[n]convenience store, no one'll think twice about it."
   },
   {
    "id": "s2_713_e9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ってことは、コンビニより遠いところな訳な",
-   "en": ""
+   "en": "So we're going farther than the convenience store, huh?"
   },
   {
    "id": "s2_713_151",
    "speaker": "世界",
    "box": "sub",
    "jp": "ついてきて",
-   "en": ""
+   "en": "Follow me."
   }
  ]
 }

@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_194_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_194_5e",
@@ -20,63 +20,63 @@
    "box": "sub",
    "jp": "今日のお昼、どうしましょうか[next]今日も、風強くて寒いから[n]飲み物暖かいの買ってきます？",
    "whole": "今日のお昼、どうしましょうか。　今日も、風強くて寒いから飲み物暖かいの買ってきます？",
-   "en": ""
+   "en": "What shall we do for lunch today?[next]It's cold and windy again today. Shall[n]I go buy us something hot to drink?"
   },
   {
    "id": "s1_194_131",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日は……",
-   "en": ""
+   "en": "Today..."
   },
   {
    "id": "s1_194_15d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_194_17f",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日は、悪いけど",
-   "en": ""
+   "en": "Sorry, but today..."
   },
   {
    "id": "s1_194_1b7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_194_1d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと……捜し物があって",
-   "en": ""
+   "en": "There's something... I need to look for."
   },
   {
    "id": "s1_194_225",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_194_25b",
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_194_27f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ",
-   "en": ""
+   "en": "It's all right."
   }
  ]
 }

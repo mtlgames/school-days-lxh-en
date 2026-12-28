@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おい。　待てったら",
-   "en": ""
+   "en": "Hey! I said wait up!"
   },
   {
    "id": "s1_340_4c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_340_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "何怒ってんだよ",
-   "en": ""
+   "en": "What are you so mad about?"
   },
   {
    "id": "s1_340_94",
    "speaker": "世界",
    "box": "sub",
    "jp": "怒ってない",
-   "en": ""
+   "en": "I'm not mad."
   },
   {
    "id": "s1_340_c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "怒ってるだろ",
-   "en": ""
+   "en": "Yes, you are."
   },
   {
    "id": "s1_340_f2",
@@ -41,21 +41,21 @@
    "box": "sub",
    "jp": "もし怒ってるとしたら、自分にだから[next]誠は関係ない",
    "whole": "もし怒ってるとしたら、自分にだから。　誠は関係ない",
-   "en": ""
+   "en": "If I'm mad at anyone, it's myself.[next]It's got nothing to do with you, Makoto."
   },
   {
    "id": "s1_340_180",
    "speaker": "誠",
    "box": "sub",
    "jp": "関係ないことないだろ",
-   "en": ""
+   "en": "Of course it's got something to do with me."
   },
   {
    "id": "s1_340_1c0",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_340_1d4",
@@ -63,56 +63,56 @@
    "box": "sub",
    "jp": "昼休みのことで怒ってんだろ[next]言い出せなかったのは悪かったって[n]明日はちゃんと言うから",
    "whole": "昼休みのことで怒ってんだろ。　言い出せなかったのは悪かったって。　明日はちゃんと言うから",
-   "en": ""
+   "en": "You're mad about what happened at lunch, right?[next]I said I'm sorry I couldn't bring it[n]up. I'll tell her tomorrow, I promise."
   },
   {
    "id": "s1_340_2a9",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理だよ",
-   "en": ""
+   "en": "You can't."
   },
   {
    "id": "s1_340_2d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "言う",
-   "en": ""
+   "en": "I will."
   },
   {
    "id": "s1_340_2f3",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理",
-   "en": ""
+   "en": "You can't."
   },
   {
    "id": "s1_340_315",
    "speaker": "誠",
    "box": "sub",
    "jp": "言うって",
-   "en": ""
+   "en": "I said I will."
   },
   {
    "id": "s1_340_33d",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理だよ。　だって",
-   "en": ""
+   "en": "You can't. Because..."
   },
   {
    "id": "s1_340_37b",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、まだ桂さんのこと好きだから",
-   "en": ""
+   "en": "You still like Katsura-san, Makoto."
   },
   {
    "id": "s1_340_3d5",
    "speaker": "誠",
    "box": "log",
    "jp": "なっ",
-   "en": ""
+   "en": "Wha—"
   },
   {
    "id": "s1_340_3e7",
@@ -120,14 +120,14 @@
    "box": "sub",
    "jp": "なのに、諦められない自分に腹を立てただけなんです[next]だから、全然誠のせいじゃありません[next]ごめんなさい[next]じゃ",
    "whole": "なのに、諦められない自分に腹を立てただけなんです。　だから、全然誠のせいじゃありません。　ごめんなさい。　じゃ",
-   "en": ""
+   "en": "I'm simply upset with myself for knowing[n]that and still being unable to give up on you.[next]So you're in no way to blame, Makoto.[next]I'm sorry.[next]Bye."
   },
   {
    "id": "s1_340_50d",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

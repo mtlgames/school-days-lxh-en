@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかも",
-   "en": ""
+   "en": "Maybe I do."
   },
   {
    "id": "s2_149_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だろ？　それで、ちょっと相談なワケだ",
-   "en": ""
+   "en": "Right? So, there's something I wanna run by you."
   },
   {
    "id": "s2_149_9a",
    "speaker": "誠",
    "box": "sub",
    "jp": "相談？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s2_149_be",
@@ -27,7 +27,7 @@
    "box": "sub",
    "jp": "ああ。[n]ここに、榊野ヒルズにあるプールのチケットがある",
    "whole": "ああ。　ここに、榊野ヒルズにあるプールのチケットがある",
-   "en": ""
+   "en": "Well, I've got tickets right here to the pool at Sakakino Hills."
   },
   {
    "id": "s2_149_143",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "アクアスクエアだっけ？[n]色んなプールがあって人気あるらしいな",
    "whole": "アクアスクエアだっけ？　色んなプールがあって人気あるらしいな",
-   "en": ""
+   "en": "Aqua Square, right? I hear it's pretty[n]popular. They've got all kinds of pools."
   },
   {
    "id": "s2_149_1d2",
    "speaker": "泰介",
    "box": "sub",
    "jp": "しかも、なんと……４枚！",
-   "en": ""
+   "en": "And get this... I've got four of 'em!"
   }
  ]
 }

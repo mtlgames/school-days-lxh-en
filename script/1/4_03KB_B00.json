@@ -5,14 +5,14 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠ー",
-   "en": ""
+   "en": "Makoto!"
   },
   {
    "id": "s1_567_32",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_567_56",
@@ -20,70 +20,70 @@
    "box": "sub",
    "jp": "メニューの紙、やっぱ青がいいんだと[next]取ってきてくれないか？",
    "whole": "メニューの紙、やっぱ青がいいんだと。　取ってきてくれないか？",
-   "en": ""
+   "en": "They want blue paper for the menus after all.[next]Can you go get some?"
   },
   {
    "id": "s1_567_f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー……わかった",
-   "en": ""
+   "en": "Oh... all right."
   },
   {
    "id": "s1_567_130",
    "speaker": "光",
    "box": "sub",
    "jp": "ほら。　世界。　ダーリン見てないで、ここ縫う！",
-   "en": ""
+   "en": "Come on, Sekai. Quit staring at your darling and sew this part!"
   },
   {
    "id": "s1_567_1a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "み、見てないってば！　何よ、ダーリンってー！",
-   "en": ""
+   "en": "I-I wasn't staring! And what's this about my darling?!"
   },
   {
    "id": "s1_567_216",
    "speaker": "七海",
    "box": "sub",
    "jp": "どうかしたの？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_567_24c",
    "speaker": "光",
    "box": "sub",
    "jp": "世界ってばさあ",
-   "en": ""
+   "en": "Well, Sekai here—"
   },
   {
    "id": "s1_567_280",
    "speaker": "世界",
    "box": "sub",
    "jp": "ばか！",
-   "en": ""
+   "en": "Idiot!"
   },
   {
    "id": "s1_567_2a6",
    "speaker": "光",
    "box": "sub",
    "jp": "何よー",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_567_2ca",
    "speaker": "七海",
    "box": "sub",
    "jp": "おっ。　出来てるねえ",
-   "en": ""
+   "en": "Oh, look at that! It's coming along."
   },
   {
    "id": "s1_567_30c",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー。　まだスカートだけ",
-   "en": ""
+   "en": "Mm. Just the skirt so far."
   },
   {
    "id": "s1_567_356",
@@ -91,28 +91,28 @@
    "box": "sub",
    "jp": "って言っても、ブラウスはもうあるし[n]殆ど完成じゃない？",
    "whole": "って言っても、ブラウスはもうあるし、殆ど完成じゃない？",
-   "en": ""
+   "en": "Yeah, but you've already got the[n]blouse, so you're almost done, right?"
   },
   {
    "id": "s1_567_3db",
    "speaker": "世界",
    "box": "sub",
    "jp": "明日までには、何とか……かなあ",
-   "en": ""
+   "en": "I think I can get it done by tomorrow... somehow."
   },
   {
    "id": "s1_567_431",
    "speaker": "光",
    "box": "sub",
    "jp": "明日、間に合わなかった人は自由行動禁止",
-   "en": ""
+   "en": "Anyone who isn't done by tomorrow gets no free time."
   },
   {
    "id": "s1_567_495",
    "speaker": "七海",
    "box": "sub",
    "jp": "えー！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_567_4bf",
@@ -120,28 +120,28 @@
    "box": "sub",
    "jp": "七海も、もし出来てなくて[n]明日彼氏といちゃついてたら死なすから",
    "whole": "七海も、もし出来てなくて、明日彼氏といちゃついてたら死なすから",
-   "en": ""
+   "en": "That goes for you, too, Nanami. If you're off making out[n]with your boyfriend before you're done tomorrow, I'll kill you."
   },
   {
    "id": "s1_567_552",
    "speaker": "七海",
    "box": "sub",
    "jp": "あ、あたしは、女バスのほうの手伝いあるしー",
-   "en": ""
+   "en": "B-But I've gotta help out the girls' basketball team..."
   },
   {
    "id": "s1_567_5c0",
    "speaker": "光",
    "box": "sub",
    "jp": "甘い。　女バスは午後からだから、午前の当番[n]終わってからでも間に合うの、知ってるんだから",
-   "en": ""
+   "en": "Nice try. I know basketball starts in the[n]afternoon. You'll make it after your morning shift."
   },
   {
    "id": "s1_567_685",
    "speaker": "七海",
    "box": "sub",
    "jp": "ひぃぃ……",
-   "en": ""
+   "en": "Eek..."
   },
   {
    "id": "s1_567_6b3",
@@ -149,77 +149,77 @@
    "box": "sub",
    "jp": "世界もだからね[next]間に合わなかったら、ダーリンといちゃつくの禁止",
    "whole": "世界もだからね。　間に合わなかったら、ダーリンといちゃつくの禁止",
-   "en": ""
+   "en": "You too, Sekai.[next]If you're not done in time, no making out with your darling."
   },
   {
    "id": "s1_567_75b",
    "speaker": "世界",
    "box": "sub",
    "jp": "だから、ダーリンじゃないって",
-   "en": ""
+   "en": "I told you, he's not my darling."
   },
   {
    "id": "s1_567_7ad",
    "speaker": "光",
    "box": "sub",
    "jp": "どうだか！",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_567_7d9",
    "speaker": "刹那",
    "box": "sub",
    "jp": "澤永。　やっぱり、長机は倉庫にある",
-   "en": ""
+   "en": "Sawanaga. The long tables are in the storeroom after all."
   },
   {
    "id": "s1_567_837",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えー？　さっき行ったときは無かったぞ？",
-   "en": ""
+   "en": "Huh? They weren't there when I checked earlier."
   },
   {
    "id": "s1_567_89d",
    "speaker": "刹那",
    "box": "sub",
    "jp": "探し方が悪いんじゃない。　左奥にあった",
-   "en": ""
+   "en": "Maybe you didn't look hard enough.[n]They were in the back on the left."
   },
   {
    "id": "s1_567_903",
    "speaker": "泰介",
    "box": "sub",
    "jp": "見つけたんなら、取ってきてくれてもいいのによう",
-   "en": ""
+   "en": "If you found them, you could've brought them back for me."
   },
   {
    "id": "s1_567_979",
    "speaker": "七海",
    "box": "sub",
    "jp": "女の子に重い物持たせない。　ほら、行きな",
-   "en": ""
+   "en": "Don't make a girl carry heavy stuff. Go on, get going."
   },
   {
    "id": "s1_567_9e3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "でもよう",
-   "en": ""
+   "en": "But come on..."
   },
   {
    "id": "s1_567_a0d",
    "speaker": "七海",
    "box": "sub",
    "jp": "いいから、走る！　ほら！",
-   "en": ""
+   "en": "Just get moving! Run!"
   },
   {
    "id": "s1_567_a57",
    "speaker": "泰介",
    "box": "sub",
    "jp": "わ、わかったよ！",
-   "en": ""
+   "en": "O-Okay!"
   }
  ]
 }

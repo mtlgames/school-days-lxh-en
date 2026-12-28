@@ -5,63 +5,63 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……言えなかったね",
-   "en": ""
+   "en": "...We couldn't tell her, huh?"
   },
   {
    "id": "s1_346_4e",
    "speaker": "誠",
    "box": "log",
    "jp": "ん……",
-   "en": ""
+   "en": "Mm..."
   },
   {
    "id": "s1_346_62",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、言おうと思ったんだけど……[next]桂さんの顔見てたら、何も言えなくなっちゃった",
-   "en": ""
+   "en": "I was going to tell her, but...[next]when I saw the look on Katsura-san's[n]face, I couldn't say a word."
   },
   {
    "id": "s1_346_124",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺だって",
-   "en": ""
+   "en": "Me neither."
   },
   {
    "id": "s1_346_14c",
    "speaker": "世界",
    "box": "sub",
    "jp": "言えないよね",
-   "en": ""
+   "en": "How could we tell her?"
   },
   {
    "id": "s1_346_17e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_346_19e",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、誠のこと好きなんだもん……",
-   "en": ""
+   "en": "Katsura-san's in love with you, Makoto..."
   },
   {
    "id": "s1_346_1fc",
    "speaker": "誠",
    "box": "sub",
    "jp": "だけど、俺はっ",
-   "en": ""
+   "en": "But I—"
   },
   {
    "id": "s1_346_230",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s1_346_252",
@@ -84,42 +84,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "こんなに、誠のこと好きなのに……[next]どうして、こんなに辛いのかな……",
-   "en": ""
+   "en": "I love you so much, Makoto...[next]So why does it hurt so much...?"
   },
   {
    "id": "s1_346_326",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_346_338",
    "speaker": "世界",
    "box": "sub",
    "jp": "すごい罪悪感……あるよ",
-   "en": ""
+   "en": "I feel so... guilty."
   },
   {
    "id": "s1_346_37e",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_346_3a6",
    "speaker": "世界",
    "box": "sub",
    "jp": "言えないからかな……",
-   "en": ""
+   "en": "Maybe it's because we can't tell her..."
   },
   {
    "id": "s1_346_3e8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

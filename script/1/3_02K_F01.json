@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "じっとして",
-   "en": ""
+   "en": "Hold still."
   },
   {
    "id": "s1_217_3c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "O-okay."
   },
   {
    "id": "s1_217_66",
@@ -35,62 +35,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉って……",
-   "en": ""
+   "en": "Kotonoha, you..."
   },
   {
    "id": "s1_217_da",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes...?"
   },
   {
    "id": "s1_217_104",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_217_116",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの。　誠くん？",
-   "en": ""
+   "en": "U-um, Makoto-kun?"
   },
   {
    "id": "s1_217_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_217_178",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私が、何か……",
-   "en": ""
+   "en": "Is there something... about me?"
   },
   {
    "id": "s1_217_1ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　言葉って……",
-   "en": ""
+   "en": "Yeah. Kotonoha, you..."
   },
   {
    "id": "s1_217_26c.0",
    "box": "choice",
    "jp": "良い匂いがする",
-   "en": "",
+   "en": "You smell nice.",
    "dup": "s1_217_26c"
   },
   {
    "id": "s1_217_26c.1",
    "box": "choice",
    "jp": "柔らかいね",
-   "en": "",
+   "en": "You're so soft.",
    "dup": "s1_217_26c"
   }
  ]

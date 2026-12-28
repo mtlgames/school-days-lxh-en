@@ -21,77 +21,77 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "昨日、電話したんですけどお話中で、[n]かけなおそうと思ったら寝ちゃいましたよ",
-   "en": ""
+   "en": "I called you yesterday, but your line was[n]busy. I fell asleep before I could call back."
   },
   {
    "id": "s1_815_121",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……ごめん",
-   "en": ""
+   "en": "Oh... Sorry."
   },
   {
    "id": "s1_815_151",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ。　朝会えるし、急がなくていいかと思って",
-   "en": ""
+   "en": "It's all right. I knew I'd see you in the[n]morning, so I figured there was no rush."
   },
   {
    "id": "s1_815_1c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_815_1e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それでなんですけど",
-   "en": ""
+   "en": "So, I was wondering..."
   },
   {
    "id": "s1_815_225",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_815_245",
    "speaker": "言葉",
    "box": "sub",
    "jp": "明日、学祭じゃないですか",
-   "en": ""
+   "en": "The festival's tomorrow, right?"
   },
   {
    "id": "s1_815_28f",
    "speaker": "誠",
    "box": "sub",
    "jp": "だな。　今日は、設営日だし",
-   "en": ""
+   "en": "Yeah. Today's setup day."
   },
   {
    "id": "s1_815_2db",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ですよね。　うちのクラスも、大わらわです",
-   "en": ""
+   "en": "Right. Everyone in my class is running around like crazy, too."
   },
   {
    "id": "s1_815_345",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちも。　どうしてこう、直前にならないと[n]みんなやらないんだろうな",
-   "en": ""
+   "en": "Mine too. Why does everyone always[n]wait till the last minute to do anything?"
   },
   {
    "id": "s1_815_3de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントですよね",
-   "en": ""
+   "en": "I know what you mean."
   },
   {
    "id": "s1_815_414",
@@ -99,90 +99,90 @@
    "box": "sub",
    "jp": "俺も、明日は厨房で、ケーキ切ったり[n]紅茶淹れたり大忙しだよ",
    "whole": "俺も、明日は厨房で、ケーキ切ったり、紅茶淹れたり大忙しだよ",
-   "en": ""
+   "en": "I'll be busy in the kitchen tomorrow,[n]too, cutting cake and making tea."
   },
   {
    "id": "s1_815_49f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……忙しいですか",
-   "en": ""
+   "en": "Oh... You'll be busy?"
   },
   {
    "id": "s1_815_4dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉だって、実行委員だから、忙しいだろ？",
-   "en": ""
+   "en": "You're on the festival committee,[n]Kotonoha. You'll be busy too, right?"
   },
   {
    "id": "s1_815_545",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですけど",
-   "en": ""
+   "en": "Well, yes, but..."
   },
   {
    "id": "s1_815_57f",
    "speaker": "誠",
    "box": "sub",
    "jp": "何かある？",
-   "en": ""
+   "en": "What's up?"
   },
   {
    "id": "s1_815_5ab",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……あのですね",
-   "en": ""
+   "en": "Oh... Well, um..."
   },
   {
    "id": "s1_815_5e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_815_605",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一緒に回りませんか？",
-   "en": ""
+   "en": "Would you like to look around together?"
   },
   {
    "id": "s1_815_647",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　学祭？",
-   "en": ""
+   "en": "Huh? At the festival?"
   },
   {
    "id": "s1_815_677",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ",
-   "en": ""
+   "en": "Yes!"
   },
   {
    "id": "s1_815_69d",
    "speaker": "誠",
    "box": "sub",
    "jp": "学祭をねえ……",
-   "en": ""
+   "en": "The festival, huh..."
   },
   {
    "id": "s1_815_11dc.0",
    "box": "choice",
    "jp": "いいよ",
-   "en": "",
+   "en": "Sure.",
    "dup": "s1_815_11dc"
   },
   {
    "id": "s1_815_11dc.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "I can't.",
    "dup": "s1_815_11dc"
   }
  ]

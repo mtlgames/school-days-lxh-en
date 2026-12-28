@@ -5,133 +5,133 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "客として来たぜ",
-   "en": ""
+   "en": "I'm here as a customer."
   },
   {
    "id": "s1_844_44",
    "speaker": "七海",
    "box": "sub",
    "jp": "そりゃ、いいけど",
-   "en": ""
+   "en": "Well, that's fine, but..."
   },
   {
    "id": "s1_844_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "空いてる？",
-   "en": ""
+   "en": "Got any seats open?"
   },
   {
    "id": "s1_844_aa",
    "speaker": "七海",
    "box": "sub",
    "jp": "ああ。　そっちのカウンターにでも座ってよ",
-   "en": ""
+   "en": "Yeah. Grab a seat over at the counter."
   },
   {
    "id": "s1_844_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、二人掛けしたいんだけど",
-   "en": ""
+   "en": "Actually, I'd like a table for two."
   },
   {
    "id": "s1_844_164",
    "speaker": "七海",
    "box": "sub",
    "jp": "二人ぃ？",
-   "en": ""
+   "en": "Two?"
   },
   {
    "id": "s1_844_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_844_1ae",
    "speaker": "七海",
    "box": "sub",
    "jp": "桂？",
-   "en": ""
+   "en": "Katsura?"
   },
   {
    "id": "s1_844_1d0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ど、どうも",
-   "en": ""
+   "en": "H-hi."
   },
   {
    "id": "s1_844_1fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "甘露寺、知り合いか",
-   "en": ""
+   "en": "You know her, Kanroji?"
   },
   {
    "id": "s1_844_23a",
    "speaker": "七海",
    "box": "sub",
    "jp": "…同じ中学だしね",
-   "en": ""
+   "en": "...We went to the same middle school."
   },
   {
    "id": "s1_844_274",
    "speaker": "誠",
    "box": "sub",
    "jp": "それより、案内してくれよ……[n]あ、向こう空いたみたいだ。　向こうでいいか？",
-   "en": ""
+   "en": "Anyway, can you seat us...? Oh, looks like[n]that table just opened up. Can we sit there?"
   },
   {
    "id": "s1_844_31d",
    "speaker": "七海",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_844_343",
    "speaker": "七海",
    "box": "sub",
    "jp": "刹那！",
-   "en": ""
+   "en": "Setsuna!"
   },
   {
    "id": "s1_844_369",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_844_39b",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤が来たんだけどさ",
-   "en": ""
+   "en": "Itou's here."
   },
   {
    "id": "s1_844_3dd",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は、もう休憩じゃなかった？",
-   "en": ""
+   "en": "Isn't Itou on break already?"
   },
   {
    "id": "s1_844_433",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうなんだけど……アレ",
-   "en": ""
+   "en": "Yeah, but... look."
   },
   {
    "id": "s1_844_479",
    "speaker": "刹那",
    "box": "sub",
    "jp": "誰？",
-   "en": ""
+   "en": "Who's that?"
   },
   {
    "id": "s1_844_49b",
@@ -139,84 +139,84 @@
    "box": "sub",
    "jp": "私と同じ中学出身の子。　桂って言って[next]オドオドしてる癖に男ウケだけいいからさ[n]女子からハブられてた子なんだけど",
    "whole": "私と同じ中学出身の子。　桂って言って、オドオドしてる癖に男ウケだけいいからさ、女子からハブられてた子なんだけど",
-   "en": ""
+   "en": "We went to the same middle school. Her name's Katsura.[next]She's all timid, but somehow the guys[n]love her, so the girls always left her out."
   },
   {
    "id": "s1_844_5a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "それで、今度は伊藤が標的？",
-   "en": ""
+   "en": "So now she's got her sights on Itou?"
   },
   {
    "id": "s1_844_5f0",
    "speaker": "七海",
    "box": "sub",
    "jp": "…みたいね。　世界は？",
-   "en": ""
+   "en": "...Looks that way. Where's Sekai?"
   },
   {
    "id": "s1_844_636",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そろそろ買い出しから戻ると思うけど",
-   "en": ""
+   "en": "She should be back from shopping any minute."
   },
   {
    "id": "s1_844_694",
    "speaker": "七海",
    "box": "sub",
    "jp": "世界、知らないよね。　桂と伊藤のこと",
-   "en": ""
+   "en": "Sekai doesn't know about Katsura and Itou, does she?"
   },
   {
    "id": "s1_844_6f6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "多分",
-   "en": ""
+   "en": "Probably not."
   },
   {
    "id": "s1_844_718",
    "speaker": "七海",
    "box": "sub",
    "jp": "どうする？",
-   "en": ""
+   "en": "What do we do?"
   },
   {
    "id": "s1_844_746",
    "speaker": "刹那",
    "box": "sub",
    "jp": "引き離そう",
-   "en": ""
+   "en": "Let's split them up."
   },
   {
    "id": "s1_844_774",
    "speaker": "七海",
    "box": "sub",
    "jp": "どうやって？",
-   "en": ""
+   "en": "How?"
   },
   {
    "id": "s1_844_7a6",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_844_7ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "うちのクラスのケーキ、ホントうまいんだ",
-   "en": ""
+   "en": "The cake our class is serving is really good."
   },
   {
    "id": "s1_844_81e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, really?"
   },
   {
    "id": "s1_844_840",
@@ -224,97 +224,97 @@
    "box": "sub",
    "jp": "家がケーキ屋のやつがいて[n]その店のレモンカスタードケーキは[next]テレビの取材がくるぐらい有名なんだ",
    "whole": "家がケーキ屋のやつがいて、その店のレモンカスタードケーキは、テレビの取材がくるぐらい有名なんだ",
-   "en": ""
+   "en": "One of my classmates' parents run a cake[n]shop, and their lemon custard cake...[next]is so famous they've had TV crews[n]come out to do stories on it."
   },
   {
    "id": "s1_844_925",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あー。　見たことあるかもしれないです",
-   "en": ""
+   "en": "Oh, I think I might've seen that."
   },
   {
    "id": "s1_844_987",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ？　ここだけの話、そいつんちに女子が行って[n]そいつの親に手伝って貰って焼いてきたケーキなんだから",
-   "en": ""
+   "en": "Right? Between us, the girls went over there[n]and baked it with help from the parents."
   },
   {
    "id": "s1_844_a64",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本格的なんですね",
-   "en": ""
+   "en": "So it's the real thing."
   },
   {
    "id": "s1_844_a9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そりゃもう",
-   "en": ""
+   "en": "You bet."
   },
   {
    "id": "s1_844_aca",
    "speaker": "誠",
    "box": "sub",
    "jp": "おっ。　遅いぞ。　んじゃ、注文するな。　えーと……",
-   "en": ""
+   "en": "Oh, there you are. Took you long[n]enough. Okay, I'll order. Let's see..."
   },
   {
    "id": "s1_844_b46",
    "speaker": "七海",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_844_b68",
    "speaker": "誠",
    "box": "sub",
    "jp": "おう？",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_844_b8c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "人手が足りないの。　手伝って",
-   "en": ""
+   "en": "We're short on people. Help us out."
   },
   {
    "id": "s1_844_bde",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふざけんなよ。　俺、さっきまでやってただろ",
-   "en": ""
+   "en": "Are you kidding me? I was just in there working!"
   },
   {
    "id": "s1_844_c4a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "手伝って",
-   "en": ""
+   "en": "Help us out."
   },
   {
    "id": "s1_844_c74",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのな……",
-   "en": ""
+   "en": "Look..."
   },
   {
    "id": "s1_844_12c6.0",
    "box": "choice",
    "jp": "しょうがないな",
-   "en": "",
+   "en": "Oh, all right.",
    "dup": "s1_844_12c6"
   },
   {
    "id": "s1_844_12c6.1",
    "box": "choice",
    "jp": "ダメだ",
-   "en": "",
+   "en": "No way.",
    "dup": "s1_844_12c6"
   }
  ]

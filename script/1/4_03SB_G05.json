@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "よっ",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "s1_843_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……誠くん",
-   "en": ""
+   "en": "Oh... Makoto-kun."
   },
   {
    "id": "s1_843_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "待った？",
-   "en": ""
+   "en": "Been waiting long?"
   },
   {
    "id": "s1_843_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "良かった。　じゃ、行こうか",
-   "en": ""
+   "en": "Good. Well, shall we go?"
   },
   {
    "id": "s1_843_d6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それが……",
-   "en": ""
+   "en": "Well, the thing is..."
   },
   {
    "id": "s1_843_105",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_843_135",
    "speaker": "言葉",
    "box": "sub",
    "jp": "来ないんです",
-   "en": ""
+   "en": "They haven't come."
   },
   {
    "id": "s1_843_167",
    "speaker": "誠",
    "box": "sub",
    "jp": "来ない？",
-   "en": ""
+   "en": "Who hasn't?"
   },
   {
    "id": "s1_843_18f",
@@ -62,21 +62,21 @@
    "box": "sub",
    "jp": "交代の人が……事前の打ち合わせだと[n]一時間ごとに交代のはずなんですけど",
    "whole": "交代の人が……事前の打ち合わせだと、一時間ごとに交代のはずなんですけど",
-   "en": ""
+   "en": "The person taking over for me... We agreed[n]beforehand we'd switch every hour, but..."
   },
   {
    "id": "s1_843_234",
    "speaker": "誠",
    "box": "sub",
    "jp": "えぇ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_843_258",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホントは、朝からも違う人が座るはずだったんですよ",
-   "en": ""
+   "en": "Actually, someone else was supposed[n]to be sitting here this morning, too."
   },
   {
    "id": "s1_843_2d2",
@@ -84,14 +84,14 @@
    "box": "sub",
    "jp": "だけど、誰も来ないし、念のため私だけは来てたから[n]そのまま受付してたら、その後も誰も来なくて……",
    "whole": "だけど、誰も来ないし、念のため私だけは来てたから、そのまま受付してたら、その後も誰も来なくて……",
-   "en": ""
+   "en": "I came just in case. No one showed up, so[n]I took the desk, and still no one came..."
   },
   {
    "id": "s1_843_3ab",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_843_3cf",
@@ -99,301 +99,301 @@
    "box": "sub",
    "jp": "ごめんなさい……行けそうもないです[n]私が無理言って誘ったのに",
    "whole": "ごめんなさい……行けそうもないです。　私が無理言って誘ったのに",
-   "en": ""
+   "en": "I'm sorry... I don't think I can go. And[n]I'm the one who talked you into it."
   },
   {
    "id": "s1_843_462",
    "speaker": "誠",
    "box": "sub",
    "jp": "無理ってことは……",
-   "en": ""
+   "en": "You didn't have to talk me into..."
   },
   {
    "id": "s1_843_49e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_843_4c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤たちって、４組だよな？",
-   "en": ""
+   "en": "Katou and her friends are in Class 4, right?"
   },
   {
    "id": "s1_843_510",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_843_532",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつら、ここの受付の当番じゃないの？",
-   "en": ""
+   "en": "Aren't they supposed to be working the front desk here?"
   },
   {
    "id": "s1_843_596",
    "speaker": "言葉",
    "box": "sub",
    "jp": "小渕さんと小泉さんは当番ですけど……",
-   "en": ""
+   "en": "Obuchi-san and Koizumi-san are, but..."
   },
   {
    "id": "s1_843_5f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "小渕と小泉って",
-   "en": ""
+   "en": "Which ones are Obuchi and Koizumi?"
   },
   {
    "id": "s1_843_62c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さんの後ろにいる……",
-   "en": ""
+   "en": "The two behind Katou-san..."
   },
   {
    "id": "s1_843_676",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ？　伊藤？",
-   "en": ""
+   "en": "Huh? Itou?"
   },
   {
    "id": "s1_843_6ac",
    "speaker": "夏美",
    "box": "sub",
    "jp": "あら。　噂をすれば",
-   "en": ""
+   "en": "Well, speak of the devil."
   },
   {
    "id": "s1_843_6ea",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ホントだ",
-   "en": ""
+   "en": "Hey, you're right."
   },
   {
    "id": "s1_843_716",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　噂って",
-   "en": ""
+   "en": "What's that supposed to mean? Were you talking about me?"
   },
   {
    "id": "s1_843_74e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "な、何でもないって",
-   "en": ""
+   "en": "I-it's nothing, really."
   },
   {
    "id": "s1_843_78c",
    "speaker": "夏美",
    "box": "sub",
    "jp": "乙女",
-   "en": ""
+   "en": "Otome."
   },
   {
    "id": "s1_843_7ae",
    "speaker": "乙女",
    "box": "sub",
    "jp": "い、いいよ",
-   "en": ""
+   "en": "N-no, forget it."
   },
   {
    "id": "s1_843_7dc",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "でも",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_843_800",
    "speaker": "夏美",
    "box": "sub",
    "jp": "ほら。　もし、見つかったら、って言ってたじゃない",
-   "en": ""
+   "en": "Come on. Remember what you said you'd do if we found him?"
   },
   {
    "id": "s1_843_87a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s1_843_8a0",
    "speaker": "夏美",
    "box": "sub",
    "jp": "見つかったんだから、観念しなさいよ",
-   "en": ""
+   "en": "Well, we found him, so give in already."
   },
   {
    "id": "s1_843_8fe",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ううぅー…",
-   "en": ""
+   "en": "Ughhh..."
   },
   {
    "id": "s1_843_92c",
    "speaker": "誠",
    "box": "sub",
    "jp": "何なんだ？",
-   "en": ""
+   "en": "What's going on?"
   },
   {
    "id": "s1_843_958",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_843_96c",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、加藤",
-   "en": ""
+   "en": "Hey, Katou."
   },
   {
    "id": "s1_843_998",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うんっ",
-   "en": ""
+   "en": "Y-yeah!"
   },
   {
    "id": "s1_843_9c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと話あるんだけど、いいか？",
-   "en": ""
+   "en": "You got a minute? I wanna talk to you about something."
   },
   {
    "id": "s1_843_a1e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh?!"
   },
   {
    "id": "s1_843_a48",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うわ",
-   "en": ""
+   "en": "Whoa."
   },
   {
    "id": "s1_843_a6c",
    "speaker": "夏美",
    "box": "sub",
    "jp": "きたー！",
-   "en": ""
+   "en": "Here it comes!"
   },
   {
    "id": "s1_843_a96",
    "speaker": "乙女",
    "box": "sub",
    "jp": "い、いいよ",
-   "en": ""
+   "en": "S-sure."
   },
   {
    "id": "s1_843_ac4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "W-what is it?"
   },
   {
    "id": "s1_843_aee",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのさ、加藤のツレの二人いるだろ",
-   "en": ""
+   "en": "You know those two friends of yours, Katou?"
   },
   {
    "id": "s1_843_b46",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_843_b68",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつらのことなんだけど",
-   "en": ""
+   "en": "It's about them."
   },
   {
    "id": "s1_843_bb0",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ま、まさか……",
-   "en": ""
+   "en": "D-don't tell me..."
   },
   {
    "id": "s1_843_be6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　加藤も気づいたか",
-   "en": ""
+   "en": "Oh, you figured it out too, Katou?"
   },
   {
    "id": "s1_843_c2e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "嘘でしょ…？",
-   "en": ""
+   "en": "You're kidding... right?"
   },
   {
    "id": "s1_843_c60",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、俺からあいつらに言うのもどうかと思うからさ……[next]加藤に頼めないかと思って",
-   "en": ""
+   "en": "Well, I don't know if I should tell them myself...[next]So I was hoping I could ask you to do it, Katou."
   },
   {
    "id": "s1_843_d24",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ど、どっち？",
-   "en": ""
+   "en": "W-which one?"
   },
   {
    "id": "s1_843_d56",
    "speaker": "誠",
    "box": "sub",
    "jp": "両方だって",
-   "en": ""
+   "en": "Both of them, I said."
   },
   {
    "id": "s1_843_d82",
    "speaker": "乙女",
    "box": "sub",
    "jp": "両方じゃわかんないよ。　…しいていえば、どっち！？",
-   "en": ""
+   "en": "What do you mean, both of them? ...If[n]you had to pick one, which would it be?!"
   },
   {
    "id": "s1_843_e00",
    "speaker": "誠",
    "box": "sub",
    "jp": "えーと、ちょっと待ってくれな",
-   "en": ""
+   "en": "Uh, hang on a second, okay?"
   },
   {
    "id": "s1_843_e50",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_843_e72",
@@ -416,7 +416,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "これから当番のヤツって、どっち？",
-   "en": ""
+   "en": "Which one's up next?"
   },
   {
    "id": "s1_843_f0c",
@@ -424,140 +424,140 @@
    "box": "sub",
    "jp": "えーと、朝からだったのが小泉さんで[n]これから当番なのは小渕さんですけど",
    "whole": "えーと、朝からだったのが小泉さんで、これから当番なのは小渕さんですけど",
-   "en": ""
+   "en": "Let's see, Koizumi-san was supposed to start[n]this morning, and Obuchi-san's up next."
   },
   {
    "id": "s1_843_fb1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとう。　まだちょっと待って",
-   "en": ""
+   "en": "Thanks. Just hang on a little longer."
   },
   {
    "id": "s1_843_1009",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_843_102b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤って、桂と知り合いなの？",
-   "en": ""
+   "en": "You know Katsura, Itou?"
   },
   {
    "id": "s1_843_107d",
    "speaker": "誠",
    "box": "sub",
    "jp": "気にするな",
-   "en": ""
+   "en": "Don't worry about it."
   },
   {
    "id": "s1_843_10a9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "O-okay."
   },
   {
    "id": "s1_843_10d3",
    "speaker": "誠",
    "box": "sub",
    "jp": "それで、どっちかという話だよな",
-   "en": ""
+   "en": "Anyway, you wanted to know which one, right?"
   },
   {
    "id": "s1_843_1127",
    "speaker": "乙女",
    "box": "sub",
    "jp": "…どっち？",
-   "en": ""
+   "en": "...Which one?"
   },
   {
    "id": "s1_843_1155",
    "speaker": "誠",
    "box": "sub",
    "jp": "前が小泉で、これからが小渕だな",
-   "en": ""
+   "en": "Well, it was Koizumi before, and now it's Obuchi."
   },
   {
    "id": "s1_843_11a9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ええっ！？　前から夏美のことを……？",
-   "en": ""
+   "en": "What?! You've liked Natsumi all this time...?"
   },
   {
    "id": "s1_843_120b",
    "speaker": "誠",
    "box": "sub",
    "jp": "小泉は、夏美って名前なんだ",
-   "en": ""
+   "en": "Oh, so Koizumi's first name is Natsumi."
   },
   {
    "id": "s1_843_1257",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？　名前も知らない…？",
-   "en": ""
+   "en": "Huh? You don't even know her name...?"
   },
   {
    "id": "s1_843_12a1",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　知るわけないだろ。　隣のクラスの女子なんて",
-   "en": ""
+   "en": "No. How would I know? She's some girl in the next class."
   },
   {
    "id": "s1_843_131d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そ、そうか。　まだ片思い……？",
-   "en": ""
+   "en": "O-oh, I see. So it's still a one-sided crush...?"
   },
   {
    "id": "s1_843_1373",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、これからが小渕なんだけどさ……",
-   "en": ""
+   "en": "Anyway, it's Obuchi now, so..."
   },
   {
    "id": "s1_843_13cf",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……みなみのどこがいいの？",
-   "en": ""
+   "en": "...What's so great about Minami?"
   },
   {
    "id": "s1_843_141d",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんじゃなくて、悪いんだって！",
-   "en": ""
+   "en": "It's not great! It's bad!"
   },
   {
    "id": "s1_843_1475",
    "speaker": "乙女",
    "box": "sub",
    "jp": "悪いのに、どうして？",
-   "en": ""
+   "en": "If it's bad, then why?"
   },
   {
    "id": "s1_843_14b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "悪いっていうか、このままだと[n]悪くなるっていうのが正しいんだけど",
-   "en": ""
+   "en": "Well, I guess it's more like it's gonna[n]get bad if things keep going like this."
   },
   {
    "id": "s1_843_154c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "みなみを……伊藤が……",
-   "en": ""
+   "en": "You, Itou... and Minami..."
   },
   {
    "id": "s1_843_1592",
@@ -565,21 +565,21 @@
    "box": "sub",
    "jp": "うん。　みなみっていうのが、小渕のことだろ[n]んで……悪くならないようにって相談なんだけど",
    "whole": "うん。　みなみっていうのが、小渕のことだろ。　んで……悪くならないようにって相談なんだけど",
-   "en": ""
+   "en": "Yeah. Minami's Obuchi, right? So... I wanted[n]your advice on how to keep it from getting bad."
   },
   {
    "id": "s1_843_165b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ごめん。　そういう相談は乗れないっ！！",
-   "en": ""
+   "en": "I'm sorry. I can't help you with that!!"
   },
   {
    "id": "s1_843_16c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "は？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_843_16e1",
@@ -587,21 +587,21 @@
    "box": "sub",
    "jp": "伊藤は、何もわかってなくて[n]私に相談してるんだろうけど……[next]私にだって譲れない気持ちはあるんだよ！",
    "whole": "伊藤は、何もわかってなくて、私に相談してるんだろうけど……私にだって譲れない気持ちはあるんだよ！",
-   "en": ""
+   "en": "I'm sure you're only asking me because[n]you have no idea how I feel, Itou...[next]But I've got feelings I can't just give up on, too!"
   },
   {
    "id": "s1_843_17ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、お前関係ないし",
-   "en": ""
+   "en": "But this has nothing to do with you."
   },
   {
    "id": "s1_843_180e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "関係ある！",
-   "en": ""
+   "en": "Yes, it does!"
   },
   {
    "id": "s1_843_183c",
@@ -609,21 +609,21 @@
    "box": "sub",
    "jp": "……あのな。　確かに、あいつらは[n]お前と一緒に歩いてた[next]だけど、お前が煽って受付当番サボらせてた[n]とか思ってないから、安心しろ",
    "whole": "……あのな。　確かに、あいつらはお前と一緒に歩いてた。　だけど、お前が煽って受付当番サボらせてたとか思ってないから、安心しろ",
-   "en": ""
+   "en": "...Look. Sure, those two were walking around with you.[next]But relax. I don't think you put them up[n]to skipping their shifts at the front desk."
   },
   {
    "id": "s1_843_195e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？　サボ……？",
-   "en": ""
+   "en": "Huh? Skipping...?"
   },
   {
    "id": "s1_843_1998",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつ、朝からずっと受付で困ってるそうなんだ",
-   "en": ""
+   "en": "She's been stuck at the front desk[n]all morning, and she needs some help."
   },
   {
    "id": "s1_843_1a08",
@@ -631,84 +631,84 @@
    "box": "sub",
    "jp": "当番サボってたやつらに[n]この後は引き継がせたいんだけど[next]ちょうど当番のうちの二人がきたしさ[n]あいつらに当番変わって貰うよう言ってくれないか？",
    "whole": "当番サボってたやつらに、この後は引き継がせたいんだけど、ちょうど当番のうちの二人がきたしさ、あいつらに当番変わって貰うよう言ってくれないか？",
-   "en": ""
+   "en": "I want the ones who skipped their[n]shifts to take over for her now.[next]And two of them just showed up. Could[n]you ask them to take over for her?"
   },
   {
    "id": "s1_843_1b48",
    "speaker": "乙女",
    "box": "sub",
    "jp": "当……番？",
-   "en": ""
+   "en": "Their... shifts?"
   },
   {
    "id": "s1_843_1b76",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　受付当番だ",
-   "en": ""
+   "en": "Yeah. At the front desk."
   },
   {
    "id": "s1_843_1bb2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あは……あはははははは",
-   "en": ""
+   "en": "Aha... Ahahahahaha!"
   },
   {
    "id": "s1_843_1bf8",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、なんだ？　どうした？　加藤",
-   "en": ""
+   "en": "W-what? What's wrong, Katou?"
   },
   {
    "id": "s1_843_1c4c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何でもないっ！",
-   "en": ""
+   "en": "Nothing!"
   },
   {
    "id": "s1_843_1c82",
    "speaker": "誠",
    "box": "sub",
    "jp": "変なやつだな",
-   "en": ""
+   "en": "You're so weird."
   },
   {
    "id": "s1_843_1cb2",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s1_843_1cde",
    "speaker": "夏美",
    "box": "sub",
    "jp": "なんで、私たち受付？",
-   "en": ""
+   "en": "Why are we working the front desk?"
   },
   {
    "id": "s1_843_1d20",
    "speaker": "乙女",
    "box": "sub",
    "jp": "あんたたちが悪いんだからねっ！！",
-   "en": ""
+   "en": "You two brought this on yourselves!!"
   },
   {
    "id": "s1_843_1d7a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ひぃっ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s1_843_1da6",
    "speaker": "夏美",
    "box": "sub",
    "jp": "あ、いらっしゃいませー",
-   "en": ""
+   "en": "Oh, welcome!"
   }
  ]
 }

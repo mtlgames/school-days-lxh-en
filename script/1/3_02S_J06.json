@@ -5,27 +5,27 @@
    "speaker": "",
    "box": "sub",
    "jp": "俺の本当の気持ちは……",
-   "en": ""
+   "en": "The way I really feel is..."
   },
   {
    "id": "s1_333_52",
    "speaker": "誠",
    "box": "log",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_333_ed.0",
    "box": "choice",
    "jp": "迷ってるかもしれない",
-   "en": "",
+   "en": "Maybe I'm still on the fence.",
    "dup": "s1_333_ed"
   },
   {
    "id": "s1_333_ed.1",
    "box": "choice",
    "jp": "言葉が好きなのかも",
-   "en": "",
+   "en": "Maybe I like Kotonoha.",
    "dup": "s1_333_ed"
   }
  ]

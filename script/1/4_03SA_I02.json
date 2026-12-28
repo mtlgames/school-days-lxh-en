@@ -5,55 +5,55 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "さあ、踊ろうっ！",
-   "en": ""
+   "en": "Come on, let's dance!"
   },
   {
    "id": "s1_781_4a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_781_72",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_781_86",
    "speaker": "言葉",
    "box": "sub",
    "jp": "駄目……誠くん……",
-   "en": ""
+   "en": "No... Makoto-kun..."
   },
   {
    "id": "s1_781_c4",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_781_da",
    "speaker": "言葉",
    "box": "log",
    "jp": "っく……ぅ……ぁ……",
-   "en": ""
+   "en": "Ngh... Uh... Ah..."
   },
   {
    "id": "s1_781_fe",
    "speaker": "言葉",
    "box": "log",
    "jp": "うぅ……っ……くぅっ……ぅあ……あ……っ",
-   "en": ""
+   "en": "Ugh... Ngh... Hngh... Ah... Ah...!"
   },
   {
    "id": "s1_781_360",
    "box": "title",
    "jp": "4話｢散る言葉｣",
-   "en": ""
+   "en": "Episode 4: Kotonoha Falls"
   }
  ]
 }

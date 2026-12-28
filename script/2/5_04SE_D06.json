@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "加藤だよ",
-   "en": ""
+   "en": "It was Katou."
   },
   {
    "id": "s2_350_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "えぇっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_350_66",
@@ -20,28 +20,28 @@
    "box": "sub",
    "jp": "あー……だから、誤解すんなよ？[n]中学のころの思い出話してただけだから",
    "whole": "あー……だから、誤解すんなよ？　中学のころの思い出話してただけだから",
-   "en": ""
+   "en": "Uh... Look, don't get the wrong idea, okay?[n]We were just talking about middle school."
   },
   {
    "id": "s2_350_105",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_350_119",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー……寝る",
-   "en": ""
+   "en": "Mmm... I'm going to sleep."
   },
   {
    "id": "s2_350_149",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

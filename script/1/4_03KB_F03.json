@@ -5,42 +5,42 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "出ない",
-   "en": ""
+   "en": "He's not picking up."
   },
   {
    "id": "s1_601_36",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう一回かけたら？",
-   "en": ""
+   "en": "Why don't you try again?"
   },
   {
    "id": "s1_601_74",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　きっともう寝てるよ",
-   "en": ""
+   "en": "No. He's probably asleep already."
   },
   {
    "id": "s1_601_c6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "コドモか",
-   "en": ""
+   "en": "What is he, a little kid?"
   },
   {
    "id": "s1_601_f0",
    "speaker": "世界",
    "box": "sub",
    "jp": "明日に備えてるんだよー……[n]明日は厨房に詰めるんだから",
-   "en": ""
+   "en": "He's resting up for tomorrow... He's[n]gonna be stuck in the kitchen all day."
   },
   {
    "id": "s1_601_173",
    "speaker": "刹那",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   }
  ]
 }

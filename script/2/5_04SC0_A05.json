@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_313_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "理由がないなら、入ってもいいですよね",
-   "en": ""
+   "en": "If you don't have a reason, it's all[n]right for me to come in, isn't it?"
   },
   {
    "id": "s2_313_84",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_313_96",
    "speaker": "言葉",
    "box": "sub",
    "jp": "入ります",
-   "en": ""
+   "en": "I'm coming in."
   },
   {
    "id": "s2_313_c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

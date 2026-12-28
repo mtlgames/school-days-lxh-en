@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "今日はどうしたの？",
-   "en": ""
+   "en": "What's up with you today?"
   },
   {
    "id": "s1_509_4c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_509_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "こんなに、離れて",
-   "en": ""
+   "en": "You're standing so far away."
   },
   {
    "id": "s1_509_aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そ、そうですか？",
-   "en": ""
+   "en": "A-Am I?"
   },
   {
    "id": "s1_509_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_509_104",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなこと……ないと思いますけど",
-   "en": ""
+   "en": "I don't... think I am."
   },
   {
    "id": "s1_509_15e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_509_3ac.0",
    "box": "choice",
    "jp": "あるって！！",
-   "en": "",
+   "en": "Yes, you are!!",
    "dup": "s1_509_3ac"
   },
   {
    "id": "s1_509_3ac.1",
    "box": "choice",
    "jp": "もしかして昨日の？",
-   "en": "",
+   "en": "Is it about yesterday?",
    "dup": "s1_509_3ac"
   }
  ]

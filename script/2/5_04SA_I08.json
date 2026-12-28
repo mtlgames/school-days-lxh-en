@@ -5,49 +5,49 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What's wrong?"
   },
   {
    "id": "s2_187_40",
    "speaker": "止",
    "box": "sub",
    "jp": "おばけー",
-   "en": ""
+   "en": "A ghost!"
   },
   {
    "id": "s2_187_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "おばけ？",
-   "en": ""
+   "en": "A ghost?"
   },
   {
    "id": "s2_187_90",
    "speaker": "止",
    "box": "sub",
    "jp": "みえたのぅ",
-   "en": ""
+   "en": "I saw it!"
   },
   {
    "id": "s2_187_bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "どこに？",
-   "en": ""
+   "en": "Where?"
   },
   {
    "id": "s2_187_e4",
    "speaker": "止",
    "box": "sub",
    "jp": "まどのとこ……ひらひらーって",
-   "en": ""
+   "en": "By the window... It was all fluttery."
   },
   {
    "id": "s2_187_134",
    "speaker": "誠",
    "box": "sub",
    "jp": "あれは、洗濯物だって",
-   "en": ""
+   "en": "That's just the laundry."
   },
   {
    "id": "s2_187_174",
@@ -55,91 +55,91 @@
    "box": "sub",
    "jp": "せんたくものだけじゃないのぅ！[n]おばけもいるのぅ！",
    "whole": "せんたくものだけじゃないのぅ！　おばけもいるのぅ！",
-   "en": ""
+   "en": "It's not just the laundry! There's a ghost, too!"
   },
   {
    "id": "s2_187_1ef",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_187_213",
    "speaker": "止",
    "box": "sub",
    "jp": "うん……こわいのぅ",
-   "en": ""
+   "en": "Uh-huh... I'm scared."
   },
   {
    "id": "s2_187_24f",
    "speaker": "誠",
    "box": "sub",
    "jp": "しょうがないな……じゃ、一緒に寝てやるから",
-   "en": ""
+   "en": "All right, all right... I'll sleep with you, then."
   },
   {
    "id": "s2_187_2bb",
    "speaker": "止",
    "box": "sub",
    "jp": "ホント？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_187_2e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　それでいいだろ？",
-   "en": ""
+   "en": "Yeah. That'll do, right?"
   },
   {
    "id": "s2_187_32b",
    "speaker": "止",
    "box": "sub",
    "jp": "クマさんもいっしょー！",
-   "en": ""
+   "en": "Bear-san, too!"
   },
   {
    "id": "s2_187_36f",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　クマさんも、一緒でな",
-   "en": ""
+   "en": "Yeah. Bear-san, too."
   },
   {
    "id": "s2_187_3bf",
    "speaker": "止",
    "box": "sub",
    "jp": "それとね",
-   "en": ""
+   "en": "And, um..."
   },
   {
    "id": "s2_187_3e7",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだあるのか？",
-   "en": ""
+   "en": "There's more?"
   },
   {
    "id": "s2_187_41b",
    "speaker": "止",
    "box": "sub",
    "jp": "ごほんよんで",
-   "en": ""
+   "en": "Read me a book."
   },
   {
    "id": "s2_187_44b",
    "speaker": "誠",
    "box": "sub",
    "jp": "本ねえ",
-   "en": ""
+   "en": "A book, huh?"
   },
   {
    "id": "s2_187_46f",
    "speaker": "止",
    "box": "sub",
    "jp": "よんでー",
-   "en": ""
+   "en": "Read to me!"
   },
   {
    "id": "s2_187_497",
@@ -147,49 +147,49 @@
    "box": "sub",
    "jp": "判った。[n]じゃ、適当に子供っぽい本を……っと。[next]これにするか",
    "whole": "判った。　じゃ、適当に子供っぽい本を……っと。　これにするか",
-   "en": ""
+   "en": "Okay. Let's see... Something for kids...[next]How about this one?"
   },
   {
    "id": "s2_187_538",
    "speaker": "止",
    "box": "sub",
    "jp": "くふふぅ",
-   "en": ""
+   "en": "Hee hee."
   },
   {
    "id": "s2_187_560",
    "speaker": "止",
    "box": "sub",
    "jp": "んー……",
-   "en": ""
+   "en": "Mmm..."
   },
   {
    "id": "s2_187_588",
    "speaker": "止",
    "box": "sub",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_187_5c0",
    "speaker": "誠",
    "box": "sub",
    "jp": "…結構面白いんだけどなあ。　止には、まだ早いか",
-   "en": ""
+   "en": "...It's actually pretty good. Guess[n]Itaru's still a little young for it."
   },
   {
    "id": "s2_187_634",
    "speaker": "止",
    "box": "sub",
    "jp": "むにゃ……おにーちゃ……",
-   "en": ""
+   "en": "Mmm... Big Bro..."
   },
   {
    "id": "s2_187_67c",
    "speaker": "誠",
    "box": "sub",
    "jp": "……俺も、寝よう",
-   "en": ""
+   "en": "...Guess I'll go to sleep, too."
   }
  ]
 }

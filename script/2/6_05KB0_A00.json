@@ -5,77 +5,77 @@
    "speaker": "心",
    "box": "sub",
    "jp": "お姉ちゃん",
-   "en": ""
+   "en": "Big Sis."
   },
   {
    "id": "s2_497_3c",
    "speaker": "心",
    "box": "sub",
    "jp": "こんな夜中に…どこ行くの？",
-   "en": ""
+   "en": "Where are you going... this late at night?"
   },
   {
    "id": "s2_497_88",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…どうして？",
-   "en": ""
+   "en": "...Why do you ask?"
   },
   {
    "id": "s2_497_ba",
    "speaker": "心",
    "box": "sub",
    "jp": "どうしてって……最近、お姉ちゃんの様子おかしいから",
-   "en": ""
+   "en": "Why...? Because you've been acting weird lately, Big Sis."
   },
   {
    "id": "s2_497_136",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おかしくなんかないよ",
-   "en": ""
+   "en": "I haven't been acting weird at all."
   },
   {
    "id": "s2_497_178",
    "speaker": "心",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_497_18a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……彼のところに行ってるの",
-   "en": ""
+   "en": "...I've been going to see my boyfriend."
   },
   {
    "id": "s2_497_1d8",
    "speaker": "心",
    "box": "sub",
    "jp": "そっか……デートなんだ",
-   "en": ""
+   "en": "Oh... So it's a date."
   },
   {
    "id": "s2_497_21c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんには内緒ね",
-   "en": ""
+   "en": "Don't tell Mom, okay?"
   },
   {
    "id": "s2_497_25a",
    "speaker": "心",
    "box": "sub",
    "jp": "うん。　言わないよ",
-   "en": ""
+   "en": "Okay. I won't."
   },
   {
    "id": "s2_497_296",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとう。　心",
-   "en": ""
+   "en": "Thank you, Kokoro."
   },
   {
    "id": "s2_497_2d0",
@@ -83,14 +83,14 @@
    "box": "sub",
    "jp": "毎晩、どこに行くのかなーって、不安だったんだ。[n]だけど、彼氏のところなら、安心だね[next]……ねっ。誠くんって、優しい？",
    "whole": "毎晩、どこに行くのかなーって、不安だったんだ。　だけど、彼氏のところなら、安心だね……ねっ。　誠くんって、優しい？",
-   "en": ""
+   "en": "I was worried about where you went every night.[n]But if it's your boyfriend's place, I'm glad.[next]...Hey, is Makoto-kun nice to you?"
   },
   {
    "id": "s2_497_3dd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "とっても",
-   "en": ""
+   "en": "Very."
   }
  ]
 }

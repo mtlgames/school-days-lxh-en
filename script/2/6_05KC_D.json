@@ -21,56 +21,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　世界か……",
-   "en": ""
+   "en": "Oh. It's you, Sekai..."
   },
   {
    "id": "s2_513_86",
    "speaker": "世界",
    "box": "sub",
    "jp": "また……してるの？",
-   "en": ""
+   "en": "Are you... doing it again?"
   },
   {
    "id": "s2_513_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_513_ec",
    "speaker": "世界",
    "box": "sub",
    "jp": "こんなとこで抱き合って……キスして……",
-   "en": ""
+   "en": "Holding each other in a place like this... Kissing..."
   },
   {
    "id": "s2_513_152",
    "speaker": "世界",
    "box": "sub",
    "jp": "最初は、桂さんと話すのだって尻込みしてたのに……",
-   "en": ""
+   "en": "At first, you were too shy to even talk to Katsura-san..."
   },
   {
    "id": "s2_513_1cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "その点は世界に感謝してるよ",
-   "en": ""
+   "en": "I've got you to thank for that, Sekai."
   },
   {
    "id": "s2_513_218",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界がいろいろ教えてくれなきゃ、[n]こんな気持ちいいことできなかったワケだからさ",
-   "en": ""
+   "en": "If you hadn't taught me all that stuff, Sekai, I'd[n]never have gotten to do something this good."
   },
   {
    "id": "s2_513_2c9",
    "speaker": "誠",
    "box": "sub",
    "jp": "それに……",
-   "en": ""
+   "en": "Besides..."
   },
   {
    "id": "s2_513_2f5",
@@ -78,273 +78,273 @@
    "box": "sub",
    "jp": "こうしてると、あれだけわからなかったお互いの気持ちが[n]嘘みたいに伝わってくるんだ",
    "whole": "こうしてると、あれだけわからなかったお互いの気持ちが、嘘みたいに伝わってくるんだ",
-   "en": ""
+   "en": "We used to have no clue how the other felt.[n]When we do this, it's amazing how clear it all is."
   },
   {
    "id": "s2_513_3ac",
    "speaker": "誠",
    "box": "sub",
    "jp": "こんなに心地いいことはないよ",
-   "en": ""
+   "en": "Nothing feels better than this."
   },
   {
    "id": "s2_513_3fc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_513_410",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん……",
-   "en": ""
+   "en": "Katsura-san..."
   },
   {
    "id": "s2_513_43e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい？",
-   "en": ""
+   "en": "...Yes?"
   },
   {
    "id": "s2_513_46c",
    "speaker": "世界",
    "box": "sub",
    "jp": "学校なんだし、こういうことするの……[n]あんまりよくないと思う",
-   "en": ""
+   "en": "We're at school. I don't think it's such a[n]good idea to... do that kind of thing here."
   },
   {
    "id": "s2_513_4fb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ。　キスくらい、誰だってしてますよ",
-   "en": ""
+   "en": "Hee hee. It's just a kiss. Everyone does it."
   },
   {
    "id": "s2_513_561",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それに西園寺さんだって[n]何度も何度もしてるじゃないですか？",
-   "en": ""
+   "en": "Besides, you've done it over and over[n]yourself, haven't you, Saionji-san?"
   },
   {
    "id": "s2_513_5ec",
    "speaker": "世界",
    "box": "log",
    "jp": "っ",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s2_513_5fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "人目もはばからないで",
-   "en": ""
+   "en": "Without a care who sees you."
   },
   {
    "id": "s2_513_640",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ふふ",
-   "en": ""
+   "en": "Hee hee."
   },
   {
    "id": "s2_513_662",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、おかしいよ……[n]前は、そういうこと言う人じゃ無かったのに",
-   "en": ""
+   "en": "Katsura-san, you're acting strange...[n]You never used to say things like that."
   },
   {
    "id": "s2_513_6f9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃあ、どういう人だと思ってました？",
-   "en": ""
+   "en": "Then what kind of person did you think I was?"
   },
   {
    "id": "s2_513_75b",
    "speaker": "世界",
    "box": "sub",
    "jp": "それは、真面目で……",
-   "en": ""
+   "en": "Well, you were serious, and..."
   },
   {
    "id": "s2_513_79d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "真面目で、男の人が苦手で、[n]西園寺さんがつけいる隙がある女の子ですよね",
-   "en": ""
+   "en": "A serious girl who's awkward around boys,[n]so you'd have an opening, right, Saionji-san?"
   },
   {
    "id": "s2_513_840",
    "speaker": "世界",
    "box": "sub",
    "jp": "ち、違う……",
-   "en": ""
+   "en": "N-No..."
   },
   {
    "id": "s2_513_872",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どう違うんですか？",
-   "en": ""
+   "en": "How am I wrong?"
   },
   {
    "id": "s2_513_8b0",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_513_8c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "お、おい。　言葉……",
-   "en": ""
+   "en": "H-Hey, Kotonoha..."
   },
   {
    "id": "s2_513_904",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……ごめんなさい。　西園寺さん",
-   "en": ""
+   "en": "Oh... I'm sorry, Saionji-san."
   },
   {
    "id": "s2_513_95e",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_513_980",
    "speaker": "言葉",
    "box": "sub",
    "jp": "西園寺さんもどうですか？",
-   "en": ""
+   "en": "Would you like to join us, Saionji-san?"
   },
   {
    "id": "s2_513_9ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_513_9f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだな。世界も来たことだし、また昨日みたく三人で",
-   "en": ""
+   "en": "Yeah. Now that Sekai's here, the three[n]of us can do what we did yesterday..."
   },
   {
    "id": "s2_513_a6c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_513_a80",
    "speaker": "世界",
    "box": "sub",
    "jp": "やっぱりダメ。おかしいよっ、こんなのっ！！",
-   "en": ""
+   "en": "No, I can't do this after all. This is just wrong!!"
   },
   {
    "id": "s2_513_aee",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんも……一緒だなんて",
-   "en": ""
+   "en": "Having Katsura-san here, too..."
   },
   {
    "id": "s2_513_b38",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_513_b64",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は世界のことも好きだけど、言葉のことも好きなんだ",
-   "en": ""
+   "en": "I like you, Sekai, but I like Kotonoha, too."
   },
   {
    "id": "s2_513_be0",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねぇ、誠。正気に戻ってよ",
-   "en": ""
+   "en": "Come on, Makoto. Come to your senses."
   },
   {
    "id": "s2_513_c2a",
    "speaker": "世界",
    "box": "sub",
    "jp": "こんなの許されないよ、絶対",
-   "en": ""
+   "en": "There's no way this is okay. No way."
   },
   {
    "id": "s2_513_c78",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だったら西園寺さんが[n]身を引けばいいだけのことじゃないですか",
-   "en": ""
+   "en": "Then why don't you just step aside, Saionji-san?"
   },
   {
    "id": "s2_513_d07",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうしたら、問題解決です",
-   "en": ""
+   "en": "That would solve everything."
   },
   {
    "id": "s2_513_d51",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私だって、誠くんを独り占めできますし",
-   "en": ""
+   "en": "And I'd get to have Makoto-kun all to myself."
   },
   {
    "id": "s2_513_db3",
    "speaker": "世界",
    "box": "sub",
    "jp": "……え？",
-   "en": ""
+   "en": "...Huh?"
   },
   {
    "id": "s2_513_ddd",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉はいいって言ってくれてる。[n]俺は世界とも言葉ともこのままの関係がいい",
-   "en": ""
+   "en": "Kotonoha says she's fine with it. I want things[n]to stay like this with you and Kotonoha, Sekai."
   },
   {
    "id": "s2_513_e82",
    "speaker": "誠",
    "box": "sub",
    "jp": "けど世界がどうしても嫌だって言うんなら、[n]それはもう、しかたないし",
-   "en": ""
+   "en": "But if you're really that against it,[n]Sekai, I guess there's nothing I can do."
   },
   {
    "id": "s2_513_f1b",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は……それでいいの？",
-   "en": ""
+   "en": "And you're... okay with that, Makoto?"
   },
   {
    "id": "s2_513_f61",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠の私への気持ちって……それだけだったの？",
-   "en": ""
+   "en": "Is that... all I ever meant to you, Makoto?"
   },
   {
    "id": "s2_513_fcf",
@@ -366,14 +366,14 @@
    "id": "s2_513_15b4.0",
    "box": "choice",
    "jp": "世界なんて必要ない",
-   "en": "",
+   "en": "I don't need you, Sekai.",
    "dup": "s2_513_15b4"
   },
   {
    "id": "s2_513_15b4.1",
    "box": "choice",
    "jp": "世界の事は……大切だよ",
-   "en": "",
+   "en": "Sekai... you mean a lot to me.",
    "dup": "s2_513_15b4"
   }
  ]

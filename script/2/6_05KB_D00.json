@@ -5,126 +5,126 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "彼女じゃない",
-   "en": ""
+   "en": "She's not my girlfriend."
   },
   {
    "id": "s2_460_56",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "えっ？　彼女って言ってたわよ？",
-   "en": ""
+   "en": "Huh? She said she was."
   },
   {
    "id": "s2_460_ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "迷惑してるんだ……つきまとわれて",
-   "en": ""
+   "en": "She's been following me around... It's a real pain."
   },
   {
    "id": "s2_460_106",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "そうなの？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s2_460_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_460_156",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "そういう感じには見えないけど……",
-   "en": ""
+   "en": "She doesn't seem like the type..."
   },
   {
    "id": "s2_460_1b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "帰って貰ってくれよ",
-   "en": ""
+   "en": "Can you ask her to leave?"
   },
   {
    "id": "s2_460_1ee",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "…わかったわ",
-   "en": ""
+   "en": "...All right."
   },
   {
    "id": "s2_460_222",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "ごめんなさいね。　うちの誠ったら……",
-   "en": ""
+   "en": "I'm sorry. That Makoto of mine..."
   },
   {
    "id": "s2_460_286",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいんです",
-   "en": ""
+   "en": "It's all right."
   },
   {
    "id": "s2_460_2b4",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "こんな可愛らしい子を、ねえ……",
-   "en": ""
+   "en": "And such a sweet girl, too..."
   },
   {
    "id": "s2_460_30c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ホント言うと、誠くんとケンカ中で……[next]会って仲直りできればって思って来ただけで……[n]しょうがないです",
-   "en": ""
+   "en": "To tell you the truth, Makoto-kun and I had a fight...[next]I just came hoping we could see each[n]other and make up... It can't be helped."
   },
   {
    "id": "s2_460_3fb",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "はぁ……そうなのね。　誠ったら……",
-   "en": ""
+   "en": "Oh... I see. That boy..."
   },
   {
    "id": "s2_460_45b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それじゃ、帰ります",
-   "en": ""
+   "en": "Well, I'll be going now."
   },
   {
    "id": "s2_460_499",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "気をつけてね",
-   "en": ""
+   "en": "Get home safe."
   },
   {
    "id": "s2_460_4cd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "I will."
   },
   {
    "id": "s2_460_4ef",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "ええと……言葉さん、だっけ？",
-   "en": ""
+   "en": "Um... It was Kotonoha-san, right?"
   },
   {
    "id": "s2_460_543",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_460_565",
@@ -132,21 +132,21 @@
    "box": "sub",
    "jp": "アノ通りの子なんだけど、根は悪い子じゃないの。[n]仲良くしてあげてね",
    "whole": "アノ通りの子なんだけど、根は悪い子じゃないの。　仲良くしてあげてね",
-   "en": ""
+   "en": "You see how he is, but he's a good kid at[n]heart. I hope you'll get along with him."
   },
   {
    "id": "s2_460_604",
    "speaker": "言葉",
    "box": "sub",
    "jp": "わかってます",
-   "en": ""
+   "en": "I know he is."
   },
   {
    "id": "s2_460_636",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "礼儀正しい子ねえ……それを誠と来たら",
-   "en": ""
+   "en": "What a polite girl... And here Makoto goes and..."
   }
  ]
 }

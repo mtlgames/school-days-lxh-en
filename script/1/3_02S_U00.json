@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_382_28",
    "speaker": "夏美",
    "box": "sub",
    "jp": "それでぇー、こうやって、手を前に出して誘うの",
-   "en": ""
+   "en": "And then, you hold your hand out[n]like this and ask him to dance."
   },
   {
    "id": "s1_382_9a",
    "speaker": "来実",
    "box": "sub",
    "jp": "女子から？　マジで？",
-   "en": ""
+   "en": "The girl asks the guy? Seriously?"
   },
   {
    "id": "s1_382_dc",
@@ -27,77 +27,77 @@
    "box": "sub",
    "jp": "マジマジ。　その手を男子がとったら[n]告白ＯＫってことなんだって",
    "whole": "マジマジ。　その手を男子がとったら、告白ＯＫってことなんだって",
-   "en": ""
+   "en": "Yeah, seriously. I hear if he takes[n]your hand, it means he likes you back."
   },
   {
    "id": "s1_382_171",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うわー",
-   "en": ""
+   "en": "Wow..."
   },
   {
    "id": "s1_382_199",
    "speaker": "夏美",
    "box": "sub",
    "jp": "でも、誘う相手がいなくちゃね～",
-   "en": ""
+   "en": "But first you've gotta have someone to ask..."
   },
   {
    "id": "s1_382_1ef",
    "speaker": "来実",
    "box": "sub",
    "jp": "何よー。　夏美ちゃんだって、いない癖に",
-   "en": ""
+   "en": "Oh, come on. You don't have anyone either, Natsumi-chan."
   },
   {
    "id": "s1_382_255",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "まぁまぁ。　みんな、いないの判ってんじゃん",
-   "en": ""
+   "en": "Easy, girls. We all know none of us have anyone."
   },
   {
    "id": "s1_382_2c5",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_382_2d9",
    "speaker": "来実",
    "box": "sub",
    "jp": "あ。　乙女ちゃんは、いるって顔してる",
-   "en": ""
+   "en": "Oh. Otome-chan looks like she's got someone in mind."
   },
   {
    "id": "s1_382_33b",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_382_35d",
    "speaker": "夏美",
    "box": "sub",
    "jp": "嘘！？　乙女、いるの？　誘う相手",
-   "en": ""
+   "en": "No way! Otome, you've got someone to ask?"
   },
   {
    "id": "s1_382_3b7",
    "speaker": "乙女",
    "box": "sub",
    "jp": "い、いるって言うか……[next]ダメもとで、誘うのもアリなんでしょ。　それって",
-   "en": ""
+   "en": "W-well, I wouldn't say that...[next]You can still ask a guy even if you think he'll say no, right?"
   },
   {
    "id": "s1_382_46d",
    "speaker": "夏美",
    "box": "sub",
    "jp": "アリアリ",
-   "en": ""
+   "en": "Sure you can!"
   },
   {
    "id": "s1_382_497",
@@ -105,21 +105,21 @@
    "box": "sub",
    "jp": "だったら、玉砕覚悟で[next]行ってみるのもいいかなー……なんて",
    "whole": "だったら、玉砕覚悟で、行ってみるのもいいかなー……なんて",
-   "en": ""
+   "en": "Then maybe I'll brace myself for rejection[next]and give it a shot... or something."
   },
   {
    "id": "s1_382_533",
    "speaker": "来実",
    "box": "sub",
    "jp": "ふわー",
-   "en": ""
+   "en": "Ooh..."
   },
   {
    "id": "s1_382_559",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ねえ、誰？　乙女が狙ってるのって",
-   "en": ""
+   "en": "Hey, who's the guy you've got your eye on, Otome?"
   },
   {
    "id": "s1_382_5b5",
@@ -127,91 +127,91 @@
    "box": "sub",
    "jp": "狙ってるって……その、全然相手にされてないしさ[next]ホントダメもとだから",
    "whole": "狙ってるって……その、全然相手にされてないしさ、ホントダメもとだから",
-   "en": ""
+   "en": "Got my eye on...? Well, he doesn't[n]even give me the time of day.[next]I really don't think I've got a shot."
   },
   {
    "id": "s1_382_669",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "いいじゃない。　教えてよー",
-   "en": ""
+   "en": "Oh, come on. Tell us!"
   },
   {
    "id": "s1_382_6b9",
    "speaker": "乙女",
    "box": "sub",
    "jp": "やだよ。　言わない",
-   "en": ""
+   "en": "No way. I'm not telling."
   },
   {
    "id": "s1_382_6f7",
    "speaker": "夏美",
    "box": "sub",
    "jp": "知りたーい",
-   "en": ""
+   "en": "I wanna know!"
   },
   {
    "id": "s1_382_725",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ねっ。　ヒントちょうだい。　当ててみせる",
-   "en": ""
+   "en": "Hey, give me a hint. I bet I can guess."
   },
   {
    "id": "s1_382_791",
    "speaker": "乙女",
    "box": "sub",
    "jp": "やだったら",
-   "en": ""
+   "en": "I said no!"
   },
   {
    "id": "s1_382_7bf",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ヒントだけ。　ねっ",
-   "en": ""
+   "en": "Just one hint. Please?"
   },
   {
    "id": "s1_382_7ff",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_382_813",
    "speaker": "来実",
    "box": "sub",
    "jp": "ヒント欲しいねえ",
-   "en": ""
+   "en": "We'd sure love a hint."
   },
   {
    "id": "s1_382_84d",
    "speaker": "乙女",
    "box": "sub",
    "jp": "……同じ中学出身なんだけど",
-   "en": ""
+   "en": "...We went to the same middle school."
   },
   {
    "id": "s1_382_89b",
    "speaker": "夏美",
    "box": "sub",
    "jp": "えーっ！　同じクラスの男子？",
-   "en": ""
+   "en": "What?! Is he in our class?"
   },
   {
    "id": "s1_382_8ed",
    "speaker": "乙女",
    "box": "sub",
    "jp": "違う",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_382_90f",
    "speaker": "来実",
    "box": "sub",
    "jp": "ふわー！　誰だろ。　ねっ、夏美ちゃん、誰かな",
-   "en": ""
+   "en": "Ooh! Who could it be? Hey,[n]Natsumi-chan, who do you think it is?"
   },
   {
    "id": "s1_382_981",
@@ -219,49 +219,49 @@
    "box": "sub",
    "jp": "えー。　原巳中出身の男子って、そんなにいないよね[next]あ、わかった。　３組の……",
    "whole": "えー。　原巳中出身の男子って、そんなにいないよね。　あ、わかった。　３組の……",
-   "en": ""
+   "en": "Hmm. There aren't that many guys[n]from Harami Middle School, are there?[next]Oh, I know! That guy in Class 3..."
   },
   {
    "id": "s1_382_a47",
    "speaker": "乙女",
    "box": "sub",
    "jp": "わーっ。　もう、それ以上詮索するなって！　もー！",
-   "en": ""
+   "en": "Aah! I told you to quit prying! Jeez!"
   },
   {
    "id": "s1_382_ac1",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "何見てんだよ",
-   "en": ""
+   "en": "What are you looking at?"
   },
   {
    "id": "s1_382_af5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……あ、あの……ごめんなさい",
-   "en": ""
+   "en": "Huh...? Um, I... I'm sorry."
   },
   {
    "id": "s1_382_b4f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_382_b71",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "桂、さっきから、ずーっとこっち見てたからさ",
-   "en": ""
+   "en": "Katsura's been staring at us this whole time."
   },
   {
    "id": "s1_382_be1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂が？",
-   "en": ""
+   "en": "Katsura has?"
   },
   {
    "id": "s1_382_c07",
@@ -269,7 +269,7 @@
    "box": "sub",
    "jp": "見てたわけじゃなくて……ホームルームだし[next]ちゃんと話し合わないとって、思って……",
    "whole": "見てたわけじゃなくて……ホームルームだし、ちゃんと話し合わないとって、思って……",
-   "en": ""
+   "en": "I wasn't staring... It's homeroom, so...[next]I thought we should get down to discussing things..."
   },
   {
    "id": "s1_382_cd3",
@@ -277,35 +277,35 @@
    "box": "sub",
    "jp": "喋ってんの、私らだけじゃないじゃん[next]何、言いがかりつけてんの",
    "whole": "喋ってんの、私らだけじゃないじゃん。　何、言いがかりつけてんの",
-   "en": ""
+   "en": "We're not the only ones talking, you know.[next]What are you picking on us for?"
   },
   {
    "id": "s1_382_d7b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s1_382_db5",
    "speaker": "夏美",
    "box": "sub",
    "jp": "何謝ってんの、こいつ",
-   "en": ""
+   "en": "What's she apologizing for?"
   },
   {
    "id": "s1_382_df7",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_382_e0b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s1_382_e45",
@@ -313,14 +313,14 @@
    "box": "sub",
    "jp": "あーあ。　なんか[n]言いがかりつけられて、やる気無くした",
    "whole": "あーあ。　なんか、言いがかりつけられて、やる気無くした",
-   "en": ""
+   "en": "Oh, well. After getting picked on like that,[n]I don't feel like doing anything anymore."
   },
   {
    "id": "s1_382_eca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_382_eec",
@@ -328,42 +328,42 @@
    "box": "sub",
    "jp": "桂、一人でやればいいんじゃない[next]お化け屋敷なんて、今時流行んないし",
    "whole": "桂、一人でやればいいんじゃない。　お化け屋敷なんて、今時流行んないし",
-   "en": ""
+   "en": "Why don't you just do it all yourself, Katsura?[next]Nobody's into haunted houses these days anyway."
   },
   {
    "id": "s1_382_f9e",
    "speaker": "来実",
    "box": "sub",
    "jp": "えー、私楽しみ",
-   "en": ""
+   "en": "Aww, I was looking forward to it."
   },
   {
    "id": "s1_382_fd4",
    "speaker": "夏美",
    "box": "sub",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s1_382_ff6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "私ら、ちょっと手伝えなさそうだよね",
-   "en": ""
+   "en": "I don't think we're gonna be able to help out, are we?"
   },
   {
    "id": "s1_382_1054",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "だよね",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_382_107c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_382_10aa",
@@ -371,56 +371,56 @@
    "box": "sub",
    "jp": "男に色目使ってばっかりいるヤツになんて[next]従えないでしょ",
    "whole": "男に色目使ってばっかりいるヤツになんて、従えないでしょ",
-   "en": ""
+   "en": "Someone who spends all her time making eyes at guys?[next]How are we supposed to take orders from her?"
   },
   {
    "id": "s1_382_1142",
    "speaker": "夏美",
    "box": "sub",
    "jp": "そーそー",
-   "en": ""
+   "en": "Yeah, exactly."
   },
   {
    "id": "s1_382_116c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "色目なんて使ってません",
-   "en": ""
+   "en": "I haven't been making eyes at anyone."
   },
   {
    "id": "s1_382_11b2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "アンタ、誰にも見られてないとでも思ってんの",
-   "en": ""
+   "en": "What, you think nobody's seen you?"
   },
   {
    "id": "s1_382_1220",
    "speaker": "言葉",
    "box": "sub",
    "jp": "本当に……",
-   "en": ""
+   "en": "I really haven't..."
   },
   {
    "id": "s1_382_124e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "アンタが、３組の伊藤に[n]ちょっかいかけてんの、見てるんだから",
-   "en": ""
+   "en": "I've seen you hitting on Itou from Class 3."
   },
   {
    "id": "s1_382_12dd",
    "speaker": "言葉",
    "box": "log",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s1_382_12f1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ほらね",
-   "en": ""
+   "en": "See?"
   },
   {
    "id": "s1_382_1317",
@@ -428,49 +428,49 @@
    "box": "sub",
    "jp": "悪いけど、伊藤に近づくの止めてくれない？[next]隣のクラスの男子に色目使わないで[n]真面目に準備やるっていうなら、私らも手伝うし",
    "whole": "悪いけど、伊藤に近づくの止めてくれない？　隣のクラスの男子に色目使わないで真面目に準備やるっていうなら、私らも手伝うし",
-   "en": ""
+   "en": "Sorry, but would you stay away from Itou?[next]Quit flirting with the guy in the next class[n]and get serious about prep, and we'll help."
   },
   {
    "id": "s1_382_1430",
    "speaker": "来実",
    "box": "sub",
    "jp": "伊藤って、原巳中出身だよね。　それって……",
-   "en": ""
+   "en": "Itou went to Harami Middle School, right? Does that mean..."
   },
   {
    "id": "s1_382_149e",
    "speaker": "夏美",
    "box": "sub",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh."
   },
   {
    "id": "s1_382_14c0",
    "speaker": "来実",
    "box": "sub",
    "jp": "そっか。　乙女ちゃんの好きな男子って",
-   "en": ""
+   "en": "Oh, I get it. The guy Otome-chan likes is..."
   },
   {
    "id": "s1_382_1522",
    "speaker": "夏美",
    "box": "sub",
    "jp": "しーっ！",
-   "en": ""
+   "en": "Shhh!"
   },
   {
    "id": "s1_382_154c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "加藤さんって、誠くんのこと好きなんですね",
-   "en": ""
+   "en": "Katou-san, you like Makoto-kun, don't you?"
   },
   {
    "id": "s1_382_15b6",
    "speaker": "乙女",
    "box": "sub",
    "jp": "なっ！　そういうこと言ってんじゃねえよ！",
-   "en": ""
+   "en": "Wh—! That's not what I'm talking about!"
   },
   {
    "id": "s1_382_1620",
@@ -478,42 +478,42 @@
    "box": "sub",
    "jp": "そういうことじゃないですか[next]誠くんが好きだから、私にきつく当たるんですよね",
    "whole": "そういうことじゃないですか。　誠くんが好きだから、私にきつく当たるんですよね",
-   "en": ""
+   "en": "Isn't it?[next]You're so hard on me because you like Makoto-kun, aren't you?"
   },
   {
    "id": "s1_382_16e2",
    "speaker": "乙女",
    "box": "sub",
    "jp": "違うって言ってんだろ！",
-   "en": ""
+   "en": "I said that's not it!"
   },
   {
    "id": "s1_382_1728",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そういうのを盾にとるのって、卑怯だと思います",
-   "en": ""
+   "en": "I think it's unfair of you to use that against me."
   },
   {
    "id": "s1_382_179a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂！",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s1_382_17bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、誠くんとつき合ってます",
-   "en": ""
+   "en": "I'm going out with Makoto-kun."
   },
   {
    "id": "s1_382_180a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_382_182c",
@@ -521,14 +521,14 @@
    "box": "sub",
    "jp": "誠くんから告白されてつきあい始めたので[next]色目とか、ちょっかい出したなんてことないです",
    "whole": "誠くんから告白されてつきあい始めたので、色目とか、ちょっかい出したなんてことないです",
-   "en": ""
+   "en": "We started going out because Makoto-kun told me he liked me.[next]I never made eyes at him or hit on him."
   },
   {
    "id": "s1_382_1900",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_382_1914",
@@ -536,28 +536,28 @@
    "box": "sub",
    "jp": "加藤さんが誠くんのこと好きなのは判りましたけど[next]私に当たってもどうにもならないですよ",
    "whole": "加藤さんが誠くんのこと好きなのは判りましたけど、私に当たってもどうにもならないですよ",
-   "en": ""
+   "en": "I realize you like Makoto-kun, Katou-san, but...[next]Taking it out on me won't change anything."
   },
   {
    "id": "s1_382_19e8",
    "speaker": "乙女",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_382_19fc",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ち、ちょっと、乙女ぇ……",
-   "en": ""
+   "en": "H-hey, Otome..."
   },
   {
    "id": "s1_382_1a48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、委員会のプリントコピーしてきますので、失礼します",
-   "en": ""
+   "en": "I'm going to make copies of the[n]committee handouts. Excuse me."
   }
  ]
 }

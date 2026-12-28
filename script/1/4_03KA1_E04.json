@@ -5,84 +5,84 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤……",
-   "en": ""
+   "en": "Itou..."
   },
   {
    "id": "s1_530_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと取り乱した",
-   "en": ""
+   "en": "I kinda lost it there."
   },
   {
    "id": "s1_530_3a_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はは。　ちょっと取り乱した",
-   "en": ""
+   "en": "Ha ha. I kinda lost it there."
   },
   {
    "id": "s1_530_7e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s1_530_a4",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_530_b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "哀しいこと",
-   "en": ""
+   "en": "That's sad."
   },
   {
    "id": "s1_530_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_530_104",
    "speaker": "刹那",
    "box": "sub",
    "jp": "我慢？",
-   "en": ""
+   "en": "Holding it in?"
   },
   {
    "id": "s1_530_12a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ってわけでもないよ……自業自得だし",
-   "en": ""
+   "en": "Not really... I brought it on myself."
   },
   {
    "id": "s1_530_186",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_530_1b0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ありがとな",
-   "en": ""
+   "en": "Thanks."
   },
   {
    "id": "s1_530_1dc",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

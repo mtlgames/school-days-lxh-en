@@ -5,105 +5,105 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……西園寺さん",
-   "en": ""
+   "en": "Um... Saionji-san?"
   },
   {
    "id": "s1_23_4e",
    "speaker": "世界",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_23_70",
    "speaker": "言葉",
    "box": "sub",
    "jp": "伊藤くんから、聞いてますか？",
-   "en": ""
+   "en": "Did Itou-kun tell you?"
   },
   {
    "id": "s1_23_c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　何を？",
-   "en": ""
+   "en": "No. Tell me what?"
   },
   {
    "id": "s1_23_fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…そうですか",
-   "en": ""
+   "en": "...I see."
   },
   {
    "id": "s1_23_12e",
    "speaker": "世界",
    "box": "sub",
    "jp": "何々？　気になるじゃん",
-   "en": ""
+   "en": "What? What is it? Now I'm curious!"
   },
   {
    "id": "s1_23_174",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あのですね……伊藤くんから、デートに誘われました",
-   "en": ""
+   "en": "Well... Itou-kun asked me out on a date."
   },
   {
    "id": "s1_23_1ee",
    "speaker": "世界",
    "box": "sub",
    "jp": "へえ！",
-   "en": ""
+   "en": "Oh, yeah?!"
   },
   {
    "id": "s1_23_214",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私でいいって……",
-   "en": ""
+   "en": "He said he was okay with me..."
   },
   {
    "id": "s1_23_24e",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなこと言ったの？　失礼なヤツだねえ",
-   "en": ""
+   "en": "He said that? How rude!"
   },
   {
    "id": "s1_23_2b4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、お受けしました",
-   "en": ""
+   "en": "I said yes."
   },
   {
    "id": "s1_23_2f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そう。　良かったね",
-   "en": ""
+   "en": "Oh. Good for you."
   },
   {
    "id": "s1_23_330",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_23_344",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうかした？",
-   "en": ""
+   "en": "Something wrong?"
   },
   {
    "id": "s1_23_376",
    "speaker": "言葉",
    "box": "sub",
    "jp": "前に、気になる人がいるって話したの、覚えてますか？",
-   "en": ""
+   "en": "Do you remember when I told you there[n]was someone I was interested in?"
   },
   {
    "id": "s1_23_3f4",
@@ -111,21 +111,21 @@
    "box": "sub",
    "jp": "覚えてる覚えてる[next]ダメだよ。　誠とデート中に[n]その人のこと思い出したりしたら[next]誠、繊細だから、落ち込んじゃう",
    "whole": "覚えてる覚えてる。　ダメだよ。　誠とデート中に、その人のこと思い出したりしたら。　誠、繊細だから、落ち込んじゃう",
-   "en": ""
+   "en": "Yeah, I remember![next]Now, don't go thinking about that guy[n]while you're on your date with Makoto.[next]Makoto's sensitive. He'd take it pretty hard."
   },
   {
    "id": "s1_23_50d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "気になってた人って、伊藤くんなんです",
-   "en": ""
+   "en": "The one I was interested in was Itou-kun."
   },
   {
    "id": "s1_23_56f",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s1_23_599",
@@ -133,42 +133,42 @@
    "box": "sub",
    "jp": "私の勘違いかもしれないんですけど[next]毎日、同じ電車で[n]ずっと私を見ている人がいるような気がしていて……[next]それが伊藤くんだったんです",
    "whole": "私の勘違いかもしれないんですけど。　毎日、同じ電車で、ずっと私を見ている人がいるような気がしていて……それが伊藤くんだったんです",
-   "en": ""
+   "en": "I could be wrong, but...[next]Every day on the train, I got the feeling[n]someone was watching me the whole time...[next]And it was Itou-kun."
   },
   {
    "id": "s1_23_6d6",
    "speaker": "世界",
    "box": "sub",
    "jp": "それ……",
-   "en": ""
+   "en": "That's..."
   },
   {
    "id": "s1_23_700",
    "speaker": "言葉",
    "box": "sub",
    "jp": "自意識過剰だって思うようにしてたんですけど……[next]気にし始めると、どんどん気になっていっちゃって",
-   "en": ""
+   "en": "I kept telling myself I was just being self-conscious, but...[next]once I started noticing him, I got[n]more and more curious about him."
   },
   {
    "id": "s1_23_7e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、両思いじゃん",
-   "en": ""
+   "en": "Then you like each other!"
   },
   {
    "id": "s1_23_824",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも、伊藤くんは、西園寺さんと[n]付き合ってるのかと思ってたから……",
-   "en": ""
+   "en": "But I thought you and Itou-kun were dating, Saionji-san..."
   },
   {
    "id": "s1_23_8bf",
    "speaker": "世界",
    "box": "sub",
    "jp": "えー。　違います",
-   "en": ""
+   "en": "What? No, we're not."
   },
   {
    "id": "s1_23_8f9",
@@ -176,28 +176,28 @@
    "box": "sub",
    "jp": "はい。　今朝、伊藤くんにデートに誘われて[n]違うんだって、判りました",
    "whole": "はい。　今朝、伊藤くんにデートに誘われて、違うんだって、判りました",
-   "en": ""
+   "en": "Yes. I realized that when Itou-kun asked me out this morning."
   },
   {
    "id": "s1_23_996",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_23_9b8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、西園寺さんに、すごく感謝してるんですよ",
-   "en": ""
+   "en": "I'm really grateful to you, Saionji-san."
   },
   {
    "id": "s1_23_a26",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_23_a48",
@@ -205,91 +205,91 @@
    "box": "sub",
    "jp": "西園寺さんが、伊藤くんを引き合わせてくれなかったら[next]絶対伊藤くんと知り合う機会なんてなかったと思う……",
    "whole": "西園寺さんが、伊藤くんを引き合わせてくれなかったら、絶対伊藤くんと知り合う機会なんてなかったと思う……",
-   "en": ""
+   "en": "If you hadn't introduced me to Itou-kun, Saionji-san,[next]I don't think I ever would've had[n]a chance to get to know him..."
   },
   {
    "id": "s1_23_b40",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_23_b54",
    "speaker": "言葉",
    "box": "sub",
    "jp": "想いは、願ってるだけじゃ、通じないですもんね",
-   "en": ""
+   "en": "You can't expect someone to know[n]how you feel just by wishing they did."
   },
   {
    "id": "s1_23_bc6",
    "speaker": "世界",
    "box": "sub",
    "jp": "同じコト、誠にも言ってやった",
-   "en": ""
+   "en": "That's just what I told Makoto."
   },
   {
    "id": "s1_23_c18",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "You did?"
   },
   {
    "id": "s1_23_c3e",
    "speaker": "世界",
    "box": "sub",
    "jp": "アイツも、桂さんのことを見てるだけでいい！[n]なんて言うから",
-   "en": ""
+   "en": "He was saying, \"I'm happy just[n]watching Katsura-san!\" and everything."
   },
   {
    "id": "s1_23_cc9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_23_cff",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠は、ホントすっごいイイヤツだし",
-   "en": ""
+   "en": "Makoto's a really, really great guy."
   },
   {
    "id": "s1_23_d59",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_23_d7b",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんのこと、すっっっごく好きだから",
-   "en": ""
+   "en": "And he likes you soooo much, Katsura-san."
   },
   {
    "id": "s1_23_ddd",
    "speaker": "世界",
    "box": "sub",
    "jp": "…はい",
-   "en": ""
+   "en": "...Yes."
   },
   {
    "id": "s1_23_e03",
    "speaker": "世界",
    "box": "sub",
    "jp": "頑張ってね",
-   "en": ""
+   "en": "Good luck, okay?"
   },
   {
    "id": "s1_23_e31",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとうございます……",
-   "en": ""
+   "en": "Thank you..."
   }
  ]
 }

@@ -5,41 +5,41 @@
    "speaker": "",
    "box": "sub",
    "jp": "やっぱり、俺は……",
-   "en": ""
+   "en": "I guess I..."
   },
   {
    "id": "s1_35_4a",
    "speaker": "",
    "box": "sub",
    "jp": "世界のこと、好きなのかも……",
-   "en": ""
+   "en": "I might actually like Sekai..."
   },
   {
    "id": "s1_35_98",
    "speaker": "",
    "box": "sub",
    "jp": "世界が、ずっと俺のこと[n]手伝ってくれたのだって、きっと……",
-   "en": ""
+   "en": "And I bet the reason Sekai's been helping me all this time is..."
   },
   {
    "id": "s1_35_11f",
    "speaker": "",
    "box": "sub",
    "jp": "でも、だとしたら、どうして……",
-   "en": ""
+   "en": "But if that's true, then why...?"
   },
   {
    "id": "s1_35_171",
    "speaker": "",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_35_43a.0",
    "box": "choice",
    "jp": "やっぱり世界が好きだ",
-   "en": ""
+   "en": "I do like Sekai after all."
   }
  ]
 }

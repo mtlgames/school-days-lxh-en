@@ -5,7 +5,7 @@
    "speaker": "夏美",
    "box": "sub",
    "jp": "みなみ。　出来たって？",
-   "en": ""
+   "en": "Minami. I hear it's ready?"
   },
   {
    "id": "s1_727_56",
@@ -36,21 +36,21 @@
    "speaker": "来実",
    "box": "sub",
    "jp": "わぁ。　これが？",
-   "en": ""
+   "en": "Wow. Is this it?"
   },
   {
    "id": "s1_727_15a",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そっ",
-   "en": ""
+   "en": "Yep."
   },
   {
    "id": "s1_727_17e",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "ここ、ホントにバレないのかな",
-   "en": ""
+   "en": "Are you sure nobody'll find out about this place?"
   },
   {
    "id": "s1_727_1d2",
@@ -58,42 +58,42 @@
    "box": "sub",
    "jp": "うーん……上から暗幕被せちゃうし[next]ＢＧＭは外からガンガン流すから[n]中の声は聞こえないだろうし",
    "whole": "うーん……上から暗幕被せちゃうし、ＢＧＭは外からガンガン流すから、中の声は聞こえないだろうし",
-   "en": ""
+   "en": "Well... We're gonna drape a blackout[n]curtain over the whole thing.[next]And we'll be blasting music outside, so[n]nobody should hear any voices from inside."
   },
   {
    "id": "s1_727_2b5",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s1_727_2dd",
    "speaker": "夏美",
    "box": "sub",
    "jp": "って、女バスの受け売りなんだけど",
-   "en": ""
+   "en": "Well, that's what the girls on the[n]basketball team told me, anyway."
   },
   {
    "id": "s1_727_337",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "女バスといえば……乙女は？",
-   "en": ""
+   "en": "Speaking of the basketball team... Where's Otome?"
   },
   {
    "id": "s1_727_387",
    "speaker": "乙女",
    "box": "sub",
    "jp": "おはよーっ。　出来てる？",
-   "en": ""
+   "en": "Morning! Is it ready?"
   },
   {
    "id": "s1_727_3d1",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "うん。　ほら見て",
-   "en": ""
+   "en": "Yeah. Take a look."
   },
   {
    "id": "s1_727_40d",
@@ -101,21 +101,21 @@
    "box": "sub",
    "jp": "へえ。　こうなるんだ。[next]私、ここの設営手伝えなかったから、[n]初めて見るんだけど……何だかすごいね",
    "whole": "へえ。　こうなるんだ。　私、ここの設営手伝えなかったから、初めて見るんだけど……何だかすごいね",
-   "en": ""
+   "en": "Oh, so this is how it turned out.[next]I couldn't help set this part up, so it's my[n]first time seeing it... It's pretty amazing."
   },
   {
    "id": "s1_727_4f6",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "だよね。　ねえ、乙女も誘うんでしょ",
-   "en": ""
+   "en": "Right? Hey, you're gonna ask him, too, aren't you, Otome?"
   },
   {
    "id": "s1_727_556",
    "speaker": "乙女",
    "box": "sub",
    "jp": "誘うって？",
-   "en": ""
+   "en": "Ask him?"
   },
   {
    "id": "s1_727_584",
@@ -139,28 +139,28 @@
    "box": "sub",
    "jp": "そんなことないよ。[n]乙女ちゃんに告白されて断る男子なんていないよ",
    "whole": "そんなことないよ。　乙女ちゃんに告白されて断る男子なんていないよ",
-   "en": ""
+   "en": "That's not true. No guy would turn you down[n]if you told him you liked him, Otome-chan."
   },
   {
    "id": "s1_727_6cd",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "そうそう",
-   "en": ""
+   "en": "Exactly."
   },
   {
    "id": "s1_727_6f9",
    "speaker": "夏美",
    "box": "sub",
    "jp": "桂が言ってたことなんて、気にしないほうがいいよ",
-   "en": ""
+   "en": "Don't let what Katsura said get to you."
   },
   {
    "id": "s1_727_76f",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "あの子、男ウケがいいからって、[n]適当に言ってるだけなんだから",
-   "en": ""
+   "en": "She's just making stuff up because[n]she knows she's popular with guys."
   },
   {
    "id": "s1_727_800",
@@ -168,7 +168,7 @@
    "box": "sub",
    "jp": "乙女が好きなの知って、横から[n]ちょっかいかけてるだけだよ[next]だから、負けるな！",
    "whole": "乙女が好きなの知って、横からちょっかいかけてるだけだよ。　だから、負けるな！",
-   "en": ""
+   "en": "She's only making a move on him[n]because she knows you like him, Otome.[next]So don't let her win!"
   },
   {
    "id": "s1_727_8c3",
@@ -176,7 +176,7 @@
    "box": "sub",
    "jp": "もぉ……ほ、ほらっ[next]話してばっかりいたら[n]開場までに準備間に合わないよ",
    "whole": "もぉ……ほ、ほらっ。　話してばっかりいたら開場までに準備間に合わないよ",
-   "en": ""
+   "en": "Oh, come on... H-hey![next]If we stand around talking, we'll[n]never be ready in time to open!"
   },
   {
    "id": "s1_727_97a",
@@ -199,7 +199,7 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "あ、そうだ。　後で、女バスのみんなも来るって",
-   "en": ""
+   "en": "Oh, right. The girls on the basketball[n]team said they'd stop by later, too."
   },
   {
    "id": "s1_727_a56",
@@ -222,7 +222,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "そろそろ開ける準備をしますけど……",
-   "en": ""
+   "en": "It's about time we started getting ready to open..."
   },
   {
    "id": "s1_727_b10",
@@ -254,14 +254,14 @@
    "speaker": "来実",
    "box": "sub",
    "jp": "桂さんのところだって、受付の椅子足りてないでしょ",
-   "en": ""
+   "en": "You're short a few chairs at the reception[n]desk too, aren't you, Katsura-san?"
   },
   {
    "id": "s1_727_cca",
    "speaker": "言葉",
    "box": "sub",
    "jp": "で、でも、それは小渕さんたちが、[n]さっき椅子を持って行ったから",
-   "en": ""
+   "en": "B-but that's because Obuchi-san and the[n]others took some chairs just a little while ago."
   },
   {
    "id": "s1_727_d5d",
@@ -269,126 +269,126 @@
    "box": "sub",
    "jp": "うっさいわね[next]さっさと行って取ってきなさいよ！",
    "whole": "うっさいわね。　さっさと行って取ってきなさいよ！",
-   "en": ""
+   "en": "Oh, shut up.[next]Hurry up and go get some!"
   },
   {
    "id": "s1_727_de9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "で、でも……もう倉庫閉まってるから、[n]どこに予備の椅子あるかわからないし……",
-   "en": ""
+   "en": "B-but... The storeroom's already locked, and I[n]don't know where else to find spare chairs..."
   },
   {
    "id": "s1_727_e98",
    "speaker": "夏美",
    "box": "sub",
    "jp": "それを何とかするのが、実行委員の仕事でしょ",
-   "en": ""
+   "en": "It's your job on the festival[n]committee to figure that out, isn't it?"
   },
   {
    "id": "s1_727_f06",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_727_f1a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "桂",
-   "en": ""
+   "en": "Katsura."
   },
   {
    "id": "s1_727_f38",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-yes?"
   },
   {
    "id": "s1_727_f62",
    "speaker": "乙女",
    "box": "sub",
    "jp": "奥の……見た？",
-   "en": ""
+   "en": "Did you see... what's in the back?"
   },
   {
    "id": "s1_727_f98",
    "speaker": "言葉",
    "box": "sub",
    "jp": "見ました……",
-   "en": ""
+   "en": "I did..."
   },
   {
    "id": "s1_727_fca",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そっ。　どういうことするか、判ってると思うけど",
-   "en": ""
+   "en": "Okay. I assume you know what goes on in there."
   },
   {
    "id": "s1_727_1040",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "s1_727_106a",
    "speaker": "乙女",
    "box": "sub",
    "jp": "先生に、チクったりしたら、どうなるかも判ってるよね",
-   "en": ""
+   "en": "And you know what'll happen if[n]you go telling a teacher, right?"
   },
   {
    "id": "s1_727_10e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "い、言いません",
-   "en": ""
+   "en": "I-I won't tell."
   },
   {
    "id": "s1_727_111e",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そう",
-   "en": ""
+   "en": "Good."
   },
   {
    "id": "s1_727_1140",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_727_1154",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そうだ。　アンタも使う？",
-   "en": ""
+   "en": "Oh, hey. Wanna use it, too?"
   },
   {
    "id": "s1_727_119e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_727_11c8",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤とつき合ってるんでしょ？",
-   "en": ""
+   "en": "You're dating Itou, aren't you?"
   },
   {
    "id": "s1_727_121a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_727_1240",
@@ -396,28 +396,28 @@
    "box": "sub",
    "jp": "どうしたの？[n]まさか、あのときでまかせで、嘘ついてたの？",
    "whole": "どうしたの？　まさか、あのときでまかせで、嘘ついてたの？",
-   "en": ""
+   "en": "What's wrong? Don't tell me you just[n]made that whole thing up back then."
   },
   {
    "id": "s1_727_12c9",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嘘じゃ……なかったんですけど……今は…",
-   "en": ""
+   "en": "I wasn't... lying then, but... now..."
   },
   {
    "id": "s1_727_132f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "嘘じゃなかったら、連れてこれるんじゃない",
-   "en": ""
+   "en": "If you weren't lying, you should be able to bring him here."
   },
   {
    "id": "s1_727_1399",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誠くん、忙しいから無理です",
-   "en": ""
+   "en": "...I can't. Makoto-kun's busy."
   },
   {
    "id": "s1_727_13ef",
@@ -425,35 +425,35 @@
    "box": "sub",
    "jp": "無理なワケないでしょ。伊藤の当番は[n]午前中だけで、午後は暇じゃない",
    "whole": "無理なワケないでしょ。　伊藤の当番は午前中だけで、午後は暇じゃない",
-   "en": ""
+   "en": "Of course you can. Itou's only on duty in[n]the morning. He's free this afternoon."
   },
   {
    "id": "s1_727_148c",
    "speaker": "来実",
    "box": "sub",
    "jp": "乙女ちゃん、どうしてそんなこと知って…",
-   "en": ""
+   "en": "Otome-chan, how do you know that...?"
   },
   {
    "id": "s1_727_14f2",
    "speaker": "夏美",
    "box": "sub",
    "jp": "しっ",
-   "en": ""
+   "en": "Shh!"
   },
   {
    "id": "s1_727_1514",
    "speaker": "乙女",
    "box": "sub",
    "jp": "どうしたのよ。　連れて来なさいよ",
-   "en": ""
+   "en": "What's the matter? Go get him."
   },
   {
    "id": "s1_727_156e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_727_1582",
@@ -461,7 +461,7 @@
    "box": "sub",
    "jp": "あーら。　やっぱり嘘だったんだ。[next]そうよねえ[next]伊藤がアンタなんかとつき合うわけないもんね",
    "whole": "あーら。　やっぱり嘘だったんだ。　そうよねえ。　伊藤がアンタなんかとつき合うわけないもんね",
-   "en": ""
+   "en": "Oh, my. So you were lying after all.[next]Of course you were.[next]There's no way Itou would go out with someone like you."
   },
   {
    "id": "s1_727_1672",
@@ -469,98 +469,98 @@
    "box": "sub",
    "jp": "嘘じゃないです！[next]誠くんは……本当に、[n]私とつき合うって……言ってくれました",
    "whole": "嘘じゃないです！　誠くんは……本当に、私とつき合うって……言ってくれました",
-   "en": ""
+   "en": "I wasn't lying![next]Makoto-kun... really did tell me... he'd go out with me."
   },
   {
    "id": "s1_727_1733",
    "speaker": "乙女",
    "box": "sub",
    "jp": "じゃあ、連れて来なさいよ",
-   "en": ""
+   "en": "Then go get him."
   },
   {
    "id": "s1_727_177d",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_727_1791",
    "speaker": "乙女",
    "box": "sub",
    "jp": "ほら！",
-   "en": ""
+   "en": "Well?!"
   },
   {
    "id": "s1_727_17b7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……はい",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_727_17e1",
    "speaker": "乙女",
    "box": "sub",
    "jp": "何？　認めるの？　嘘つきだって",
-   "en": ""
+   "en": "What? You're admitting it? That you're a liar?"
   },
   {
    "id": "s1_727_1837",
    "speaker": "言葉",
    "box": "sub",
    "jp": "違います",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_727_1861",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_727_1883",
    "speaker": "言葉",
    "box": "sub",
    "jp": "連れて……来ます",
-   "en": ""
+   "en": "I'll bring him... here."
   },
   {
    "id": "s1_727_18bd",
    "speaker": "乙女",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "What...?"
   },
   {
    "id": "s1_727_18e3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんは、私の……彼氏です",
-   "en": ""
+   "en": "Makoto-kun is my... boyfriend."
   },
   {
    "id": "s1_727_1931",
    "speaker": "みなみ",
    "box": "sub",
    "jp": "乙女ぇ……",
-   "en": ""
+   "en": "Otome..."
   },
   {
    "id": "s1_727_1961",
    "speaker": "乙女",
    "box": "sub",
    "jp": "い、いいじゃない。　連れて来て貰おうじゃないの",
-   "en": ""
+   "en": "F-fine. Let's see her bring him here, then."
   },
   {
    "id": "s1_727_19d7",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

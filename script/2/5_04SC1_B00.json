@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめんな……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s2_325_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_325_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも……ごめん……",
-   "en": ""
+   "en": "But... I'm sorry..."
   },
   {
    "id": "s2_325_aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいの……忘れないで……私は、誠のこと好き……",
-   "en": ""
+   "en": "It's okay... Just don't forget... I love you, Makoto..."
   },
   {
    "id": "s2_325_120",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_325_132",
    "speaker": "世界",
    "box": "sub",
    "jp": "愛してるの……",
-   "en": ""
+   "en": "I'm in love with you..."
   },
   {
    "id": "s2_325_25e",
    "box": "title",
    "jp": "5話｢心と体｣",
-   "en": ""
+   "en": "Episode 5: Body and Soul"
   }
  ]
 }

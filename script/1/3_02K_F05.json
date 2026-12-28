@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう……結構ですから",
-   "en": ""
+   "en": "That's... enough now."
   },
   {
    "id": "s1_221_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "ダメだって、まだ……[next]あぁっ",
-   "en": ""
+   "en": "No, wait, I'm still...[next]Ah!"
   },
   {
    "id": "s1_221_b2",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁっ……はぁ…",
-   "en": ""
+   "en": "Hah... Hah..."
   },
   {
    "id": "s1_221_d2",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_221_fa",
@@ -40,14 +40,14 @@
    "id": "s1_221_25f.0",
    "box": "choice",
    "jp": "ごめん",
-   "en": "",
+   "en": "I'm sorry.",
    "dup": "s1_221_25f"
   },
   {
    "id": "s1_221_25f.1",
    "box": "choice",
    "jp": "どうして？",
-   "en": "",
+   "en": "Why?",
    "dup": "s1_221_25f"
   }
  ]

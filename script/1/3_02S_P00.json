@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のこと……",
-   "en": ""
+   "en": "About you, Sekai..."
   },
   {
    "id": "s1_355_44",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s1_355_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界のこと……俺は",
-   "en": ""
+   "en": "Sekai, I... I..."
   },
   {
    "id": "s1_355_12d.0",
    "box": "choice",
    "jp": "諦めたほうがいいのかな",
-   "en": "",
+   "en": "Maybe I should give up on you.",
    "dup": "s1_355_12d"
   },
   {
    "id": "s1_355_12d.1",
    "box": "choice",
    "jp": "一番だから",
-   "en": "",
+   "en": "You mean the most to me.",
    "dup": "s1_355_12d"
   }
  ]

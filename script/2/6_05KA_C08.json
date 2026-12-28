@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌いだ",
-   "en": ""
+   "en": "I hate her."
   },
   {
    "id": "s2_428_3a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_428_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしてって……",
-   "en": ""
+   "en": "Why...?"
   },
   {
    "id": "s2_428_a0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界は、伊藤のこと好き",
-   "en": ""
+   "en": "Sekai likes you, Itou."
   },
   {
    "id": "s2_428_e6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_428_f8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "その気持ちにつけこんで、騙したの？",
-   "en": ""
+   "en": "Did you take advantage of that and lead her on?"
   },
   {
    "id": "s2_428_156",
    "speaker": "誠",
    "box": "sub",
    "jp": "騙してないっ……騙したつもりは……なかったんだ……",
-   "en": ""
+   "en": "I didn't lead her on!... I didn't mean to... anyway..."
   },
   {
    "id": "s2_428_1d2",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s1_223_3c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……こういうの、良くないです",
-   "en": ""
+   "en": "...We shouldn't be doing this."
   },
   {
    "id": "s1_223_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなことない",
-   "en": ""
+   "en": "There's nothing wrong with it."
   },
   {
    "id": "s1_223_c2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "まだ、早いです",
-   "en": ""
+   "en": "It's too soon."
   },
   {
    "id": "s1_223_f8",
    "speaker": "誠",
    "box": "sub",
    "jp": "だから、そんなことないって",
-   "en": ""
+   "en": "I'm telling you, it's not."
   },
   {
    "id": "s1_223_144",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_223_158",
    "speaker": "誠",
    "box": "sub",
    "jp": "……わかったよ",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_223_18c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい",
-   "en": ""
+   "en": "I'm sorry."
   }
  ]
 }

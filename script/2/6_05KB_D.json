@@ -21,14 +21,14 @@
    "speaker": "誠の母",
    "box": "sub",
    "jp": "もし？",
-   "en": ""
+   "en": "Excuse me?"
   },
   {
    "id": "s2_459_7a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はいっ！　すみませんっ！",
-   "en": ""
+   "en": "Y-Yes! I'm sorry!"
   },
   {
    "id": "s2_459_cc",
@@ -36,63 +36,63 @@
    "box": "sub",
    "jp": "あ。　母さん帰ってきたみたいだ。　じゃ、またかける。[n]え？　ああ、うん。　わかった。　おやすみ",
    "whole": "あ。　母さん帰ってきたみたいだ。　じゃ、またかける。　え？　ああ、うん。　わかった。　おやすみ",
-   "en": ""
+   "en": "Oh. I think Mom's home. I'll call you[n]back. Huh? Oh, yeah. Got it. Good night."
   },
   {
    "id": "s2_459_19f",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "誠？",
-   "en": ""
+   "en": "Makoto?"
   },
   {
    "id": "s2_459_1c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "はーい",
-   "en": ""
+   "en": "Yeah?"
   },
   {
    "id": "s2_459_1e7",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "お客さん来てるわよ",
-   "en": ""
+   "en": "You've got company."
   },
   {
    "id": "s2_459_227",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？　誰だ……？　加藤とか足利たち？",
-   "en": ""
+   "en": "Huh? Who...? Katou or Ashikaga and the others?"
   },
   {
    "id": "s2_459_28b",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "中学のときのお友達じゃなくて",
-   "en": ""
+   "en": "It's none of your friends from middle school."
   },
   {
    "id": "s2_459_2df",
    "speaker": "誠",
    "box": "sub",
    "jp": "誰？",
-   "en": ""
+   "en": "Who is it?"
   },
   {
    "id": "s2_459_2ff",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "言葉さん",
-   "en": ""
+   "en": "Kotonoha-san."
   },
   {
    "id": "s2_459_32b",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "What?!"
   },
   {
    "id": "s2_459_353",
@@ -100,27 +100,27 @@
    "box": "sub",
    "jp": "ふふ。　可愛い彼女じゃない。[n]母さん、びっくりしちゃったわよ",
    "whole": "ふふ。　可愛い彼女じゃない。　母さん、びっくりしちゃったわよ",
-   "en": ""
+   "en": "Hehe. You've got such a cute girlfriend. You sure surprised me."
   },
   {
    "id": "s2_459_3e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "は……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_459_7ba.0",
    "box": "choice",
    "jp": "彼女じゃない",
-   "en": "",
+   "en": "She's not my girlfriend.",
    "dup": "s2_459_7ba"
   },
   {
    "id": "s2_459_7ba.1",
    "box": "choice",
    "jp": "まあね",
-   "en": "",
+   "en": "Yeah, I guess.",
    "dup": "s2_459_7ba"
   }
  ]

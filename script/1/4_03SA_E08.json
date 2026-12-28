@@ -5,27 +5,27 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そろそろ後夜祭だっけ……",
-   "en": ""
+   "en": "The after-party's starting soon, isn't it...?"
   },
   {
    "id": "s1_746_58",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、すぐ行くと片づけ[n]手伝わされるかもしれないし、面倒だよな……",
-   "en": ""
+   "en": "But if I go now, they might make[n]me help clean up. What a pain..."
   },
   {
    "id": "s1_746_f1",
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_746_298.0",
    "box": "choice",
    "jp": "すぐ行く",
-   "en": ""
+   "en": "Go now."
   }
  ]
 }

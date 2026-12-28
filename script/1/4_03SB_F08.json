@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "判った。　踊るよ",
-   "en": ""
+   "en": "Okay. I'll dance with you."
   },
   {
    "id": "s1_836_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん……",
-   "en": ""
+   "en": "Makoto-kun..."
   },
   {
    "id": "s1_836_76",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉が、そんなにフォークダンスが[n]好きなんて知らなかった",
-   "en": ""
+   "en": "I didn't know you liked folk dancing so much, Kotonoha."
   },
   {
    "id": "s1_836_fb",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、いえ。　フォークダンスそのものが[n]好きというわけではなくて、学校の伝統といいますか……",
-   "en": ""
+   "en": "Oh, no. It's not the folk dance itself I like.[n]It's more of a school tradition, I guess..."
   },
   {
    "id": "s1_836_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_836_1e6",
@@ -41,49 +41,49 @@
    "box": "sub",
    "jp": "い、いえ。　嬉しいです。[next]誠くんが踊ってくれるって約束してくれましたから",
    "whole": "い、いえ。　嬉しいです。　誠くんが踊ってくれるって約束してくれましたから",
-   "en": ""
+   "en": "N-Never mind. I'm so happy.[next]You promised you'd dance with me, Makoto-kun."
   },
   {
    "id": "s1_836_2a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "約束ってほどでも……",
-   "en": ""
+   "en": "I wouldn't exactly call it a promise..."
   },
   {
    "id": "s1_836_2e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "約束……じゃないんですか？",
-   "en": ""
+   "en": "It's... not a promise?"
   },
   {
    "id": "s1_836_330",
    "speaker": "誠",
    "box": "sub",
    "jp": "あー。　わかったよ。　約束する",
-   "en": ""
+   "en": "Ah, all right. I promise."
   },
   {
    "id": "s1_836_384",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_836_3aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "んじゃ、もう寝るけど",
-   "en": ""
+   "en": "Well, I'm gonna go to bed now."
   },
   {
    "id": "s1_836_3ea",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、はい。　それじゃ、おやすみなさい",
-   "en": ""
+   "en": "Oh, yes. Good night, then."
   }
  ]
 }

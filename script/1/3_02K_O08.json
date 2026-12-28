@@ -5,35 +5,35 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、私は教室戻るね",
-   "en": ""
+   "en": "Well, I'm heading back to class."
   },
   {
    "id": "s1_280_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "……さっき、ごめんな。　怒鳴って",
-   "en": ""
+   "en": "...Sorry I yelled at you earlier."
   },
   {
    "id": "s1_280_aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいって。　じゃあね",
-   "en": ""
+   "en": "It's fine. See you later."
   },
   {
    "id": "s1_280_ec",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_280_10c",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ありがとう",
-   "en": ""
+   "en": "...Thanks."
   }
  ]
 }

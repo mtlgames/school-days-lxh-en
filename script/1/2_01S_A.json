@@ -5,105 +5,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "仲直りしたんだって？",
-   "en": ""
+   "en": "I hear you two made up?"
   },
   {
    "id": "s1_177_52",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ。　あ、ああ",
-   "en": ""
+   "en": "Huh? Oh, y-yeah."
   },
   {
    "id": "s1_177_8a",
    "speaker": "世界",
    "box": "sub",
    "jp": "良かったねえ",
-   "en": ""
+   "en": "Aww, good for you."
   },
   {
    "id": "s1_177_bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ。　言葉がさ……",
-   "en": ""
+   "en": "Well, Kotonoha was..."
   },
   {
    "id": "s1_177_fc",
    "speaker": "世界",
    "box": "sub",
    "jp": "あーっ。　言葉だって。　呼び捨てだ。　やーらしー",
-   "en": ""
+   "en": "Ooh! \"Kotonoha,\" huh? No -san[n]or anything! You naughty boy!"
   },
   {
    "id": "s1_177_176",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなんじゃないよ",
-   "en": ""
+   "en": "It's not like that."
   },
   {
    "id": "s1_177_1b2",
    "speaker": "世界",
    "box": "log",
    "jp": "にゅふふ",
-   "en": ""
+   "en": "Hee hee hee."
   },
   {
    "id": "s1_177_1ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなことより",
-   "en": ""
+   "en": "Anyway..."
   },
   {
    "id": "s1_177_1fe",
    "speaker": "世界",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_177_220",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日の昼は付き合えよ",
-   "en": ""
+   "en": "Come have lunch with us today."
   },
   {
    "id": "s1_177_260",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_177_282",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉も、世界を連れて来いって言ってたし",
-   "en": ""
+   "en": "Kotonoha told me to bring you along too, Sekai."
   },
   {
    "id": "s1_177_2e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー。　どうしよっかな",
-   "en": ""
+   "en": "Hmm. I dunno, should I?"
   },
   {
    "id": "s1_177_32c",
    "speaker": "誠",
    "box": "sub",
    "jp": "頼むよ",
-   "en": ""
+   "en": "Come on, please?"
   },
   {
    "id": "s1_177_350",
    "speaker": "世界",
    "box": "sub",
    "jp": "考えとく",
-   "en": ""
+   "en": "I'll think about it."
   }
  ]
 }

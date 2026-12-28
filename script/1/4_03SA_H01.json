@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_775_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "ありがとう",
-   "en": ""
+   "en": "Thank you."
   },
   {
    "id": "s1_775_38_log",
    "speaker": "世界",
    "box": "log",
    "jp": "えへへ。　ありがとう",
-   "en": ""
+   "en": "Hehehe. Thank you."
   },
   {
    "id": "s1_775_70",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、また後で",
-   "en": ""
+   "en": "See you later, then."
   },
   {
    "id": "s1_775_a4",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_775_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭か……",
-   "en": ""
+   "en": "The after-party, huh..."
   }
  ]
 }

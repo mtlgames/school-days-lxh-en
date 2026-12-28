@@ -5,84 +5,84 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_861_22",
    "speaker": "刹那",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_861_4c",
    "speaker": "七海",
    "box": "sub",
    "jp": "刹那？",
-   "en": ""
+   "en": "Setsuna?"
   },
   {
    "id": "s1_861_72",
    "speaker": "刹那",
    "box": "sub",
    "jp": "もう頼まない",
-   "en": ""
+   "en": "I won't ask again."
   },
   {
    "id": "s1_861_a4",
    "speaker": "七海",
    "box": "sub",
    "jp": "待ちなよ。　刹那",
-   "en": ""
+   "en": "Wait, Setsuna."
   },
   {
    "id": "s1_861_de",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いいんですか？",
-   "en": ""
+   "en": "Are you sure?"
   },
   {
    "id": "s1_861_114",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_861_134",
    "speaker": "言葉",
    "box": "sub",
    "jp": "すみません……何だか、私のせいで",
-   "en": ""
+   "en": "I'm sorry... I feel like this is all my fault."
   },
   {
    "id": "s1_861_18e",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉のせいじゃないって。　あいつらが無茶なんだから",
-   "en": ""
+   "en": "It's not your fault, Kotonoha. They're asking way too much."
   },
   {
    "id": "s1_861_20a",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_861_21e",
    "speaker": "誠",
    "box": "sub",
    "jp": "行こうか。　俺にヘルプを頼むぐらいだから、[n]注文が追いついてないだろうし",
-   "en": ""
+   "en": "Shall we go? If they're asking me to[n]help, they must be way behind on orders."
   },
   {
    "id": "s1_861_2c3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ。　はい",
-   "en": ""
+   "en": "Oh. Yes."
   }
  ]
 }

@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_806_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "何も、言ってくれないんだね",
-   "en": ""
+   "en": "You're not gonna say anything, are you?"
   },
   {
    "id": "s1_806_70",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_806_82",
    "speaker": "世界",
    "box": "sub",
    "jp": "はは。　キツいね……",
-   "en": ""
+   "en": "Haha. That hurts..."
   },
   {
    "id": "s1_806_c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_806_ec",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

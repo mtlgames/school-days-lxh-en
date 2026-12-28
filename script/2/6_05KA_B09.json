@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう…",
-   "en": ""
+   "en": "Morning..."
   },
   {
    "id": "s2_418_3c",
    "speaker": "七海",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_418_50",
@@ -43,21 +43,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……昼か",
-   "en": ""
+   "en": "...Lunchtime already?"
   },
   {
    "id": "s2_418_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "憂鬱だけど……ここに、言葉が来たら……",
-   "en": ""
+   "en": "I'm dreading it, but... if Kotonoha comes here..."
   },
   {
    "id": "s2_418_12a",
    "speaker": "誠",
    "box": "sub",
    "jp": "…どこに行くにしても、行こう",
-   "en": ""
+   "en": "...I'd better get going. Anywhere'll do."
   }
  ]
 }

@@ -5,252 +5,252 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_500_24",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "あら",
-   "en": ""
+   "en": "Oh!"
   },
   {
    "id": "s2_500_48",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……こ、こんばんわ",
-   "en": ""
+   "en": "Oh... G-good evening."
   },
   {
    "id": "s2_500_8a",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "言葉さん……でしたっけ",
-   "en": ""
+   "en": "It was... Kotonoha-san, wasn't it?"
   },
   {
    "id": "s2_500_d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_500_f4",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "誠にご用よね？",
-   "en": ""
+   "en": "You're here to see Makoto, right?"
   },
   {
    "id": "s2_500_12c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s2_500_14e",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "誠、まだ戻ってないのよ……[n]そうだ。　良かったら、中で待ってる？",
-   "en": ""
+   "en": "Makoto's not home yet... I know.[n]Would you like to wait inside?"
   },
   {
    "id": "s2_500_1e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……いいんですか？",
-   "en": ""
+   "en": "Oh... May I?"
   },
   {
    "id": "s2_500_229",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "外、寒いでしょ。　もうすぐ、１２月だものね",
-   "en": ""
+   "en": "It's cold out, isn't it? It's almost December, after all."
   },
   {
    "id": "s2_500_299",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It is, isn't it?"
   },
   {
    "id": "s2_500_2c7",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "じき帰ると思うんだけど、私は今晩夜勤だから……[n]もう出なくちゃいけないの",
-   "en": ""
+   "en": "I think he'll be home soon, but I'm working[n]the night shift tonight... I have to go now."
   },
   {
    "id": "s2_500_370",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_500_392",
    "speaker": "誠の母",
    "box": "sub",
    "jp": "それじゃ……誠をよろしくね",
-   "en": ""
+   "en": "Well, then... Take good care of Makoto for me."
   },
   {
    "id": "s2_500_3e2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいっ！",
-   "en": ""
+   "en": "I will!"
   },
   {
    "id": "s2_500_40c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "おじゃまします…",
-   "en": ""
+   "en": "Excuse me..."
   },
   {
    "id": "s2_500_446",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はー……",
-   "en": ""
+   "en": "Ahh..."
   },
   {
    "id": "s2_500_470",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの匂いがする……",
-   "en": ""
+   "en": "It smells like Makoto-kun..."
   },
   {
    "id": "s2_500_4b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "奥が、誠くんの部屋なのかな……",
-   "en": ""
+   "en": "I wonder if that room in the back is Makoto-kun's..."
   },
   {
    "id": "s2_500_50c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん？",
-   "en": ""
+   "en": "Makoto-kun?"
   },
   {
    "id": "s2_500_536",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、入って",
-   "en": ""
+   "en": "Well, come on in."
   },
   {
    "id": "s2_500_566",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s2_500_588",
    "speaker": "誠",
    "box": "sub",
    "jp": "狭いから、あんまりじろじろ見るなよ",
-   "en": ""
+   "en": "It's pretty cramped, so don't go looking around too much."
   },
   {
    "id": "s2_500_5e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことないって。　うちより広いもーん",
-   "en": ""
+   "en": "No, it's not! It's bigger than my place."
   },
   {
    "id": "s2_500_64e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかぁ？　世界の家のほうが広いと思うけどなあ",
-   "en": ""
+   "en": "Really? I thought your place was bigger, Sekai."
   },
   {
    "id": "s2_500_6c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "あれは、広く見せてるだけで、実際は狭いの",
-   "en": ""
+   "en": "We just make it look big. It's actually pretty small."
   },
   {
    "id": "s2_500_72c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんなもんか……あ、お茶飲む？",
-   "en": ""
+   "en": "Oh, yeah...? Hey, want some tea?"
   },
   {
    "id": "s2_500_780",
    "speaker": "世界",
    "box": "sub",
    "jp": "んー……後にする",
-   "en": ""
+   "en": "Mmm... I'll have some later."
   },
   {
    "id": "s2_500_7ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "後って……",
-   "en": ""
+   "en": "Later...?"
   },
   {
    "id": "s2_500_7e6",
    "speaker": "世界",
    "box": "sub",
    "jp": "判ってるクセにぃ……",
-   "en": ""
+   "en": "You know what I mean..."
   },
   {
    "id": "s2_500_828",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠のキス好き……体の奥で、じゅんってなる……",
-   "en": ""
+   "en": "I love your kisses, Makoto... They[n]make me all wet deep inside..."
   },
   {
    "id": "s2_500_89a",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も……",
-   "en": ""
+   "en": "Me too..."
   },
   {
    "id": "s2_500_8c2",
    "speaker": "世界",
    "box": "sub",
    "jp": "ねぇ……もう一回……",
-   "en": ""
+   "en": "Hey... One more..."
   },
   {
    "id": "s2_500_904",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……続きは部屋で",
-   "en": ""
+   "en": "Haha... Let's pick this up in my room."
   },
   {
    "id": "s2_500_944",
    "speaker": "誠",
    "box": "sub",
    "jp": "こないだ、うっかり忘れ物取りに帰ってきた母さんと[n]鉢合わせになりそうになって、焦っただろ",
-   "en": ""
+   "en": "Remember how we panicked when Mom came back[n]for something she forgot and almost caught us?"
   },
   {
    "id": "s2_500_a09",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　あれは、ビビったよね",
-   "en": ""
+   "en": "Ahaha. That really scared us, huh?"
   },
   {
    "id": "s2_500_a5f",
@@ -258,14 +258,14 @@
    "box": "sub",
    "jp": "せっかく、世界のこと紹介しようと思ったのに[n]お前隠れちゃうしな",
    "whole": "せっかく、世界のこと紹介しようと思ったのに、お前隠れちゃうしな",
-   "en": ""
+   "en": "And here I was all set to introduce you[n]to her, Sekai, and you went and hid."
   },
   {
    "id": "s2_500_af2",
    "speaker": "世界",
    "box": "sub",
    "jp": "だってぇ……恥ずかしくって挨拶なんて出来ないモン",
-   "en": ""
+   "en": "But... I was way too embarrassed to say hello."
   },
   {
    "id": "s2_500_b6c",
@@ -273,119 +273,119 @@
    "box": "sub",
    "jp": "別に恥ずかしがることないだろ？[n]世界は俺の彼女なんだし",
    "whole": "別に恥ずかしがることないだろ？　世界は俺の彼女なんだし",
-   "en": ""
+   "en": "What's there to be embarrassed[n]about? You're my girlfriend, Sekai."
   },
   {
    "id": "s2_500_bef",
    "speaker": "世界",
    "box": "sub",
    "jp": "彼女だから恥ずかしいのぉ",
-   "en": ""
+   "en": "That's why it's embarrassing!"
   },
   {
    "id": "s2_500_c39",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうして？",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_500_c65",
    "speaker": "世界",
    "box": "log",
    "jp": "うぅ～ん……",
-   "en": ""
+   "en": "Mmm..."
   },
   {
    "id": "s2_500_c81",
    "speaker": "誠",
    "box": "sub",
    "jp": "心配しなくても大丈夫だよ。俺が好きな子だったら、[n]母さんも絶対好きになってくれるって",
-   "en": ""
+   "en": "Don't worry. If I like a girl, I'm sure Mom'll like her too."
   },
   {
    "id": "s2_500_d3e",
    "speaker": "世界",
    "box": "sub",
    "jp": "本当……？",
-   "en": ""
+   "en": "Really...?"
   },
   {
    "id": "s2_500_d6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "……とは限らないかもな",
-   "en": ""
+   "en": "...Well, maybe there's no guarantee."
   },
   {
    "id": "s2_500_db0",
    "speaker": "世界",
    "box": "sub",
    "jp": "もう……いじわる",
-   "en": ""
+   "en": "Oh, come on... You're so mean."
   },
   {
    "id": "s2_500_dea",
    "speaker": "誠",
    "box": "sub",
    "jp": "はは……冗談だよ、冗談",
-   "en": ""
+   "en": "Haha... I'm kidding, I'm kidding."
   },
   {
    "id": "s2_500_e2e",
    "speaker": "世界",
    "box": "sub",
    "jp": "ばかぁ",
-   "en": ""
+   "en": "You idiot."
   },
   {
    "id": "s2_500_e54",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_500_e68",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どう……して……？",
-   "en": ""
+   "en": "How... come...?"
   },
   {
    "id": "s2_500_ea6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌…です……こんな……",
-   "en": ""
+   "en": "No... I don't want... this..."
   },
   {
    "id": "s2_500_eec",
    "speaker": "言葉",
    "box": "sub",
    "jp": "嫌……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_500_f12",
    "speaker": "言葉",
    "box": "log",
    "jp": "うっ…うぅ……うっ…う…うううぅ……",
-   "en": ""
+   "en": "Uh... Uuh... Uh... U... Uuuuuh..."
   },
   {
    "id": "s2_500_f46",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_500_f5c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんの……おうちの鍵……",
-   "en": ""
+   "en": "Makoto-kun's... house key..."
   }
  ]
 }

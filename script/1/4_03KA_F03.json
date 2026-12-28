@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "抱きしめたい、と",
-   "en": ""
+   "en": "I want to hold you. There."
   },
   {
    "id": "s1_433_48",
    "speaker": "誠",
    "box": "sub",
    "jp": "…そのくらいは、いいだろ。　願望だし",
-   "en": ""
+   "en": "...That much should be okay. I'm just saying what I want."
   },
   {
    "id": "s1_433_a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "送信、っと",
-   "en": ""
+   "en": "And... send."
   },
   {
    "id": "s1_433_d4",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "抱きしめて怖がらないようになるまで[next]どれほどかかるやら……",
    "whole": "抱きしめて怖がらないようになるまで、どれほどかかるやら……",
-   "en": ""
+   "en": "Until I can hold her without scaring her...[next]I wonder how long that'll take..."
   },
   {
    "id": "s1_433_172",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Hah..."
   }
  ]
 }

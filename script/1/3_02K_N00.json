@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_270_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……誠くん",
-   "en": ""
+   "en": "Oh... Makoto-kun."
   },
   {
    "id": "s1_270_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっと、話があるんだ",
-   "en": ""
+   "en": "There's something I want to talk to you about."
   },
   {
    "id": "s1_270_a6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　今日は、委員会……",
-   "en": ""
+   "en": "Huh? But I've got a committee meeting today..."
   },
   {
    "id": "s1_270_f4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっとだから",
-   "en": ""
+   "en": "It'll only take a minute."
   },
   {
    "id": "s1_270_128",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   }
  ]
 }

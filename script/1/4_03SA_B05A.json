@@ -54,7 +54,7 @@
    "box": "sub",
    "jp": "それで、誠くんが忙しいの判ってたのに、[n]つい……無理言って[next]どうしても来て欲しいなんて頼んじゃいました",
    "whole": "それで、誠くんが忙しいの判ってたのに、つい……無理言って、どうしても来て欲しいなんて頼んじゃいました",
-   "en": ""
+   "en": "So even though I knew you were busy,[n]Makoto-kun, I went and... asked too much of you.[next]I told you I really wanted you to come, no matter what."
   },
   {
    "id": "s1_719_2de",
@@ -135,21 +135,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誤解されちゃいますよ。　西園寺さんと[n]つき合ってるんじゃないかって",
-   "en": ""
+   "en": "People will get the wrong idea. They'll[n]think you're going out with Saionji-san."
   },
   {
    "id": "s1_719_704",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……俺、世界と……",
-   "en": ""
+   "en": "Kotonoha... Sekai and I..."
   },
   {
    "id": "s1_719_748",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私は……っ！",
-   "en": ""
+   "en": "I...!"
   },
   {
    "id": "s1_719_77a",
@@ -180,7 +180,7 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "彼女の私が至らないから……[n]彼氏は、他の女の子と……",
-   "en": ""
+   "en": "I'm not good enough as a girlfriend, so...[n]my boyfriend's off with another girl..."
   },
   {
    "id": "s1_719_867",

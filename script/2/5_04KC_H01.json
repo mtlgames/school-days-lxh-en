@@ -5,161 +5,161 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "改札までで良かったのに",
-   "en": ""
+   "en": "You could've just seen me off at the ticket gate."
   },
   {
    "id": "s2_129_54",
    "speaker": "世界",
    "box": "sub",
    "jp": "定期あるから、ホームまでお見送りでも、大丈夫",
-   "en": ""
+   "en": "I've got a train pass, so it's no trouble[n]seeing you off at the platform."
   },
   {
    "id": "s2_129_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあ、いいけど",
-   "en": ""
+   "en": "Well, okay."
   },
   {
    "id": "s2_129_fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "次はねえ……あ。　快速が来る",
-   "en": ""
+   "en": "The next one's... Oh, here comes a rapid train."
   },
   {
    "id": "s2_129_14c",
    "speaker": "誠",
    "box": "sub",
    "jp": "ここ、停まらないんだよな",
-   "en": ""
+   "en": "Those don't stop here, right?"
   },
   {
    "id": "s2_129_194",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　だから、次の電車は……",
-   "en": ""
+   "en": "Right. So the next train is..."
   },
   {
    "id": "s2_129_1ea",
    "speaker": "世界",
    "box": "sub",
    "jp": "先に快速が通過するのかな……[n]ちょっと待つみたい……",
-   "en": ""
+   "en": "I wonder if the rapid's coming through[n]first... Looks like we've got a bit of a wait..."
   },
   {
    "id": "s2_129_269",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっと、寒いね……",
-   "en": ""
+   "en": "It's a little chilly, huh...?"
   },
   {
    "id": "s2_129_269_log",
    "speaker": "世界",
    "box": "log",
    "jp": "わ……ちょっと、寒いね……",
-   "en": ""
+   "en": "Ooh... It's a little chilly, huh...?"
   },
   {
    "id": "s2_129_2b1",
    "speaker": "誠",
    "box": "sub",
    "jp": "秋も終わりだもんなあ",
-   "en": ""
+   "en": "Fall's almost over, after all."
   },
   {
    "id": "s2_129_2b1_log",
    "speaker": "誠",
    "box": "log",
    "jp": "……もう、秋も終わりだもんなあ",
-   "en": ""
+   "en": "...Fall's almost over already, after all."
   },
   {
    "id": "s2_129_2fb",
    "speaker": "世界",
    "box": "sub",
    "jp": "ホントだね……",
-   "en": ""
+   "en": "It really is..."
   },
   {
    "id": "s2_129_331",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s2_129_351",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_129_373",
    "speaker": "世界",
    "box": "sub",
    "jp": "わわっ",
-   "en": ""
+   "en": "Wh-Whoa!"
   },
   {
    "id": "s2_129_399",
    "speaker": "誠",
    "box": "sub",
    "jp": "…こうすれば、暖かい",
-   "en": ""
+   "en": "...This'll keep us warm."
   },
   {
    "id": "s2_129_3d9",
    "speaker": "世界",
    "box": "sub",
    "jp": "ちょっ……誠",
-   "en": ""
+   "en": "Hey... Makoto."
   },
   {
    "id": "s2_129_40b",
    "speaker": "誠",
    "box": "sub",
    "jp": "嫌？",
-   "en": ""
+   "en": "Don't like it?"
   },
   {
    "id": "s2_129_42b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……嫌じゃない",
-   "en": ""
+   "en": "...I don't mind."
   },
   {
    "id": "s2_129_461",
    "speaker": "誠",
    "box": "sub",
    "jp": "良かった",
-   "en": ""
+   "en": "I'm glad."
   },
   {
    "id": "s2_129_489",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺さ……世界のこと……",
-   "en": ""
+   "en": "Sekai... I..."
   },
   {
    "id": "s2_129_4cd",
    "speaker": "世界",
    "box": "sub",
    "jp": "……判ってる",
-   "en": ""
+   "en": "...I know."
   },
   {
    "id": "s2_129_4ff",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

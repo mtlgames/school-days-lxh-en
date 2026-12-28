@@ -5,139 +5,139 @@
    "speaker": "誠",
    "box": "log",
    "jp": "ふぁぁ……",
-   "en": ""
+   "en": "Fwaaah..."
   },
   {
    "id": "s1_447_28",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_447_3c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん。　どうしたんですか？",
-   "en": ""
+   "en": "Makoto-kun. What's the matter?"
   },
   {
    "id": "s1_447_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉",
-   "en": ""
+   "en": "Kotonoha."
   },
   {
    "id": "s1_447_ae",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……これから実行委員のミーティングです",
-   "en": ""
+   "en": "U-Um... The festival committee's about to meet."
   },
   {
    "id": "s1_447_124",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　そうだね",
-   "en": ""
+   "en": "Yeah. I know."
   },
   {
    "id": "s1_447_15c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だから、先に行って待っててもらえますか？",
-   "en": ""
+   "en": "So could you go on ahead and wait for me?"
   },
   {
    "id": "s1_447_1c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "先？",
-   "en": ""
+   "en": "Go on ahead?"
   },
   {
    "id": "s1_447_1e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　実行委員が終わったら、屋上に行きますから",
-   "en": ""
+   "en": "Yes. I'll come up to the roof as soon as the meeting's over."
   },
   {
    "id": "s1_447_260",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、ここでいいよ",
-   "en": ""
+   "en": "Nah, I'm fine here."
   },
   {
    "id": "s1_447_29c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "これから、学祭の実行委員があるんです",
-   "en": ""
+   "en": "We have a festival committee meeting here in a minute."
   },
   {
    "id": "s1_447_2fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "知ってるよ",
-   "en": ""
+   "en": "I know."
   },
   {
    "id": "s1_447_32a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_447_354",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、実行委員",
-   "en": ""
+   "en": "I'm on the committee, too."
   },
   {
    "id": "s1_447_388",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え？　だって、３組の実行委員って……",
-   "en": ""
+   "en": "What? But I thought the committee[n]member from Class 3 was..."
   },
   {
    "id": "s1_447_3ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "骨折で入院。　で、代役が俺になったんだ",
-   "en": ""
+   "en": "In the hospital with a broken bone. So I'm filling in."
   },
   {
    "id": "s1_447_44e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうだったんですか……！",
-   "en": ""
+   "en": "Oh, I see...!"
   },
   {
    "id": "s1_447_498",
    "speaker": "誠",
    "box": "sub",
    "jp": "まぁね",
-   "en": ""
+   "en": "Yeah, pretty much."
   },
   {
    "id": "s1_447_88c.0",
    "box": "choice",
    "jp": "言葉といたくて",
-   "en": "",
+   "en": "I wanted to be with Kotonoha",
    "dup": "s1_447_88c"
   },
   {
    "id": "s1_447_88c.1",
    "box": "choice",
    "jp": "暇だったから",
-   "en": "",
+   "en": "I had time to kill",
    "dup": "s1_447_88c"
   }
  ]

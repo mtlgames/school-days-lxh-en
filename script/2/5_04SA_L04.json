@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、考えすぎ",
-   "en": ""
+   "en": "Katsura-san, you're overthinking it."
   },
   {
    "id": "s2_197_4a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "だといいんですけど……",
-   "en": ""
+   "en": "I hope so..."
   },
   {
    "id": "s2_197_90",
@@ -20,7 +20,7 @@
    "box": "sub",
    "jp": "刹那は、先週転校しちゃったんだから[n]もし誠のこと好きでも、どうしようもないでしょ",
    "whole": "刹那は、先週転校しちゃったんだから、もし誠のこと好きでも、どうしようもないでしょ",
-   "en": ""
+   "en": "Setsuna changed schools last week. Even if[n]she likes Makoto, what can she do about it?"
   },
   {
    "id": "s2_197_149",
@@ -28,35 +28,35 @@
    "box": "sub",
    "jp": "いえっ。　もし、誠くんも好きだったら[n]お互いにずっと想い続けると想います",
    "whole": "いえっ。　もし、誠くんも好きだったら、お互いにずっと想い続けると想います",
-   "en": ""
+   "en": "No! If Makoto-kun likes her too, I think[n]they'll always have feelings for each other."
   },
   {
    "id": "s2_197_1f2",
    "speaker": "世界",
    "box": "sub",
    "jp": "もぉ。　ホント、考えすぎ",
-   "en": ""
+   "en": "Oh, come on. You're really overthinking this."
   },
   {
    "id": "s2_197_23c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s2_197_266",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠だよ？",
-   "en": ""
+   "en": "We're talking about Makoto here."
   },
   {
    "id": "s2_197_290",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですけど……",
-   "en": ""
+   "en": "I know, but..."
   }
  ]
 }

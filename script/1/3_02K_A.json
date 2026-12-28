@@ -5,21 +5,21 @@
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "あら。　言葉",
-   "en": ""
+   "en": "Oh, Kotonoha."
   },
   {
    "id": "s1_197_46",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、お母さん。　帰ってたんだ",
-   "en": ""
+   "en": "Oh, Mom. You're home."
   },
   {
    "id": "s1_197_98",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "今日は珍しくね。　なぁに、その格好",
-   "en": ""
+   "en": "For once, yes. What on earth are you wearing?"
   },
   {
    "id": "s1_197_fa",
@@ -27,28 +27,28 @@
    "box": "sub",
    "jp": "すぐ着替えます[next]あ、そうだ[next]お母さん、水筒ってどこにしまってるの？",
    "whole": "すぐ着替えます。　あ、そうだ。　お母さん、水筒ってどこにしまってるの？",
-   "en": ""
+   "en": "I'll go change right away.[next]Oh, that's right.[next]Mom, where do you keep the water bottle?"
   },
   {
    "id": "s1_197_1c0",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "水筒って？",
-   "en": ""
+   "en": "Which water bottle?"
   },
   {
    "id": "s1_197_1f2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "魔法瓶の水筒。　あったでしょ",
-   "en": ""
+   "en": "The insulated one. We had one, didn't we?"
   },
   {
    "id": "s1_197_244",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "左の戸棚の奥。　何に使うの？",
-   "en": ""
+   "en": "In the back of the cabinet on the[n]left. What do you need it for?"
   },
   {
    "id": "s1_197_29a",
@@ -56,14 +56,14 @@
    "box": "sub",
    "jp": "明日、寒くなりそうだから[n]暖かい飲み物持っていこうかと思って",
    "whole": "明日、寒くなりそうだから、暖かい飲み物持っていこうかと思って",
-   "en": ""
+   "en": "It looks like it'll be cold tomorrow, so I[n]thought I'd take something hot to drink."
   },
   {
    "id": "s1_197_32b",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "珍しいのね",
-   "en": ""
+   "en": "That's unusual for you."
   },
   {
    "id": "s1_197_35d",
@@ -71,21 +71,21 @@
    "box": "sub",
    "jp": "最近、お姉ちゃん、編み物の本読んだり[n]料理の本引っ張り出したりして、ヘンなんだよ",
    "whole": "最近、お姉ちゃん、編み物の本読んだり、料理の本引っ張り出したりして、ヘンなんだよ",
-   "en": ""
+   "en": "Big Sis has been acting weird lately, reading[n]knitting books and digging out cookbooks."
   },
   {
    "id": "s1_197_414",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そう。　言葉も、やっとそういう時期なのね",
-   "en": ""
+   "en": "I see. So Kotonoha's finally getting to that age."
   },
   {
    "id": "s1_197_482",
    "speaker": "心",
    "box": "sub",
    "jp": "そういう時期？",
-   "en": ""
+   "en": "What age?"
   },
   {
    "id": "s1_197_4b6",
@@ -93,14 +93,14 @@
    "box": "sub",
    "jp": "言葉。　お母さん直伝の[n]レモネードの作り方を教えてあげる[next]これなら、彼もきっと喜ぶわよ",
    "whole": "言葉。　お母さん直伝のレモネードの作り方を教えてあげる。　これなら、彼もきっと喜ぶわよ",
-   "en": ""
+   "en": "Kotonoha, I'll teach you how to make[n]lemonade the way your mom makes it.[next]I'm sure your boyfriend will love it."
   },
   {
    "id": "s1_197_591",
    "speaker": "言葉",
    "box": "sub",
    "jp": "か、彼って……ち、違うの。　私はただ……",
-   "en": ""
+   "en": "B-boyfriend...? N-no, you've got it wrong. I just..."
   },
   {
    "id": "s1_197_5fb",
@@ -108,14 +108,14 @@
    "box": "sub",
    "jp": "いいからいいから[next]それとね、取引先から貰った[n]映画のチケットがあるけど、どう？",
    "whole": "いいからいいから。　それとね、取引先から貰った映画のチケットがあるけど、どう？",
-   "en": ""
+   "en": "It's fine, really.[next]Oh, and I got some movie tickets from a client. Want them?"
   },
   {
    "id": "s1_197_6c6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっと……うん",
-   "en": ""
+   "en": "Um... sure."
   }
  ]
 }

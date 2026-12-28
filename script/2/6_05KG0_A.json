@@ -6,14 +6,14 @@
    "box": "sub",
    "jp": "もうそんな手を打ってきますか。[n]……流石、西園寺さんだな",
    "whole": "もうそんな手を打ってきますか。　……流石、西園寺さんだな",
-   "en": ""
+   "en": "Making a move like that already?[n]...I should've known, Saionji-san."
   },
   {
    "id": "s2_541_99",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……私なんかじゃ、勝ち目ないよね",
-   "en": ""
+   "en": "...I don't stand a chance against her, do I?"
   },
   {
    "id": "s2_541_f3",
@@ -21,28 +21,28 @@
    "box": "sub",
    "jp": "お昼は、ついムキになって、あんな事言っちゃったけど[next]今、誠くんは西園寺さんのことを好きで[n]二人はつきあってるんだもの",
    "whole": "お昼は、ついムキになって、あんな事言っちゃったけど、今、誠くんは西園寺さんのことを好きで、二人はつきあってるんだもの",
-   "en": ""
+   "en": "I got carried away at lunch and said all that, but...[next]Saionji-san's the one Makoto-kun[n]likes now, and they're dating."
   },
   {
    "id": "s2_541_206",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……頑張らなくちゃ",
-   "en": ""
+   "en": "...I have to keep trying."
   },
   {
    "id": "s2_541_206_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……頑張らなくちゃ",
-   "en": ""
+   "en": "Haah... I have to keep trying."
   },
   {
    "id": "s2_541_248",
    "speaker": "言葉",
    "box": "sub",
    "jp": "諦めないって、決めたんだから",
-   "en": ""
+   "en": "I made up my mind not to give up."
   }
  ]
 }

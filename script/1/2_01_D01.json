@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだよな",
-   "en": ""
+   "en": "Yeah, you're right."
   },
   {
    "id": "s1_42_3c",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_42_50",
    "speaker": "誠",
    "box": "sub",
    "jp": "桂と二人で食べなきゃいけないんだよな",
-   "en": ""
+   "en": "I've gotta have lunch alone with Katsura, huh?"
   },
   {
    "id": "s1_42_b0",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうよ",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_42_d6",
    "speaker": "誠",
    "box": "sub",
    "jp": "それが付き合うってことだよな",
-   "en": ""
+   "en": "That's what going out means, huh?"
   },
   {
    "id": "s1_42_126",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうそう",
-   "en": ""
+   "en": "Exactly."
   },
   {
    "id": "s1_42_150",
    "speaker": "誠",
    "box": "sub",
    "jp": "何だか、それって……",
-   "en": ""
+   "en": "That kinda makes me feel..."
   },
   {
    "id": "s1_42_430.0",
    "box": "choice",
    "jp": "窮屈だな",
-   "en": "",
+   "en": "Boxed in.",
    "dup": "s1_42_430"
   },
   {
    "id": "s1_42_430.1",
    "box": "choice",
    "jp": "気恥ずかしいな",
-   "en": "",
+   "en": "Embarrassed.",
    "dup": "s1_42_430"
   }
  ]

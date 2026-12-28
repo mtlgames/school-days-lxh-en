@@ -5,105 +5,105 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "さて、購買行ってこよーっと",
-   "en": ""
+   "en": "Well, I'm off to the school store!"
   },
   {
    "id": "s1_193_5e",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "s1_193_72",
    "speaker": "七海",
    "box": "sub",
    "jp": "あたしらも、学食行こっか",
-   "en": ""
+   "en": "Wanna head to the cafeteria, too?"
   },
   {
    "id": "s1_193_bc",
    "speaker": "光",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_193_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "なあ、甘露寺",
-   "en": ""
+   "en": "Hey, Kanroji."
   },
   {
    "id": "s1_193_10c",
    "speaker": "七海",
    "box": "sub",
    "jp": "な、何よ",
-   "en": ""
+   "en": "W-what?"
   },
   {
    "id": "s1_193_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界って、いつもお前らとツルんでるんじゃないの？",
-   "en": ""
+   "en": "Doesn't Sekai always hang out with you guys?"
   },
   {
    "id": "s1_193_1ae",
    "speaker": "七海",
    "box": "sub",
    "jp": "ツルむって……",
-   "en": ""
+   "en": "Hang out...?"
   },
   {
    "id": "s1_193_1e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "友達だろ？",
-   "en": ""
+   "en": "You're friends, right?"
   },
   {
    "id": "s1_193_210",
    "speaker": "七海",
    "box": "sub",
    "jp": "友達よ",
-   "en": ""
+   "en": "Yeah, we're friends."
   },
   {
    "id": "s1_193_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "一緒にいるよな？　いつも",
-   "en": ""
+   "en": "You're always together, right?"
   },
   {
    "id": "s1_193_27e",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうだけど……何？",
-   "en": ""
+   "en": "Yeah, but... why?"
   },
   {
    "id": "s1_193_2bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼も、一緒に食ってるよな？",
-   "en": ""
+   "en": "You eat lunch together, too, right?"
   },
   {
    "id": "s1_193_308",
    "speaker": "光",
    "box": "sub",
    "jp": "伊藤",
-   "en": ""
+   "en": "Itou."
   },
   {
    "id": "s1_193_328",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_193_348",
@@ -111,14 +111,14 @@
    "box": "sub",
    "jp": "アンタが、世界とつき合ってるの[n]私たち、良く思ってないんだからね",
    "whole": "アンタが、世界とつき合ってるの。　私たち、良く思ってないんだからね",
-   "en": ""
+   "en": "Just so you know, we're not too happy about you dating Sekai."
   },
   {
    "id": "s1_193_3e1",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_193_401",
@@ -126,28 +126,28 @@
    "box": "sub",
    "jp": "確かに、１学期はずっと私たちと一緒にご飯食べてたよ[next]だけど、２学期になったら、ずーっと伊藤と食べてるし",
    "whole": "確かに、１学期はずっと私たちと一緒にご飯食べてたよ。だけど、２学期になったら、ずーっと伊藤と食べてるし",
-   "en": ""
+   "en": "Sure, she ate with us every day last term.[next]But ever since second term started, she's[n]been eating with you every day, Itou."
   },
   {
    "id": "s1_193_4f7",
    "speaker": "七海",
    "box": "sub",
    "jp": "私は、世界が伊藤とつき合おうと、別にいいけどさ",
-   "en": ""
+   "en": "Personally, I don't mind if Sekai dates you, Itou."
   },
   {
    "id": "s1_193_56d",
    "speaker": "光",
    "box": "sub",
    "jp": "よくないわよ",
-   "en": ""
+   "en": "Well, I do!"
   },
   {
    "id": "s1_193_59d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょ、ちょっと待ってくれよ。　俺つき合ってなんか……",
-   "en": ""
+   "en": "H-hang on a second. I'm not dating..."
   },
   {
    "id": "s1_193_61d",
@@ -155,35 +155,35 @@
    "box": "sub",
    "jp": "今更、しらばっくれないで[next]毎日、二人きりでお昼してるでしょ",
    "whole": "今更、しらばっくれないで。　毎日、二人きりでお昼してるでしょ",
-   "en": ""
+   "en": "Don't play dumb now.[next]You two have lunch alone together every day."
   },
   {
    "id": "s1_193_6bd",
    "speaker": "七海",
    "box": "sub",
    "jp": "そうそう",
-   "en": ""
+   "en": "That's right."
   },
   {
    "id": "s1_193_6e7",
    "speaker": "誠",
    "box": "sub",
    "jp": "待てって。　今週はずっと…",
-   "en": ""
+   "en": "Wait a minute. All this week, she's been—"
   },
   {
    "id": "s1_193_733",
    "speaker": "光",
    "box": "sub",
    "jp": "今週も、先週もずっと伊藤と一緒でしょ",
-   "en": ""
+   "en": "She's been with you all this week and all last week, too, Itou."
   },
   {
    "id": "s1_193_793",
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_193_7a7",
@@ -191,14 +191,14 @@
    "box": "sub",
    "jp": "どこで食べてるか知らないけど[next]二人きりで何してるんだか",
    "whole": "どこで食べてるか知らないけど、二人きりで何してるんだか",
-   "en": ""
+   "en": "I don't know where you go to eat,[next]but who knows what you two get up to all alone together?"
   },
   {
    "id": "s1_193_83d",
    "speaker": "誠",
    "box": "sub",
    "jp": "何って……何も……",
-   "en": ""
+   "en": "What do we... We don't do anything..."
   },
   {
    "id": "s1_193_879",
@@ -206,21 +206,21 @@
    "box": "sub",
    "jp": "最近、世界元気ないのって、伊藤のせいじゃないの？[next]もし世界を泣かせたらねえ",
    "whole": "最近、世界元気ないのって、伊藤のせいじゃないの？　もし世界を泣かせたらねえ",
-   "en": ""
+   "en": "Isn't it your fault Sekai's been so down lately, Itou?[next]If you ever make Sekai cry..."
   },
   {
    "id": "s1_193_937",
    "speaker": "七海",
    "box": "sub",
    "jp": "やめなって。　光",
-   "en": ""
+   "en": "Knock it off, Hikari."
   },
   {
    "id": "s1_193_971",
    "speaker": "誠",
    "box": "sub",
    "jp": "そんな……",
-   "en": ""
+   "en": "But I..."
   },
   {
    "id": "s1_193_99d",
@@ -228,14 +228,14 @@
    "box": "sub",
    "jp": "伊藤。　光のことはいいから、世界のとこ行ってよ[next]外で食べてるんでしょ？　女の子待たすんじゃないよ",
    "whole": "伊藤。　光のことはいいから、世界のとこ行ってよ。　外で食べてるんでしょ？　女の子待たすんじゃないよ",
-   "en": ""
+   "en": "Itou, never mind Hikari. Go find Sekai.[next]You eat outside, right? Don't keep a girl waiting."
   },
   {
    "id": "s1_193_a8b",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ…",
-   "en": ""
+   "en": "Y-yeah..."
   }
  ]
 }

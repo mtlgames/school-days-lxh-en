@@ -5,34 +5,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "良い匂いがする",
-   "en": ""
+   "en": "You smell nice."
   },
   {
    "id": "s1_219_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ど、どうも……",
-   "en": ""
+   "en": "Th-thank you..."
   },
   {
    "id": "s1_219_7a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s1_219_a2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "は、はい",
-   "en": ""
+   "en": "Y-yes?"
   },
   {
    "id": "s1_219_157.0",
    "box": "choice",
    "jp": "好きだよ",
-   "en": ""
+   "en": "I love you."
   }
  ]
 }

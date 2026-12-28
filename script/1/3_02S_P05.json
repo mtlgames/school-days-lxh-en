@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "何とも思ってない",
-   "en": ""
+   "en": "I don't feel anything for her."
   },
   {
    "id": "s1_360_48",
    "speaker": "世界",
    "box": "sub",
    "jp": "嘘",
-   "en": ""
+   "en": "You're lying."
   },
   {
    "id": "s1_360_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "信じてくれよ",
-   "en": ""
+   "en": "Please believe me."
   },
   {
    "id": "s1_360_96",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "嘘だよ。　誠は、私のことも好きかもしれないけど[next]桂さんへの想いだって、消えたわけじゃないよ",
    "whole": "嘘だよ。　誠は、私のことも好きかもしれないけど、桂さんへの想いだって、消えたわけじゃないよ",
-   "en": ""
+   "en": "That's a lie. You might love me too, Makoto...[next]but your feelings for Katsura-san haven't just gone away."
   },
   {
    "id": "s1_360_176",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

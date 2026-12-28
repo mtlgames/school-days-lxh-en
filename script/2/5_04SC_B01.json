@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_290_38",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　都合悪い？",
-   "en": ""
+   "en": "Huh? Is tomorrow a bad day?"
   },
   {
    "id": "s2_290_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "その……",
-   "en": ""
+   "en": "It's just..."
   },
   {
    "id": "s2_290_9a",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ。　判った",
-   "en": ""
+   "en": "Oh! I get it."
   },
   {
    "id": "s2_290_d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "s2_290_f4",
@@ -41,35 +41,35 @@
    "box": "sub",
    "jp": "どんなマズいのが出てくるんだろー？[n]とか思ってるんでしょ",
    "whole": "どんなマズいのが出てくるんだろー？　とか思ってるんでしょ",
-   "en": ""
+   "en": "You're thinking, \"Just how bad is[n]this gonna taste?\" Aren't you?"
   },
   {
    "id": "s2_290_17d",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃないけど",
-   "en": ""
+   "en": "It's not that, but..."
   },
   {
    "id": "s2_290_1b5",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　頑張るから、そんなに怖がらないで！",
-   "en": ""
+   "en": "Ahaha! I'll do my best, so don't look so scared!"
   },
   {
    "id": "s2_290_227",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_290_24f",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃ、明日をお楽しみにぃ～っ！",
-   "en": ""
+   "en": "Well, get ready for tomorrow!"
   }
  ]
 }

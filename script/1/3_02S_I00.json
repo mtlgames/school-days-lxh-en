@@ -5,21 +5,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　良かったら、西園寺さんも",
-   "en": ""
+   "en": "Oh! Would you like some too, Saionji-san?"
   },
   {
    "id": "s1_319_6a",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　私、飲み物あるから",
-   "en": ""
+   "en": "No, thanks. I've got a drink."
   },
   {
    "id": "s1_319_bc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s1_319_ea",
@@ -27,27 +27,27 @@
    "box": "sub",
    "jp": "俺ばっかり飲んでるかな[next]言葉もどうぞ",
    "whole": "俺ばっかり飲んでるかな。　言葉もどうぞ",
-   "en": ""
+   "en": "Am I drinking it all myself?[next]Here, have some, Kotonoha."
   },
   {
    "id": "s1_319_15e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_319_188",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら",
-   "en": ""
+   "en": "Here."
   },
   {
    "id": "s1_319_395.0",
    "box": "choice",
    "jp": "言葉も飲みなよ",
-   "en": ""
+   "en": "Have some too, Kotonoha."
   }
  ]
 }

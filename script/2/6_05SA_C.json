@@ -5,91 +5,91 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_710_22",
    "speaker": "世界",
    "box": "sub",
    "jp": "おはようっ！",
-   "en": ""
+   "en": "Morning!"
   },
   {
    "id": "s2_710_54",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ。　おはよう",
-   "en": ""
+   "en": "Oh, morning."
   },
   {
    "id": "s2_710_8c",
    "speaker": "世界",
    "box": "sub",
    "jp": "いい天気だよね",
-   "en": ""
+   "en": "Nice day, huh?"
   },
   {
    "id": "s2_710_c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "まあな……ところでさ、今朝、言葉が……",
-   "en": ""
+   "en": "Yeah, I guess... Hey, this morning, Kotonoha..."
   },
   {
    "id": "s2_710_126",
    "speaker": "世界",
    "box": "sub",
    "jp": "あっ！　あのさ、お昼空くよね？",
-   "en": ""
+   "en": "Oh! Hey, you're free at lunch, right?"
   },
   {
    "id": "s2_710_17c",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？　あ、ああ",
-   "en": ""
+   "en": "Huh? Y-Yeah."
   },
   {
    "id": "s2_710_1b4",
    "speaker": "世界",
    "box": "sub",
    "jp": "お昼、一緒しない？",
-   "en": ""
+   "en": "Wanna have lunch together?"
   },
   {
    "id": "s2_710_1f2",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいけど……今日は寒いし、屋上とか中庭はパスな",
-   "en": ""
+   "en": "Sure, but... it's cold today, so count me[n]out if it's the roof or the courtyard."
   },
   {
    "id": "s2_710_266",
    "speaker": "世界",
    "box": "sub",
    "jp": "そういうわかりやすいところにはしないよ",
-   "en": ""
+   "en": "I wouldn't pick someplace that obvious."
   },
   {
    "id": "s2_710_2cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかりやすい……？",
-   "en": ""
+   "en": "Obvious...?"
   },
   {
    "id": "s2_710_308",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん。　こっちの話",
-   "en": ""
+   "en": "Never mind. Just talking to myself."
   },
   {
    "id": "s2_710_34a",
    "speaker": "誠",
    "box": "log",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s2_710_35e",
@@ -97,14 +97,14 @@
    "box": "sub",
    "jp": "まあ、とにかく。　私に、いい考えがあるの。[n]お昼はそこで！",
    "whole": "まあ、とにかく。　私に、いい考えがあるの。　お昼はそこで！",
-   "en": ""
+   "en": "Anyway, I've got just the place in mind. Let's have lunch there!"
   },
   {
    "id": "s2_710_3eb",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Uh, okay."
   }
  ]
 }

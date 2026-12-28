@@ -5,62 +5,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "仲いいから",
-   "en": ""
+   "en": "'Cause we're close."
   },
   {
    "id": "s1_463_3c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そうなんだ……",
-   "en": ""
+   "en": "Oh, I see..."
   },
   {
    "id": "s1_463_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうことだ",
-   "en": ""
+   "en": "That's how it is."
   },
   {
    "id": "s1_463_a6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "じゃあ、私も誠って呼ぶか",
-   "en": ""
+   "en": "Guess I'll call you Makoto, too, then."
   },
   {
    "id": "s1_463_f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "おいっ。　どうしてそうなるっ！",
-   "en": ""
+   "en": "Hey! How'd you get that out of what I said?!"
   },
   {
    "id": "s1_463_144",
    "speaker": "刹那",
    "box": "sub",
    "jp": "仲いいし",
-   "en": ""
+   "en": "We're close, too."
   },
   {
    "id": "s1_463_16e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えー……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_463_28b.0",
    "box": "choice",
    "jp": "そうかもな",
-   "en": "",
+   "en": "Maybe we are",
    "dup": "s1_463_28b"
   },
   {
    "id": "s1_463_28b.1",
    "box": "choice",
    "jp": "良くはないだろ",
-   "en": "",
+   "en": "We're not that close",
    "dup": "s1_463_28b"
   }
  ]

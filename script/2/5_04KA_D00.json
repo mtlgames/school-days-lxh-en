@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "混んでるな……",
-   "en": ""
+   "en": "It's crowded..."
   },
   {
    "id": "s2_14_44",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ラッシュ時間と重なったみたいですね",
-   "en": ""
+   "en": "It looks like we caught the rush hour crowd."
   },
   {
    "id": "s2_14_a2",
    "speaker": "誠",
    "box": "sub",
    "jp": "あぁ…",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_14_c6",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_14_ea",
@@ -49,63 +49,63 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃ…",
-   "en": ""
+   "en": "Eek..."
   },
   {
    "id": "s2_14_156",
    "speaker": "誠",
    "box": "sub",
    "jp": "ご、ごめんっ",
-   "en": ""
+   "en": "S-Sorry!"
   },
   {
    "id": "s2_14_186",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_14_19a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……そっか",
-   "en": ""
+   "en": "...Oh, I see."
   },
   {
    "id": "s2_14_1c8",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_14_1e8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "怖がって…震えてたのは、[n]私だけじゃないんだなぁ……って",
-   "en": ""
+   "en": "I was just thinking... I wasn't the[n]only one trembling with fear..."
   },
   {
    "id": "s2_14_26f",
    "speaker": "誠",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s2_14_28f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…いいです",
-   "en": ""
+   "en": "...It's all right."
   },
   {
    "id": "s2_14_2bd",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もっと好きなトコ……触ってくれても",
-   "en": ""
+   "en": "You can touch me some more... wherever you like."
   },
   {
    "id": "s2_14_31b",
@@ -128,62 +128,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_14_37b",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s2_14_39b",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_14_3af",
    "speaker": "誠",
    "box": "sub",
    "jp": "で、でも……",
-   "en": ""
+   "en": "B-But..."
   },
   {
    "id": "s2_14_3df",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_14_3f3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大丈夫です。　怖くありませんよ",
-   "en": ""
+   "en": "It's all right. There's nothing to be afraid of."
   },
   {
    "id": "s2_14_449",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私に任せてくれれば……いいんです",
-   "en": ""
+   "en": "All you have to do... is leave it to me."
   },
   {
    "id": "s2_14_4a3",
    "speaker": "誠",
    "box": "log",
    "jp": "あっ",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "s2_14_90c.0",
    "box": "choice",
    "jp": "止めさせる",
-   "en": ""
+   "en": "Make her stop"
   }
  ]
 }

@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "桂！",
-   "en": ""
+   "en": "Katsura!"
   },
   {
    "id": "s1_79_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……伊藤くん",
-   "en": ""
+   "en": "Oh... Itou-kun."
   },
   {
    "id": "s1_79_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "ちょっといい？",
-   "en": ""
+   "en": "Got a minute?"
   },
   {
    "id": "s1_79_9a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "え……でも、私これから……",
-   "en": ""
+   "en": "Huh...? But I'm just about to..."
   },
   {
    "id": "s1_79_e8",
@@ -34,34 +34,34 @@
    "box": "sub",
    "jp": "文化祭の準備委員会だろ[n]判ってるけど、ちょっとだけ",
    "whole": "文化祭の準備委員会だろ。　判ってるけど、ちょっとだけ",
-   "en": ""
+   "en": "You've got a festival planning committee[n]meeting, right? I know. Just for a second."
   },
   {
    "id": "s1_79_165",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Okay."
   },
   {
    "id": "s1_79_187",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、あのさ……",
-   "en": ""
+   "en": "H-hey, um..."
   },
   {
    "id": "s1_79_559.0",
    "box": "choice",
    "jp": "ごめん！",
-   "en": "",
+   "en": "I'm sorry!",
    "dup": "s1_79_559"
   },
   {
    "id": "s1_79_559.1",
    "box": "choice",
    "jp": "昼、つまらなかった？",
-   "en": "",
+   "en": "Were you bored at lunch?",
    "dup": "s1_79_559"
   }
  ]

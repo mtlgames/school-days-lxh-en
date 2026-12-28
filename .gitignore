@@ -1,6 +1,7 @@
 rom/
 build/
 work/
+gfx/out/
 dist/
 release/
 .venv/

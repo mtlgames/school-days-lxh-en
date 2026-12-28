@@ -22,14 +22,14 @@
    "box": "sub",
    "jp": "今日も……ついてきてくれよ[next]今日は、ちゃんと……",
    "whole": "今日も……ついてきてくれよ。　今日は、ちゃんと……",
-   "en": ""
+   "en": "Come with me again today... okay?[next]Today, I'll make sure I..."
   },
   {
    "id": "s1_372_de",
    "speaker": "世界",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Okay."
   }
  ]
 }

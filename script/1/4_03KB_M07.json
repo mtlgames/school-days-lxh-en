@@ -5,105 +5,105 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_645_22",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦のやつ……ここにいるって言ってたけど",
-   "en": ""
+   "en": "According to Kiyoura, she should be here, but..."
   },
   {
    "id": "s1_645_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "まだ来てないみたいだよな……",
-   "en": ""
+   "en": "Looks like she hasn't shown up yet..."
   },
   {
    "id": "s1_645_da",
    "speaker": "誠",
    "box": "sub",
    "jp": "うー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_645_102",
    "speaker": "世界",
    "box": "sub",
    "jp": "……誠",
-   "en": ""
+   "en": "...Makoto."
   },
   {
    "id": "s1_645_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_645_148",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那に言われて……",
-   "en": ""
+   "en": "Setsuna told me to come here..."
   },
   {
    "id": "s1_645_186",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺も、ここに世界がいるって言われた",
-   "en": ""
+   "en": "She told me you'd be here, too, Sekai."
   },
   {
    "id": "s1_645_1e2",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_645_210",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_645_230",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_645_244",
    "speaker": "誠",
    "box": "sub",
    "jp": "後夜祭、だよな",
-   "en": ""
+   "en": "So... it's the after-party, huh?"
   },
   {
    "id": "s1_645_278",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_645_29a",
    "speaker": "誠",
    "box": "sub",
    "jp": "せっかくだし、踊るか。　フォークダンス",
-   "en": ""
+   "en": "Since we're here, wanna dance? Do the folk dance?"
   },
   {
    "id": "s1_645_2fe",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_645_320",
@@ -111,42 +111,42 @@
    "box": "sub",
    "jp": "ホントはさ、世界と一緒に学祭回るぜ！[n]とか思ってたんだけど、いやー見つかんないもんだ。[next]うちの学校広いよな",
    "whole": "ホントはさ、世界と一緒に学祭回るぜ！とか思ってたんだけど、いやー見つかんないもんだ。　うちの学校広いよな",
-   "en": ""
+   "en": "I was all set to hit the festival with you,[n]Sekai, but man, I couldn't find you anywhere.[next]Our school's pretty big, huh?"
   },
   {
    "id": "s1_645_41b",
    "speaker": "世界",
    "box": "sub",
    "jp": "探してて……くれたの？",
-   "en": ""
+   "en": "You were... looking for me?"
   },
   {
    "id": "s1_645_461",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_645_481",
    "speaker": "世界",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_645_4af",
    "speaker": "誠",
    "box": "sub",
    "jp": "行こうぜ",
-   "en": ""
+   "en": "Let's go."
   },
   {
    "id": "s1_645_4d7",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

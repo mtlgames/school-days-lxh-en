@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_350_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "待っててくれるなんて、思わなかったから……[next]ちょっとびっくりしちゃいましたよ",
-   "en": ""
+   "en": "I didn't think you'd wait for me, so...[next]I was a little surprised."
   },
   {
    "id": "s1_350_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_350_10c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お昼も、とっても楽しかったし……",
-   "en": ""
+   "en": "And I had such a good time at lunch, too..."
   },
   {
    "id": "s1_350_166",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s1_350_18e",
@@ -41,14 +41,14 @@
    "box": "sub",
    "jp": "そういえば、今日のお昼は西園寺さん[n]何だか元気なかったですよね",
    "whole": "そういえば、今日のお昼は西園寺さん、何だか元気なかったですよね",
-   "en": ""
+   "en": "Come to think of it, Saionji-san seemed[n]a little down at lunch today, didn't she?"
   },
   {
    "id": "s1_350_223",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうだね",
-   "en": ""
+   "en": "Yeah, she did."
   },
   {
    "id": "s1_350_24b",
@@ -56,14 +56,14 @@
    "box": "sub",
    "jp": "もしかしたら、風邪かもしれませんね[next]ここ２、３日寒い日が続いたし",
    "whole": "もしかしたら、風邪かもしれませんね。　ここ２、３日寒い日が続いたし",
-   "en": ""
+   "en": "Maybe she's coming down with a cold.[next]It's been so cold the last few days."
   },
   {
    "id": "s1_350_2f9",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_350_30b",
@@ -71,14 +71,14 @@
    "box": "sub",
    "jp": "明日、お休みだったら、お見舞い行こうかな[next]明日は、委員会もないし……",
    "whole": "明日、お休みだったら、お見舞い行こうかな。　明日は、委員会もないし……",
-   "en": ""
+   "en": "If she's out sick tomorrow, maybe I'll go see her.[next]I don't have a committee meeting tomorrow, either..."
   },
   {
    "id": "s1_350_3c1",
    "speaker": "誠",
    "box": "sub",
    "jp": "今、何て？",
-   "en": ""
+   "en": "What did you just say?"
   },
   {
    "id": "s1_350_3ed",
@@ -86,28 +86,28 @@
    "box": "sub",
    "jp": "あっ、はい。　明日は、委員会ないんです[next]もし、良かったら、明日の放課後って……",
    "whole": "あっ、はい。　明日は、委員会ないんです。　もし、良かったら、明日の放課後って……",
-   "en": ""
+   "en": "Oh, yes. I don't have a committee meeting tomorrow.[next]If you'd like, maybe after school tomorrow we could..."
   },
   {
    "id": "s1_350_4b7",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、その前",
-   "en": ""
+   "en": "No, before that."
   },
   {
    "id": "s1_350_4e7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ。　お見舞い行こうかなって……",
-   "en": ""
+   "en": "Huh? I said I might go see how she's doing..."
   },
   {
    "id": "s1_350_545",
    "speaker": "誠",
    "box": "sub",
    "jp": "そう。　それ",
-   "en": ""
+   "en": "Yeah. That."
   },
   {
    "id": "s1_350_575",
@@ -115,77 +115,77 @@
    "box": "sub",
    "jp": "えっと、どうしても行こうって思ってる訳じゃなくて[next]誠くんも明日空いてるなら[n]どこかに遊びに行くのでも……",
    "whole": "えっと、どうしても行こうって思ってる訳じゃなくて、誠くんも明日空いてるなら、どこかに遊びに行くのでも……",
-   "en": ""
+   "en": "Um, it's not like I absolutely have to go.[next]If you're free tomorrow too, Makoto-kun,[n]we could go somewhere together..."
   },
   {
    "id": "s1_350_670",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉って、世界の家知ってるんだ",
-   "en": ""
+   "en": "You know where Sekai lives, Kotonoha?"
   },
   {
    "id": "s1_350_6c4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "行ったことはないですけど、住所は",
-   "en": ""
+   "en": "I've never been there, but I know her address."
   },
   {
    "id": "s1_350_71e",
    "speaker": "誠",
    "box": "sub",
    "jp": "教えてくれ",
-   "en": ""
+   "en": "Can you give it to me?"
   },
   {
    "id": "s1_350_74a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_350_76c",
    "speaker": "誠",
    "box": "sub",
    "jp": "頼むよ",
-   "en": ""
+   "en": "Please."
   },
   {
    "id": "s1_350_790",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……",
-   "en": ""
+   "en": "U-um..."
   },
   {
    "id": "s1_350_7c2",
    "speaker": "誠",
    "box": "sub",
    "jp": "昼の様子、気になるし……頼む",
-   "en": ""
+   "en": "I'm worried about how she was acting at lunch... Please."
   },
   {
    "id": "s1_350_812",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はぁ……それじゃ",
-   "en": ""
+   "en": "Oh... Well, all right."
   },
   {
    "id": "s1_350_84c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "それじゃ、また明日",
-   "en": ""
+   "en": "Well, see you tomorrow."
   },
   {
    "id": "s1_350_88a",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

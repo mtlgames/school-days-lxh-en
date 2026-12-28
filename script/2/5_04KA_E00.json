@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "うぅ……酷い目にあった",
-   "en": ""
+   "en": "Ugh... That was awful."
   },
   {
    "id": "s2_23_54",
@@ -28,14 +28,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "今、帰りですか？",
-   "en": ""
+   "en": "Are you heading home now?"
   },
   {
    "id": "s2_23_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "待ってた？",
-   "en": ""
+   "en": "Were you waiting for me?"
   },
   {
    "id": "s2_23_104",
@@ -58,14 +58,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "帰りましょうか",
-   "en": ""
+   "en": "Shall we go home?"
   },
   {
    "id": "s2_23_184",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

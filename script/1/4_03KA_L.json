@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、いい",
-   "en": ""
+   "en": "Then forget it."
   },
   {
    "id": "s1_475_3c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_475_5e",
@@ -20,14 +20,14 @@
    "box": "sub",
    "jp": "今日は、ここで食う[next]ほら、清浦もさっさと弁当出して。　食おうぜ",
    "whole": "今日は、ここで食う。　ほら、清浦もさっさと弁当出して。　食おうぜ",
-   "en": ""
+   "en": "I'm eating here today.[next]Come on, Kiyoura, hurry up and[n]get your lunch out, too. Let's eat."
   },
   {
    "id": "s1_475_106",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Okay..."
   }
  ]
 }

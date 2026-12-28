@@ -21,34 +21,34 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_684_9e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ね？",
-   "en": ""
+   "en": "Okay?"
   },
   {
    "id": "s2_684_c0",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_684_398.0",
    "box": "choice",
    "jp": "用事がある",
-   "en": "",
+   "en": "I've got something to do.",
    "dup": "s2_684_398"
   },
   {
    "id": "s2_684_398.1",
    "box": "choice",
    "jp": "わかった",
-   "en": "",
+   "en": "Okay.",
    "dup": "s2_684_398"
   }
  ]

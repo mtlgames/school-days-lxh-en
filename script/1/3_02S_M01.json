@@ -5,21 +5,21 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s1_347_2e",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_347_4e",
    "speaker": "世界",
    "box": "sub",
    "jp": "あのね……",
-   "en": ""
+   "en": "Well, see..."
   },
   {
    "id": "s1_347_7c",
@@ -42,35 +42,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "s1_347_d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "……やっぱ、いい",
-   "en": ""
+   "en": "...Never mind."
   },
   {
    "id": "s1_347_10e",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいって……よくないだろ",
-   "en": ""
+   "en": "Never mind...? It's obviously something."
   },
   {
    "id": "s1_347_156",
    "speaker": "世界",
    "box": "sub",
    "jp": "よくないけど……いい",
-   "en": ""
+   "en": "It is, but... never mind."
   },
   {
    "id": "s1_347_198",
    "speaker": "誠",
    "box": "sub",
    "jp": "あのな……",
-   "en": ""
+   "en": "Look..."
   }
  ]
 }

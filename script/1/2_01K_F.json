@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "映画、楽しかったですね",
-   "en": ""
+   "en": "That was a fun movie, wasn't it?"
   },
   {
    "id": "s1_161_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "……うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_161_7e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今日は、誘ってくれて嬉しかったです",
-   "en": ""
+   "en": "I'm glad you asked me out today."
   },
   {
    "id": "s1_161_dc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ホント？",
-   "en": ""
+   "en": "Really?"
   },
   {
    "id": "s1_161_104",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_161_126",
    "speaker": "誠",
    "box": "sub",
    "jp": "そ、そう。　よかった",
-   "en": ""
+   "en": "O-Oh. That's good."
   },
   {
    "id": "s1_161_166",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_161_17c",
@@ -55,35 +55,35 @@
    "box": "sub",
    "jp": "あっ、あのさ。　まだ、時間あるし[next]もしよかったら、これから……その……その……",
    "whole": "あっ、あのさ。　まだ、時間あるし、もしよかったら、これから……その……その……",
-   "en": ""
+   "en": "Oh, hey. We've still got some time.[next]If you want, we could... um... uh..."
   },
   {
    "id": "s1_161_242",
    "speaker": "言葉",
    "box": "log",
    "jp": "っ！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "s1_161_256",
    "speaker": "誠",
    "box": "sub",
    "jp": "こ、言葉……っ",
-   "en": ""
+   "en": "K-Kotonoha...!"
   },
   {
    "id": "s1_161_28a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "やっ！",
-   "en": ""
+   "en": "No!"
   },
   {
    "id": "s1_161_2b0",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_161_2c4",
@@ -106,63 +106,63 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "こ、これから、どこか、寄り……ます？",
-   "en": ""
+   "en": "D-Do you want to stop somewhere... on the way home?"
   },
   {
    "id": "s1_161_36a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s1_161_392",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_161_3a6",
    "speaker": "アナウンス",
    "box": "log",
    "jp": "原巳浜ー、原巳浜ー",
-   "en": ""
+   "en": "Haramihama, Haramihama."
   },
   {
    "id": "s1_161_3ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私……ここですから",
-   "en": ""
+   "en": "This is... my stop."
   },
   {
    "id": "s1_161_40c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの……誠くん",
-   "en": ""
+   "en": "Um... Makoto-kun?"
   },
   {
    "id": "s1_161_442",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_161_454",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ごめんなさい",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s1_161_48e",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

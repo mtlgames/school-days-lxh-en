@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_487_31",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今、帰りですか",
-   "en": ""
+   "en": "Are you heading home now?"
   },
   {
    "id": "s2_487_67",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……言葉",
-   "en": ""
+   "en": "Oh... Kotonoha."
   },
   {
    "id": "s2_487_93",
    "speaker": "言葉",
    "box": "sub",
    "jp": "一緒に、帰りませんか？",
-   "en": ""
+   "en": "Would you like to walk home together?"
   },
   {
    "id": "s2_487_d9",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

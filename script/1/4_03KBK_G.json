@@ -5,28 +5,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ただいま",
-   "en": ""
+   "en": "I'm home."
   },
   {
    "id": "s1_699_3a",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "おかえりー",
-   "en": ""
+   "en": "Welcome home!"
   },
   {
    "id": "s1_699_6c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ！？",
-   "en": ""
+   "en": "Huh!?"
   },
   {
    "id": "s1_699_96",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さんっ！　帰ってきてたの？",
-   "en": ""
+   "en": "Mom! You're back already?"
   },
   {
    "id": "s1_699_ec",
@@ -34,21 +34,21 @@
    "box": "sub",
    "jp": "朝ね。　時差ボケなおさなくちゃいけないし[n]今日は余裕あるから頑張って起きてるの",
    "whole": "朝ね。　時差ボケなおさなくちゃいけないし、今日は余裕あるから頑張って起きてるの",
-   "en": ""
+   "en": "This morning. I've got time today, so I'm[n]trying to stay awake to get over the jet lag."
   },
   {
    "id": "s1_699_1a5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "良かったぁ……",
-   "en": ""
+   "en": "Oh, thank goodness..."
   },
   {
    "id": "s1_699_1db",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "何？　どうかしたの？",
-   "en": ""
+   "en": "What? Is something wrong?"
   },
   {
    "id": "s1_699_221",
@@ -56,21 +56,21 @@
    "box": "sub",
    "jp": "水着！　夏にニースに行ったときの水着って[n]どこにしまったかな？",
    "whole": "水着！　夏にニースに行ったときの水着って、どこにしまったかな？",
-   "en": ""
+   "en": "My swimsuit! Where did we put the one I[n]wore when we went to Nice this summer?"
   },
   {
    "id": "s1_699_2b6",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "水着ぃ？",
-   "en": ""
+   "en": "Your swimsuit?"
   },
   {
    "id": "s1_699_2e4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うんっ",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "s1_699_30a",
@@ -78,42 +78,42 @@
    "box": "sub",
    "jp": "向こうで買った水着はまとめて[n]カスティリオンチェッロの別荘に置いてきたでしょ",
    "whole": "向こうで買った水着はまとめて、カスティリオンチェッロの別荘に置いてきたでしょ",
-   "en": ""
+   "en": "We left all the swimsuits we bought over[n]there at the villa in Castiglioncello, remember?"
   },
   {
    "id": "s1_699_3bf",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_699_3d5",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "何？　どうして水着がいるの？",
-   "en": ""
+   "en": "Why? What do you need a swimsuit for?"
   },
   {
    "id": "s1_699_42b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……プールに行くから",
-   "en": ""
+   "en": "Um, well... I'm going to the pool."
   },
   {
    "id": "s1_699_47d",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "彼と２人で？",
-   "en": ""
+   "en": "Just you and your boyfriend?"
   },
   {
    "id": "s1_699_4b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "違うよ！　友達と！　……誠くんも一緒だけど",
-   "en": ""
+   "en": "No! I'm going with friends![n]...Makoto-kun's coming too, though."
   },
   {
    "id": "s1_699_521",
@@ -121,28 +121,28 @@
    "box": "sub",
    "jp": "へぇ……それじゃ[n]彼を夢中にするような水着じゃないとね",
    "whole": "へぇ……それじゃ、彼を夢中にするような水着じゃないとね",
-   "en": ""
+   "en": "Oh, really... Well, then, you'll need[n]a swimsuit that'll drive him wild."
   },
   {
    "id": "s1_699_5aa",
    "speaker": "言葉",
    "box": "sub",
    "jp": "もう……知らない",
-   "en": ""
+   "en": "Oh, honestly... Forget it."
   },
   {
    "id": "s1_699_5e4",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "テーブルの上の紙袋。　見てみなさい",
-   "en": ""
+   "en": "That paper bag on the table. Take a look inside."
   },
   {
    "id": "s1_699_646",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_699_66c",
@@ -150,28 +150,28 @@
    "box": "sub",
    "jp": "あら不思議[n]ちょうど、出張のおみやげの中に、水着が……[next]ほらっ",
    "whole": "あら不思議。　ちょうど、出張のおみやげの中に、水着が……ほらっ",
-   "en": ""
+   "en": "Well, what do you know? Among the gifts I[n]brought back from my business trip is a swimsuit...[next]Ta-da!"
   },
   {
    "id": "s1_699_717",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えーっ！？　すごい！",
-   "en": ""
+   "en": "What!? That's amazing!"
   },
   {
    "id": "s1_699_759",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "すごいでしょー",
-   "en": ""
+   "en": "Isn't it?"
   },
   {
    "id": "s1_699_793",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうして？　プール行くって決まったの、今日なのに",
-   "en": ""
+   "en": "How did you know? We only decided to go to the pool today!"
   },
   {
    "id": "s1_699_80d",
@@ -179,35 +179,35 @@
    "box": "sub",
    "jp": "タネを明かすと、冬の休暇は家族で[n]オーストラリアに行こうと思って、買ってきたのよ[next]だから、言葉の分だけじゃなくて、心のも",
    "whole": "タネを明かすと、冬の休暇は家族でオーストラリアに行こうと思って、買ってきたのよ。　だから、言葉の分だけじゃなくて、心のも",
-   "en": ""
+   "en": "Well, the secret is, I bought it thinking we'd take[n]a family trip to Australia over winter break.[next]So I got one for Kokoro too, Kotonoha."
   },
   {
    "id": "s1_699_92c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんだ……でも、すっごいラッキー",
-   "en": ""
+   "en": "Oh, I see... Wow, did I get lucky!"
   },
   {
    "id": "s1_699_98e",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "母の愛に感謝しなさい",
-   "en": ""
+   "en": "Be grateful for your mother's love."
   },
   {
    "id": "s1_699_9d4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "うん。　するぅ……お母さん、ありがとう",
-   "en": ""
+   "en": "I am. I really am... Thanks, Mom."
   },
   {
    "id": "s1_699_a3a",
    "speaker": "言葉の母",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hee hee."
   }
  ]
 }

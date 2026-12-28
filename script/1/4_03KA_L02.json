@@ -5,41 +5,41 @@
    "speaker": "",
    "box": "sub",
    "jp": "言葉のことが……",
-   "en": ""
+   "en": "Thinking about Kotonoha..."
   },
   {
    "id": "s1_478_46",
    "speaker": "",
    "box": "sub",
    "jp": "気になっていた",
-   "en": ""
+   "en": "She'd been on my mind."
   },
   {
    "id": "s1_478_78",
    "speaker": "",
    "box": "sub",
    "jp": "いや",
-   "en": ""
+   "en": "No."
   },
   {
    "id": "s1_478_96",
    "speaker": "",
    "box": "sub",
    "jp": "気になっているというよりは、むしろ……",
-   "en": ""
+   "en": "It wasn't so much that she was on my mind. It was more like..."
   },
   {
    "id": "s1_478_30d.0",
    "box": "choice",
    "jp": "抱きしめたい",
-   "en": "",
+   "en": "I want to hold her",
    "dup": "s1_478_30d"
   },
   {
    "id": "s1_478_30d.1",
    "box": "choice",
    "jp": "会いたい",
-   "en": "",
+   "en": "I want to see her",
    "dup": "s1_478_30d"
   }
  ]

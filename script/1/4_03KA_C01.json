@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "俺がやろうか？",
-   "en": ""
+   "en": "Want me to do it?"
   },
   {
    "id": "s1_414_44",
    "speaker": "光",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_414_64",
@@ -20,35 +20,35 @@
    "box": "sub",
    "jp": "おいおい。　どうしたんだよ[next]お前、そういう面倒なことやらないヤツだろ",
    "whole": "おいおい。　どうしたんだよ。　お前、そういう面倒なことやらないヤツだろ",
-   "en": ""
+   "en": "Whoa, whoa. What's gotten into you?[next]You never go in for stuff that's such a pain."
   },
   {
    "id": "s1_414_11a",
    "speaker": "誠",
    "box": "sub",
    "jp": "まーな",
-   "en": ""
+   "en": "Well, yeah."
   },
   {
    "id": "s1_414_13e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "じゃあ、どういう風の吹き回しだよ",
-   "en": ""
+   "en": "So what's with the sudden change of heart?"
   },
   {
    "id": "s1_414_198",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんとなくな",
-   "en": ""
+   "en": "Just felt like it."
   },
   {
    "id": "s1_414_1c8",
    "speaker": "",
    "box": "sub",
    "jp": "少しでも言葉と一緒にいたいから、なんて言えないしな",
-   "en": ""
+   "en": "I can't exactly say it's because I want[n]even a little more time with Kotonoha."
   },
   {
    "id": "s1_414_242",
@@ -56,28 +56,28 @@
    "box": "sub",
    "jp": "やめとけやめとけ[n]そんなのやっても、何のメリットもな…[next]ぐわっ",
    "whole": "やめとけやめとけ。　そんなのやっても、何のメリットもな…ぐわっ",
-   "en": ""
+   "en": "Forget it, man. Forget it. There's nothing in it for—[next]Gah!"
   },
   {
    "id": "s1_414_2e9",
    "speaker": "光",
    "box": "sub",
    "jp": "黙れ",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s1_414_309",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ぐあ……",
-   "en": ""
+   "en": "Augh..."
   },
   {
    "id": "s1_414_333",
    "speaker": "光",
    "box": "sub",
    "jp": "マジやるの？",
-   "en": ""
+   "en": "You're really gonna do it?"
   },
   {
    "id": "s1_414_363",
@@ -85,21 +85,21 @@
    "box": "sub",
    "jp": "あー。　田中が退院するまでだろ[next]そのくらいならやれる",
    "whole": "あー。　田中が退院するまでだろ。　そのくらいならやれる",
-   "en": ""
+   "en": "Yeah. Just till Tanaka gets out of the hospital, right?[next]I can handle that much."
   },
   {
    "id": "s1_414_3f7",
    "speaker": "光",
    "box": "sub",
    "jp": "絶対ね！　刹那ーっ。　伊藤がやるって！",
-   "en": ""
+   "en": "You promise! Setsuna! Itou says he'll do it!"
   },
   {
    "id": "s1_414_45b",
    "speaker": "誠",
    "box": "log",
    "jp": "ふぅ……",
-   "en": ""
+   "en": "Phew..."
   }
  ]
 }

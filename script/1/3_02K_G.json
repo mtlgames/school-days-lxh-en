@@ -21,20 +21,20 @@
    "speaker": "誠",
    "box": "log",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_226_1f7.0",
    "box": "choice",
    "jp": "まだ時間あるよ",
-   "en": "",
+   "en": "We've still got time.",
    "dup": "s1_226_1f7"
   },
   {
    "id": "s1_226_1f7.1",
    "box": "choice",
    "jp": "そうだね",
-   "en": "",
+   "en": "Yeah, you're right.",
    "dup": "s1_226_1f7"
   }
  ]

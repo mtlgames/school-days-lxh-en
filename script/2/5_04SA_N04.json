@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "したい",
-   "en": ""
+   "en": "I want to."
   },
   {
    "id": "s2_215_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……ですよね",
-   "en": ""
+   "en": "...I thought so."
   },
   {
    "id": "s2_215_66",
    "speaker": "誠",
    "box": "sub",
    "jp": "当たり前だろ。　男なんだから",
-   "en": ""
+   "en": "Of course I do. I'm a guy."
   },
   {
    "id": "s2_215_b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい……",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "s2_215_e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ふん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s2_215_108",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

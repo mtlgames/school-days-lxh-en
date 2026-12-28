@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……結構回ったな",
-   "en": ""
+   "en": "...We sure got around."
   },
   {
    "id": "s1_634_10_log",
    "speaker": "誠",
    "box": "log",
    "jp": "はぁ……結構回ったな",
-   "en": ""
+   "en": "Whew... We sure got around."
   },
   {
    "id": "s1_634_4c",
    "speaker": "乙女",
    "box": "sub",
    "jp": "だね",
-   "en": ""
+   "en": "We did."
   },
   {
    "id": "s1_634_6e",
    "speaker": "誠",
    "box": "sub",
    "jp": "後は、どっか回るか？　もう殆ど時間ないけど……",
-   "en": ""
+   "en": "Anywhere else you wanna go?[n]We're almost out of time, though..."
   },
   {
    "id": "s1_634_e2",
@@ -49,7 +49,7 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "普段、屋上は開放されてないから、[n]すごく特別なところに来たような気がするよね",
-   "en": ""
+   "en": "The roof's usually off-limits, so it feels like[n]we're somewhere really special, doesn't it?"
   },
   {
    "id": "s1_634_1ef",
@@ -72,42 +72,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "中学のとき以来か？　あのころは、[n]みんなでつるんで、バカやったりしたよな",
-   "en": ""
+   "en": "Has it been since middle school? We all used[n]to hang out and goof off back then, huh?"
   },
   {
    "id": "s1_634_342",
    "speaker": "乙女",
    "box": "sub",
    "jp": "したねー",
-   "en": ""
+   "en": "We sure did."
   },
   {
    "id": "s1_634_36c",
    "speaker": "誠",
    "box": "sub",
    "jp": "今は、クラス別だし、加藤は部活やってるから、[n]あんまり接点ないしな",
-   "en": ""
+   "en": "Now we're in different classes, and you've got[n]your club, Katou. We hardly ever see each other."
   },
   {
    "id": "s1_634_405",
    "speaker": "乙女",
    "box": "sub",
    "jp": "そんなことないよ。　接点ある",
-   "en": ""
+   "en": "That's not true. We still see each other."
   },
   {
    "id": "s1_634_457",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "Do we?"
   },
   {
    "id": "s1_634_47f",
    "speaker": "乙女",
    "box": "sub",
    "jp": "うん。　クラスが離れてても、あるよ……私たち……",
-   "en": ""
+   "en": "Yeah. Even if we're in different[n]classes, we still do... You and me..."
   },
   {
    "id": "s1_634_4f9",
@@ -115,14 +115,14 @@
    "box": "sub",
    "jp": "まあ、いいけど。　……まだ、[n]あとひとつぐらいは回れるか？[next]どこか行くか？",
    "whole": "まあ、いいけど。　……まだ、あとひとつぐらいは回れるか？　どこか行くか？",
-   "en": ""
+   "en": "Well, okay. ...Think we've got time for one more stop?[next]Anywhere you wanna go?"
   },
   {
    "id": "s1_634_5b4",
    "speaker": "乙女",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_634_5e2",
@@ -130,7 +130,7 @@
    "box": "sub",
    "jp": "あ。　疲れてんなら、無理しなくていい。[n]俺も結構疲れてるし",
    "whole": "あ。　疲れてんなら、無理しなくていい。　俺も結構疲れてるし",
-   "en": ""
+   "en": "Oh, if you're tired, don't push yourself. I'm pretty beat, too."
   },
   {
    "id": "s1_634_66d",
@@ -185,7 +185,7 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "うちのクラスのお化け屋敷、奥に休めるところがあるの",
-   "en": ""
+   "en": "There's a place to rest in the back[n]of our class's haunted house."
   },
   {
    "id": "s1_634_863",
@@ -224,7 +224,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "よく考えたら、午前が女バスで、[n]午後から俺と遊んでるんだったら、[next]お前クラス手伝ってないだろ",
-   "en": ""
+   "en": "Come to think of it, you had girls' basketball all[n]morning, and you've been with me all afternoon.[next]You haven't helped out your class at all, have you?"
   },
   {
    "id": "s1_634_a4c",
@@ -263,28 +263,28 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "ほら、受付にずーっと座ってたでしょ。　あの子、[n]トロいから、クラス委員押しつけられてんだけど",
-   "en": ""
+   "en": "You saw that girl at the desk all day, right? She's[n]slow, so they stuck her with being class rep."
   },
   {
    "id": "s1_634_c2f",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_634_c41",
    "speaker": "乙女",
    "box": "sub",
    "jp": "みんな遊びに行きたいから、[n]受付は全部あの子に押しつけてて、[next]他の子はみんな遊び回ってるんだ",
-   "en": ""
+   "en": "Everyone wanted to go have fun, so they[n]stuck her with all the shifts at the desk.[next]Everyone else is out having a good time."
   },
   {
    "id": "s1_634_d20",
    "speaker": "誠",
    "box": "sub",
    "jp": "みんなって……クラス全員で[n]やってんのか？　そういうこと",
-   "en": ""
+   "en": "Everyone...? Your whole class is doing that to her?"
   },
   {
    "id": "s1_634_da5",

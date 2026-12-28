@@ -5,35 +5,35 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s1_506_3a",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_506_4e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "学祭、出られるの？",
-   "en": ""
+   "en": "Can you make it to the festival?"
   },
   {
    "id": "s1_506_8c",
    "speaker": "世界",
    "box": "sub",
    "jp": "休む……",
-   "en": ""
+   "en": "I'm staying home..."
   },
   {
    "id": "s1_506_b6",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……そう",
-   "en": ""
+   "en": "...Okay."
   },
   {
    "id": "s1_506_e0",
@@ -56,14 +56,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……ごめんね",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s1_506_13a",
    "speaker": "刹那",
    "box": "sub",
    "jp": "ううん",
-   "en": ""
+   "en": "It's okay."
   }
  ]
 }

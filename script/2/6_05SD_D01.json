@@ -5,125 +5,125 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "多分……",
-   "en": ""
+   "en": "Probably..."
   },
   {
    "id": "s2_822_3e",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_822_68",
    "speaker": "誠",
    "box": "sub",
    "jp": "正直、今は……自分でもどう言っていいか判らないんだ",
-   "en": ""
+   "en": "Honestly, right now... I don't even know what to say."
   },
   {
    "id": "s2_822_e4",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうして",
-   "en": ""
+   "en": "Why?"
   },
   {
    "id": "s2_822_10e",
    "speaker": "誠",
    "box": "sub",
    "jp": "急に、世界が転校するなんて聞かされて……",
-   "en": ""
+   "en": "Finding out all of a sudden that you're transferring, Sekai..."
   },
   {
    "id": "s2_822_176",
    "speaker": "世界",
    "box": "sub",
    "jp": "転校しても、私たち変わらないよ",
-   "en": ""
+   "en": "Even if I transfer, nothing's going to change between us."
   },
   {
    "id": "s2_822_1cc",
    "speaker": "誠",
    "box": "sub",
    "jp": "ホントに……転校するのか",
-   "en": ""
+   "en": "Are you really... transferring schools?"
   },
   {
    "id": "s2_822_214",
    "speaker": "世界",
    "box": "sub",
    "jp": "しょうがないんだもん……お母さんが転勤だから",
-   "en": ""
+   "en": "I can't help it... Mom's getting transferred."
   },
   {
    "id": "s2_822_286",
    "speaker": "誠",
    "box": "sub",
    "jp": "一人で、こっちに残れないのか？",
-   "en": ""
+   "en": "Can't you stay here on your own?"
   },
   {
    "id": "s2_822_2da",
    "speaker": "世界",
    "box": "sub",
    "jp": "無理だって、お母さんが……",
-   "en": ""
+   "en": "Mom said I couldn't..."
   },
   {
    "id": "s2_822_328",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうしようもないのかよ……",
-   "en": ""
+   "en": "There's really nothing we can do...?"
   },
   {
    "id": "s2_822_374",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_822_39e",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s2_822_3ca",
    "speaker": "世界",
    "box": "sub",
    "jp": "だけどっ！　私たち、変わらないよね……離れても",
-   "en": ""
+   "en": "But! Things won't change between[n]us, right? Even when we're apart..."
   },
   {
    "id": "s2_822_440",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_822_452",
    "speaker": "世界",
    "box": "sub",
    "jp": "ずっと、好きな二人でいられるよね！？",
-   "en": ""
+   "en": "We can keep loving each other forever, right?!"
   },
   {
    "id": "s2_822_4b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_822_93f.0",
    "box": "choice",
    "jp": "いられるよ",
-   "en": ""
+   "en": "We can."
   }
  ]
 }

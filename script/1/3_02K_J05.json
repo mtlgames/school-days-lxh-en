@@ -5,28 +5,28 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "原巳浜ー、原巳浜ー…",
-   "en": ""
+   "en": "Haramihama... Haramihama..."
   },
   {
    "id": "s1_245_3a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "じゃ、また明日",
-   "en": ""
+   "en": "Well, see you tomorrow."
   },
   {
    "id": "s1_245_70",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_245_90",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

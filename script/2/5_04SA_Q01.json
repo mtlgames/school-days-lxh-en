@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……チケット足りない",
-   "en": ""
+   "en": "Oh... We're one ticket short."
   },
   {
    "id": "s2_235_54",
    "speaker": "泰介",
    "box": "sub",
    "jp": "だな",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_235_76",
    "speaker": "言葉",
    "box": "sub",
    "jp": "大丈夫です",
-   "en": ""
+   "en": "It's all right."
   },
   {
    "id": "s2_235_a4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_235_c6",
@@ -34,14 +34,14 @@
    "box": "sub",
    "jp": "そんなこともあろうかと[n]お父さんからここのチケット貰ってきておいたんです",
    "whole": "そんなこともあろうかと、お父さんからここのチケット貰ってきておいたんです",
-   "en": ""
+   "en": "I thought this might happen, so I got[n]a ticket from my dad just in case."
   },
   {
    "id": "s2_235_16f",
    "speaker": "光",
    "box": "sub",
    "jp": "お父さん……？",
-   "en": ""
+   "en": "Your dad...?"
   },
   {
    "id": "s2_235_1a3",
@@ -49,7 +49,7 @@
    "box": "sub",
    "jp": "はい。　うちのお父さん、ここにコネがあるので[n]ちょっと都合して貰いました",
    "whole": "はい。　うちのお父さん、ここにコネがあるので、ちょっと都合して貰いました",
-   "en": ""
+   "en": "Yes. My dad has connections here,[n]so I asked him to get me one."
   }
  ]
 }

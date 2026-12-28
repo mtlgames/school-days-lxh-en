@@ -5,27 +5,27 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_572_30",
    "speaker": "誠",
    "box": "sub",
    "jp": "どっち、行くか……",
-   "en": ""
+   "en": "Which way do I go...?"
   },
   {
    "id": "s1_572_6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうする……",
-   "en": ""
+   "en": "What do I do...?"
   },
   {
    "id": "s1_572_1b4.0",
    "box": "choice",
    "jp": "グランドへ",
-   "en": ""
+   "en": "Go to the field"
   }
  ]
 }

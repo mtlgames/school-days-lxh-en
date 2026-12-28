@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "何だよ。　屋上になんて、呼び出して……",
-   "en": ""
+   "en": "What's this about? Calling me all the way up to the roof..."
   },
   {
    "id": "s2_424_74",
    "speaker": "刹那",
    "box": "sub",
    "jp": "伊藤は、世界が好き？",
-   "en": ""
+   "en": "Itou, do you like Sekai?"
   },
   {
    "id": "s2_424_b6",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_424_c8",
    "speaker": "刹那",
    "box": "sub",
    "jp": "好きなの？",
-   "en": ""
+   "en": "Do you like her?"
   }
  ]
 }

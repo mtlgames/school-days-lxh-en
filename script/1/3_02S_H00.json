@@ -5,69 +5,69 @@
    "speaker": "",
    "box": "sub",
    "jp": "いわなくてもいいかな",
-   "en": ""
+   "en": "Maybe I don't have to tell her."
   },
   {
    "id": "s1_310_4e",
    "speaker": "",
    "box": "sub",
    "jp": "わざわざ、機嫌を損ねるようなことを[n]言う必要もないし……",
-   "en": ""
+   "en": "There's no reason to go out of my way to[n]say something that'll spoil her mood..."
   },
   {
    "id": "s1_310_d1",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_310_e5",
    "speaker": "誠",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "Wh-What?"
   },
   {
    "id": "s1_310_10d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ……",
-   "en": ""
+   "en": "Oh, nothing..."
   },
   {
    "id": "s1_310_137",
    "speaker": "",
    "box": "sub",
    "jp": "や、ヤバい。　やっぱ、怒ってるのかな……",
-   "en": ""
+   "en": "Oh, crap. Is she mad after all...?"
   },
   {
    "id": "s1_310_19d",
    "speaker": "",
    "box": "sub",
    "jp": "それとも、世界のこと気づいてるとか",
-   "en": ""
+   "en": "Or has she figured out about Sekai?"
   },
   {
    "id": "s1_310_1f7",
    "speaker": "",
    "box": "sub",
    "jp": "どうなんだろう……",
-   "en": ""
+   "en": "I wonder..."
   },
   {
    "id": "s1_310_3a5.0",
    "box": "choice",
    "jp": "レモネードおいしいね",
-   "en": "",
+   "en": "This lemonade's good.",
    "dup": "s1_310_3a5"
   },
   {
    "id": "s1_310_3a5.1",
    "box": "choice",
    "jp": "話があるんだ",
-   "en": "",
+   "en": "I need to talk to you.",
    "dup": "s1_310_3a5"
   }
  ]

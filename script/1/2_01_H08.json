@@ -5,14 +5,14 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "な、何よ。　誠まで黙って",
-   "en": ""
+   "en": "W-what's going on? Now you've gone quiet too, Makoto."
   },
   {
    "id": "s1_74_5a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Oh, uh, yeah."
   },
   {
    "id": "s1_74_82",
@@ -20,21 +20,21 @@
    "box": "sub",
    "jp": "学祭とか学校行事で二人の都合が[n]かみ合わないなんて良くあることでしょ[next]そんなことでいちいち気まずそうにしない",
    "whole": "学祭とか学校行事で二人の都合がかみ合わないなんて良くあることでしょ。　そんなことでいちいち気まずそうにしない",
-   "en": ""
+   "en": "With stuff like the festival going on at school,[n]your schedules are bound to clash, right?[next]Don't get all awkward every time that happens."
   },
   {
    "id": "s1_74_185",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "You're right."
   },
   {
    "id": "s1_74_1b3",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   }
  ]
 }

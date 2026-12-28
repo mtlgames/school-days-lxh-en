@@ -6,28 +6,28 @@
    "box": "sub",
    "jp": "そこ、プリント足りないよ[next]そうそう、その机は用具室に返す",
    "whole": "そこ、プリント足りないよ。　そうそう、その机は用具室に返す",
-   "en": ""
+   "en": "You don't have enough handouts over there.[next]Right, right. That desk goes back in the equipment room."
   },
   {
    "id": "s1_384_b0",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あの……",
-   "en": ""
+   "en": "Excuse me..."
   },
   {
    "id": "s1_384_da",
    "speaker": "委員長",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_384_102",
    "speaker": "刹那",
    "box": "sub",
    "jp": "１年４組って、来てませんか？",
-   "en": ""
+   "en": "Has anyone from Class 1-4 been here?"
   },
   {
    "id": "s1_384_154",
@@ -35,14 +35,14 @@
    "box": "sub",
    "jp": "４組は早くに来て、すぐすませて戻ったよ[next]何か、急いでる感じだったけど",
    "whole": "４組は早くに来て、すぐすませて戻ったよ。　何か、急いでる感じだったけど",
-   "en": ""
+   "en": "Class 4 got here early, finished up and went right back.[next]Seemed like they were in a hurry for some reason."
   },
   {
    "id": "s1_384_20c",
    "speaker": "刹那",
    "box": "sub",
    "jp": "あ……どうも",
-   "en": ""
+   "en": "Oh... Thanks."
   }
  ]
 }

@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ごめん",
-   "en": ""
+   "en": "Sorry."
   },
   {
    "id": "s1_342_34",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_342_56",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦に話があって",
-   "en": ""
+   "en": "I need to talk to Kiyoura."
   },
   {
    "id": "s1_342_8e",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "あっ。　そ、そうですよね[next]クラスの用事ありますよね",
    "whole": "あっ。　そ、そうですよね。　クラスの用事ありますよね",
-   "en": ""
+   "en": "Oh! O-of course.[next]You have things to take care of for your class, don't you?"
   },
   {
    "id": "s1_342_120",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん……まあ",
-   "en": ""
+   "en": "Yeah... I guess."
   },
   {
    "id": "s1_342_14c",
@@ -42,28 +42,28 @@
    "box": "sub",
    "jp": "いいんです。　私、先に帰りますね[next]じゃ、また明日",
    "whole": "いいんです。　私、先に帰りますね。　じゃ、また明日",
-   "en": ""
+   "en": "It's all right. I'll go on home, then.[next]See you tomorrow."
   },
   {
    "id": "s1_342_1da",
    "speaker": "誠",
    "box": "sub",
    "jp": "清浦",
-   "en": ""
+   "en": "Kiyoura."
   },
   {
    "id": "s1_342_1fa",
    "speaker": "刹那",
    "box": "sub",
    "jp": "何？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "s1_342_21c",
    "speaker": "誠",
    "box": "sub",
    "jp": "頼みがあるんだ",
-   "en": ""
+   "en": "I need a favor."
   }
  ]
 }

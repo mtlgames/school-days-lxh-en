@@ -5,42 +5,42 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ないな",
-   "en": ""
+   "en": "Nope."
   },
   {
    "id": "s1_443_34",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_443_48",
    "speaker": "誠",
    "box": "sub",
    "jp": "判らないんだって。　本当に",
-   "en": ""
+   "en": "I'm telling you, I don't know. I really don't."
   },
   {
    "id": "s1_443_94",
    "speaker": "刹那",
    "box": "sub",
    "jp": "……じゃあ、いい",
-   "en": ""
+   "en": "...Then never mind."
   },
   {
    "id": "s1_443_ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいって……",
-   "en": ""
+   "en": "Never mind...?"
   },
   {
    "id": "s1_443_fe",
    "speaker": "刹那",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

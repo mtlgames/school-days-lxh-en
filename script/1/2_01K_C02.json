@@ -5,14 +5,14 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_146_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "迷うよな",
-   "en": ""
+   "en": "Tough choice."
   },
   {
    "id": "s1_146_60",
@@ -20,34 +20,34 @@
    "box": "sub",
    "jp": "シルマリルなんとかってのも、イマイチな気がするし[next]トライアングル・ラブはベタベタの恋愛モノだろ",
    "whole": "シルマリルなんとかってのも、イマイチな気がするし、トライアングル・ラブはベタベタの恋愛モノだろ",
-   "en": ""
+   "en": "That Silmaril whatever doesn't sound all that great...[next]And Triangle Love's gotta be one[n]of those really sappy romances."
   },
   {
    "id": "s1_146_144",
    "speaker": "誠",
    "box": "sub",
    "jp": "いくら何でも、恥ずかしすぎる……",
-   "en": ""
+   "en": "That'd just be way too embarrassing..."
   },
   {
    "id": "s1_146_19a",
    "speaker": "誠",
    "box": "sub",
    "jp": "とすると、他のだとして……",
-   "en": ""
+   "en": "So, if I went with something else..."
   },
   {
    "id": "s1_146_38c.0",
    "box": "choice",
    "jp": "ファイティング・ネモ",
-   "en": "",
+   "en": "Fighting Nemo",
    "dup": "s1_146_38c"
   },
   {
    "id": "s1_146_38c.1",
    "box": "choice",
    "jp": "他の映画かな",
-   "en": "",
+   "en": "Maybe another movie",
    "dup": "s1_146_38c"
   }
  ]

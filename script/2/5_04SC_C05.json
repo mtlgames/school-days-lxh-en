@@ -5,7 +5,7 @@
    "speaker": "七海",
    "box": "sub",
    "jp": "そうだっけ？",
-   "en": ""
+   "en": "She did?"
   },
   {
    "id": "s2_299_42",
@@ -13,21 +13,21 @@
    "box": "sub",
    "jp": "うん。　学祭のときだったかなー……[n]廊下でうろうろしてる桂さんが[next]刹那に、誠くんいますかって聞いたんだって",
    "whole": "うん。　学祭のときだったかなー……廊下でうろうろしてる桂さんが、刹那に、誠くんいますかって聞いたんだって",
-   "en": ""
+   "en": "Yeah. I think it was during the festival...[n]Katsura-san was hanging around in the hall,[next]and I heard she asked Setsuna, \"Is Makoto-kun here?\""
   },
   {
    "id": "s2_299_13d",
    "speaker": "七海",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "s2_299_15f",
    "speaker": "光",
    "box": "sub",
    "jp": "普通、他のクラスの男子なんだから、いいとこ[n]「伊藤くん」じゃない？　それで、ピンと来たって",
-   "en": ""
+   "en": "He's in another class. You'd stick to[n]\"Itou-kun,\" right? That's what tipped her off."
   },
   {
    "id": "s2_299_228",
@@ -35,21 +35,21 @@
    "box": "sub",
    "jp": "あー。　なるほどねー[n]そういう感じで攻めて来てるのか。　敵は",
    "whole": "あー。　なるほどねー。　そういう感じで攻めて来てるのか。　敵は",
-   "en": ""
+   "en": "Oh, I get it. So that's how the enemy's making her move."
   },
   {
    "id": "s2_299_2bb",
    "speaker": "世界",
    "box": "sub",
    "jp": "敵って……",
-   "en": ""
+   "en": "The enemy...?"
   },
   {
    "id": "s2_299_2e9",
    "speaker": "七海",
    "box": "sub",
    "jp": "敵だよ。　敵っ！　あんなのに伊藤取られていいの？",
-   "en": ""
+   "en": "She's the enemy! The enemy! You're gonna[n]let a girl like that steal Itou away?"
   },
   {
    "id": "s2_299_363",
@@ -57,14 +57,14 @@
    "box": "sub",
    "jp": "そうそうっ！[next]男なんて、胸さえでかければ[n]みんなコロッとやられちゃうんだからっ！",
    "whole": "そうそうっ！　男なんて、胸さえでかければみんなコロッとやられちゃうんだからっ！",
-   "en": ""
+   "en": "Exactly![next]All it takes is a big pair of boobs[n]and guys fall for you just like that!"
   },
   {
    "id": "s2_299_42a",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかな……",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "s2_299_45c",
@@ -72,14 +72,14 @@
    "box": "sub",
    "jp": "光の言うことは極論だけど[n]でも危険だってことは断言できるよ",
    "whole": "光の言うことは極論だけど、でも危険だってことは断言できるよ",
-   "en": ""
+   "en": "Hikari's taking it a little far, but I can[n]tell you one thing. That girl's trouble."
   },
   {
    "id": "s2_299_4e9",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん……",
-   "en": ""
+   "en": "Yeah..."
   }
  ]
 }

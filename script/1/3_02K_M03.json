@@ -5,35 +5,35 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Good morning."
   },
   {
    "id": "s1_267_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "い、良い天気だね",
-   "en": ""
+   "en": "N-Nice day, huh?"
   },
   {
    "id": "s1_267_72",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですね",
-   "en": ""
+   "en": "It is, isn't it?"
   },
   {
    "id": "s1_267_a0",
    "speaker": "誠",
    "box": "log",
    "jp": "はは……",
-   "en": ""
+   "en": "Haha..."
   },
   {
    "id": "s1_267_b6",
    "speaker": "誠",
    "box": "sub",
    "jp": "わっ",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "s1_267_d6",
@@ -56,28 +56,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ご、ごめんなさい……そんなつもりじゃ",
-   "en": ""
+   "en": "I-I'm sorry... I didn't mean to..."
   },
   {
    "id": "s1_267_178",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだよ",
-   "en": ""
+   "en": "It's okay."
   },
   {
    "id": "s1_267_1a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ごめんなさい……",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "s1_267_1de",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだ……",
-   "en": ""
+   "en": "It's okay..."
   }
  ]
 }

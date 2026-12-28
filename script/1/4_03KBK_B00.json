@@ -5,56 +5,56 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_679_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "疲れた？",
-   "en": ""
+   "en": "Tired?"
   },
   {
    "id": "s1_679_4c",
    "speaker": "誠",
    "box": "sub",
    "jp": "最後のほう、少し元気なかったみたいだったけど",
-   "en": ""
+   "en": "You seemed a little down toward the end there."
   },
   {
    "id": "s1_679_bc",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_679_d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……何？",
-   "en": ""
+   "en": "Huh... What?"
   },
   {
    "id": "s1_679_fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……キス",
-   "en": ""
+   "en": "...A kiss."
   },
   {
    "id": "s1_679_126",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_679_146",
    "speaker": "言葉",
    "box": "sub",
    "jp": "したいです",
-   "en": ""
+   "en": "I'd like one."
   },
   {
    "id": "s1_679_174",
@@ -62,48 +62,48 @@
    "box": "sub",
    "jp": "えぇっ。　だ、だ、ダメだって[next]こんな……人目のある電車の中だよ？",
    "whole": "えぇっ。　だ、だ、ダメだって。　こんな……人目のある電車の中だよ？",
-   "en": ""
+   "en": "What?! W-we can't do that![next]Here... on the train, where everyone can see us?"
   },
   {
    "id": "s1_679_220",
    "speaker": "誠",
    "box": "sub",
    "jp": "電車降りて……[next]人気のないところに行ってからなら、いいけど",
-   "en": ""
+   "en": "Once we get off the train...[next]and find someplace where there's no one around, sure."
   },
   {
    "id": "s1_679_2bc",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……困ったな",
-   "en": ""
+   "en": "Man... what am I gonna do?"
   },
   {
    "id": "s1_679_2f4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "キスしたいです",
-   "en": ""
+   "en": "I want to kiss you."
   },
   {
    "id": "s1_679_32a",
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……どうして……？",
-   "en": ""
+   "en": "Kotonoha... why...?"
   },
   {
    "id": "s1_679_36e",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_679_8c3.0",
    "box": "choice",
    "jp": "キスする",
-   "en": ""
+   "en": "Kiss her"
   }
  ]
 }

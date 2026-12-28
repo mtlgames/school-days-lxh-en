@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s2_817_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "よっ。　おはよう",
-   "en": ""
+   "en": "Hey. Morning."
   },
   {
    "id": "s2_817_72",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日、結構寒いよな",
-   "en": ""
+   "en": "It's pretty cold today, huh?"
   },
   {
    "id": "s2_817_ae",
@@ -27,14 +27,14 @@
    "box": "sub",
    "jp": "ああ。　天気予報見たんだけど[n]今日は寒波がどうこういって寒いってやってた",
    "whole": "ああ。　天気予報見たんだけど、今日は寒波がどうこういって寒いってやってた",
-   "en": ""
+   "en": "Yeah. I saw the forecast. They said it'd be[n]cold 'cause of some cold wave or something."
   },
   {
    "id": "s2_817_157",
    "speaker": "誠",
    "box": "sub",
    "jp": "やっぱりなぁ",
-   "en": ""
+   "en": "Figures."
   },
   {
    "id": "s2_817_187",
@@ -42,7 +42,7 @@
    "box": "sub",
    "jp": "しかし、今日は、結構ギリギリだったな。[n]そろそろ山本来るぞ",
    "whole": "しかし、今日は、結構ギリギリだったな。　そろそろ山本来るぞ",
-   "en": ""
+   "en": "Man, you really cut it close today.[n]Yamamoto'll be here any minute."
   },
   {
    "id": "s2_817_214",
@@ -50,98 +50,98 @@
    "box": "sub",
    "jp": "ま。　遅刻じゃなければギリギリでもいいんだよ。[n]…ラジオ聞いてたら、夜更かしになっちゃって",
    "whole": "ま。　遅刻じゃなければギリギリでもいいんだよ。　…ラジオ聞いてたら、夜更かしになっちゃって",
-   "en": ""
+   "en": "Hey, close is fine as long as I'm on time.[n]...I stayed up late listening to the radio."
   },
   {
    "id": "s2_817_2df",
    "speaker": "泰介",
    "box": "sub",
    "jp": "何て番組？",
-   "en": ""
+   "en": "What show?"
   },
   {
    "id": "s2_817_30d",
    "speaker": "誠",
    "box": "sub",
    "jp": "ほら、アフロの",
-   "en": ""
+   "en": "You know, the one with the guy with the afro."
   },
   {
    "id": "s2_817_341",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　あれかぁ……結構いいよな",
-   "en": ""
+   "en": "Oh, that one... It's pretty good, huh?"
   },
   {
    "id": "s2_817_39b",
    "speaker": "誠",
    "box": "sub",
    "jp": "だろ？",
-   "en": ""
+   "en": "Right?"
   },
   {
    "id": "s2_817_3bf",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺も、最近ラジオ聞くんだけど……",
-   "en": ""
+   "en": "I've been listening to the radio lately, too..."
   },
   {
    "id": "s2_817_419",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_817_437",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_817_45f",
    "speaker": "世界",
    "box": "sub",
    "jp": "来て",
-   "en": ""
+   "en": "Come with me."
   },
   {
    "id": "s2_817_481",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_817_4a1",
    "speaker": "世界",
    "box": "sub",
    "jp": "来て",
-   "en": ""
+   "en": "Come with me."
   },
   {
    "id": "s2_817_4c3",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ。　でも、もうホームルーム始ま…",
-   "en": ""
+   "en": "Y-Yeah. But homeroom's about to sta—"
   },
   {
    "id": "s2_817_52b",
    "speaker": "世界",
    "box": "sub",
    "jp": "来てよぉっ",
-   "en": ""
+   "en": "Just come with me!"
   },
   {
    "id": "s2_817_559",
    "speaker": "誠",
    "box": "sub",
    "jp": "わ、判ったよ",
-   "en": ""
+   "en": "O-Okay!"
   }
  ]
 }

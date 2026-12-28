@@ -5,7 +5,7 @@
    "speaker": "アナウンス",
    "box": "log",
    "jp": "原巳浜ー、原巳浜ー",
-   "en": ""
+   "en": "Haramihama. Haramihama."
   },
   {
    "id": "s1_1_d8",
@@ -13,21 +13,21 @@
    "box": "sub",
    "jp": "その子が、同じ電車だと気が付いたのは[next]２学期の始めだった",
    "whole": "その子が、同じ電車だと気が付いたのは、２学期の始めだった",
-   "en": ""
+   "en": "I first noticed she took the same train as me[next]at the start of second term."
   },
   {
    "id": "s1_1_170",
    "speaker": "",
    "box": "sub",
    "jp": "知っていることは……隣のクラスだと言うこと",
-   "en": ""
+   "en": "What did I know about her? Well...[n]she was in the class next door."
   },
   {
    "id": "s1_1_1da",
    "speaker": "",
    "box": "sub",
    "jp": "本が好きらしく、いつも行き帰りの電車で読んでいる",
-   "en": ""
+   "en": "She seemed to like books. She was always reading[n]on the train to school and back."
   },
   {
    "id": "s1_1_250",
@@ -35,7 +35,7 @@
    "box": "sub",
    "jp": "それと……同じクラスのヤツが、呼びかけていた名前が[next]桂ということ",
    "whole": "それと……同じクラスのヤツが、呼びかけていた名前が、桂ということ",
-   "en": ""
+   "en": "Oh, and I'd heard a classmate call her by name.[next]Katsura."
   },
   {
    "id": "s1_1_2f8",
@@ -43,7 +43,7 @@
    "box": "sub",
    "jp": "単に、毎日同じ電車に乗っているだけの[next]ほんのちいさな発見だった筈なのだけど……",
    "whole": "単に、毎日同じ電車に乗っているだけの、ほんのちいさな発見だった筈なのだけど……",
-   "en": ""
+   "en": "So we took the same train every day.[next]It should've been no big deal..."
   },
   {
    "id": "s1_1_3bc",
@@ -51,7 +51,7 @@
    "box": "sub",
    "jp": "それからというもの[n]俺は彼女のことが気になり始めていた",
    "whole": "それからというもの、俺は彼女のことが気になり始めていた",
-   "en": ""
+   "en": "But after that, I started thinking about her more and more."
   },
   {
    "id": "s1_1_43d",
@@ -59,14 +59,14 @@
    "box": "sub",
    "jp": "だからといって、詳しく調べ回したりとか……[next]ましてや声をかけるなんてこともするわけじゃなくて……",
    "whole": "だからといって、詳しく調べ回したりとか……ましてや声をかけるなんてことも、するわけじゃなくて……",
-   "en": ""
+   "en": "I mean, I wasn't about to go asking around about her...[next]let alone go up and talk to her..."
   },
   {
    "id": "s1_1_525",
    "speaker": "",
    "box": "sub",
    "jp": "ただ、桂を遠くから眺めていられるだけで……[next]その日がちょっとは、マシになるような気がしていたんだ",
-   "en": ""
+   "en": "Just being able to watch Katsura from a distance...[next]seemed to make my day a little better."
   }
  ]
 }

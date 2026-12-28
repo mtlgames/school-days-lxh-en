@@ -5,63 +5,63 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "……どうして？",
-   "en": ""
+   "en": "...Why?"
   },
   {
    "id": "s2_423_46",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_423_58",
    "speaker": "世界",
    "box": "sub",
    "jp": "どうして、桂さんと一緒だったの？",
-   "en": ""
+   "en": "Why were you with Katsura-san?"
   },
   {
    "id": "s2_423_b2",
    "speaker": "誠",
    "box": "sub",
    "jp": "それは……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s2_423_de",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんのほうが好きになったの……？",
-   "en": ""
+   "en": "Do you like Katsura-san more than me now...?"
   },
   {
    "id": "s2_423_13c",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_423_14e",
    "speaker": "世界",
    "box": "sub",
    "jp": "だったら……そう言ってくれればいいのに",
-   "en": ""
+   "en": "If you do... I wish you'd just tell me."
   },
   {
    "id": "s2_423_1b4",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_423_1dc",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠が、私を選んでくれたとき……すごく嬉しかった",
-   "en": ""
+   "en": "When you chose me, Makoto... I was so happy."
   },
   {
    "id": "s2_423_252",
@@ -69,98 +69,98 @@
    "box": "sub",
    "jp": "誠は、桂さんのこと好きだと思っていたし……[next]私は、そんな桂さんを好きな誠とでも[n]ちょっとした関わりでも……一緒にいられて嬉しかった",
    "whole": "誠は、桂さんのこと好きだと思っていたし……私は、そんな桂さんを好きな誠とでも、ちょっとした関わりでも……一緒にいられて嬉しかった",
-   "en": ""
+   "en": "I thought you liked Katsura-san, Makoto...[next]Even so, I was happy just to be with you,[n]Makoto... even if it was only in some small way."
   },
   {
    "id": "s2_423_37f",
    "speaker": "世界",
    "box": "sub",
    "jp": "それが……桂さんじゃなくて、私のこと……[n]私のこと好きって言ってくれて……",
-   "en": ""
+   "en": "But then... you said it was me, not[n]Katsura-san... You said you liked me..."
   },
   {
    "id": "s2_423_42a",
    "speaker": "世界",
    "box": "sub",
    "jp": "それが、すごく嬉しかった",
-   "en": ""
+   "en": "That made me so happy."
   },
   {
    "id": "s2_423_474",
    "speaker": "世界",
    "box": "sub",
    "jp": "なのに……",
-   "en": ""
+   "en": "And yet..."
   },
   {
    "id": "s2_423_4a2",
    "speaker": "世界",
    "box": "sub",
    "jp": "私の知らないところで、桂さんと……",
-   "en": ""
+   "en": "Behind my back, you and Katsura-san..."
   },
   {
    "id": "s2_423_500",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_423_512",
    "speaker": "世界",
    "box": "sub",
    "jp": "私、桂さんの代わりだったの？",
-   "en": ""
+   "en": "Was I just a stand-in for Katsura-san?"
   },
   {
    "id": "s2_423_564",
    "speaker": "誠",
    "box": "sub",
    "jp": "ち、違う",
-   "en": ""
+   "en": "N-no!"
   },
   {
    "id": "s2_423_58c",
    "speaker": "世界",
    "box": "sub",
    "jp": "男の子を怖がっていた桂さんの代わりだったの？",
-   "en": ""
+   "en": "Was I just a stand-in because[n]Katsura-san was scared of guys?"
   },
   {
    "id": "s2_423_5fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "違う……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_423_626",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんが積極的になったから、私はもういらない？",
-   "en": ""
+   "en": "Now that Katsura-san's gotten more[n]forward, you don't need me anymore?"
   },
   {
    "id": "s2_423_69c",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃない……",
-   "en": ""
+   "en": "That's not it..."
   },
   {
    "id": "s2_423_6d4",
    "speaker": "世界",
    "box": "sub",
    "jp": "私……すごく……バカみたいじゃない……[n]みじめじゃない……",
-   "en": ""
+   "en": "I must look... like such an idiot... It's pathetic, isn't it...?"
   },
   {
    "id": "s2_423_75f",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……俺は……",
-   "en": ""
+   "en": "Sekai... I..."
   },
   {
    "id": "s2_423_797",
@@ -168,56 +168,56 @@
    "box": "sub",
    "jp": "誠に抱きしめられて[n]私、この人の彼氏になれたんだー[next]…なんて、ドキドキして、嬉しくて、はしゃいで……[n]バカみたいじゃない……",
    "whole": "誠に抱きしめられて、私、この人の彼氏になれたんだー…なんて、ドキドキして、嬉しくて、はしゃいで……バカみたいじゃない……",
-   "en": ""
+   "en": "When you held me, Makoto, I thought,[n]\"Wow, I'm really his girlfriend now!\"[next]...My heart was racing, I was so happy,[n]I got all excited... What an idiot, huh...?"
   },
   {
    "id": "s2_423_8b5",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……本当に……",
-   "en": ""
+   "en": "I... I really..."
   },
   {
    "id": "s2_423_8f1",
    "speaker": "世界",
    "box": "sub",
    "jp": "…嫌い",
-   "en": ""
+   "en": "...I hate you."
   },
   {
    "id": "s2_423_917",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_423_929",
    "speaker": "世界",
    "box": "sub",
    "jp": "嫌い……嫌い……大っ嫌い……[n]誠も……桂さんも……何もかも……みんな嫌い……",
-   "en": ""
+   "en": "I hate you... I hate you... I HATE you... Makoto...[n]Katsura-san... Everything... I hate it all..."
   },
   {
    "id": "s2_423_9d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   },
   {
    "id": "s2_423_a00",
    "speaker": "世界",
    "box": "sub",
    "jp": "大っ嫌いっ！！",
-   "en": ""
+   "en": "I HATE YOU!!"
   },
   {
    "id": "s2_423_a36",
    "speaker": "誠",
    "box": "sub",
    "jp": "……最低だ。　俺",
-   "en": ""
+   "en": "...I'm the worst."
   }
  ]
 }

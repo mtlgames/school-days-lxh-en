@@ -5,21 +5,21 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "うん",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_254_30",
    "speaker": "言葉",
    "box": "sub",
    "jp": "どうしたんですか？　こんな夜更けに",
-   "en": ""
+   "en": "What's the matter? It's so late."
   },
   {
    "id": "s1_254_8e",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、マズかったかな？",
-   "en": ""
+   "en": "Oh, is this a bad time?"
   },
   {
    "id": "s1_254_ce",
@@ -27,76 +27,76 @@
    "box": "sub",
    "jp": "ううん。　いつもなら[n]メールとかかなって思っただけです",
    "whole": "ううん。　いつもなら、メールとかかなって思っただけです",
-   "en": ""
+   "en": "No. I just thought you'd usually text me or something."
   },
   {
    "id": "s1_254_153",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうなんだけど……ちょっと謝りたくて",
-   "en": ""
+   "en": "Yeah, I would, but... I wanted to apologize."
   },
   {
    "id": "s1_254_1b3",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_254_1d5",
    "speaker": "誠",
    "box": "sub",
    "jp": "今日は、言葉を困らせちゃったなあって",
-   "en": ""
+   "en": "I was thinking how I put you on the spot today, Kotonoha."
   },
   {
    "id": "s1_254_235",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そんなこと……",
-   "en": ""
+   "en": "You didn't..."
   },
   {
    "id": "s1_254_26b",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、反省してるんだ",
-   "en": ""
+   "en": "I feel really bad about it."
   },
   {
    "id": "s1_254_2a7",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんて言えばいいか……俺……",
-   "en": ""
+   "en": "How do I put this...? I..."
   },
   {
    "id": "s1_254_2f7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah?"
   },
   {
    "id": "s1_254_321",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_254_49e.0",
    "box": "choice",
    "jp": "でも言葉に触れたいんだ",
-   "en": "",
+   "en": "But I want to touch[n]you, Kotonoha",
    "dup": "s1_254_49e"
   },
   {
    "id": "s1_254_49e.1",
    "box": "choice",
    "jp": "だから言葉には近づかない",
-   "en": "",
+   "en": "So I'll stay away[n]from you, Kotonoha",
    "dup": "s1_254_49e"
   }
  ]

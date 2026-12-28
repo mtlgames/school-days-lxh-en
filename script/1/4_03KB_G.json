@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん、学祭一緒に回りませんか？[next]……誠くん、学祭一緒に回って下さい[next]……誠くん、学祭の間だけでも一緒に……えとえと……",
-   "en": ""
+   "en": "Makoto-kun, would you like to go around the festival with me?[next]...Makoto-kun, please go around the festival with me.[next]...Makoto-kun, even if it's just for the[n]festival, could we be together... Um, um..."
   },
   {
    "id": "s1_603_23f",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ダメだぁ……電話する勇気も出ないよ",
-   "en": ""
+   "en": "It's no use... I can't even work up the nerve to call him."
   },
   {
    "id": "s1_603_23f_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁー……ダメだぁ……電話する勇気も出ないよ",
-   "en": ""
+   "en": "Haaah... It's no use... I can't even work up the nerve to call him."
   },
   {
    "id": "s1_603_2a7",
    "speaker": "心",
    "box": "sub",
    "jp": "お姉ちゃん。　お母さんが、お風呂入りなさいって",
-   "en": ""
+   "en": "Big Sis, Mom says to go take your bath."
   },
   {
    "id": "s1_603_31b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はいはい",
-   "en": ""
+   "en": "Okay, okay."
   },
   {
    "id": "s1_603_345",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Haah..."
   },
   {
    "id": "s1_603_35d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "明日……会ったら、誘お",
-   "en": ""
+   "en": "Tomorrow... I'll ask him when I see him."
   }
  ]
 }

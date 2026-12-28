@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "おはよう",
-   "en": ""
+   "en": "Morning."
   },
   {
    "id": "s1_685_38",
    "speaker": "泰介",
    "box": "sub",
    "jp": "おっ。　誠！　待ってたぞー！",
-   "en": ""
+   "en": "Hey, Makoto! I've been waiting for you!"
   },
   {
    "id": "s1_685_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ、泰介か。　朝からテンション高いな",
-   "en": ""
+   "en": "Oh, it's you, Taisuke. You're pretty[n]wired for this early in the morning."
   },
   {
    "id": "s1_685_ee",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なあ、ちょっと話しがある",
-   "en": ""
+   "en": "Hey, I need to talk to you."
   },
   {
    "id": "s1_685_ee_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "なあ、ちょっと話がある",
-   "en": ""
+   "en": "Hey, I need to talk to you."
   },
   {
    "id": "s1_685_136",
    "speaker": "誠",
    "box": "sub",
    "jp": "話？",
-   "en": ""
+   "en": "Talk?"
   },
   {
    "id": "s1_685_156",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　だから、ちょっと来い",
-   "en": ""
+   "en": "Yeah. Come here a sec."
   },
   {
    "id": "s1_685_1a8",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、ここの片づけは？",
-   "en": ""
+   "en": "Wait, what about cleaning up in here?"
   },
   {
    "id": "s1_685_1ec",
    "speaker": "泰介",
    "box": "sub",
    "jp": "すぐ済むから",
-   "en": ""
+   "en": "It'll only take a second."
   },
   {
    "id": "s1_685_21e",
    "speaker": "誠",
    "box": "sub",
    "jp": "わっ。　わかったから、掴むなって！",
-   "en": ""
+   "en": "Whoa! All right, all right! Let go of me!"
   }
  ]
 }

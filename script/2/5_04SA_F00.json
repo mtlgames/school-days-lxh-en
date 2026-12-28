@@ -5,56 +5,56 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "誰を？",
-   "en": ""
+   "en": "Who?"
   },
   {
    "id": "s2_160_34",
    "speaker": "世界",
    "box": "sub",
    "jp": "光にしようかと思ってるけど",
-   "en": ""
+   "en": "I was thinking of asking Hikari."
   },
   {
    "id": "s2_160_82",
    "speaker": "誠",
    "box": "sub",
    "jp": "へー……",
-   "en": ""
+   "en": "Oh, really..."
   },
   {
    "id": "s2_160_aa",
    "speaker": "世界",
    "box": "sub",
    "jp": "な、何？",
-   "en": ""
+   "en": "W-What?"
   },
   {
    "id": "s2_160_d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Nothing..."
   },
   {
    "id": "s2_160_fc",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_160_110",
    "speaker": "誠",
    "box": "sub",
    "jp": "わかった",
-   "en": ""
+   "en": "I get it."
   },
   {
    "id": "s2_160_138",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ",
-   "en": ""
+   "en": "Huh?"
   }
  ]
 }

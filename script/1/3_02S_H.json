@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "頂きます",
-   "en": ""
+   "en": "Let's eat."
   },
   {
    "id": "s1_309_3a",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、頂きます",
-   "en": ""
+   "en": "Uh, let's eat."
   },
   {
    "id": "s1_309_6c",
    "speaker": "誠",
    "box": "sub",
    "jp": "……いただきまーす",
-   "en": ""
+   "en": "...Let's eat!"
   },
   {
    "id": "s1_309_a8",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい。　誠くん。　レモネード",
-   "en": ""
+   "en": "Here you go, Makoto-kun. Your lemonade."
   },
   {
    "id": "s1_309_fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "あっ、ありがとう",
-   "en": ""
+   "en": "Oh, thanks."
   },
   {
    "id": "s1_309_132",
    "speaker": "言葉",
    "box": "log",
    "jp": "うふふ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_309_148",
    "speaker": "",
    "box": "sub",
    "jp": "ど、どうしよう……",
-   "en": ""
+   "en": "Wh-What do I do...?"
   },
   {
    "id": "s1_309_182",
@@ -55,20 +55,20 @@
    "box": "sub",
    "jp": "よく判らないけど、昨日までの言葉と違って[n]今日はすごく機嫌がいいみたいだ",
    "whole": "よく判らないけど、昨日までの言葉と違って、今日はすごく機嫌がいいみたいだ",
-   "en": ""
+   "en": "I don't know why, but Kotonoha seems to be in a[n]much better mood today than she's been lately."
   },
   {
    "id": "s1_309_227",
    "speaker": "",
    "box": "sub",
    "jp": "もしかしたら……",
-   "en": ""
+   "en": "Maybe..."
   },
   {
    "id": "s1_309_41f.0",
    "box": "choice",
    "jp": "言わなくてもいいかな",
-   "en": ""
+   "en": "Maybe I don't have to tell her."
   }
  ]
 }

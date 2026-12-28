@@ -5,98 +5,98 @@
    "speaker": "校内放送",
    "box": "sub",
    "jp": "後夜祭準備ができました……[n]後夜祭に参加するひとはグランドに集合して下さい……[next]また、残る生徒は、校舎から……",
-   "en": ""
+   "en": "We're ready for the after-party... Anyone[n]attending, please gather on the athletic field...[next]All remaining students, please leave the school building..."
   },
   {
    "id": "s1_880_117",
    "speaker": "光",
    "box": "sub",
    "jp": "さあ、後夜祭行こっ！",
-   "en": ""
+   "en": "Come on, let's go to the dance!"
   },
   {
    "id": "s1_880_157",
    "speaker": "刹那",
    "box": "sub",
    "jp": "うん……世界も",
-   "en": ""
+   "en": "Yeah... You too, Sekai."
   },
   {
    "id": "s1_880_18d",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_880_1a1",
    "speaker": "光",
    "box": "sub",
    "jp": "世界っ！　ほら、行こうよっ！",
-   "en": ""
+   "en": "Sekai! Come on, let's go!"
   },
   {
    "id": "s1_880_1f1",
    "speaker": "世界",
    "box": "sub",
    "jp": "……私、いい",
-   "en": ""
+   "en": "...I'll pass."
   },
   {
    "id": "s1_880_223",
    "speaker": "光",
    "box": "sub",
    "jp": "えーっ。　行こうって。　折角だしっ！",
-   "en": ""
+   "en": "Aww, come on! We might as well go while we have the chance!"
   },
   {
    "id": "s1_880_283",
    "speaker": "世界",
    "box": "sub",
    "jp": "ううん……帰る",
-   "en": ""
+   "en": "No... I'm going home."
   },
   {
    "id": "s1_880_2b9",
    "speaker": "光",
    "box": "sub",
    "jp": "うーん……しょうがないか",
-   "en": ""
+   "en": "Hmm... I guess that's that."
   },
   {
    "id": "s1_880_301",
    "speaker": "世界",
    "box": "sub",
    "jp": "ごめんね……",
-   "en": ""
+   "en": "Sorry..."
   },
   {
    "id": "s1_880_333",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……ちょっといい？",
-   "en": ""
+   "en": "Sekai... Got a minute?"
   },
   {
    "id": "s1_880_379",
    "speaker": "世界",
    "box": "sub",
    "jp": "刹那……ごめん。　今度でいい？",
-   "en": ""
+   "en": "Setsuna... Sorry. Can we do this some other time?"
   },
   {
    "id": "s1_880_3cf",
    "speaker": "刹那",
    "box": "sub",
    "jp": "…うん",
-   "en": ""
+   "en": "...Yeah."
   },
   {
    "id": "s1_880_3f5",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界……",
-   "en": ""
+   "en": "Sekai..."
   }
  ]
 }

@@ -5,49 +5,49 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "いやー……[n]一昨日出た、激辛フォーっていうのが、すごいんだよ",
-   "en": ""
+   "en": "Man... that extra-spicy pho they came[n]out with two days ago is something else!"
   },
   {
    "id": "s2_680_9f",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、あんまり辛いの好きじゃないんだけど",
-   "en": ""
+   "en": "I'm not really into spicy food."
   },
   {
    "id": "s2_680_103",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そういうなって！　アレは、ハマるぜー",
-   "en": ""
+   "en": "Aw, come on! You'll get hooked on the stuff!"
   },
   {
    "id": "s2_680_165",
    "speaker": "光",
    "box": "sub",
    "jp": "こらーっ！",
-   "en": ""
+   "en": "Hey!"
   },
   {
    "id": "s2_680_191",
    "speaker": "誠",
    "box": "sub",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s2_680_1b1",
    "speaker": "光",
    "box": "sub",
    "jp": "泰介っ！",
-   "en": ""
+   "en": "Taisuke!"
   },
   {
    "id": "s2_680_1d9",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ。　光",
-   "en": ""
+   "en": "Oh. Hikari."
   },
   {
    "id": "s2_680_203",
@@ -55,21 +55,21 @@
    "box": "sub",
    "jp": "アンタ、今日はお弁当作って来いとか言っといて[n]何コンビニ行こうとしてんのよぅ！",
    "whole": "アンタ、今日はお弁当作って来いとか言っといて、何コンビニ行こうとしてんのよぅ！",
-   "en": ""
+   "en": "You told me to make you lunch today! What's[n]this about going to the convenience store?!"
   },
   {
    "id": "s2_680_2b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ……そういえば、そうだった",
-   "en": ""
+   "en": "Oh... Come to think of it, I did."
   },
   {
    "id": "s2_680_308",
    "speaker": "光",
    "box": "sub",
    "jp": "そうだったじゃないわよう！",
-   "en": ""
+   "en": "What do you mean, \"I did\"?!"
   },
   {
    "id": "s2_680_354",
@@ -77,35 +77,35 @@
    "box": "sub",
    "jp": "痛っ！　悪いっ！　マジすまんかった！[n]だからやめろって！",
    "whole": "痛っ！　悪いっ！　マジすまんかった！　だからやめろって！",
-   "en": ""
+   "en": "Ow! My bad! I'm really sorry! Now cut it out!"
   },
   {
    "id": "s2_680_3dd",
    "speaker": "誠",
    "box": "sub",
    "jp": "……もしかして、お前らつき合ってんの？",
-   "en": ""
+   "en": "...Wait, are you two dating?"
   },
   {
    "id": "s2_680_441",
    "speaker": "光",
    "box": "sub",
    "jp": "え……あ、あの……",
-   "en": ""
+   "en": "Huh...? Um, well..."
   },
   {
    "id": "s2_680_47d",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_680_491",
    "speaker": "光",
    "box": "sub",
    "jp": "ほ、ほら。　泰介……",
-   "en": ""
+   "en": "G-go on, Taisuke..."
   },
   {
    "id": "s2_680_4d1",
@@ -113,63 +113,63 @@
    "box": "sub",
    "jp": "いや、お前が光と俺が似合ってるっていうから[n]冗談で誘ってみたらよー…",
    "whole": "いや、お前が光と俺が似合ってるっていうから、冗談で誘ってみたらよー…",
-   "en": ""
+   "en": "Well, you said Hikari and I'd make a good[n]couple, so I asked her out as a joke, and..."
   },
   {
    "id": "s2_680_572",
    "speaker": "光",
    "box": "sub",
    "jp": "冗談って何よぅ！",
-   "en": ""
+   "en": "What do you mean, \"as a joke\"?!"
   },
   {
    "id": "s2_680_5aa",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うぐ……",
-   "en": ""
+   "en": "Oof..."
   },
   {
    "id": "s2_680_5d4",
    "speaker": "誠",
    "box": "sub",
    "jp": "ま…仲いいみたいだな",
-   "en": ""
+   "en": "Well... you two seem to get along."
   },
   {
    "id": "s2_680_614",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ……",
-   "en": ""
+   "en": "Yeah..."
   },
   {
    "id": "s2_680_63e",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介、戻ってやれよ",
-   "en": ""
+   "en": "Taisuke, go on back with her."
   },
   {
    "id": "s2_680_67a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠は？",
-   "en": ""
+   "en": "What about you, Makoto?"
   },
   {
    "id": "s2_680_6a0",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……学食にでも行くわ",
-   "en": ""
+   "en": "Me...? I guess I'll hit the cafeteria or something."
   },
   {
    "id": "s2_680_6e8",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうか。　悪いな",
-   "en": ""
+   "en": "Okay. Sorry, man."
   }
  ]
 }

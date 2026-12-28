@@ -5,35 +5,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "ふぁ……やっと終わった",
-   "en": ""
+   "en": "Fwaaah... It's finally over."
   },
   {
    "id": "s1_455_54",
    "speaker": "刹那",
    "box": "sub",
    "jp": "そんなに眠い？",
-   "en": ""
+   "en": "That sleepy?"
   },
   {
    "id": "s1_455_8a",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや、眠いっつーか。　退屈？",
-   "en": ""
+   "en": "Nah, I wouldn't say sleepy. More like... bored?"
   },
   {
    "id": "s1_455_da",
    "speaker": "刹那",
    "box": "sub",
    "jp": "説明、聞いてなかったでしょ",
-   "en": ""
+   "en": "You weren't listening to the instructions, were you?"
   },
   {
    "id": "s1_455_128",
    "speaker": "誠",
    "box": "sub",
    "jp": "……まぁ、判らなかったら、清浦に聞くよ",
-   "en": ""
+   "en": "...Well, if I don't get something, I'll just ask you, Kiyoura."
   },
   {
    "id": "s1_455_18c",
@@ -41,69 +41,69 @@
    "box": "sub",
    "jp": "私たちが、クラスのみんなに説明するんだから[next]伊藤が私に聞いてちゃ、設営進まないんだけど",
    "whole": "私たちが、クラスのみんなに説明するんだから、伊藤が私に聞いてちゃ、設営進まないんだけど",
-   "en": ""
+   "en": "We're the ones who have to explain it to the rest of the class.[next]If you keep asking me what to do, Itou, we'll never get set up."
   },
   {
    "id": "s1_455_264",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうか。　それは困ったな",
-   "en": ""
+   "en": "Oh, right. That's a problem."
   },
   {
    "id": "s1_455_2ac",
    "speaker": "刹那",
    "box": "sub",
    "jp": "今のうちに、説明しとく？",
-   "en": ""
+   "en": "Want me to go over it with you now?"
   },
   {
    "id": "s1_455_2f6",
    "speaker": "誠",
    "box": "log",
    "jp": "うー……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_455_30c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くん",
-   "en": ""
+   "en": "Makoto-kun."
   },
   {
    "id": "s1_455_332",
    "speaker": "誠",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_455_346",
    "speaker": "言葉",
    "box": "sub",
    "jp": "行きましょうか？",
-   "en": ""
+   "en": "Shall we go?"
   },
   {
    "id": "s1_455_380",
    "speaker": "誠",
    "box": "sub",
    "jp": "うっ……えーと……",
-   "en": ""
+   "en": "Uh... Well..."
   },
   {
    "id": "s1_455_7a8.0",
    "box": "choice",
    "jp": "今日は無理！",
-   "en": "",
+   "en": "I can't today!",
    "dup": "s1_455_7a8"
   },
   {
    "id": "s1_455_7a8.1",
    "box": "choice",
    "jp": "今行くよ",
-   "en": "",
+   "en": "I'll be right there",
    "dup": "s1_455_7a8"
   }
  ]

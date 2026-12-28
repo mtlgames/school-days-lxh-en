@@ -5,34 +5,34 @@
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界？",
-   "en": ""
+   "en": "Sekai?"
   },
   {
    "id": "s1_441_36",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_441_5e",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界に会いにいくならいい",
-   "en": ""
+   "en": "If you're going to see Sekai, that's fine."
   },
   {
    "id": "s1_441_a8",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_441_21c.0",
    "box": "choice",
    "jp": "じゃ、いい",
-   "en": ""
+   "en": "Then never mind"
   }
  ]
 }

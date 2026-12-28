@@ -5,28 +5,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "綺麗な人だね",
-   "en": ""
+   "en": "She's beautiful."
   },
   {
    "id": "s2_222_40",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうかな",
-   "en": ""
+   "en": "You think so?"
   },
   {
    "id": "s2_222_6a",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界に良く似てる",
-   "en": ""
+   "en": "She looks a lot like you, Sekai."
   },
   {
    "id": "s2_222_a2",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   }
  ]
 }

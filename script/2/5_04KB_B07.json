@@ -5,70 +5,70 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "きゃっ！",
-   "en": ""
+   "en": "Eek!"
   },
   {
    "id": "s2_69_3a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s2_69_5e",
    "speaker": "言葉",
    "box": "log",
    "jp": "はぁ……はぁ……",
-   "en": ""
+   "en": "Hah... Hah..."
   },
   {
    "id": "s2_69_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "えと……",
-   "en": ""
+   "en": "Um..."
   },
   {
    "id": "s2_69_a6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_69_ba",
    "speaker": "誠",
    "box": "sub",
    "jp": "……ごめん",
-   "en": ""
+   "en": "...Sorry."
   },
   {
    "id": "s2_69_e6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "その……私も、つい……反射的にといいますか……",
-   "en": ""
+   "en": "Um... I just... I guess it was sort of a reflex..."
   },
   {
    "id": "s2_69_e6_log",
    "speaker": "言葉",
    "box": "log",
    "jp": "あ……その……私も、つい……反射的にといいますか……",
-   "en": ""
+   "en": "Oh... Um... I just... I guess it was sort of a reflex..."
   },
   {
    "id": "s2_69_162",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "No..."
   },
   {
    "id": "s2_69_18a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……すみません",
-   "en": ""
+   "en": "...I'm sorry."
   },
   {
    "id": "s2_69_1c0",
@@ -91,63 +91,63 @@
    "speaker": "世界",
    "box": "sub",
    "jp": "誠",
-   "en": ""
+   "en": "Makoto."
   },
   {
    "id": "s2_69_216",
    "speaker": "泰介",
    "box": "sub",
    "jp": "なんだ？　えっちなことでもして、ひっぱたかれたかあ？",
-   "en": ""
+   "en": "What's up? Try something dirty and get slapped for it?"
   },
   {
    "id": "s2_69_298",
    "speaker": "誠",
    "box": "sub",
    "jp": "っせーよ",
-   "en": ""
+   "en": "Shut up."
   },
   {
    "id": "s2_69_2c0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "図星かよ。　うはは",
-   "en": ""
+   "en": "Hit the nail on the head, huh? Hahaha!"
   },
   {
    "id": "s2_69_2fe",
    "speaker": "誠",
    "box": "sub",
    "jp": "とっとと、行け",
-   "en": ""
+   "en": "Just get going already."
   },
   {
    "id": "s2_69_332",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へいへい。　交代っと",
-   "en": ""
+   "en": "Yeah, yeah. Time to switch."
   },
   {
    "id": "s2_69_374",
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_69_386",
    "speaker": "世界",
    "box": "sub",
    "jp": "今ね、泰介のお姉さんの話聞いてたんだけど[n]……面白かったよ",
-   "en": ""
+   "en": "I was just listening to Taisuke tell me[n]about his big sister... It was pretty funny."
   },
   {
    "id": "s2_69_411",
    "speaker": "誠",
    "box": "sub",
    "jp": "あいつ、シスコンだから",
-   "en": ""
+   "en": "He's got a sister complex."
   },
   {
    "id": "s2_69_455",
@@ -155,154 +155,154 @@
    "box": "sub",
    "jp": "だよね。　姉ラブって感じだった。[n]でも、お姉ちゃんには彼氏いるから報われないよね",
    "whole": "だよね。　姉ラブって感じだった。　でも、お姉ちゃんには彼氏いるから報われないよね",
-   "en": ""
+   "en": "Right? He's crazy about her. Too bad[n]for him his big sister's got a boyfriend."
   },
   {
    "id": "s2_69_50e",
    "speaker": "誠",
    "box": "sub",
    "jp": "報われたら、ヤバいって",
-   "en": ""
+   "en": "It'd be pretty messed up if she felt the same way."
   },
   {
    "id": "s2_69_552",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは。　それもそっか",
-   "en": ""
+   "en": "Ahaha! Good point."
   },
   {
    "id": "s2_69_598",
    "speaker": "世界",
    "box": "sub",
    "jp": "……澤永の言うとおりなの？",
-   "en": ""
+   "en": "...Was Sawanaga right?"
   },
   {
    "id": "s2_69_5e6",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？　姉の話？",
-   "en": ""
+   "en": "Huh? About his sister?"
   },
   {
    "id": "s2_69_61a",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃなくて、桂さんにえっちなことして……",
-   "en": ""
+   "en": "No, about you trying something dirty with Katsura-san..."
   },
   {
    "id": "s2_69_684",
    "speaker": "誠",
    "box": "sub",
    "jp": "うん。　触るつもりじゃなかったんだけど……[n]うっかり触れてしまったというか……[next]手に触れたのは事実だから、しょうがない",
-   "en": ""
+   "en": "Yeah. I didn't mean to touch her... I guess[n]I kinda brushed against her by accident...[next]My hand did touch her, though, so I can't really blame her."
   },
   {
    "id": "s2_69_795",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなんだ……どうだった？",
-   "en": ""
+   "en": "Oh, I see... How was it?"
   },
   {
    "id": "s2_69_7e3",
    "speaker": "誠",
    "box": "sub",
    "jp": "どうって……",
-   "en": ""
+   "en": "How was what...?"
   },
   {
    "id": "s2_69_813",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さんの胸。　大っきいよねえ",
-   "en": ""
+   "en": "Katsura-san's boobs. They're huge, huh?"
   },
   {
    "id": "s2_69_865",
    "speaker": "誠",
    "box": "sub",
    "jp": "どんなに大きくても触れないとな…",
-   "en": ""
+   "en": "Doesn't matter how big they are if I can't touch them..."
   },
   {
    "id": "s2_69_8bd",
    "speaker": "世界",
    "box": "sub",
    "jp": "触らせてくれてないんだ",
-   "en": ""
+   "en": "So she won't let you touch them."
   },
   {
    "id": "s2_69_903",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……いや",
-   "en": ""
+   "en": "Oh... Well..."
   },
   {
    "id": "s2_69_92f",
    "speaker": "世界",
    "box": "sub",
    "jp": "桂さん、そういうことウブそうだもんね",
-   "en": ""
+   "en": "Katsura-san does seem pretty innocent about that stuff."
   },
   {
    "id": "s2_69_991",
    "speaker": "誠",
    "box": "sub",
    "jp": "でも、一度は抱きしめて……",
-   "en": ""
+   "en": "But I did get to hold her once..."
   },
   {
    "id": "s2_69_9dd",
    "speaker": "世界",
    "box": "sub",
    "jp": "すごーい……",
-   "en": ""
+   "en": "Wow..."
   },
   {
    "id": "s2_69_a0f",
    "speaker": "世界",
    "box": "sub",
    "jp": "なになに？　誠と桂さん、そこまで進んでるんだ",
-   "en": ""
+   "en": "Wait, what? You and Katsura-san[n]have gotten that far, Makoto?"
   },
   {
    "id": "s2_69_a81",
    "speaker": "誠",
    "box": "sub",
    "jp": "って、何赤裸々に語ってんだっ！　俺はっ！",
-   "en": ""
+   "en": "Wait, why am I spilling all the details like this?!"
   },
   {
    "id": "s2_69_ae9",
    "speaker": "世界",
    "box": "sub",
    "jp": "いいじゃない",
-   "en": ""
+   "en": "What's the harm?"
   },
   {
    "id": "s2_69_b1b",
    "speaker": "誠",
    "box": "sub",
    "jp": "よくないっ！　誰にも言うなよっ！",
-   "en": ""
+   "en": "Plenty! Don't tell anyone!"
   },
   {
    "id": "s2_69_b73",
    "speaker": "世界",
    "box": "sub",
    "jp": "なによぉ、[n]別に恥ずかしがるようなことでもないじゃない",
-   "en": ""
+   "en": "Oh, come on. It's nothing to be embarrassed about."
   },
   {
    "id": "s2_69_bf6",
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "Ahh..."
   },
   {
    "id": "s2_69_c1e",

@@ -5,48 +5,48 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "行かない",
-   "en": ""
+   "en": "I'm not going."
   },
   {
    "id": "s2_657_38",
    "speaker": "刹那",
    "box": "sub",
    "jp": "世界のこと嫌いだから？",
-   "en": ""
+   "en": "Is it because you don't like Sekai?"
   },
   {
    "id": "s2_657_7e",
    "speaker": "誠",
    "box": "sub",
    "jp": "う……",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "s2_657_a2",
    "speaker": "刹那",
    "box": "sub",
    "jp": "嫌いなら行かなくていい",
-   "en": ""
+   "en": "If you don't like her, you don't have to go."
   },
   {
    "id": "s2_657_e8",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺は……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s2_657_2e7.0",
    "box": "choice",
    "jp": "好きだけど…",
-   "en": "",
+   "en": "I like her, but...",
    "dup": "s2_657_2e7"
   },
   {
    "id": "s2_657_2e7.1",
    "box": "choice",
    "jp": "わからないから",
-   "en": "",
+   "en": "Because I don't know.",
    "dup": "s2_657_2e7"
   }
  ]

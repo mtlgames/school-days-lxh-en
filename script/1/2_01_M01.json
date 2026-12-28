@@ -5,112 +5,112 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "……他のヤツにも言われたな",
-   "en": ""
+   "en": "...Someone else said that, too."
   },
   {
    "id": "s1_90_5c",
    "speaker": "世界",
    "box": "sub",
    "jp": "え？　他の……って？",
-   "en": ""
+   "en": "Huh? Who else...?"
   },
   {
    "id": "s1_90_9e",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、そんなに落ち込んだ顔してるかな",
-   "en": ""
+   "en": "Do I really look that down?"
   },
   {
    "id": "s1_90_fa",
    "speaker": "世界",
    "box": "sub",
    "jp": "うん。　してるしてる。　すっごい落ち込んでるよ",
-   "en": ""
+   "en": "Yeah, you do. You look really, really down."
   },
   {
    "id": "s1_90_170",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_90_19c",
    "speaker": "世界",
    "box": "sub",
    "jp": "話、聞く？",
-   "en": ""
+   "en": "Want to talk about it?"
   },
   {
    "id": "s1_90_1ca",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_90_1ea",
    "speaker": "世界",
    "box": "sub",
    "jp": "……そうなんだ",
-   "en": ""
+   "en": "...Oh, I see."
   },
   {
    "id": "s1_90_220",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺、どうしていいか判らないんだよ",
-   "en": ""
+   "en": "I just don't know what to do."
   },
   {
    "id": "s1_90_278",
    "speaker": "世界",
    "box": "sub",
    "jp": "うーん……",
-   "en": ""
+   "en": "Hmm..."
   },
   {
    "id": "s1_90_2a6",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんか、桂の顔色ばっかり伺って、疲れたっていうか",
-   "en": ""
+   "en": "I guess I'm tired of always trying to figure[n]out what kind of mood Katsura's in."
   },
   {
    "id": "s1_90_31e",
    "speaker": "世界",
    "box": "sub",
    "jp": "そうなの？",
-   "en": ""
+   "en": "You are?"
   },
   {
    "id": "s1_90_34c",
    "speaker": "誠",
    "box": "sub",
    "jp": "んー……そんな気がする",
-   "en": ""
+   "en": "Hmm... I think so."
   },
   {
    "id": "s1_90_390",
    "speaker": "世界",
    "box": "sub",
    "jp": "そんなことないって",
-   "en": ""
+   "en": "I'm sure that's not it."
   },
   {
    "id": "s1_90_3ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや……",
-   "en": ""
+   "en": "Well..."
   },
   {
    "id": "s1_90_3f6",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_90_41c",
@@ -118,69 +118,69 @@
    "box": "sub",
    "jp": "変だよな。　付き合ってる筈の桂とは[n]会ってても疲れるばっかりで……",
    "whole": "変だよな。　付き合ってる筈の桂とは、会ってても疲れるばっかりで……",
-   "en": ""
+   "en": "It's weird. Katsura's supposed to be my[n]girlfriend, but being with her just wears me out..."
   },
   {
    "id": "s1_90_4b7",
    "speaker": "世界",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_90_4cb",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういう愚痴を、世界に聞いて貰って……[next]すごく救われてる気がするのって……",
-   "en": ""
+   "en": "And when you listen to me complain about it, Sekai...[next]I feel like a huge weight's been lifted..."
   },
   {
    "id": "s1_90_587",
    "speaker": "誠",
    "box": "sub",
    "jp": "なんか、変だよな……そういうのって",
-   "en": ""
+   "en": "That's kind of weird, isn't it...?"
   },
   {
    "id": "s1_90_5e3",
    "speaker": "世界",
    "box": "sub",
    "jp": "誠……",
-   "en": ""
+   "en": "Makoto..."
   },
   {
    "id": "s1_90_609",
    "speaker": "誠",
    "box": "sub",
    "jp": "世界",
-   "en": ""
+   "en": "Sekai."
   },
   {
    "id": "s1_90_629",
    "speaker": "世界",
    "box": "sub",
    "jp": "う、うん",
-   "en": ""
+   "en": "Y-yeah?"
   },
   {
    "id": "s1_90_653",
    "speaker": "誠",
    "box": "sub",
    "jp": "俺……",
-   "en": ""
+   "en": "I..."
   },
   {
    "id": "s1_90_fcb.0",
    "box": "choice",
    "jp": "世界のほうが好きかも……",
-   "en": "",
+   "en": "I might like you more, Sekai...",
    "dup": "s1_90_fcb"
   },
   {
    "id": "s1_90_fcb.1",
    "box": "choice",
    "jp": "桂のこと好きなのに……",
-   "en": "",
+   "en": "Even though I like Katsura...",
    "dup": "s1_90_fcb"
   }
  ]

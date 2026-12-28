@@ -5,49 +5,49 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_237_24",
    "speaker": "誠",
    "box": "sub",
    "jp": "すぅ……すぅ……",
-   "en": ""
+   "en": "Zzz... Zzz..."
   },
   {
    "id": "s2_237_5c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_237_70",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…くん……誠くん",
-   "en": ""
+   "en": "...-kun... Makoto-kun."
   },
   {
    "id": "s2_237_aa",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_237_d2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "つきました。　誠くんの降りる駅です",
-   "en": ""
+   "en": "We're here. This is your stop, Makoto-kun."
   },
   {
    "id": "s2_237_130",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……うん",
-   "en": ""
+   "en": "Oh... Yeah."
   },
   {
    "id": "s2_237_15c",
@@ -70,21 +70,21 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "また、明日",
-   "en": ""
+   "en": "See you tomorrow."
   },
   {
    "id": "s2_237_1d0",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_237_1f0",
    "speaker": "言葉",
    "box": "sub",
    "jp": "明日……",
-   "en": ""
+   "en": "Tomorrow..."
   }
  ]
 }

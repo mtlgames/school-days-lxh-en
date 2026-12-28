@@ -5,14 +5,14 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "ありがとうございます。　じゃ……",
-   "en": ""
+   "en": "Thank you. Well, then..."
   },
   {
    "id": "s1_747_6a",
    "speaker": "言葉",
    "box": "log",
    "jp": "んしょ……んしょ……",
-   "en": ""
+   "en": "Hup... hup..."
   },
   {
    "id": "s1_747_8e",
@@ -43,7 +43,7 @@
    "speaker": "言葉",
    "box": "log",
    "jp": "うぅ……",
-   "en": ""
+   "en": "Ugh..."
   },
   {
    "id": "s1_747_138",
@@ -162,21 +162,21 @@
    "speaker": "泰介",
    "box": "sub",
    "jp": "大変だね。　急ぎ？",
-   "en": ""
+   "en": "Looks like you've got your hands full. In a hurry?"
   },
   {
    "id": "s1_747_4b6",
    "speaker": "言葉",
    "box": "sub",
    "jp": "急に椅子が足りなくなっちゃって……",
-   "en": ""
+   "en": "We suddenly found ourselves short a few chairs..."
   },
   {
    "id": "s1_747_514",
    "speaker": "泰介",
    "box": "sub",
    "jp": "へえ",
-   "en": ""
+   "en": "Oh, yeah?"
   },
   {
    "id": "s1_747_536",
@@ -184,7 +184,7 @@
    "box": "sub",
    "jp": "倉庫閉まってるし、どうしようかと思ったんですけど[next]何とか担当の先生を探して、お願いしたんです",
    "whole": "倉庫閉まってるし、どうしようかと思ったんですけど、何とか担当の先生を探して、お願いしたんです",
-   "en": ""
+   "en": "The storeroom was locked, and I wasn't sure what to do...[next]But I managed to find the teacher[n]in charge and ask him to open it."
   },
   {
    "id": "s1_747_61a",
@@ -192,42 +192,42 @@
    "box": "sub",
    "jp": "あっ。　でも、受付の椅子だから、[n]そんなに急ぎってワケじゃないんです。[next]受付は立ってでもできるし[n]疲れたら座ればいいんですから",
    "whole": "あっ。　でも、受付の椅子だから、そんなに急ぎってワケじゃないんです。　受付は立ってでもできるし、疲れたら座ればいいんですから",
-   "en": ""
+   "en": "Oh! But they're for the reception[n]desk, so there's really no rush.[next]We can stand at the desk and just sit down when we get tired."
   },
   {
    "id": "s1_747_73e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そうなんだ",
-   "en": ""
+   "en": "Oh, I see."
   },
   {
    "id": "s1_747_76c",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "s1_747_78e",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_747_7a2",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_747_7b6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えーと、隣のクラスの人だよね？",
-   "en": ""
+   "en": "Uh, you're in the class next door, right?"
   },
   {
    "id": "s1_747_80c",
@@ -250,28 +250,28 @@
    "speaker": "言葉",
    "box": "sub",
    "jp": "あっ。　知ってます！",
-   "en": ""
+   "en": "Oh! I know you!"
   },
   {
    "id": "s1_747_8c6",
    "speaker": "泰介",
    "box": "sub",
    "jp": "えっ？　どうして",
-   "en": ""
+   "en": "Huh? How come?"
   },
   {
    "id": "s1_747_900",
    "speaker": "言葉",
    "box": "sub",
    "jp": "誠くんが、よく……いえ",
-   "en": ""
+   "en": "Makoto-kun often... Never mind."
   },
   {
    "id": "s1_747_946",
    "speaker": "泰介",
    "box": "sub",
    "jp": "誠……ああ。　誠と知り合いなの？",
-   "en": ""
+   "en": "Makoto... Oh. You know Makoto?"
   },
   {
    "id": "s1_747_9a0",
@@ -279,35 +279,35 @@
    "box": "sub",
    "jp": "いえ、あの……西園寺さんと[n]誠くんと……その、何て言うか……",
    "whole": "いえ、あの……西園寺さんと、誠くんと……その、何て言うか……",
-   "en": ""
+   "en": "Well, um... Saionji-san and Makoto-kun... How do I put this...?"
   },
   {
    "id": "s1_747_a31",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ。　あの二人のつながりなんだ",
-   "en": ""
+   "en": "Oh, so you know me through those two."
   },
   {
    "id": "s1_747_a8b",
    "speaker": "言葉",
    "box": "sub",
    "jp": "…そうなんです",
-   "en": ""
+   "en": "...That's right."
   },
   {
    "id": "s1_747_ac1",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あいつら、ホント仲いいでしょ",
-   "en": ""
+   "en": "Those two are really close, huh?"
   },
   {
    "id": "s1_747_b13",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……そうですね",
-   "en": ""
+   "en": "...Yes, they are."
   },
   {
    "id": "s1_747_b49",
@@ -315,28 +315,28 @@
    "box": "sub",
    "jp": "２学期になるまでは、俺も結構誠と遊んでたんだけど[next]アイツ西園寺とつきあうようになってから……",
    "whole": "２学期になるまでは、俺も結構誠と遊んでたんだけど、アイツ西園寺とつきあうようになってから……",
-   "en": ""
+   "en": "I used to hang out with Makoto[n]a lot too, up until second term.[next]But ever since he started dating Saionji..."
   },
   {
    "id": "s1_747_c2d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あの二人って……",
-   "en": ""
+   "en": "Those two..."
   },
   {
    "id": "s1_747_c67",
    "speaker": "泰介",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hmm?"
   },
   {
    "id": "s1_747_c8d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "前からつき合ってたんでしょうか",
-   "en": ""
+   "en": "Do you think they were dating even before that?"
   },
   {
    "id": "s1_747_ce3",
@@ -344,189 +344,189 @@
    "box": "sub",
    "jp": "そうじゃないかな[next]本人たちは否定してたけど[n]甘露寺とか清浦が言ってたし",
    "whole": "そうじゃないかな。本人たちは否定してたけど、甘露寺とか清浦が言ってたし",
-   "en": ""
+   "en": "I think so.[next]They both denied it, but Kanroji and Kiyoura said they were."
   },
   {
    "id": "s1_747_d9a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか……",
-   "en": ""
+   "en": "I see..."
   },
   {
    "id": "s1_747_dd0",
    "speaker": "泰介",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s1_747_df2",
    "speaker": "言葉",
    "box": "sub",
    "jp": "甘露寺って……甘露寺七海さんですか？",
-   "en": ""
+   "en": "Kanroji... Do you mean Nanami Kanroji-san?"
   },
   {
    "id": "s1_747_e54",
    "speaker": "泰介",
    "box": "sub",
    "jp": "そう。　知ってる",
-   "en": ""
+   "en": "Yeah. You know her?"
   },
   {
    "id": "s1_747_e8e",
    "speaker": "言葉",
    "box": "sub",
    "jp": "同じ中学でした",
-   "en": ""
+   "en": "We went to the same middle school."
   },
   {
    "id": "s1_747_ec4",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あんな凶暴なのと同じ中学じゃ、大変だったよね",
-   "en": ""
+   "en": "Must've been rough going to school[n]with someone that violent, huh?"
   },
   {
    "id": "s1_747_ec4_log",
    "speaker": "泰介",
    "box": "log",
    "jp": "ははは。　あんな凶暴なのと同じ中学じゃ、大変だったよね",
-   "en": ""
+   "en": "Hahaha. Must've been rough going to school with someone that violent, huh?"
   },
   {
    "id": "s1_747_f40",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ちょっとだけ……そうかも",
-   "en": ""
+   "en": "Maybe... a little."
   },
   {
    "id": "s1_747_f8a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "桂さんも、そう思うんだ。　ははは",
-   "en": ""
+   "en": "So you think so too, Katsura-san. Hahaha."
   },
   {
    "id": "s1_747_fe4",
    "speaker": "言葉",
    "box": "log",
    "jp": "えへへ",
-   "en": ""
+   "en": "Hehe."
   },
   {
    "id": "s1_747_ffa",
    "speaker": "泰介",
    "box": "sub",
    "jp": "あ、あのさ。　ちょっと……あくまで参考なんだけど",
-   "en": ""
+   "en": "H-Hey, so... Just out of curiosity..."
   },
   {
    "id": "s1_747_1074",
    "speaker": "言葉",
    "box": "sub",
    "jp": "はい？",
-   "en": ""
+   "en": "Yes?"
   },
   {
    "id": "s1_747_109a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "もし良かったら……今日一緒に回らない？",
-   "en": ""
+   "en": "If you feel like it... wanna check[n]out the festival together today?"
   },
   {
    "id": "s1_747_1100",
    "speaker": "言葉",
    "box": "sub",
    "jp": "えっ……",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s1_747_112a",
    "speaker": "泰介",
    "box": "sub",
    "jp": "俺、誰と回る約束もしてなくて、[n]一人なんだよねー……ははっ",
-   "en": ""
+   "en": "I didn't make plans to go with[n]anyone, so I'm all on my own... Haha."
   },
   {
    "id": "s1_747_11b5",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうなんですか……",
-   "en": ""
+   "en": "Oh, really...?"
   },
   {
    "id": "s1_747_11f3",
    "speaker": "泰介",
    "box": "sub",
    "jp": "どうかな？",
-   "en": ""
+   "en": "What do you say?"
   },
   {
    "id": "s1_747_1222",
    "speaker": "言葉",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_747_124c",
    "speaker": "泰介",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_747_1260",
    "speaker": "言葉",
    "box": "sub",
    "jp": "私、行けません",
-   "en": ""
+   "en": "I can't go."
   },
   {
    "id": "s1_747_1296",
    "speaker": "泰介",
    "box": "log",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_747_12ac",
    "speaker": "言葉",
    "box": "sub",
    "jp": "ずっと、お化け屋敷に張り付いてないといけないですから",
-   "en": ""
+   "en": "I have to stay at the haunted house the whole time."
   },
   {
    "id": "s1_747_132e",
    "speaker": "泰介",
    "box": "sub",
    "jp": "でも……",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "s1_747_1358",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……折角誘ってくれたのに、ごめんなさい",
-   "en": ""
+   "en": "...It was so nice of you to ask. I'm sorry."
   },
   {
    "id": "s1_747_13be",
    "speaker": "泰介",
    "box": "sub",
    "jp": "い、いやっ。　気にしないで",
-   "en": ""
+   "en": "N-No, don't worry about it."
   },
   {
    "id": "s1_747_140c",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_747_1420",
@@ -566,14 +566,14 @@
    "box": "sub",
    "jp": "桂さん……かあ",
    "whole": " 桂さん……かあ",
-   "en": ""
+   "en": "Katsura-san, huh...?"
   },
   {
    "id": "s1_747_1557",
    "speaker": "泰介",
    "box": "sub",
    "jp": "見事に振られたけど……可愛かったなあ",
-   "en": ""
+   "en": "She sure shot me down, but... man, was she cute."
   }
  ]
 }

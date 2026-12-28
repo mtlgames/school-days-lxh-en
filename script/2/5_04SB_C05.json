@@ -5,7 +5,7 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "はぁ……",
-   "en": ""
+   "en": "*sigh*..."
   },
   {
    "id": "s2_254_38",
@@ -28,28 +28,28 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "言葉……",
-   "en": ""
+   "en": "Kotonoha..."
   },
   {
    "id": "s2_254_a4",
    "speaker": "言葉",
    "box": "sub",
    "jp": "今、帰りですか？",
-   "en": ""
+   "en": "Are you on your way home now?"
   },
   {
    "id": "s2_254_de",
    "speaker": "誠",
    "box": "sub",
    "jp": "ああ",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "s2_254_fe",
    "speaker": "言葉",
    "box": "sub",
    "jp": "そうですか",
-   "en": ""
+   "en": "I see."
   },
   {
    "id": "s2_254_12c",
@@ -72,35 +72,35 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介と……つき合ってるって聞いて、驚いた",
-   "en": ""
+   "en": "I was surprised to hear you were going out with... Taisuke."
   },
   {
    "id": "s2_254_1ba",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_254_1ce",
    "speaker": "誠",
    "box": "sub",
    "jp": "アイツ、バカだけど……[n]まあ、悪い奴じゃないし、なんていうか……[next]こ、言葉は、あいつのどんなところが好きになった？",
-   "en": ""
+   "en": "He's an idiot, but... well, he's not a bad[n]guy. I guess what I'm trying to say is...[next]K-Kotonoha, what was it about him you fell for?"
   },
   {
    "id": "s2_254_2d7",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……好きじゃないです",
-   "en": ""
+   "en": "...I don't like him."
   },
   {
    "id": "s2_254_319",
    "speaker": "誠",
    "box": "sub",
    "jp": "え……",
-   "en": ""
+   "en": "Huh...?"
   }
  ]
 }

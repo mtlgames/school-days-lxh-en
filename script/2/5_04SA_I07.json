@@ -5,84 +5,84 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_186_22",
    "speaker": "言葉",
    "box": "sub",
    "jp": "都合、悪いですか？",
-   "en": ""
+   "en": "Is this a bad time?"
   },
   {
    "id": "s2_186_60",
    "speaker": "誠",
    "box": "sub",
    "jp": "そういうわけじゃ……ないけど",
-   "en": ""
+   "en": "It's... not that, but..."
   },
   {
    "id": "s2_186_b0",
    "speaker": "止",
    "box": "sub",
    "jp": "きゃー！",
-   "en": ""
+   "en": "Aaah!"
   },
   {
    "id": "s2_186_d8",
    "speaker": "誠",
    "box": "sub",
    "jp": "うわっ",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "s2_186_fc",
    "speaker": "言葉",
    "box": "sub",
    "jp": "……誰かいるんですか？",
-   "en": ""
+   "en": "...Is someone there with you?"
   },
   {
    "id": "s2_186_142",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ、ああ",
-   "en": ""
+   "en": "Y-Yeah."
   },
   {
    "id": "s2_186_16a",
    "speaker": "止",
    "box": "sub",
    "jp": "きゃうー……",
-   "en": ""
+   "en": "Eee..."
   },
   {
    "id": "s2_186_19a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ、あの……誰かいるんですか？",
-   "en": ""
+   "en": "U-Um... Is someone there with you?"
   },
   {
    "id": "s2_186_1f0",
    "speaker": "誠",
    "box": "sub",
    "jp": "わっ。　バカ、やめろって……[n]わ、悪い。　後でいい？",
-   "en": ""
+   "en": "Whoa! Knock it off, you little[n]idiot... S-Sorry. Can we talk later?"
   },
   {
    "id": "s2_186_26d",
    "speaker": "言葉",
    "box": "sub",
    "jp": "あ……はい。　急がないです",
-   "en": ""
+   "en": "Oh... Yes. There's no hurry."
   },
   {
    "id": "s2_186_2bb",
    "speaker": "誠",
    "box": "sub",
    "jp": "じゃ、またっ",
-   "en": ""
+   "en": "Talk to you later!"
   }
  ]
 }

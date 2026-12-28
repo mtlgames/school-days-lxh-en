@@ -5,56 +5,56 @@
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤、聞いた？　有馬先生の話",
-   "en": ""
+   "en": "Hey, Itou, did you hear about Arima-sensei?"
   },
   {
    "id": "s2_341_62",
    "speaker": "誠",
    "box": "sub",
    "jp": "いや。　何かあったのか？",
-   "en": ""
+   "en": "No. Did something happen?"
   },
   {
    "id": "s2_341_aa",
    "speaker": "乙女",
    "box": "sub",
    "jp": "結婚するらしいよ",
-   "en": ""
+   "en": "I hear Arima-sensei's getting married."
   },
   {
    "id": "s2_341_e4",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジで！？",
-   "en": ""
+   "en": "Seriously!?"
   },
   {
    "id": "s2_341_110",
    "speaker": "乙女",
    "box": "sub",
    "jp": "マジマジ",
-   "en": ""
+   "en": "Seriously!"
   },
   {
    "id": "s2_341_13a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あの有馬がねー……",
-   "en": ""
+   "en": "Arima, of all people..."
   },
   {
    "id": "s2_341_176",
    "speaker": "乙女",
    "box": "sub",
    "jp": "伊藤、中学のときのみんなと連絡とってる？",
-   "en": ""
+   "en": "Itou, do you keep in touch with anyone from middle school?"
   },
   {
    "id": "s2_341_1e0",
    "speaker": "誠",
    "box": "sub",
    "jp": "全然",
-   "en": ""
+   "en": "Nope. Nobody."
   },
   {
    "id": "s2_341_200",
@@ -62,14 +62,14 @@
    "box": "sub",
    "jp": "だと思った。　井伊が[n]連絡つかないってボヤいてたもん",
    "whole": "だと思った。　井伊が、連絡つかないってボヤいてたもん",
-   "en": ""
+   "en": "Figured. Ii was complaining about[n]never being able to get ahold of you."
   },
   {
    "id": "s2_341_281",
    "speaker": "誠",
    "box": "sub",
    "jp": "いいんだよ。　井伊は",
-   "en": ""
+   "en": "Eh, who cares about Ii?"
   },
   {
    "id": "s2_341_2c1",
@@ -77,14 +77,14 @@
    "box": "sub",
    "jp": "あはは。　それじゃ、こういうの知ってる？[n]池田と冷泉がつきあい始めたって",
    "whole": "あはは。　それじゃ、こういうの知ってる？　池田と冷泉がつきあい始めたって",
-   "en": ""
+   "en": "Ahaha. Then did you hear this one?[n]Ikeda and Reizei started going out."
   },
   {
    "id": "s2_341_36a",
    "speaker": "誠",
    "box": "sub",
    "jp": "マジか！？　うわー。　世間から遠ざかってるよ…俺",
-   "en": ""
+   "en": "Seriously!? Man, I'm so out of the loop..."
   },
   {
    "id": "s2_341_3e2",
@@ -92,21 +92,21 @@
    "box": "sub",
    "jp": "今度、みんな集めて遊ぼうよ[n]また、前によく集まってた伊藤の家のそばの海岸でさ",
    "whole": "今度、みんな集めて遊ぼうよ。　また、前によく集まってた伊藤の家のそばの海岸でさ",
-   "en": ""
+   "en": "Let's get everyone together again! At the[n]beach near your place, Itou, like we used to."
   },
   {
    "id": "s2_341_495",
    "speaker": "誠",
    "box": "sub",
    "jp": "だな。　久しぶりに会いたくなった",
-   "en": ""
+   "en": "Yeah. Now I kinda wanna see everyone again. It's been a while."
   },
   {
    "id": "s2_341_4ed",
    "speaker": "乙女",
    "box": "sub",
    "jp": "でしょー",
-   "en": ""
+   "en": "Right?"
   }
  ]
 }

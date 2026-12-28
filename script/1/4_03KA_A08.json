@@ -5,70 +5,70 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "それじゃ、おじゃましました",
-   "en": ""
+   "en": "Well, thanks for having me."
   },
   {
    "id": "s1_403_5c",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "う、うむ……",
-   "en": ""
+   "en": "Y-yes, well..."
   },
   {
    "id": "s1_403_92",
    "speaker": "心",
    "box": "sub",
    "jp": "お父さんが心配するようなアブない人じゃなかったよ",
-   "en": ""
+   "en": "See, Dad? He wasn't the kind of guy you had to worry about!"
   },
   {
    "id": "s1_403_10a",
    "speaker": "言葉",
    "box": "sub",
    "jp": "アブない人って……お父さん、どんな想像してたの？",
-   "en": ""
+   "en": "Someone dangerous...? Dad, what were you imagining?"
   },
   {
    "id": "s1_403_184",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "まあ……なんだ",
-   "en": ""
+   "en": "Well... you know."
   },
   {
    "id": "s1_403_1be",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お父さんっ！",
-   "en": ""
+   "en": "Dad!"
   },
   {
    "id": "s1_403_1f0",
    "speaker": "言葉の父",
    "box": "sub",
    "jp": "また、遊びに来なさい",
-   "en": ""
+   "en": "Come visit us again."
   },
   {
    "id": "s1_403_236",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "I will."
   },
   {
    "id": "s1_403_256",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "あら。　もう帰っちゃうの？　お夕飯どう？",
-   "en": ""
+   "en": "Oh, leaving already? Won't you stay for dinner?"
   },
   {
    "id": "s1_403_2c4",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ。　いえ。　そろそろ帰らないと",
-   "en": ""
+   "en": "Oh. No, thanks. I should get going."
   },
   {
    "id": "s1_403_31c",
@@ -76,35 +76,35 @@
    "box": "sub",
    "jp": "そう。　じゃあ、また今度ね[next]次は、食べていってね",
    "whole": "そう。　じゃあ、また今度ね。　次は、食べていってね",
-   "en": ""
+   "en": "I see. Well, some other time, then.[next]Do stay for dinner next time."
   },
   {
    "id": "s1_403_3ae",
    "speaker": "誠",
    "box": "sub",
    "jp": "はい",
-   "en": ""
+   "en": "I will."
   },
   {
    "id": "s1_403_3ce",
    "speaker": "言葉",
    "box": "sub",
    "jp": "お母さん。　私、駅まで送って行くから",
-   "en": ""
+   "en": "Mom, I'm going to walk him to the station."
   },
   {
    "id": "s1_403_430",
    "speaker": "言葉の母",
    "box": "sub",
    "jp": "そうね",
-   "en": ""
+   "en": "All right."
   },
   {
    "id": "s1_403_45a",
    "speaker": "誠",
    "box": "sub",
    "jp": "おじゃましました",
-   "en": ""
+   "en": "Thanks for having me."
   }
  ]
 }

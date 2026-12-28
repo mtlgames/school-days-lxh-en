@@ -5,98 +5,98 @@
    "speaker": "誠",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s2_162_3b",
    "speaker": "世界",
    "box": "sub",
    "jp": "……駄目かな？",
-   "en": ""
+   "en": "...Is that a no?"
   },
   {
    "id": "s2_162_71",
    "speaker": "誠",
    "box": "sub",
    "jp": "えっ？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s2_162_95",
    "speaker": "世界",
    "box": "sub",
    "jp": "友達と遊ぶの嫌？",
-   "en": ""
+   "en": "You don't wanna hang out with our friends?"
   },
   {
    "id": "s2_162_cf",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうじゃないよ。　ちょっと、ぼーっとしちゃって",
-   "en": ""
+   "en": "That's not it. I just kinda spaced out."
   },
   {
    "id": "s2_162_143",
    "speaker": "世界",
    "box": "sub",
    "jp": "じゃあ、友達呼んで遊びに行こう？",
-   "en": ""
+   "en": "Then let's invite our friends and go out, okay?"
   },
   {
    "id": "s2_162_19d",
    "speaker": "誠",
    "box": "sub",
    "jp": "泰介以外に、誰か来る？",
-   "en": ""
+   "en": "Who else is coming besides Taisuke?"
   },
   {
    "id": "s2_162_1e1",
    "speaker": "世界",
    "box": "sub",
    "jp": "えっ……？",
-   "en": ""
+   "en": "Huh...?"
   },
   {
    "id": "s2_162_20f",
    "speaker": "誠",
    "box": "sub",
    "jp": "怖い奴とか嫌な奴が来たら、逃げられるように[n]前もって聞いておかないと",
-   "en": ""
+   "en": "I gotta know ahead of time so I can bail if[n]it's someone scary or someone I can't stand."
   },
   {
    "id": "s2_162_2ac",
    "speaker": "世界",
    "box": "sub",
    "jp": "光を連れてくつもり",
-   "en": ""
+   "en": "I'm planning to bring Hikari."
   },
   {
    "id": "s2_162_2ea",
    "speaker": "誠",
    "box": "sub",
    "jp": "そっか",
-   "en": ""
+   "en": "Oh, okay."
   },
   {
    "id": "s2_162_30e",
    "speaker": "世界",
    "box": "sub",
    "jp": "光は嫌？",
-   "en": ""
+   "en": "You don't want Hikari to come?"
   },
   {
    "id": "s2_162_338",
    "speaker": "誠",
    "box": "sub",
    "jp": "そうでも……",
-   "en": ""
+   "en": "It's not that..."
   },
   {
    "id": "s2_162_368",
    "speaker": "世界",
    "box": "sub",
    "jp": "光、誠と仲良くないもんね……",
-   "en": ""
+   "en": "You and Hikari don't really get along, do you, Makoto...?"
   },
   {
    "id": "s2_162_3ba",
@@ -104,14 +104,14 @@
    "box": "sub",
    "jp": "そんなことないよ。[n]黒田はいつも誰にでもツッコミを入れたいだけだ",
    "whole": "そんなことないよ。　黒田はいつも誰にでもツッコミを入れたいだけだ",
-   "en": ""
+   "en": "We get along fine. Kuroda just[n]likes to give everybody a hard time."
   },
   {
    "id": "s2_162_451",
    "speaker": "世界",
    "box": "sub",
    "jp": "あはは……そうかも",
-   "en": ""
+   "en": "Ahaha... Maybe you're right."
   }
  ]
 }

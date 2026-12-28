@@ -29,62 +29,62 @@
    "speaker": "誠",
    "box": "sub",
    "jp": "うん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "s1_811_84",
    "speaker": "言葉",
    "box": "sub",
    "jp": "いえ、何でも……",
-   "en": ""
+   "en": "Oh, it's nothing..."
   },
   {
    "id": "s1_811_be",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_811_d2",
    "speaker": "誠",
    "box": "log",
    "jp": "……？",
-   "en": ""
+   "en": "...?"
   },
   {
    "id": "s1_811_e6",
    "speaker": "言葉",
    "box": "log",
    "jp": "……",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "s1_811_fa",
    "speaker": "誠",
    "box": "sub",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "s1_811_11a",
    "speaker": "誠",
    "box": "sub",
    "jp": "あ……",
-   "en": ""
+   "en": "Oh..."
   },
   {
    "id": "s1_811_7fa.0",
    "box": "choice",
    "jp": "ふりほどく",
-   "en": "",
+   "en": "Pull my hand away",
    "dup": "s1_811_7fa"
   },
   {
    "id": "s1_811_7fa.1",
    "box": "choice",
    "jp": "握り返す",
-   "en": "",
+   "en": "Squeeze her hand back",
    "dup": "s1_811_7fa"
   }
  ]
