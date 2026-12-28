@@ -41,7 +41,7 @@
     {
       "phase": 6,
       "name": "Translate",
-      "review": "2026-12-29: corrected both Important and all four Minor findings, checked 23 movie layers and reran the phase check.",
+      "review": "2026-12-29: fixed both Important and all four Minor findings in round 1 and both Important findings on Nanami's profile in round 2. Independent profile review and phase 6 check passed. One new Minor logged for polish.",
       "check": "python -X utf8 tools/phase6.py",
       "passes": true
     },

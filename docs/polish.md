@@ -155,3 +155,7 @@
 - [ ] s2_788_78b - The hesitant honorific loses its required hyphen. - Saionji...-san?
 - [ ] s2_831_7f6 - Missing honorific hyphen, inconsistent with Kotonoha's earlier hesitant address. - Saionji...-san?
 - [ ] s2_832_7f6 - Missing honorific hyphen in the parallel scene. - Saionji...-san?
+
+## Opening profiles
+
+- [ ] op13 - In `gfx/opening.tsv`, consider “but she's the one chasing him” for Nanami. “She's crazy about him” conveys her feelings but loses the one-sided pursuit in 一方的に惚れている.
