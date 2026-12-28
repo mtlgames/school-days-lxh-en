@@ -33,13 +33,24 @@ or two whatever the Japanese has.
 to it (`same`). `check` writes all 1,758 scripts and the ELF again from the entries: byte-identical (verified).
 `scn.assemble` relocates: a label or jump operand that is the start of an instruction moves with it, every other value
 stays (`0.zpk`'s stub table; 77 `01`/`03` jumps to 0 in the padding after the last `05`, never reached: guess).
-Verified on one script with every string changed in length: all targets land on the same instructions. Not yet run in the
-emulator with other lengths. Coverage (`tests/test_script.py`): no kana outside the string operands.
+Verified on one script with every string changed in length (all targets land on the same instructions) and in the
+emulator with the marker build, where every string has another length. Coverage (`tests/test_script.py`): no kana outside the string operands.
 The four options of `0.zpk`'s choice are a debug menu behind an unconditional `02`: never shown.
 
 Size: about 269k characters to translate, 66 speaker names.
 `SN` holds the common route and chapter 2, `SN2` the rest; only `0.zpk`, `chap4.zpk`, `mesnum.spc` share names
 (contents differ).
+
+## Save map
+A save holds a script position (`debug.md` §Save data). `scn.with_savemap` puts a table between a changed script's
+labels and its first instruction: (u16 original offset, u16 new offset) wherever the distance changes, then the word
+`0x5AFE` << 16 | count. `src/text.asm` converts with it: saves always hold the original script's position, so they work in
+the Japanese game and in every later build. Scripts without the table are unchanged ones. Test in the emulator, both
+ways: `tools/debug/save_cross.py`.
+
+Save points (ops that store gp-0x73e8, verified by scanning the code): `5f`, the first instruction of 1,739 scripts;
+`77`, the save prompt of the `chap*.zpk`, after a text only in `chap1.zpk`; `6a` in 27 endings, whose saves the REPLAY
+menu plays from script 1, so their position is not used (seen in both games); `3b`, in no script.
 
 ## Message codes
 `%N`, `%C`, `%X`... handled by `0012a0b0` (strips codes, cuts at 64 bytes), which nothing calls: leftover. No `%` codes

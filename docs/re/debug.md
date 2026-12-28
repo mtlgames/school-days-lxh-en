@@ -45,12 +45,14 @@ Sub-states seen: 1 pause menu, 5-8 timed choice, 0x14 backlog, 0x1e save prompt 
 
 ## Text drawing (for phase 5)
 - Subtitles: `00142070`, 24 px per two-byte character, centred with `320 - 6 * bytes`; one line at y 0x176, two at
-  0x15e and 0x176. **The colour depends on the speaker string**: compared with three names at `0x24e538`, `0x24e540`,
-  `0x24e548`, so those three must change together with the script's.
+  0x15e and 0x176. A colour depends on the speaker string, compared with three names at `0x24e538`, `0x24e540`,
+  `0x24e548`, so those three change together with the script's (`elf.md`). It never shows: four speakers' lines are
+  all grey levels in the original too.
 - Backlog: `00136ac0` copies the speaker (with brackets) and the "whole" strings into 1,024 slots of 256 bytes, 48
   bytes a line. Type 5 entries show only there.
 - Dialog box: `0012a378(pos, colour, prio, line1, line2, line3, yes/no)` and `0012a760` (four lines); lines centred.
-- Chapter titles (op 55) are copied to `0x1d06950` (64 bytes) and show in the save list, where long ones scroll.
+- Chapter titles (op 55) are copied to `0x1d06950` (64 bytes) and show in the save list.
+- The drawing functions and what the English build changes in them: `font.md`.
 - SELECT turns subtitles off, START toggles the auto/skip display (guess), L1 rewinds, R1 skips to the next scene.
 
 ## Save data (`BISLPM-67015/BISLPM-67015`, 64,536 bytes)
@@ -61,9 +63,9 @@ Sub-states seen: 1 pause menu, 5-8 timed choice, 0x14 backlog, 0x1e save prompt 
 | 0xfc14 | checksum `~(word0 * 0x3f06)`: a bug in the game's loop, only the first word counts |
 
 Slot: +0 used, +4 date (BCD: s, m, h, -, d, m, y), **+0xc script position as a byte offset** (from `0x63dc80`), +0x10
-layer, +0x14 flags, +0x24 variables, +0x44 script number, +0xc8 chapter title (64 bytes). The offset means a save made
-with one build resumes at a wrong place in a build whose scripts have other lengths, also saves of the Japanese game,
-unless the engine is changed to store something stable. Decide in phase 5; a note in the README is the minimum.
+layer, +0x14 flags, +0x24 variables, +0x44 script number, +0xd0 chapter title (64 bytes; `0014b850` writes it, `0012ac38` draws
+it from its first byte, no scrolling). The offset is the last save point (`script.md` "Save map"), minus 0x8080 for every
+script but number 0. The English build converts it to the original script's when saving and back when loading.
 
 ## Leftovers that never show (verified: no reference, or no code path stores their state)
 - No caller at all: `0014ee78` (`sndmenu.spc`), `00153c20` (`help.spc`), `0015b080` (`cl.spc`).

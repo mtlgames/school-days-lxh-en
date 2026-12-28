@@ -38,6 +38,9 @@ for _op in (0x26, 0x27, 0x28, 0x29, 0x2A, 0x2B, 0x2C, 0x3E, 0x3F, 0x40, 0x45, 0x
     FIXED[_op] = ""
 
 
+MAP_MAGIC = 0x5AFE  # no label has this high half: a script is at most 0x8080 bytes
+
+
 class Unknown(Exception):
     pass
 
@@ -104,7 +107,8 @@ def instruction(x, p):
 def parse(x):
     """[(offset, opcode, args)], label table. Raises Unknown with the offset."""
     start = struct.unpack_from("<I", x)[0]
-    labels = list(struct.unpack_from(f"<{start // 4}I", x))
+    table = savemap(x)
+    labels = list(struct.unpack_from(f"<{start // 4 - (len(table) + 1 if table else 0)}I", x))
     p, out = start, []
     while p < len(x):
         try:
@@ -121,6 +125,38 @@ def targets(x, ins, labels):
     return labels + [struct.unpack_from("<I", x, a)[0] for _, _, args in ins for k, a in args if k == "j"]
 
 
+def savemap(x):
+    """[(offset in the original script, offset here)] of a script built with one (see with_savemap), else []."""
+    start = struct.unpack_from("<I", x)[0]
+    if start < 8 or start % 4:
+        return []
+    last, = struct.unpack_from("<I", x, start - 4)
+    n = last & 0xFFFF
+    return [struct.unpack_from("<HH", x, start - 4 - 4 * (n - i)) for i in range(n)] if last >> 16 == MAP_MAGIC else []
+
+
+def with_savemap(x, edits):
+    """assemble(x, edits) with a table before the first instruction that src/text.asm reads: save files hold script
+    positions, and keep the original script's, so saves work in every build and in the Japanese game. The table: the
+    points from which code has moved by another distance, as u16 original, u16 new; then a word MAP_MAGIC << 16 | count."""
+    ins, labels = parse(x)
+    if labels[0] % 4:
+        raise ValueError("no room for an aligned save map: the code starts at an odd place")
+    plain, _ = parse(assemble(x, edits))
+    size, last = 0, None
+    for (p, _, _), (q, _, _) in zip(ins, plain, strict=True):
+        size, last = size + (q - p != last or p == labels[0]), q - p
+    room = 4 * size + 4
+    table, last = b"", None
+    for (p, _, _), (q, _, _) in zip(ins, plain):
+        if q - p != last or p == labels[0]:
+            table += struct.pack("<HH", p, q + room)
+        last = q - p
+    out = assemble(x, [(labels[0], labels[0], table + struct.pack("<I", MAP_MAGIC << 16 | size)), *edits])
+    assert [q for q, _, _ in parse(out)[0]] == [q + room for q, _, _ in plain]
+    return out
+
+
 def assemble(x, edits):
     """The file with edits [(start, end, bytes)] in place of x[start:end], labels and jump operands moved along.
     Edits lie inside instructions; a target that is no instruction start (0.zpk's table, docs/re/script.md) stays."""
@@ -128,7 +164,7 @@ def assemble(x, edits):
     edits = sorted(edits)
     ends, shift = [0], [0]
     for start, end, new in edits:
-        assert ends[-1] <= start <= end and labels[0] < end, f"edit {start:x}-{end:x} overlaps or is outside the code"
+        assert ends[-1] <= start <= end and labels[0] <= start, f"edit {start:x}-{end:x} overlaps or is outside the code"
         ends.append(end)
         shift.append(shift[-1] + len(new) - (end - start))
 

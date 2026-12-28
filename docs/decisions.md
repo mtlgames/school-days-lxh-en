@@ -16,3 +16,5 @@ D1-D8 are the owner's standing answers, given in the harness prompt (D4 is the s
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint; commit and push to main at each phase end. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
 | D7 | 2026-12-28 | Existing saves or savestates | - | None: build the debug tool |
 | D8 | 2026-12-28 | Review agent | agent[:model[:effort]] | `codex`, run with the skill's `review_agent.py` / `vqa.py` |
+| D9 | 2026-12-29 | Font (decided under D6, not asked) | the game's own one-byte letters, proportional letters | Proportional: M PLUS Rounded 1c Medium (OFL), close to the game's Japanese font. A 592 px subtitle line holds about 62 letters instead of 49 |
+| D10 | 2026-12-29 | Old saves (decided under D6, not asked) | warn in the README, keep them working | Saves work both ways between the Japanese game and every English build (`docs/re/script.md` "Save map") |

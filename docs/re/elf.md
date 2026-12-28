@@ -20,8 +20,10 @@ to a string and the dead screens of `debug.md`.
 | ui | yes / no / slash, brackets round a backlog speaker, ending percentage |
 | icon | the save's name in the console's browser |
 
-`apply_elf` writes in place: `room` is what a string has now. Longer English needs its string moved and the reference
-changed: a pointer word for tables, a `lui`/`addiu` pair in code (`elf.references` gives the second instruction).
+`apply_elf` writes in place what fits `room`. Longer English moves to `elf.FREE` (the unused name-entry character sets,
+7.7 KB) if only pointer words refer to it; a string that code points to (`lui`/`addiu`, `elf.references`) can't move and
+the build stops. The three speaker names share their 24 bytes: "Makoto", "Sekai" and "Kotonoha" need 22, and the
+`addiu`s of `00142070` (`elf.SPEAKER_REFS`) follow them.
 
 ## Disc
 Files are found by name (`\sn.afs`, `\sn2.afs`, ...): no LBA literals. AFS entries are 2048-aligned, in order.

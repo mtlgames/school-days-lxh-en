@@ -9,6 +9,7 @@ sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import build  # noqa: E402
 import disc  # noqa: E402
 import elf  # noqa: E402
+import engine  # noqa: E402
 import scn  # noqa: E402
 import script_text  # noqa: E402
 
@@ -107,7 +108,8 @@ def test_build_takes_the_english(monkeypatch):
             e["en"] = ""
     monkeypatch.setattr(script_text, "load", lambda: docs)
     edits = build.english()
-    assert edits.pop(script_text.ELF) == script_text.original_elf() and not any(edits.values())
+    assert edits.pop(script_text.ELF) == engine.patch_elf(script_text.original_elf())
+    assert edits.pop(engine.FONT) and not any(edits.values())
     next(e for e in docs["1/1_A00.json"]["entries"] if e["id"] == "s1_1_170")["en"] = "She was in the next class"
     edits = build.english()
     assert list(edits["SN.AFS"]) == [2] and not edits["SN2.AFS"]

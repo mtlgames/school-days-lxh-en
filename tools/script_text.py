@@ -16,6 +16,7 @@ Entry: id     s<layer>_<script number>_<hex offset>, as in tools/debug/viewer.py
 An entry <id>_log follows a subtitle whose backlog text says more than the pages; without English, the pages are used."""
 import json
 import re
+import struct
 import sys
 from multiprocessing import Pool
 from pathlib import Path
@@ -24,12 +25,14 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import disc  # noqa: E402
 import elf  # noqa: E402
+import font  # noqa: E402
 import scn  # noqa: E402
 
 SCRIPT = ROOT / "script"
 LAYERS = {1: "SN.AFS", 2: "SN2.AFS"}
 ELF = "SLPM_670.15"
 MAX_SCRIPT = 0x8080  # bytes the game has for an unpacked script (docs/re/debug.md)
+MAX_LOG = 254  # bytes of a backlog slot, NUL included; src/text.asm cuts what is longer
 SAME = 8  # characters: a first or last line this long is the same line wherever it is said again
 NOISE = re.compile(r"[\s　、。…！？]")
 
@@ -175,14 +178,14 @@ def load():
 def english(docs):
     """({id: (text, None)}, {speaker: name}) for apply(); what has no English is left out."""
     every = {e["id"]: e for d in docs.values() for e in d["entries"]}
-    text = {i: (e["en"] or ("same" in e and every[e["same"]]["en"]), None) for i, e in every.items()}
-    return ({i: t for i, t in text.items() if t[0]},
-            {e["jp"]: e["en"] for e in docs["names.json"]["entries"] if e["en"]})
+    text = {i: e["en"] or ("same" in e and every[e["same"]]["en"]) for i, e in every.items()}
+    return ({i: (font.latin(t), None) for i, t in text.items() if t},
+            {e["jp"]: font.latin(e["en"]) for e in docs["names.json"]["entries"] if e["en"]})
 
 
 def encode(s):
-    """shortcut: Shift-JIS as the game has it, two-byte cells for Japanese and one-byte ASCII; phase 5 decides the font."""
-    return s.encode("cp932") + b"\0"
+    """Shift-JIS as the game has it. English has gone through font.latin first; a choice may have two lines."""
+    return s.replace("[n]", "\n").encode("cp932") + b"\0"
 
 
 def apply(prefix, x, text, names, joiner=" "):
@@ -206,6 +209,8 @@ def apply(prefix, x, text, names, joiner=" "):
                     raise ValueError(f"{ident}: needs {len(pages(parts))} pages of one or two lines: {new!r}")
                 new = joiner.join(map(joiner.join, shown)) if log is None else log
             whole = text.get(ident + "_log", (new,))[0]
+            if len(encode(whole)) > MAX_LOG:
+                raise ValueError(f"{ident}: {len(encode(whole))} bytes in the backlog, it has room for {MAX_LOG}")
         shown = iter(shown)
         for kind, start, body, end, _ in parts:
             lines = [] if kind == 5 else next(shown)
@@ -215,20 +220,50 @@ def apply(prefix, x, text, names, joiner=" "):
                 kind, new = 5 if kind == 5 else 2 * len(lines) - 1, [speaker, *lines, whole]
             edits += (start, start + 1, bytes([kind])), (body, end, b"".join(map(encode, new)))
     out = scn.assemble(x, edits)
+    if out != x:
+        out = scn.with_savemap(x, edits)
     if len(out) > MAX_SCRIPT:
         raise ValueError(f"{prefix}: {len(out)} bytes unpacked, the game has room for {MAX_SCRIPT}")
     return out
 
 
 def apply_elf(x, text):
-    """shortcut: in place, so the text must fit its room; move strings (elf.references) once phase 5 has free space."""
-    out = bytearray(x)
-    for a, _, _, room in elf.strings(x):
-        if f"{a:x}" in text:
-            new = encode(text[f"{a:x}"][0])
-            if len(new) > room:
-                raise ValueError(f"{a:x}: {len(new)} bytes, room for {room}: {text[f'{a:x}'][0]!r}")
-            out[a - elf.BASE:a - elf.BASE + room] = new.ljust(room, b"\0")
+    """The ELF with text {id: (text, _)}. What outgrows its room moves to elf.FREE if only pointer words refer to it; the
+    three speaker names share their 24 bytes."""
+    out, (free, end) = bytearray(x), elf.FREE
+
+    def put(a, new, room):
+        out[a - elf.BASE:a - elf.BASE + room] = new.ljust(room, b"\0")
+
+    refs = None
+    speakers = []
+    for a, box, old, room in elf.strings(x):
+        new = encode(text[f"{a:x}"][0]) if f"{a:x}" in text else old + b"\0"
+        if box == "speaker":
+            speakers.append((a, new))
+        elif len(new) <= room:
+            if f"{a:x}" in text:
+                put(a, new, room)
+        else:
+            refs = refs or elf.references(x)
+            if {kind for kind, _ in refs[a]} != {"ptr"} or free + len(new) > end:
+                raise ValueError(f"{a:x}: {len(new)} bytes, room for {room}, can't move: {text[f'{a:x}'][0]!r}")
+            put(a, b"", room)  # so a scan for leftover Japanese finds only live text
+            put(free, new, len(new))
+            for _, at in refs[a]:
+                struct.pack_into("<I", out, at - elf.BASE, free)
+            free += len(new) + 7 & ~7
+    at, end = speakers[0][0], speakers[-1][0] + 8
+    if all(len(new) <= 8 for _, new in speakers):
+        for a, new in speakers:
+            put(a, new, 8)
+        return bytes(out)
+    if sum(len(new) for _, new in speakers) > end - at:
+        raise ValueError(f"the names the subtitle colours compare need more than {end - at} bytes: {speakers}")
+    put(at, b"".join(new for _, new in speakers), end - at)
+    for a, new in speakers:
+        struct.pack_into("<H", out, elf.SPEAKER_REFS[a] - elf.BASE, at & 0xFFFF)  # the addiu after a lui 0x25
+        at += len(new)
     return bytes(out)
 
 

@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `assets/fonts/MPLUSRounded1c-Medium.ttf` | https://github.com/google/fonts/tree/main/ofl/roundedmplus1c, 1.060 | OFL 1.1 (`assets/fonts/OFL.txt`) | yes, as rendered glyphs | all one-byte text (`tools/font.py`) | drawn at 22 px, 0.9 wide, four levels |

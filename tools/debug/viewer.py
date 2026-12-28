@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
 sys.path.append(str(ROOT / "tools/debug"))
+import disc  # noqa: E402
 import scn  # noqa: E402
 import scripts  # noqa: E402
 from skill import SKILL  # noqa: E402
@@ -55,9 +56,22 @@ def entries(x):
     return out
 
 
+def pointers(elf):
+    return [struct.unpack_from("<I", elf, a + 4 * i - 0xFF000)[0] for a, n in MSG for i in range(n)]
+
+
 def message_lines():
-    elf = (ROOT / "work/disc/SLPM_670.15").read_bytes()
-    return sorted({struct.unpack_from("<I", elf, a + 4 * i - 0xFF000)[0] for a, n in MSG for i in range(n)})
+    return sorted(set(pointers((ROOT / "work/disc/SLPM_670.15").read_bytes())))
+
+
+def built(iso, wanted):
+    """{(layer, num): script} of another image, whose text may have other lengths."""
+    with open(iso, "rb") as f:
+        fs = disc.files(f)
+        tables = {layer: disc.afs(f, fs[path][0]) for layer, path in ((1, "SN.AFS"), (2, "SN2.AFS"))}
+        return {(layer, num): disc.unlzss(disc.read(f, fs[("SN.AFS", "SN2.AFS")[layer - 1]][0],
+                                                    tables[layer][num + 1][2], tables[layer][num + 1][1]))
+                for layer, num in wanted}
 
 
 def wanted(names):
@@ -103,6 +117,15 @@ def main():
                 print(f"{text_id(layer, num, off):x}\ts{layer}_{num}_{off:x}\t{kind}\t{name}")
         return 0
     todo, msgs = wanted(a.what)
+    here = {key: {e[1]: e[1] for e in es} for key, es in todo.items()}  # offset in the original -> in this image
+    moved = {}  # the same for the dialog strings' addresses
+    if Path(a.iso).resolve() != (ROOT / ORIGINAL).resolve():
+        old = {(layer, num): x for layer, num, _, x in scripts.scripts() if (layer, num) in todo}
+        for key, y in built(a.iso, todo).items():
+            here[key] = {e[1]: new[1] for e, new in zip(entries(old[key]), entries(y), strict=True)}
+        with open(a.iso, "rb") as f:
+            elf = disc.read(f, *disc.files(f)["SLPM_670.15"])
+        moved = dict(zip(pointers((ROOT / "work/disc/SLPM_670.15").read_bytes()), pointers(elf)))
     out = Path(a.out).resolve()
     blocks, room = {}, 0  # name -> (layer, lua rows, ids)
     items = [((1, 1), [("msg", msgs[i:i + 3], 0) for i in range(0, len(msgs), 3)])] if msgs else []
@@ -118,10 +141,11 @@ def main():
             for kind, off, at in part:
                 if kind == "msg":
                     ids.update(off)
-                    rows[-1] += f",{{kind='msg',id={{{','.join(map(str, off))}}}}}"
+                    lines = [moved.get(i, i) for i in off]
+                    rows[-1] += f",{{kind='msg',id={{{','.join(map(str, off))}}},lines={{{','.join(map(str, lines))}}}}}"
                 else:
                     ids.add(text_id(layer, num, off))
-                    rows[-1] += f",{{kind='{kind}',id={text_id(layer, num, off)},off={off},at={at}}}"
+                    rows[-1] += f",{{kind='{kind}',id={text_id(layer, num, off)},off={here[layer, num][off]},at={at}}}"
             rows[-1] += "}"
 
     def run(name):

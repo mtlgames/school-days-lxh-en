@@ -38,6 +38,13 @@ UNUSED = [
 ]
 
 
+# Where strings go that outgrow their room: the character sets of the name entry (UNUSED). tools/debug/warp.lua writes
+# its few bytes of script right before
+FREE = 0x23D000, 0x23EE60
+# The low halves of the addresses 00142070 compares speakers with
+SPEAKER_REFS = {0x24E538: 0x142670, 0x24E540: 0x1426A0, 0x24E548: 0x1426C8}
+
+
 def strings(x):
     """[(address, box, bytes, room)] of TEXT; room = bytes up to the next string, NULs included."""
     return [(start + m.start(), box, m.group().rstrip(b"\0"), len(m.group()))

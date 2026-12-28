@@ -1,0 +1,20 @@
+# The boxes text is drawn in, one row per group of tools/width_gate.py: group, wrap, line_max, shot, note.
+# px: the pixel budget stands in width_gate.BOXES. Every shot shows a marker line that fills its budget and ends in "|".
+# Shots: python -X utf8 tools/marker.py && python -X utf8 tools/debug/boxes.py (gitignored, about 5 minutes).
+# Measured against the Japanese: its lines run to 624 of the screen's 640 px (subtitles), 312 of 320 (two options), 480
+# before 11/12 (three chapter titles, past the frame of the save list) and 576 before 5/6 (one dialog line). Only those
+# exceed the budgets; ours keep 24 px off the screen's edge and inside the frames.
+sub	px	0	work/qa/boxes/t800100d8.png	subtitle, 1 or 2 centred lines; torture lines t80010170 t800101da; pages t8228008a
+log	px	0	work/qa/boxes/t80050010.png	backlog line, wrapped at spaces by the engine; 253 bytes fill 5 lines
+name	px	0	work/qa/boxes/t80050010.png	speaker above a backlog line
+bracket	px	0	work/qa/boxes/t80050010.png	round the speaker, two-byte as in the original
+choice1	px	0	work/qa/boxes/t801207a2.png	the only option, 1 or 2 lines
+choice2	px	0	work/qa/boxes/choice.png	one of two options, 1 or 2 lines
+title	px	0	work/qa/boxes/save_list.png	chapter title in the save and load list
+msg	px	0	work/qa/boxes/dialog_format.png	dialog line, up to 3; dialog_quit has two that can't move and keep their room
+yesno	px	0	work/qa/boxes/dialog_format.png	under a dialog
+slash	px	0	work/qa/boxes/dialog_format.png	between yes and no
+ending	px	0	work/qa/boxes/endlist_end.png	ending list; at most 63 bytes
+percent	px	0	work/qa/boxes/endlist_end.png	below the ending list
+unknown	px	0	work/qa/boxes/endlist_locked.png	an ending not seen yet: one "?" per two bytes of its name
+song	px	0	work/qa/boxes/music.png	song list, and the field above it while playing

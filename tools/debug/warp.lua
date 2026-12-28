@@ -89,7 +89,7 @@ end
 --   "sub"     subtitle entry: the block pointer is put on it and the clock held at its start
 --   "log"     entry that only goes to the backlog: read it in, then open the backlog
 --   "choice"  timed choice: run its op
---   "msg"     dialog lines {id, id, id} (ELF addresses), swapped into the "back to the title?" dialog
+--   "msg"     dialog lines {id, id, id} (ELF addresses; lines = where they are now), swapped into the "back to the title?" dialog
 local vi, ei, held = 0, 0, 0
 local HOLDCODE = "\x7b00:00:00\0\x7c99:00:00\0" -- 7b also clears the subtitles on screen
 local SHOWN, DIALOG = 0x1d06aa0, 0x12a378       -- 4 subtitles on screen, 0x18 bytes each; message box, lines in a3 t0 t1
@@ -100,7 +100,20 @@ local function next_script()
   if s then run(jump(s.num) .. "\x5f") else L.stop() end
 end
 
-local switched, injected = form == "r" or layer ~= "2", false
+-- Offsets are the original script's. A build moves them; its scripts carry the table (tools/scn.py with_savemap)
+local function here(base, at)
+  local first = pcsx2.read32(base)
+  local last = first % 4 == 0 and first >= 8 and pcsx2.read32(base + first - 4) or 0
+  if last >> 16 & 0xffff ~= 0x5afe then return at end
+  local n, new = last & 0xffff, at
+  for i = 0, n - 1 do
+    local p = base + first - 4 - 4 * (n - i)
+    if pcsx2.read16(p) <= at then new = at + pcsx2.read16(p + 2) - pcsx2.read16(p) end
+  end
+  return new
+end
+
+local switched, injected =form == "r" or layer ~= "2", false
 L.on_exec(STEP, function()
   if pcsx2.get_reg("gp") & 0xffffffff ~= GP then error(string.format("gp is %x", pcsx2.get_reg("gp"))) end
   if not booted or warped and not view then return end
@@ -118,7 +131,7 @@ L.on_exec(STEP, function()
   local base, pc = rd(BASE), rd(PC)
   if pc ~= base + pcsx2.read32(base) then return end
   if not view then
-    if off ~= "" then wr(PC, base + tonumber(off, 16)) end
+    if off ~= "" then wr(PC, base + here(base, tonumber(off, 16))) end
     up()
   elseif ei == 0 then
     if not warped then up() end
@@ -139,7 +152,7 @@ local function view_frame()
     shot = 45
     if held == 1 then wr(PC, rd(BASE) + e.off) end
   elseif e.kind == "msg" then
-    if held == 1 then lines = e.id; wr(-0x7498, 0); wr(SUB, 0x96) end
+    if held == 1 then lines = e.lines; wr(-0x7498, 0); wr(SUB, 0x96) end
   else
     if held == 1 then
       for i = 0, 3 do pcsx2.write32(SHOWN + 0x18 * i, 0) end

@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import disc  # noqa: E402
+import engine  # noqa: E402
+import font  # noqa: E402
 import lzss  # noqa: E402
 import script_text  # noqa: E402
 
@@ -104,9 +106,9 @@ def translate(prefix, raw, text, names):
     return lzss.pack(new) if new != x else None
 
 
-def english():
-    """Edits with the English of script/: only the scripts it changes, and the ELF."""
-    text, names = script_text.english(script_text.load())
+def english(docs=None):
+    """Edits with the English of script/ (or docs, in its form): the scripts it changes, the ELF and the font."""
+    text, names = script_text.english(docs or script_text.load())
     edits, jobs = {path: {} for path in script_text.LAYERS.values()}, []
     mine = {}
     for ident, t in text.items():
@@ -120,7 +122,8 @@ def english():
             if new:
                 edits[script_text.LAYERS[layer]][index] = new
     print(", ".join(f"{path}: {len(e)} scripts changed" for path, e in edits.items()))
-    return edits | {script_text.ELF: script_text.apply_elf(script_text.original_elf(), text)}
+    program = script_text.apply_elf(script_text.original_elf(), text)
+    return edits | {engine.ELF: engine.patch_elf(program), engine.FONT: font.patch(engine.original(engine.FONT))}
 
 
 def main(argv):
