@@ -35,5 +35,15 @@ or 640x448). D5: translate all of it.
 | `staffroll_01` | caption スタッフロール |
 | `koujimv.sfd` | "under construction" doodle with handwriting (placeholder movie: check it is reachable) |
 
-## BG stills
-OCR sweep: see the section below.
+## BG stills (BG.AFS, BG2.AFS; OCR sweep `work/gfx/bg_ocr.tsv`, 538 hits, 173 with Japanese)
+| Group | Examples | Japanese |
+|---|---|---|
+| Episode number cards | `*_Sub_title_0N`, `*_SUB_TITLE_0N` (6) | 第一話-第五話, 最終話 |
+| Episode title cards | `*titleB_*`, `*TITLEB_*`, `EP_0N` (~60) | 第N話/エピローグ + 「title」 under the English logo (keep the logo). Flat white on black: render by script |
+| Phone screens / mail | `3_02s_C08_005A`, `5_04se_B02_003`, `6_05kb_b01_002c.0` | mail bodies, call time, input UI |
+| Notes, blackboards | `2_01_R03_003b`, `2_01_B01_005`, `6_05sd_E_001`, `kouji` | handwriting |
+| Tickets, book, coupon | `3_02s_A00_003`, `3_02k_B_005`, `2_01k_A_005.0`, `5_04sa_i08_007_pan.0` | ticket/coupon/book text |
+| Signs, posters | `4_03*` (festival banner 榊野学園祭, cafe posters), `2_01_M07_001`, `common_055a_b_001*`, `*_L_006_PAN` (timetable), `5_04sa_J00_001` | most numerous: one sign repeats across many stills, so patch per region |
+
+OCR recall on small or handwritten text is low. The insert phase must also view every still in a scene that has a
+hit (same scene prefix), not just the hit files.

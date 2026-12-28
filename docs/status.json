@@ -11,8 +11,8 @@
     {
       "phase": 1,
       "name": "Research and recon",
-      "check": null,
-      "passes": false
+      "check": "python -X utf8 tools/disc.py x work/disc SN SN2 && python -X utf8 tools/scn.py check work/disc/SN work/disc/SN2",
+      "passes": true
     },
     {
       "phase": 2,
