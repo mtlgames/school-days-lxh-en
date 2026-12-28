@@ -30,7 +30,6 @@ u32 unpacked size, then classic LZSS: 4096-byte ring starting at 0xFEE and fille
 low bit, 1 = literal, 0 = pair (`a`, `b`): position `a | (b & 0xF0) << 4`, length `(b & 0x0F) + 3`.
 `.spc` has the same header shape; not decoded yet.
 
-## Script text (seen in entry 2, `1_A00.zpk`)
-Shift-JIS, NUL-terminated strings between binary commands. Lines are subtitles timed to the voice: `00:36:06`,
-`00:39:10` (start, end), speaker name (empty for narration), text. A text often appears twice in a row, once cut at
-the pause and once whole. Command format: not worked out.
+## Script text
+See `script.md`. `SN2`/`BG2`/`MV2`/`VO2` hold the later chapters' files (different names from layer 0's);
+`SYS2` is byte-identical to `SYS`. Tools: `tools/disc.py` (both volumes, AFS, LZSS).
