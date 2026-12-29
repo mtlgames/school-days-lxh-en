@@ -76,6 +76,15 @@ readings Sutaku Center, Taikyo, Yokozakashita and Shimo-Haramasu. 羽等坂 is H
 [station reference](https://dtman.info/anime-pilgrimage-maps-schooldays-tokyo-kitafuchu-station-nishi-kokubunji-station/).
 These are checks to do at insertion and QA, with no waiver of readable Japanese.
 
+## Insertion (phase 7)
+`build.py` adds `gfx_insert.edits()` and `movie.edits()`; `writes.py` checks nothing else changed.
+- Stills: `gfx.patch` writes only changed texels, the original alpha kept. Episode number cards (`*Sub_title*`) use
+  alpha as the lettering mask, so it follows the new letters. BG/BG2 end up smaller. Cache: `work/cache/gfx`.
+- Movies (Sofdec: MPEG program stream, MPEG-1 video): only the video packet payloads are rewritten. A GOP with
+  lettering, and the one after it, is encoded again closed, no bigger than before, zero-filled, so sizes, packet
+  headers and timestamps stay. The movies' own quantiser matrices are too fine to shrink a group with: new groups
+  use the default matrices and end with the movie's sequence header. Cache: `work/cache/movie` (safe to delete).
+
 ### Movies
 
 Use `python -X utf8 tools/movie_frames.py` for reference sheets. All timings and coordinates need checking at

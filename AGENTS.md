@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md and `references/platform-ps2.md` before ROM, text or QA work. `python -X utf8 tools/skill.py <script> ARGS` runs one of its scripts from any shell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/schooldays_en.iso (the dump with the English of `script/`; `--identity`: no edits, must equal the dump)
+- Build:    `python -X utf8 tools/build.py`  -> build/schooldays_en.iso (the dump with the English of `script/` and `gfx/`; `--identity`: no edits, must equal the dump; insert gate: `tools/phase7.py`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/schooldays_en.iso`  (no argument: the original disc)
 - Debug:    `python -X utf8 tools/debug/regen.py [ISO]`  (every scene, edited saves, string viewer; warps, script finder, viewer, save editor: `docs/re/debug.md`). Never ask the user for a save or to play somewhere.

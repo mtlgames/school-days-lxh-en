@@ -1,6 +1,7 @@
 """Build the disc from the dump: every archive is written again from its entries, everything else is copied.
 
-  python -X utf8 tools/build.py              build/schooldays_en.iso, with the English of script/ (docs: script_text.py)
+  python -X utf8 tools/build.py              build/schooldays_en.iso: the English of script/ (docs: script_text.py),
+                                             the redrawn stills (gfx_insert.py) and movies (movie.py)
   python -X utf8 tools/build.py --identity   no edits, all scripts unpacked and repacked: must come out byte-identical
 
 A file that grows past its place moves to the zeroed tail of its volume (docs/re/disc.md); the others never move."""
@@ -133,7 +134,9 @@ def main(argv):
     out = ROOT / ("build/identity.iso" if argv else "build/schooldays_en.iso")
     out.parent.mkdir(exist_ok=True)
     if not argv:
-        print(f"{out.name}: SHA-1 {build(out, english())}")
+        import gfx_insert
+        import movie
+        print(f"{out.name}: SHA-1 {build(out, english() | gfx_insert.edits() | movie.edits())}")
         return 0
     got = build(out, repacked_scripts())
     same = got in (ROOT / "rom.sha1").read_text(encoding="utf-8").lower().split()

@@ -1,161 +1,162 @@
 # Dialogue polish
 
-- [ ] s1_13_13a2 - "Here's to us" sounds like a toast. Sekai is cheerfully sealing their agreement to work together.
-- [ ] s1_38_142 - あんなに憧れていた expresses how much Makoto admired Katsura, not how long he's liked her.
-- [ ] s1_48_1a02.1 - The choice sounds more dismissive than the identical spoken line at s1_50_10.
-- [ ] s1_65_356 - The paused honorific is missing its required hyphen.
-- [ ] s1_97_41f - Kotonoha is asking for permission, not whether using his first name would be wrong.
-- [ ] s1_105_120 - "Go to bed for tonight" is unnatural in conversational US English.
-- [ ] s1_142_246 - Kotonoha trails off after identifying the movies. Adding "tickets" makes Makoto's completion sound like a correction.
-- [ ] s1_143_769 - Expand "CG" to follow the glossary's no-abbreviations rule.
-- [ ] s1_175_fa7 - "Tell Makoto you're a bad match and to give up" awkwardly mixes a statement and a command.
-- [ ] s1_176_26 - The pause is deliberate, but the honorific still needs its hyphen.
-- [ ] s1_186_10 - Restore the repeated wording of 戸惑ってる so Makoto's reversal in the next line lands.
-- [ ] s1_188_38f - The two names sound awkward tacked onto the end as direct addresses.
-- [ ] s1_192_96 - The original specifies that she worked yesterday and the day before, which explains her recent unavailability.
-- [ ] s1_198_e6 - "It's been so cold yesterday and today" uses the present perfect awkwardly with a finished past time.
-- [ ] s1_256_6ff - "I did think I didn't like it" is awkward and makes Kotonoha sound uncertain about her discomfort.
-- [ ] s1_269_629 - "My boy" sounds like a different term of address. Sekai is interrupted while denying that he's her boyfriend.
-- [ ] s1_271_de7 - Makoto hasn't previously promised not to kiss her in this exchange. "I told you" adds a nonexistent earlier assurance.
-- [ ] s1_281_114 - "Even if it wasn't Katsura-san" is an awkward way to express that anyone else would have reacted the same way.
-- [ ] s1_281_4fd - "Every time you mess up once or twice" muddles Sekai's point that one or two failures shouldn't discourage him.
-- [ ] s1_293_68 - "Here are your tickets back" is an awkward way to return the tickets.
-- [ ] s1_310_19d - "Figured out about" is awkward here.
-- [ ] s1_325_575 - "Don't you?" awkwardly asks whether Kotonoha would also bet on it.
-- [ ] s1_348_27a - Sekai is surprised by how jealous she gets, not just that she's prone to jealousy.
-- [ ] s1_374_e0 - "Tell her with you, too" makes Sekai's intention to tell Kotonoha together awkwardly unclear.
-- [ ] s1_376_273 - The repeated "only" makes the distinction between Makoto's and his mother's visiting arrangements hard to follow.
-- [ ] s1_517_22 - Makoto cuts Setsuna off mid-question.
-- [ ] s1_518_126 - "Pushy about liking her" is awkward. Makoto means he was forceful in confessing his feelings.
-- [ ] s1_535_3ae - Setsuna interrupts Makoto before he finishes saying the boys will listen to reason.
-- [ ] s1_544_1a2 - "Around first term" is unnatural in US English.
-- [ ] s1_395_9bf - The nested "as far as ... go" construction makes Kotonoha's hesitation difficult to follow.
-- [ ] s1_416_a4 - "Pick them up in storage" is awkward for collecting tables from the storeroom.
-- [ ] s1_436_1f8 - The timed break moves the lunch timing into the second segment and reveals the meeting early.
-- [ ] s1_547_4da - "Our paths still cross, you and me" is awkward English. Keep Otome's emphasis on the two of them.
-- [ ] s1_554_133c - "You were class rep" suggests Setsuna no longer holds the position, although she's still class rep during this conversation.
-- [ ] s1_568_150d - "Come around with us" is awkward for touring the festival together.
-- [ ] s1_597_10ab - Drops the condition that Setsuna will ask Nanami if Sekai plans to stop by the rest area.
-- [ ] s1_617_75c - 買い出し means going out for supplies. "Had to shop" loses the purpose of Sekai's errand.
-- [ ] s1_629_678 - The adjacent uses of "like" make Kotonoha's explanation awkward.
-- [ ] s1_638_316 - The English drops Taisuke's hesitation just before he admits his feelings.
-- [ ] s1_672_1d2 - "Running low on allowance" is unnatural in US English.
-- [ ] s1_672_e9d - "A little congratulations" is awkward English.
-- [ ] s1_690_15d - "I told you" implies Makoto has already denied feeling down. This is his first denial.
-- [ ] s1_702_cb - The negative construction sounds awkward in Makoto's internal monologue.
-- [ ] s1_747_536 - The Japanese doesn't specify the teacher's gender.
-- [ ] s1_785_235 - "Slip up" downplays the mistake Kotonoha blames herself for, and ずっと conveys how long she's wanted to apologize.
-- [ ] s1_788_414 - The honorific needs its hyphen even after the hesitation.
-- [ ] s1_808_1db - The translation loses ずっと, Makoto's promise that they can stay together the whole time.
-- [ ] s1_838_10 - "Mine's" has no clear antecedent in the preceding exchange.
-- [ ] s1_844_840 - "One of my classmates' parents run" reads as a subject-verb disagreement and obscures who runs the shop.
-- [ ] s1_858_8cb - 長くなりそう describes how long the task is expected to take.
-- [ ] s1_859_155 - "The guys in Class 4" can imply the boys specifically, while やつら refers to the classmates generally.
-- [ ] s1_860_14e4 - The consecutive uses of "like" make Kotonoha's explanation awkward.
-- [ ] s1_865_10 - The tag "huh?" awkwardly asks Sekai to agree with a compliment Makoto is thinking aloud.
-- [ ] s1_866_10 - The tag "huh?" awkwardly asks Sekai to agree with Makoto's appraisal of her appearance.
-- [ ] 23c340 - The Japanese question continues into 23c1f0. The English produces two consecutive questions, "Switch to progressive scan mode? Continue?"
-- [ ] s1_65_356 - Preserve the hyphenated honorific through Sekai's hesitation. - K-Katsura...-san?
-- [ ] s1_176_26 - Preserve the hyphenated honorific through Kotonoha's hesitation, especially given the importance of her new form of address. - Makoto...-kun.
-- [ ] s1_269_629 - Yamamoto interrupts Sekai's familiar denial mid-sentence. The ellipsis makes it sound as though she trails off voluntarily. - I told you, he's not my boyfriend—
-- [ ] s1_377_2dd - Kotonoha is confirming that her mother supports their relationship. "All right" sounds like acceptance of a suggestion. - Yes, she is.
-- [ ] s1_526_34b - "Okay" misses Makoto's confirmation that Sekai rejected him. - Yeah.
-- [ ] s1_535_3ae - Makoto finishes his reassurance in English before Setsuna cuts him off. - I know those guys.[next]If I just talk to 'em, I'm sure they'll—
-- [ ] s1_403_92 - Kokoro drops the word "dangerous" that Kotonoha immediately repeats in disbelief. - See, Dad? He wasn't dangerous like you thought he might be!
-- [ ] s1_601_f0 - "All day" anticipates the staffing problem before the festival and undermines Sekai's hope of spending time with Makoto. - He's resting up for tomorrow...[n]He's got kitchen duty, you know.
-- [ ] s1_620_271 - The singular replacement conflicts with Torii and Hasegawa both being absent and Taisuke still being available. - B-But he said they're short on help today,[n]so he's stuck in the kitchen all day...
-- [ ] s1_711_72 - Sekai confirms Makoto's question about the other day. "I know" doesn't answer it. - Yeah.
-- [ ] s1_737_172 - The surrounding scenes establish that Kotonoha needs several replacement chairs. - ...I need to go get those chairs.
-- [ ] s1_752_141 - The flashback should repeat Otome's original question in s1_738_9e verbatim. - Do you have plans with anyone after this?
-- [ ] s1_795_10 - The alternate flashback should likewise repeat Otome's original question. - Do you have plans with anyone after this?
-- [ ] s1_788_414 - The interrupted honorific is missing its required hyphen. - Sawanaga...-san.
-- [ ] s1_856_26 - Makoto recalls Taisuke's teasing as an instruction to make out, which is stronger than the original remark. - Taisuke told me to go get all lovey-dovey with Sekai, but...
-- [ ] s2_3_a6a - Makoto is cut off mid-word. Use the glossary's interruption mark.
-- [ ] s2_4_963 - Makoto is cut off mid-word. Use the glossary's interruption mark.
-- [ ] s2_9_d0 - The deliberate pause before Kotonoha gives permission is missing.
-- [ ] s2_44_a05 - "Cheapskate" suggests unwillingness to spend money. Nanami is teasing Hikari for refusing to share the photo.
-- [ ] s2_72_107 - "I wanna ... feel each other's warmth" needs a plural subject for the reciprocal phrase.
-- [ ] s2_76_5f - "Already" makes Makoto sound impatient instead of pleading politely.
-- [ ] s2_76_5f_log - "Already" makes Makoto sound impatient instead of pleading politely.
-- [ ] s2_78_4a1 - The unmarked direct thought makes the opening awkward to parse.
-- [ ] s2_81_2cd - Restore the honorific hyphen while keeping the hesitation.
-- [ ] s2_86_2eb - "It's a nuisance having Makoto-kun like you" is awkward and unnecessarily switches from the pronoun back to his name.
-- [ ] s2_86_bb6 - Restore the honorific hyphen while keeping the hesitation.
-- [ ] s2_91_11f4 - 焦る here conveys being flustered by Makoto's admission rather than worried about him.
-- [ ] s2_129_2b1_log - "Already, after all" is awkward in spoken English.
-- [ ] s2_139_676 - "I don't mind about the festival" is unnatural in conversational US English.
-- [ ] s2_144_101 - "Him" identifies the visitor's gender before her mother has said who it is.
-- [ ] s2_164_a6 - "For the pool" sounds awkwardly tacked onto the end of the sentence.
-- [ ] s2_175_2d4 - "Busy" narrows Makoto's question to scheduling when he's asking more generally whether Kuroda would be okay with the plan.
-- [ ] s2_189_15c - "I'm even shorter" sounds like a reference to height rather than a bigger shortfall.
-- [ ] s2_205_304 - 片思い means Sawanaga's feelings are unrequited. Saying he's the only one with a crush is misleading given Hikari's own feelings.
-- [ ] s2_228_c0 - Repeating Makoto as a direct address sounds unnatural. The second 誠 is simply the subject of the phrase about the couple.
-- [ ] s2_247_1501 - つき合えてない refers to spending time together as a couple. "Hardly seen you" loses that distinction.
-- [ ] s2_247_23bf - Drops Setsuna's use of Senpai when addressing Nanami's boyfriend.
-- [ ] s2_259_384 - Omits Kotonoha's reference to the school's charms, which introduces her explanation of another festival ritual.
-- [ ] s2_262_c9c - 開き直った describes Nanami openly embracing her position after being called out. Pride is an added judgment.
-- [ ] s2_262_11d9 - "Sim" conflicts with the glossary's rule against abbreviations.
-- [ ] s2_286_4e - 今日 specifies that Setsuna is staying over tonight.
-- [ ] s2_315_460 - Keep the honorific hyphenated even across the sobbing pause.
-- [ ] s2_329_44e - "Is that too much to ask?" sounds reproachful where Kotonoha is hesitantly asking permission.
-- [ ] s2_293_137c - お気遣いすみません acknowledges Sekai's consideration. Nothing suggests she's gone to considerable trouble.
-- [ ] s2_300_11d1 - "Girlfriend introduction" sounds unnatural and loses Hikari's teasing surprise at Nanami declaring herself his girlfriend immediately.
-- [ ] s2_300_179a - そういうものなのかな asks whether that's how siblings generally act. "Is that really what it is?" makes Hikari sound like she's questioning Nanami's diagnosis instead.
-- [ ] s2_375_e2 - "Boy..." reads as an exclamation rather than Otome stumbling over the word boyfriend.
-- [ ] s2_375_110d - "Tackle him and pin him down" sounds like wrestling and obscures the sexual teasing that Otome objects to in her reply.
-- [ ] s2_343_e7f - "Stingy" is unnatural as a standalone taunt about withholding gossip.
-- [ ] s2_360_17a6 - "Me neither" doesn't follow naturally from "This is the first I've heard of it."
-- [ ] s2_363_68d - "Got in on sports" is awkward English for admission based on athletic ability.
-- [ ] s2_364_36 - "All over the class" is an unnatural way to describe a rumor circulating among classmates.
-- [ ] s2_389_e13 - The respectful form of address おばさま loses its honorific.
-- [ ] s2_445_3bd - The paused honorific is missing its required hyphen.
-- [ ] s2_445_c49 - The paused honorific is missing its required hyphen.
-- [ ] s2_432_75d - その前 means before that, without specifying the previous day.
-- [ ] s2_432_13a1 - The repeated "you know?" sounds awkwardly casual for Kotonoha's increasingly desperate questions.
-- [ ] s2_54_7ef - Sekai answers Nanami's invitation to leave with "I know" instead of agreeing to go. - Yeah.
-- [ ] s2_75_1333 - Sekai's renewed offer trails off instead of being cut short by Makoto's refusal. - It's okay. Next time you're feeling down, we can—
-- [ ] s2_108_b54 - "One was up for a transfer" loses the uncertainty over which mother would be sent to Paris. - Mom and Setsuna's mom joined the firm together.[n]They're rivals... Everyone figured one of them would be sent to the Paris office.
-- [ ] s2_145_28d - The plural suggests Taisuke approached several girls, whereas his account and the parallel conversation describe one chance encounter. - That Taisuke... Apparently, he[n]asked some other girl at lunch.[next]And I guess she said yes.
-- [ ] s2_232_1ea - Sekai switches from “rapid train” to “express” while discussing the same passing train. - Maybe the rapid goes by first... Looks[n]like we've got a wait. Brr... It's kinda cold.
-- [ ] s2_233_74 - “They” conflicts with Taisuke waiting for Makoto alone. - What's he doing...?
-- [ ] s2_247_e7b - "I know" makes Sekai sound smug in response to Makoto's heartfelt thanks. - Yeah.
-- [ ] s2_252_2e1 - Kotonoha reluctantly acknowledges Taisuke's goodbye rather than asking a question. - Yes...
-- [ ] s2_286_dbf - The Japanese itself switches to tomorrow despite the surrounding dialogue establishing departure today. Avoid specifying the day here. - Of course I can. That's what this business[n]trip to Paris is for, to get things ready.[next]I have to find us a place to live[n]while I'm there, too. I'll be busy!
-- [ ] s2_344_98d - Natsumi's imitation should repeat Otome's actual parting words at lunch. - That girl got in the way, so you[n]went, "Well, I'm headed that way..."[next]And came right back to us, didn't you, Otome?
-- [ ] s2_354_1802.1 - The choice gives a more explicit denial than Makoto's spoken answer and weakens Sekai's sarcastic comeback. - Nothing special
-- [ ] s2_497_2d0 - 安心 expresses relief after worrying about her sister's safety.
-- [ ] s2_504_8f2 - "What's that all of a sudden?" is unnatural for a surprised reaction to a declaration of love.
-- [ ] s2_457_2c1 - "Between us classmates" sounds unnatural in spoken English.
-- [ ] s2_458_6f8 - The honorific needs its hyphen even with the hesitation.
-- [ ] s2_467_663 - The repeated "that" makes Kotonoha's explanation awkward.
-- [ ] s2_479_32d - Nanami loses her nervous stammer while making up an excuse.
-- [ ] s2_479_78b - Keep the honorific hyphenated across the hesitation.
-- [ ] s2_487_93 - 帰る doesn't specify walking, and the two commute by train.
-- [ ] s2_493_3cc - "For bread..." is an awkward fragment that obscures Makoto's concern about the remaining selection.
-- [ ] s2_495_7ee - Match Kotonoha's puzzled repetition to Makoto's indirect hint.
-- [ ] s2_507_b7c - "Let him give us some love together" is conspicuously awkward English.
-- [ ] s2_508_b66 - Keep the honorific hyphenated across the hesitation.
-- [ ] s2_511_334 - "Hasn't said one word blaming me" is awkward English.
-- [ ] s2_521_ec - The English loses the explicit connection between nice weather on Monday and wanting to go out, which Makoto echoes later.
-- [ ] s2_538_114c - ブランク長い refers to Kotonoha having been out of the running for a long time. "It's been so long for me" is unclear.
-- [ ] s2_590_164 - The mother shares Kokoro's enthusiasm about having Makoto over. The English attributes that wish solely to Kokoro.
-- [ ] s2_641_577 - The translation drops らしい, which marks Setsuna's account as secondhand.
-- [ ] s2_660_3db - "Without letting them see" sounds incomplete in English.
-- [ ] s2_709_48 - “Sure” sounds like agreement to a request when Sekai has only called his name.
-- [ ] s2_730_347 - "Yes to Christmas" sounds unnatural in English. Kotonoha is excited that Makoto agreed to spend Christmas with her.
-- [ ] s2_805_172 - "My mom's a single mom" sounds awkwardly repetitive.
-- [ ] s2_838_18d - "All smiles" loses the lovestruck behavior Otome is accusing Makoto of.
-- [ ] s2_836_90 - Kotonoha's formal introduction loses Kiyoura's surname, erasing the contrast with Sekai's introduction by given name alone. - Oh, she was in Makoto-kun's class[n]in high school. This is Setsuna Kiyou—
-- [ ] s2_518_47c - Calling him "my father-in-law" makes the marriage sound established when Kotonoha is still anticipating their wedding. - Ha ha... No wonder my future father-in-law panicked.
-- [ ] s2_557_37c - The affirmative answer to a negative English question suggests Kotonoha still takes lessons. - No. I quit them all when I graduated[n]from middle school.
-- [ ] s2_606_37c - The same negative-question mismatch recurs in the KI branch. - No. I quit them all when I graduated[n]from middle school.
-- [ ] s2_540_6cb - Sekai agrees to watch Makoto block Kotonoha's number. "I know" answers a different question. - Okay.
-- [ ] s2_707_84f - The hesitant honorific loses its required hyphen. - Saionji...-san?
-- [ ] s2_776_37c - Answering the negative question with "Yes" briefly suggests Kotonoha still takes lessons. - No. I quit them all when I graduated[n]from middle school.
-- [ ] s2_788_78b - The hesitant honorific loses its required hyphen. - Saionji...-san?
-- [ ] s2_831_7f6 - Missing honorific hyphen, inconsistent with Kotonoha's earlier hesitant address. - Saionji...-san?
-- [ ] s2_832_7f6 - Missing honorific hyphen in the parallel scene. - Saionji...-san?
+- [x] s1_13_13a2 - "Here's to us" sounds like a toast. Sekai is cheerfully sealing their agreement to work together.
+- [x] s1_38_142 - あんなに憧れていた expresses how much Makoto admired Katsura, not how long he's liked her.
+- [x] s1_48_1a02.1 - The choice sounds more dismissive than the identical spoken line at s1_50_10.
+- [x] s1_65_356 - The paused honorific is missing its required hyphen.
+- [x] s1_97_41f - Kotonoha is asking for permission, not whether using his first name would be wrong.
+- [x] s1_105_120 - "Go to bed for tonight" is unnatural in conversational US English.
+- [x] s1_142_246 - Kotonoha trails off after identifying the movies. Adding "tickets" makes Makoto's completion sound like a correction.
+- [x] s1_143_769 - Expand "CG" to follow the glossary's no-abbreviations rule.
+- [x] s1_175_fa7 - "Tell Makoto you're a bad match and to give up" awkwardly mixes a statement and a command.
+- [x] s1_176_26 - The pause is deliberate, but the honorific still needs its hyphen.
+- [x] s1_186_10 - Restore the repeated wording of 戸惑ってる so Makoto's reversal in the next line lands.
+- [x] s1_188_38f - The two names sound awkward tacked onto the end as direct addresses.
+- [x] s1_192_96 - The original specifies that she worked yesterday and the day before, which explains her recent unavailability.
+- [x] s1_198_e6 - "It's been so cold yesterday and today" uses the present perfect awkwardly with a finished past time.
+- [x] s1_256_6ff - "I did think I didn't like it" is awkward and makes Kotonoha sound uncertain about her discomfort.
+- [x] s1_269_629 - "My boy" sounds like a different term of address. Sekai is interrupted while denying that he's her boyfriend.
+- [x] s1_271_de7 - Makoto hasn't previously promised not to kiss her in this exchange. "I told you" adds a nonexistent earlier assurance.
+- [x] s1_281_114 - "Even if it wasn't Katsura-san" is an awkward way to express that anyone else would have reacted the same way.
+- [x] s1_281_4fd - "Every time you mess up once or twice" muddles Sekai's point that one or two failures shouldn't discourage him.
+- [x] s1_293_68 - "Here are your tickets back" is an awkward way to return the tickets.
+- [x] s1_310_19d - "Figured out about" is awkward here.
+- [x] s1_325_575 - "Don't you?" awkwardly asks whether Kotonoha would also bet on it.
+- [x] s1_348_27a - Sekai is surprised by how jealous she gets, not just that she's prone to jealousy.
+- [x] s1_374_e0 - "Tell her with you, too" makes Sekai's intention to tell Kotonoha together awkwardly unclear.
+- [x] s1_376_273 - The repeated "only" makes the distinction between Makoto's and his mother's visiting arrangements hard to follow.
+- [x] s1_517_22 - Makoto cuts Setsuna off mid-question.
+- [x] s1_518_126 - "Pushy about liking her" is awkward. Makoto means he was forceful in confessing his feelings.
+- [x] s1_535_3ae - Setsuna interrupts Makoto before he finishes saying the boys will listen to reason.
+- [x] s1_544_1a2 - "Around first term" is unnatural in US English.
+- [x] s1_395_9bf - The nested "as far as ... go" construction makes Kotonoha's hesitation difficult to follow.
+- [x] s1_416_a4 - "Pick them up in storage" is awkward for collecting tables from the storeroom.
+- [x] s1_436_1f8 - The timed break moves the lunch timing into the second segment and reveals the meeting early.
+- [x] s1_547_4da - "Our paths still cross, you and me" is awkward English. Keep Otome's emphasis on the two of them.
+- [x] s1_554_133c - "You were class rep" suggests Setsuna no longer holds the position, although she's still class rep during this conversation.
+- [x] s1_568_150d - "Come around with us" is awkward for touring the festival together.
+- [x] s1_597_10ab - Drops the condition that Setsuna will ask Nanami if Sekai plans to stop by the rest area.
+- [x] s1_617_75c - 買い出し means going out for supplies. "Had to shop" loses the purpose of Sekai's errand.
+- [x] s1_629_678 - The adjacent uses of "like" make Kotonoha's explanation awkward.
+- [x] s1_638_316 - The English drops Taisuke's hesitation just before he admits his feelings.
+- [x] s1_672_1d2 - "Running low on allowance" is unnatural in US English.
+- [x] s1_672_e9d - "A little congratulations" is awkward English.
+- [x] s1_690_15d - "I told you" implies Makoto has already denied feeling down. This is his first denial.
+- [x] s1_702_cb - The negative construction sounds awkward in Makoto's internal monologue.
+- [x] s1_747_536 - The Japanese doesn't specify the teacher's gender.
+- [x] s1_785_235 - "Slip up" downplays the mistake Kotonoha blames herself for, and ずっと conveys how long she's wanted to apologize.
+- [x] s1_788_414 - The honorific needs its hyphen even after the hesitation.
+- [x] s1_808_1db - The translation loses ずっと, Makoto's promise that they can stay together the whole time.
+- [x] s1_838_10 - "Mine's" has no clear antecedent in the preceding exchange.
+- [x] s1_844_840 - "One of my classmates' parents run" reads as a subject-verb disagreement and obscures who runs the shop.
+- [x] s1_858_8cb - 長くなりそう describes how long the task is expected to take.
+- [x] s1_859_155 - "The guys in Class 4" can imply the boys specifically, while やつら refers to the classmates generally.
+- [x] s1_860_14e4 - The consecutive uses of "like" make Kotonoha's explanation awkward.
+- [x] s1_865_10 - The tag "huh?" awkwardly asks Sekai to agree with a compliment Makoto is thinking aloud.
+- [x] s1_866_10 - The tag "huh?" awkwardly asks Sekai to agree with Makoto's appraisal of her appearance.
+- [x] 23c340 - The Japanese question continues into 23c1f0. The English produces two consecutive questions, "Switch to progressive scan mode? Continue?"
+- [x] s1_65_356 - Preserve the hyphenated honorific through Sekai's hesitation. - K-Katsura...-san?
+- [x] s1_176_26 - Preserve the hyphenated honorific through Kotonoha's hesitation, especially given the importance of her new form of address. - Makoto...-kun.
+- [x] s1_269_629 - Yamamoto interrupts Sekai's familiar denial mid-sentence. The ellipsis makes it sound as though she trails off voluntarily. - I told you, he's not my boyfriend—
+- [x] s1_377_2dd - Kotonoha is confirming that her mother supports their relationship. "All right" sounds like acceptance of a suggestion. - Yes, she is.
+- [x] s1_526_34b - "Okay" misses Makoto's confirmation that Sekai rejected him. - Yeah.
+- [x] s1_535_3ae - Makoto finishes his reassurance in English before Setsuna cuts him off. - I know those guys.[next]If I just talk to 'em, I'm sure they'll—
+- [x] s1_403_92 - Kokoro drops the word "dangerous" that Kotonoha immediately repeats in disbelief. - See, Dad? He wasn't dangerous like you thought he might be!
+- [x] s1_601_f0 - "All day" anticipates the staffing problem before the festival and undermines Sekai's hope of spending time with Makoto. - He's resting up for tomorrow...[n]He's got kitchen duty, you know.
+- [x] s1_620_271 - The singular replacement conflicts with Torii and Hasegawa both being absent and Taisuke still being available. - B-But he said they're short on help today,[n]so he's stuck in the kitchen all day...
+- [x] s1_711_72 - Sekai confirms Makoto's question about the other day. "I know" doesn't answer it. - Yeah.
+- [x] s1_737_172 - The surrounding scenes establish that Kotonoha needs several replacement chairs. - ...I need to go get those chairs.
+- [x] s1_752_141 - The flashback should repeat Otome's original question in s1_738_9e verbatim. - Do you have plans with anyone after this?
+- [x] s1_795_10 - The alternate flashback should likewise repeat Otome's original question. - Do you have plans with anyone after this?
+- [x] s1_788_414 - The interrupted honorific is missing its required hyphen. - Sawanaga...-san.
+- [x] s1_856_26 - Makoto recalls Taisuke's teasing as an instruction to make out, which is stronger than the original remark. - Taisuke told me to go get all lovey-dovey with Sekai, but...
+- [x] s2_3_a6a - Makoto is cut off mid-word. Use the glossary's interruption mark.
+- [x] s2_4_963 - Makoto is cut off mid-word. Use the glossary's interruption mark.
+- [x] s2_9_d0 - The deliberate pause before Kotonoha gives permission is missing.
+- [x] s2_44_a05 - "Cheapskate" suggests unwillingness to spend money. Nanami is teasing Hikari for refusing to share the photo.
+- [x] s2_72_107 - "I wanna ... feel each other's warmth" needs a plural subject for the reciprocal phrase.
+- [x] s2_76_5f - "Already" makes Makoto sound impatient instead of pleading politely.
+- [x] s2_76_5f_log - "Already" makes Makoto sound impatient instead of pleading politely.
+- [x] s2_78_4a1 - The unmarked direct thought makes the opening awkward to parse.
+- [x] s2_81_2cd - Restore the honorific hyphen while keeping the hesitation.
+- [x] s2_86_2eb - "It's a nuisance having Makoto-kun like you" is awkward and unnecessarily switches from the pronoun back to his name.
+- [x] s2_86_bb6 - Restore the honorific hyphen while keeping the hesitation.
+- [x] s2_91_11f4 - 焦る here conveys being flustered by Makoto's admission rather than worried about him.
+- [x] s2_129_2b1_log - "Already, after all" is awkward in spoken English.
+- [x] s2_139_676 - "I don't mind about the festival" is unnatural in conversational US English.
+- [x] s2_144_101 - "Him" identifies the visitor's gender before her mother has said who it is.
+- [x] s2_164_a6 - "For the pool" sounds awkwardly tacked onto the end of the sentence.
+- [x] s2_175_2d4 - "Busy" narrows Makoto's question to scheduling when he's asking more generally whether Kuroda would be okay with the plan.
+- [x] s2_189_15c - "I'm even shorter" sounds like a reference to height rather than a bigger shortfall.
+- [x] s2_205_304 - 片思い means Sawanaga's feelings are unrequited. Saying he's the only one with a crush is misleading given Hikari's own feelings.
+- [x] s2_228_c0 - Repeating Makoto as a direct address sounds unnatural. The second 誠 is simply the subject of the phrase about the couple.
+- [x] s2_247_1501 - つき合えてない refers to spending time together as a couple. "Hardly seen you" loses that distinction.
+- [x] s2_247_23bf - Drops Setsuna's use of Senpai when addressing Nanami's boyfriend.
+- [x] s2_259_384 - Omits Kotonoha's reference to the school's charms, which introduces her explanation of another festival ritual.
+- [x] s2_262_c9c - 開き直った describes Nanami openly embracing her position after being called out. Pride is an added judgment.
+- [x] s2_262_11d9 - "Sim" conflicts with the glossary's rule against abbreviations.
+- [x] s2_286_4e - 今日 specifies that Setsuna is staying over tonight.
+- [x] s2_315_460 - Keep the honorific hyphenated even across the sobbing pause.
+- [x] s2_329_44e - "Is that too much to ask?" sounds reproachful where Kotonoha is hesitantly asking permission.
+- [x] s2_293_137c - お気遣いすみません acknowledges Sekai's consideration. Nothing suggests she's gone to considerable trouble.
+- [x] s2_300_11d1 - "Girlfriend introduction" sounds unnatural and loses Hikari's teasing surprise at Nanami declaring herself his girlfriend immediately.
+- [x] s2_300_179a - そういうものなのかな asks whether that's how siblings generally act. "Is that really what it is?" makes Hikari sound like she's questioning Nanami's diagnosis instead.
+- [x] s2_375_e2 - "Boy..." reads as an exclamation rather than Otome stumbling over the word boyfriend.
+- [x] s2_375_110d - "Tackle him and pin him down" sounds like wrestling and obscures the sexual teasing that Otome objects to in her reply.
+- [x] s2_343_e7f - "Stingy" is unnatural as a standalone taunt about withholding gossip.
+- [x] s2_360_17a6 - "Me neither" doesn't follow naturally from "This is the first I've heard of it."
+- [x] s2_363_68d - "Got in on sports" is awkward English for admission based on athletic ability.
+- [x] s2_364_36 - "All over the class" is an unnatural way to describe a rumor circulating among classmates.
+- [x] s2_389_e13 - The respectful form of address おばさま loses its honorific.
+- [x] s2_445_3bd - The paused honorific is missing its required hyphen.
+- [x] s2_445_c49 - The paused honorific is missing its required hyphen.
+- [x] s2_432_75d - その前 means before that, without specifying the previous day.
+- [x] s2_432_13a1 - The repeated "you know?" sounds awkwardly casual for Kotonoha's increasingly desperate questions.
+- [x] s2_54_7ef - Sekai answers Nanami's invitation to leave with "I know" instead of agreeing to go. - Yeah.
+- [x] s2_75_1333 - Sekai's renewed offer trails off instead of being cut short by Makoto's refusal. - It's okay. Next time you're feeling down, we can—
+- [x] s2_108_b54 - "One was up for a transfer" loses the uncertainty over which mother would be sent to Paris. - Mom and Setsuna's mom joined the firm together.[n]They're rivals... Everyone figured one of them would be sent to the Paris office.
+- [x] s2_145_28d - The plural suggests Taisuke approached several girls, whereas his account and the parallel conversation describe one chance encounter. - That Taisuke... Apparently, he[n]asked some other girl at lunch.[next]And I guess she said yes.
+- [x] s2_232_1ea - Sekai switches from “rapid train” to “express” while discussing the same passing train. - Maybe the rapid goes by first... Looks[n]like we've got a wait. Brr... It's kinda cold.
+- [x] s2_233_74 - “They” conflicts with Taisuke waiting for Makoto alone. - What's he doing...?
+- [x] s2_247_e7b - "I know" makes Sekai sound smug in response to Makoto's heartfelt thanks. - Yeah.
+- [x] s2_252_2e1 - Kotonoha reluctantly acknowledges Taisuke's goodbye rather than asking a question. - Yes...
+- [x] s2_286_dbf - The Japanese itself switches to tomorrow despite the surrounding dialogue establishing departure today. Avoid specifying the day here. - Of course I can. That's what this business[n]trip to Paris is for, to get things ready.[next]I have to find us a place to live[n]while I'm there, too. I'll be busy!
+- [x] s2_344_98d - Natsumi's imitation should repeat Otome's actual parting words at lunch. - That girl got in the way, so you[n]went, "Well, I'm headed that way..."[next]And came right back to us, didn't you, Otome?
+- [x] s2_354_1802.1 - The choice gives a more explicit denial than Makoto's spoken answer and weakens Sekai's sarcastic comeback. - Nothing special
+- [x] s2_497_2d0 - 安心 expresses relief after worrying about her sister's safety.
+- [x] s2_504_8f2 - "What's that all of a sudden?" is unnatural for a surprised reaction to a declaration of love.
+- [x] s2_457_2c1 - "Between us classmates" sounds unnatural in spoken English.
+- [x] s2_458_6f8 - The honorific needs its hyphen even with the hesitation.
+- [x] s2_467_663 - The repeated "that" makes Kotonoha's explanation awkward.
+- [x] s2_479_32d - Nanami loses her nervous stammer while making up an excuse.
+- [x] s2_479_78b - Keep the honorific hyphenated across the hesitation.
+- [x] s2_487_93 - 帰る doesn't specify walking, and the two commute by train.
+- [x] s2_493_3cc - "For bread..." is an awkward fragment that obscures Makoto's concern about the remaining selection.
+- [x] s2_495_7ee - Match Kotonoha's puzzled repetition to Makoto's indirect hint.
+- [x] s2_507_b7c - "Let him give us some love together" is conspicuously awkward English.
+- [x] s2_508_b66 - Keep the honorific hyphenated across the hesitation.
+- [x] s2_511_334 - "Hasn't said one word blaming me" is awkward English.
+- [x] s2_521_ec - The English loses the explicit connection between nice weather on Monday and wanting to go out, which Makoto echoes later.
+- [x] s2_538_114c - ブランク長い refers to Kotonoha having been out of the running for a long time. "It's been so long for me" is unclear.
+- [x] s2_590_164 - The mother shares Kokoro's enthusiasm about having Makoto over. The English attributes that wish solely to Kokoro.
+- [x] s2_641_577 - The translation drops らしい, which marks Setsuna's account as secondhand.
+- [x] s2_660_3db - "Without letting them see" sounds incomplete in English.
+- [x] s2_709_48 - “Sure” sounds like agreement to a request when Sekai has only called his name.
+- [x] s2_730_347 - "Yes to Christmas" sounds unnatural in English. Kotonoha is excited that Makoto agreed to spend Christmas with her.
+- [x] s2_805_172 - "My mom's a single mom" sounds awkwardly repetitive.
+- [x] s2_838_18d - "All smiles" loses the lovestruck behavior Otome is accusing Makoto of.
+- [x] s2_836_90 - Kotonoha's formal introduction loses Kiyoura's surname, erasing the contrast with Sekai's introduction by given name alone. - Oh, she was in Makoto-kun's class[n]in high school. This is Setsuna Kiyou—
+- [x] s2_518_47c - Calling him "my father-in-law" makes the marriage sound established when Kotonoha is still anticipating their wedding. - Ha ha... No wonder my future father-in-law panicked.
+- [x] s2_557_37c - The affirmative answer to a negative English question suggests Kotonoha still takes lessons. - No. I quit them all when I graduated[n]from middle school.
+- [x] s2_606_37c - The same negative-question mismatch recurs in the KI branch. - No. I quit them all when I graduated[n]from middle school.
+- [x] s2_540_6cb - Sekai agrees to watch Makoto block Kotonoha's number. "I know" answers a different question. - Okay.
+- [x] s2_707_84f - The hesitant honorific loses its required hyphen. - Saionji...-san?
+- [x] s2_776_37c - Answering the negative question with "Yes" briefly suggests Kotonoha still takes lessons. - No. I quit them all when I graduated[n]from middle school.
+- [x] s2_788_78b - The hesitant honorific loses its required hyphen. - Saionji...-san?
+- [x] s2_831_7f6 - Missing honorific hyphen, inconsistent with Kotonoha's earlier hesitant address. - Saionji...-san?
+- [x] s2_832_7f6 - Missing honorific hyphen in the parallel scene. - Saionji...-san?
 
 ## Opening profiles
 
-- [ ] op13 - In `gfx/opening.tsv`, consider “but she's the one chasing him” for Nanami. “She's crazy about him” conveys her feelings but loses the one-sided pursuit in 一方的に惚れている.
+- [x] op13 - In `gfx/opening.tsv`, consider “but she's the one chasing him” for Nanami. “She's crazy about him” conveys her feelings but loses the one-sided pursuit in 一方的に惚れている.
+- [x] s1_517_22 - The added "and" suggests a second question when Setsuna is simply repeating the first one before Makoto cuts her off. - Are you going out with Katsura-san—
