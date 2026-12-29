@@ -23,22 +23,55 @@ END = 3347343  # the image's last sector, a UDF anchor
 
 
 def plan(fs, sizes):
-    """{path: (LBA, size)} for files of new sizes: in place, or in the tail of their volume."""
+    """{path: (LBA, size)} for files of new sizes: in place, slid forward into a downstream shrunk file's slack
+    (keeping every file near its original LBA for compact xdelta patches), or in the tail of its volume."""
     order = sorted(fs.items(), key=lambda kv: kv[1])
     tail, out = {}, {}
     for base, end in ((0, disc.LAYER1), (disc.LAYER1, END)):
-        lba, size = max(e for e in fs.values() if base <= e[0] < end)
-        tail[end] = lba + (size + disc.pad(size)) // 2048
-    for i, (path, (lba, size)) in reversed(list(enumerate(order))):  # the last file first: it may grow into the tail
-        end = disc.LAYER1 if lba < disc.LAYER1 else END
-        room = (order[i + 1][1][0] if i + 1 < len(order) and order[i + 1][1][0] < end else end) - lba
-        new = sizes.get(path, size)
-        sectors = (new + disc.pad(new)) // 2048
-        if sectors > room:
-            lba, tail[end] = tail[end], tail[end] + sectors
-        elif lba + sectors > tail[end]:  # the volume's last file grew in place
-            tail[end] = lba + sectors
-        out[path] = lba, new
+        vol = [(p, lba, size) for p, (lba, size) in order if base <= lba < end]
+        last_p, last_lba, last_size = vol[-1]
+        last_new = max(last_size, sizes.get(last_p, last_size))
+        tail[end] = last_lba + (last_new + disc.pad(last_new)) // 2048
+        # Forward pass: if a root AFS grows slightly and a nearby downstream AFS shrank enough to absorb it,
+        # slide the intervening AFS files forward by those few sectors instead of moving the grown file to the tail.
+        placed, i = {}, 0
+        while i < len(vol):
+            p, lba, size = vol[i]
+            new = sizes.get(p, size)
+            sec = (new + disc.pad(new)) // 2048
+            nxt = vol[i + 1][1] if i + 1 < len(vol) else end
+            if lba + sec <= nxt:
+                placed[p] = (lba, new)
+                if lba + sec > tail[end]:
+                    tail[end] = lba + sec
+                i += 1
+                continue
+            # Try sliding vol[i..j] forward until the excess is absorbed by a shrunk downstream file
+            cur, slide, ok = lba, [], False
+            for j in range(i, len(vol)):
+                pj, lbaj, sizej = vol[j]
+                if "/" in pj or not pj.endswith(".AFS"):
+                    break
+                newj = sizes.get(pj, sizej)
+                secj = (newj + disc.pad(newj)) // 2048
+                start = max(lbaj, cur)
+                slide.append((pj, start, newj))
+                cur = start + secj
+                nxtj = vol[j + 1][1] if j + 1 < len(vol) else end
+                if cur <= nxtj:
+                    ok = True
+                    break
+            if ok:
+                for pj, start, newj in slide:
+                    placed[pj] = (start, newj)
+                if cur > tail[end]:
+                    tail[end] = cur
+                i += len(slide)
+            else:
+                placed[p] = (tail[end], new)
+                tail[end] += sec
+                i += 1
+        out.update(placed)
     for end, used in tail.items():
         if used > end:
             sys.exit(f"build: the volume that ends at sector {end} is {used - end} sectors too full")
@@ -64,18 +97,19 @@ def build(out, edits):
                 g.write(disc.read(f, lba, min(disc.CHUNK, (end - lba) * 2048)))
 
         at = 0
-        for path, (lba, _) in sorted(fs.items(), key=lambda kv: kv[1]):
-            if path in content and new[path][0] == lba:
+        for path, (lba, size) in sorted(new.items(), key=lambda kv: kv[1]):
+            if path not in content:
+                continue
+            assert lba >= at, f"{path}: planned LBA {lba} overlaps previous end {at}"
+            if lba > at:
                 copy(at, lba)
-                g.writelines(content[path][1])
-                g.write(bytes(disc.pad(g.tell())))
-                at = g.tell() // 2048
+            g.writelines(content[path][1])
+            g.write(bytes(disc.pad(g.tell())))
+            at = g.tell() // 2048
         copy(at, END + 1)
         for path in content:
-            if new[path][0] != fs[path][0]:
-                g.seek(new[path][0] * 2048)
-                g.writelines(content[path][1])
-                g.write(bytes(disc.pad(g.tell())))
+            if new[path] == fs[path]:
+                continue
             if "/" not in path:
                 disc.set_extent(g, path, fs[path], new[path])
             else:

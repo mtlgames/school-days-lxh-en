@@ -98,13 +98,13 @@ def patch(t, translated):
     return bytes(result)
 
 
-def repack(raw, images):
+def repack(raw, images, lazy=False):
     data = bytearray(disc.unlzss(raw))
     parts = tim2.parts(data)
     for index, im in images.items():
         off, size = parts[index]
         data[off:off+size] = patch(data[off:off+size], im)
-    return lzss.pack(data)
+    return lzss.pack_lazy(bytes(data)) if lazy else lzss.pack(data)
 
 
 def system_edits(images):
@@ -119,7 +119,7 @@ def system_edits(images):
     with disc.ISO.open("rb") as f:
         fs = disc.files(f)
         lba = fs["SYS.AFS"][0]
-        edits = {i: repack(disc.read(f, lba, n, off), sysfiles[name])
+        edits = {i: repack(disc.read(f, lba, n, off), sysfiles[name], lazy=True)
                  for i, (name, off, n) in enumerate(disc.afs(f, lba)) if name in sysfiles}
         assert len(edits) == len(sysfiles)
         return {"SYS.AFS": edits, "SYS2.AFS": edits, "SV.BIN": repack(disc.read(f, *fs["SV.BIN"]), save)}

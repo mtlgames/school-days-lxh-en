@@ -102,3 +102,82 @@ def pack(data):
     if mask > 1:
         out += group
     return bytes(out)
+
+
+def pack_lazy(data):
+    """Same Okumura LZSS stream format as pack(), with 1-byte lazy matching for tighter non-identity assets."""
+    n = len(data)
+    if not n:
+        return struct.pack("<I", 0)
+    buf = bytes(N - F) + data
+    out = bytearray(struct.pack("<I", n))
+    group, mask = bytearray(1), 1
+    head = {b"\0\0\0": [0]}
+
+    def find_match(p):
+        q = p + N - F
+        rem = min(F, n - p)
+        if rem <= T:
+            return 0, 0
+        cands = head.get(buf[q:q + 3])
+        best_len, best_pos = 0, 0
+        if cands:
+            lo = q - (N - F)
+            for idx in reversed(cands):
+                if idx < lo:
+                    break
+                l = 3
+                while l < rem and buf[idx + l] == buf[q + l]:
+                    l += 1
+                if l > best_len:
+                    best_len, best_pos = l, idx & (N - 1)
+                    if l == rem:
+                        break
+        return best_len, best_pos
+
+    def add_pos(p):
+        if p + 3 <= n:
+            head.setdefault(buf[p + N - F:p + N - F + 3], []).append(p + N - F)
+
+    p = 0
+    while p < n:
+        ml, mp = find_match(p)
+        if T < ml < F and p + 1 < n:
+            add_pos(p)
+            ml2, mp2 = find_match(p + 1)
+            if ml2 > ml + 1:
+                group[0] |= mask
+                group.append(data[p])
+                mask <<= 1
+                if mask == 0x100:
+                    out += group
+                    group, mask = bytearray(1), 1
+                p += 1
+                ml, mp = ml2, mp2
+            else:
+                group += bytes((mp & 0xFF, (mp >> 4 & 0xF0) | (ml - T - 1)))
+                mask <<= 1
+                if mask == 0x100:
+                    out += group
+                    group, mask = bytearray(1), 1
+                for k in range(1, ml):
+                    add_pos(p + k)
+                p += ml
+                continue
+        if ml <= T:
+            group[0] |= mask
+            group.append(data[p])
+            add_pos(p)
+            p += 1
+        else:
+            group += bytes((mp & 0xFF, (mp >> 4 & 0xF0) | (ml - T - 1)))
+            for k in range(ml):
+                add_pos(p + k)
+            p += ml
+        mask <<= 1
+        if mask == 0x100:
+            out += group
+            group, mask = bytearray(1), 1
+    if mask > 1:
+        out += group
+    return bytes(out)

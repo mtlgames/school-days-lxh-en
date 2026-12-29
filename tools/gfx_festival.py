@@ -252,7 +252,7 @@ def travel(s):
     p(96,100,42,37,'Floor','867481',size=20)
 
 
-def festival(s,x,y,w,h,paper='006868',ivory='d5dedf',ink='00383c'):
+def festival(s,x,y,w,h,paper='006868',ivory='d5dedf',ink='00383c',top=4,bot=4):
     """The teal poster has a light title flanked by six columns of event names."""
     side=w//3
     s.put(x,y,w,h,paper=paper)
@@ -261,7 +261,7 @@ def festival(s,x,y,w,h,paper='006868',ivory='d5dedf',ink='00383c'):
                             'Pet Bottle Rockets • Cooking','Professor Mathers Lecture')):
         a=x+j*side//3 if j<3 else x+w-side+(j-3)*side//3
         s.put(a+1,y+2,side//3-1,h-4,txt,ink,vertical=True)
-    s.put(x+side,y+4,w-side*2,h-8,'Sakakino Festival',ivory,vertical=True,size=max(11,h//7))
+    s.put(x+side,y+top,w-side*2,h-top-bot,'Sakakino Festival',ivory,vertical=True,size=max(11,h//7))
 
 
 def lecture(s,x,y,w,h,paper='aaaaad',ink='231f24',blur=.4):
@@ -363,7 +363,7 @@ def corridor(s):
         s.frame(n)
         a=np.asarray(s.im).astype(int)
         s.keep=Image.fromarray(np.where((a[:,:,1]-a[:,:,0]>20)|(a[:,:,0]>190),0,255).astype('uint8'))
-        festival(s,19,109,46,144,'009495','ffffff','006164')
+        festival(s,19,109,46,144,'009495','ffffff','006164',top=16,bot=20)
     s.frame('kb_A00_001A_PAN')
     p(170,110,55,13,'Sakakino 1-3','a64442','f6d498',slope=.09)
     p(241,118,43,12,'Sakakino 1-3','ae5852','f6d498',slope=.10)
