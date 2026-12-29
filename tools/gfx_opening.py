@@ -61,6 +61,15 @@ def card(w, h, body, radius):
     return im
 
 
+def softkey(w, h, body):
+    """A cyan phone softkey button matching Sekai's flip-phone UI."""
+    im = Image.new("RGBA", (w, h))
+    draw = ImageDraw.Draw(im)
+    draw.rounded_rectangle((0, 0, w - 1, h - 1), 3, "#0d8cd2", "#6ee0ff", 1)
+    gfx.label(im, (2, 1, w - 4, h - 2), "-", "ffffff", min(11, h - 4), body)
+    return im
+
+
 def keyframes(text, base):
     """[(frame, x, y, alpha, degrees)] of a keys cell."""
     out = []
@@ -94,6 +103,8 @@ def rows():
             art = poster(w, h, accent, heading)
         elif style == "plate":
             art = plate(w, h, accent, heading, body)
+        elif style == "softkey":
+            art = softkey(w, h, body)
         else:
             art = card(w, h, body, {"bubble": min(w, h)//3, "box": 4}[style])
         if hole != "-":

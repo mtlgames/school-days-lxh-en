@@ -138,25 +138,27 @@ def boards(s):
         s.clean(x,y,w,h)
     cream='f5d09b'
     p(110,76,415,29,'Class Rep Election Results',cream,blur=.6,size=25)
-    for x,title,names in [(106,'Girls',['Kiyoura','Takeuchi','Okubo']), (355,'Boys',['Tanaka','Sawanaga'])]:
+    for x,title,names in [(104,'Girls',[('Kiyoura',17,0),('Takeuchi',15,1),('Okubo',12,2)]),
+                          (338,'Boys',[('Tanaka',38,0),('Sawanaga',2,2)])]:
         p(x,107,100,22,title,cream,size=20,blur=.6)
-        for i,n in enumerate(names):
-            y=131+i*23
-            p(x-1,y,113,22,n,cream,left=True,size=19,blur=.6)
+        for i,(n,votes,row) in enumerate(names):
+            y=131+row*23
+            p(x-1,y,100,22,n,cream,left=True,size=19,blur=.6)
             if not i:
                 p(x-29,y,23,22,'◎','ee8239',blur=.6)
-            img=Image.new('RGBA',(110,22))
-            d=ImageDraw.Draw(img)
-            votes=([17,15,12] if title=='Girls' else [38,2])[i]
-            for j in range(votes):
-                k=j%5
-                a=j//5*14
-                if k==4:
-                    d.line((a,14,a+11,4),'#efd1a1',1)
-                else:
-                    a+=k*3+1
-                    d.line((a,3,a,15),'#efd1a1',1)
-            s.commit(img,x+105,y+2)
+            rows=[votes] if votes<=20 else [20,votes-20]
+            for r_idx,cnt in enumerate(rows):
+                img=Image.new('RGBA',(108,22))
+                d=ImageDraw.Draw(img)
+                for j in range(cnt):
+                    k=j%5
+                    a=j//5*23+2
+                    if k==4:
+                        d.line((a-2,16,a+15,4),'#f5d09b',2)
+                    else:
+                        d.line((a+k*4,3,a+k*4,17),'#f5d09b',2)
+                img=img.convert('RGBa').filter(ImageFilter.GaussianBlur(.45)).convert('RGBA')
+                s.commit(img,x+102,y+r_idx*23+1)
     p(96,208,170,24,'Invalid: Mayo-chan (3)',cream,blur=.6,size=18)
     for n,y in [('kb_B00_001',84),('kb_B00_019.0',100)]:
         s.frame(n)
@@ -225,7 +227,26 @@ def travel(s):
     p(38,111,47,41,'Art','827889','fffdfd',size=18)
     p(38,134,47,19,'Room','827889','fffdfd',size=16)
     s.frame('sb_L_003')
-    p(228,44,248,35,'Cake Set     300 yen','514333','bba07e',size=24,blur=1.8)
+    p(220,0,260,16,'Cake          200 yen','514333','ad916f',size=18,blur=1.8)
+    p(224,42,256,36,'Cake Set     300 yen','514333','ad916f',size=24,blur=1.8)
+    p(224,78,254,20,'Choose any slice of cake.','514333','ad916f',size=14,blur=1.8)
+    p(224,98,254,20,'Choice of tea or coffee.','514333','ad916f',size=14,blur=1.8)
+    for n in ('sb_G03_012.0','sb_G03_014.0'):
+        s.frame(n)
+        # Clean cropped kanji along far-left menu border, and replace both kitchen wall notes.
+        p(0,0,15,260,paper='c9aa7e')
+        p(36,0,140,25,paper='f9f9f9')
+        p(38,1,134,11,'Add lemon after pouring tea.','444444',size=9,blur=.4)
+        p(38,12,134,11,'Serve milk on the side too.','444444',size=9,blur=.4)
+        # Inside the pink circle on the lower sticky note: keep the pink ring, replace only the dark text.
+        r,g,b=np.asarray(s.im).astype(int)[:,:,:3].transpose(2,0,1)
+        pink=(r-b>28)&(r>160)
+        s.keep=Image.fromarray(np.where(pink,255,0).astype('uint8'))
+        p(46,143,72,39,paper='f2f2f2')
+        p(52,148,60,8,'Chocolate cake','3a3a3a',size=8,blur=.3)
+        p(50,157,58,8,'with whipped','3a3a3a',size=8,blur=.3)
+        p(50,166,46,8,'cream.','3a3a3a',size=8,blur=.3)
+        s.keep=None
     s.frame('sb_H08_001')
     s.clean(98,99,39,40)
     p(96,100,42,37,'Floor','867481',size=20)

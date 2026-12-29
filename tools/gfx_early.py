@@ -292,7 +292,7 @@ def render():
         im.paste(Image.fromarray(cv2.inpaint(np.asarray(im.convert("RGB")),mask,3,cv2.INPAINT_NS)),(0,0))
         write(im,333,87,345,"School Festival Booth",24,1,"dae2e8",.6)
         for x,lines in [(215,["Uniforms","Waitress outfits","Cute colors","Bring your own shoes"]),
-                        (412,["Menu","Taco rice","Okonomiyaki","Rice balls","Piyo Tako","Hiyo Tori"])]:
+                        (412,["Menu","Taco rice","Okonomiyaki","Rice balls","Piyo Tako","Hyottoko"])]:
             for i,label in enumerate(lines):
                 write(im,x,116+i*24,171,label,17,-1,"d8dfe4",.55)
                 if x==412 and i:

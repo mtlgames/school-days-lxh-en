@@ -165,6 +165,41 @@ def sequence_header(es):
     return es[start:es.index(b"\0\0\1", start + 4)]
 
 
+def spread_zeros(gop, room):
+    """Distribute (room - len(gop)) zero stuffing bytes across all pictures in the GOP so no single picture
+    (especially the last one) grows large enough to overflow CRI Sofdec's read buffer (SFD ERROR FF000F1C)."""
+    pad = room - len(gop)
+    if pad <= 0:
+        return bytes(gop)
+    pics = [p for p, c in codes(gop) if c == 0]
+    if not pics:
+        return bytes(gop).ljust(room, b"\0")
+    prefix = gop[:pics[0]]
+    chunks = [gop[a:b] for a, b in zip(pics, pics[1:] + [len(gop)])]
+    sizes = [len(c) for c in chunks]
+    lo, hi = min(sizes), max(sizes) + pad
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if sum(max(0, mid - s) for s in sizes) >= pad:
+            hi = mid
+        else:
+            lo = mid + 1
+    extras = [max(0, lo - 1 - s) for s in sizes]
+    rem = pad - sum(extras)
+    for i in range(len(extras)):
+        if rem > 0 and sizes[i] + extras[i] < lo:
+            extras[i] += 1
+            rem -= 1
+    for i in range(rem):
+        extras[i % len(extras)] += 1
+    out = bytearray(prefix)
+    for c, e in zip(chunks, extras):
+        out.extend(c)
+        out.extend(b"\0" * e)
+    assert len(out) == room
+    return bytes(out)
+
+
 def encode(frames, w, h, rate, head, old, tail):
     """frames (yuv420p) as one group of pictures of exactly len(old) bytes, with the movie's frame size (head, its
     sequence header) and old's time code. It has its own sequence header with the default matrices (the movie's
@@ -185,10 +220,12 @@ def encode(frames, w, h, rate, head, old, tail):
     assert sum(c == 0 for _, c in codes(new)) == len(frames)
     seq, gop = new.index(b"\0\0\1\xb3") + 4, new.index(b"\0\0\1\xb8") + 4
     new[seq:seq + 4] = head[4:8]  # width, height, aspect, rate
+    new[seq + 4:seq + 7] = head[8:11]  # bitrate, marker, vbv_buffer_size
+    new[seq + 7] = head[11] & ~3  # keep vbv/constrained, clear custom quantiser matrix flags
     was = old.index(b"\0\0\1\xb8") + 4  # keep the time code: 25 bits
     new[gop:gop + 3] = old[was:was + 3]
     new[gop + 3] = new[gop + 3] & 0x7F | old[was + 3] & 0x80
-    return bytes(new).ljust(room, b"\0") + tail, q
+    return spread_zeros(new, room) + tail, q
 
 
 def to_yuv(rgb):

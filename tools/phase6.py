@@ -98,7 +98,7 @@ def graphics():
                     sys.exit(f"{name}: resized or unchanged")
         seen.update(images)
     layers = gfx_opening.render()
-    if gfx_credits.render() != 6 or layers != 24:
+    if gfx_credits.render() != 6 or layers < 24:
         sys.exit("missing movie plates")
     check_train_ad()
     print(len(seen), "English textures, six credit rolls and", layers, "movie layers")

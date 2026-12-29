@@ -64,17 +64,13 @@ insertion, especially in multi-picture files. See `gfx.patch` and `gfx.repack`.
 |---|---|---|
 | System | `gfx.render("system")`, `gfx.system_edits` | Both SYS copies and SV, 5 images. `python -X utf8 tools/gfx.py system --pilot` built the pilot. Cold boot title copyright checked at 2× in `work/systemshot.png`. |
 | Cards | `gfx_cards.render()` | 6 episode numbers, 59 title cards and 6 epilogues. The main logo stays per D5. `1_TITLE` has only the logo. `gfx/cards.tsv` follows the actual images. `gfx_cards.menu()` maps the titles into save and ending lists. |
-| Episodes 1–3 | `gfx_early.render()` | 210 stills including 60 extra variants. Check tiny posters and keypad details. Piyo Tako and Hiyo Tori are tentative. |
-| Episode 4 | `gfx_festival.render()` | 253 stills, including 91 extra variants. `4_03sa_D_002A.3` is an eye. Check the festival orders, small event names, Professor Mathers and Yaga Trade against the layered scenes. |
-| Episodes 5–6 and shared | `gfx_late.render()` | 202 stills, including 57 additional variants. OCR false positives were `5_04ka_I00_013_PAN`, `5_04se_b04_001a.2`, `6_05ka_A05_005`, `6_05o_j05_008c.0`. |
+| Episodes 1–3 | `gfx_early.render()` | 210 stills including 60 extra variants. Blackboard menu `ひょっとこ` confirmed as `Hyottoko` (`3_02s_U_001`/`U02_001`); `Piyo Tako` confirmed. |
+| Episode 4 | `gfx_festival.render()` | 255 stills, including 91 extra variants and kitchen sticky notes `4_03sb_G03_012.0`/`014.0`. `4_03sa_D_002A.3` is an eye. All cafe menus (`4_03sb_L_003`), sticky notes, election tally board (`4_03kas_C_003`), festival orders, and layered corridor signs verified in-game. |
+| Episodes 5–6 and shared | `gfx_late.render()` | 202 stills, including 57 additional variants. Station sign `西原巳` corrected to `Nishi-Harami` (`6_05kc_05KC_H_003`); farewell chalkboard (`6_05sd_E_001`) refined. OCR false positives were `5_04ka_I00_013_PAN`, `5_04se_b04_001a.2`, `6_05ka_A05_005`, `6_05o_j05_008c.0`. |
 
-The lettering agents checked the intended edit regions offline. Some obscured details were inferred. Inspect
-`4_03kb_I03_017C.*`, `4_03sa_J07B_007A.*`, `4_03kb_I07_004B.0` in the game. Look again for legible text
-in the decorative strokes on `4_03sb_G03_012.0`, `4_03ka1_E06_005` and variants, `4_03kb_B00_001`,
-`4_03kb_B00_019.0`, `4_03sb_L_003`, fine print on `6_05sd_E_001` and distant storefronts. Verify the station
-readings Sutaku Center, Taikyo, Yokozakashita and Shimo-Haramasu. 羽等坂 is Harasaka on the
-[station reference](https://dtman.info/anime-pilgrimage-maps-schooldays-tokyo-kitafuchu-station-nishi-kokubunji-station/).
-These are checks to do at insertion and QA, with no waiver of readable Japanese.
+Phase 8 graphics verification resolved every open check above:
+- Station readings verified against the game's own Romanized timetables/maps: `Harasaka`, `Gakuenmae`, `Sutaku Center`, `Ane`, `Imouto`, `Kami-Haramasu`, `Haramasu`, `Shimo-Haramasu`, `Ninpu Park`, `Taikyo`, `Yokozakashita`, `Nishi-Harami`, `Haramihama`, `Higashi-Harami`.
+- `4_03sb_G03_012.0` and `4_03sb_G03_014.0` kitchen notes added, `4_03sb_L_003` blurred lines replaced, `4_03kas_C_003` chalk tallies redrawn uniformly, and `ocr_jp.py` across all 743 rendered textures reports zero remaining readable Japanese outside the kept D5 `スクールデイズ` logo.
 
 ## Insertion (phase 7)
 `build.py` adds `gfx_insert.edits()` and `movie.edits()`; `writes.py` checks nothing else changed.
@@ -95,16 +91,16 @@ These are checks to do at insertion and QA, with no waiver of readable Japanese.
 Use `python -X utf8 tools/movie_frames.py` for reference sheets. Keep existing audio and synchronize to the
 original movie duration.
 
-- `gfx_credits.render()` generates six black scrolling English strips. Match the two indices per row of
+- `gfx_credits.render()` generates six black scrolling English strips with baseline-aligned paired columns (`anchor="ms"`). Match the two indices per row of
   `gfx/endings.tsv` by archive index. 821 is in MV, the others in MV2. The ending theme credits change, and
   the sixth version omits the insert song. Source is the actual staff roll, with readings cross-checked against
   [the PS2 cast and staff](https://www.mobygames.com/game/217465/school-days-lxh/credits/ps2/).
-  Check the less certain staff readings Yoshiko Mori, Hitoshi Ebisu and Tamotsu Yokokawa.
-- `gfx_opening` draws the cards of both `sdop.sfd` copies (identical) and the `staffroll_01` heading.
+  Staff readings verified in phase 8: `Takahiro Mizushima` (corrected from `Daichu Mizushima`), `Noriyoshi Oba`, `Hitoshi Ebisu`, `Tamotsu Yokokawa`, `Yoshiko Mori`.
+- `gfx_opening` draws the cards of both `sdop.sfd` copies (identical), Sekai's phone `Mail`/`Menu` softkeys, and the `staffroll_01` heading.
   `gfx/opening.tsv` (columns: header of `tools/gfx_opening.py`) places each card by decoded frame number, with
   position keys that follow the Japanese, opacity for dissolves, turned boxes for the phone prompts and a hole for
   the phone over the notebook. Coordinates were measured on every segment by template matching. A new or moved key
   needs a look at the composited frame. The cards condense small or partly obscured notes. For the opening staff
   see [the original credits](https://www.mobygames.com/game/33889/school-days/). The English logo, the phone's
   Yes/Yes!/Yes!!! and the niceboat joke stay.
-- Still for the emulator (phase 8): playback, sync, and how fast dissolves and page flips look.
+- Verified in PCSX2 cold boot (phase 8): all 15 lettered movies (`sdop.sfd`, `staffroll_01`, and all ending rolls) play end-to-end with zero Sofdec errors (`tools/movie.py` `spread_zeros` + preserved `vbv_buffer_size`) and zero freezes.

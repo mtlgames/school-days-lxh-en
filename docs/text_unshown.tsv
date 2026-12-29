@@ -1,0 +1,18 @@
+# Strings waived from textcover.py: id<TAB>reason. Only verified unreachable leftovers or non-drawn strings.
+23bfb0	PS2 BIOS memory card browser title (icon); never drawn in-game, kept Japanese per tools/width_gate.py
+24e538	Subtitle speaker-color comparison string in ELF (Makoto); compared with strcmp, never drawn directly
+24e540	Subtitle speaker-color comparison string in ELF (Sekai); compared with strcmp, never drawn directly
+24e548	Subtitle speaker-color comparison string in ELF (Kotonoha); compared with strcmp, never drawn directly
+23c698	Leftover sub-state 0x136 dialog (quick load); state is never stored by any code path (docs/re/debug.md)
+23c6b8	Leftover sub-state 0x140 dialog (load); state is never stored by any code path (docs/re/debug.md)
+23c6d0	Leftover sub-state 300 dialog (episode jump); state is never stored by any code path (docs/re/debug.md)
+23f938	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f950	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f960	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f970	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f988	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f9a0	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f9b8	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f9c8	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23f9e8	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
+23fa00	Leftover Mode 6 (shortcut.spc) episode menu entry; Mode 6 is unreachable (docs/re/debug.md)
