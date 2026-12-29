@@ -3,6 +3,9 @@ from PIL import Image
 import gfx
 
 
+NUMBER = (385, 20, 625, 78)  # the episode number on the cards whose alpha is the lettering
+
+
 def titles():
     lines = (gfx.GFX / "cards.tsv").read_text(encoding="utf-8").splitlines()
     return [line.split("\t") for line in lines[1:]]
@@ -33,7 +36,9 @@ def render():
     for n in range(1, 7):
         stem = f"{n}_Sub_title_0{n}" if n < 5 else f"{n}_SUB_TITLE_0{n}"
         im = Image.open(gfx.ORIG / "bg" / (stem + ".png")).convert("RGBA")
-        gfx.label(im, (385, 20, 240, 58), "000000", "ffffff", 34, "Final Episode" if n == 6 else f"Episode {n}")
+        # The card's alpha is the lettering: clear the Japanese with its black outline, then draw white with one.
+        im.paste((0, 0, 0, 0), NUMBER)
+        gfx.label(im, (385, 20, 240, 58), "-", "ffffff", 34, "Final Episode" if n == 6 else f"Episode {n}", stroke=2)
         images["bg/" + stem] = im
     target = gfx.GFX / "out/cards"
     (target / "bg").mkdir(parents=True, exist_ok=True)

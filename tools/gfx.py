@@ -23,7 +23,7 @@ GFX = ROOT / "gfx"
 ORIG = ROOT / "work/gfx"
 
 
-def label(im, rect, paper, ink, size, text):
+def label(im, rect, paper, ink, size, text, stroke=None):
     x, y, w, h = rect
     if not (0 <= x < x+w <= im.width and 0 <= y < y+h <= im.height):
         raise ValueError((text, rect, im.size))
@@ -38,7 +38,8 @@ def label(im, rect, paper, ink, size, text):
     if text == "-":
         return
     face = ImageFont.truetype(font.TTF, size)
-    stroke = 1 if paper == "inpaint" else 0
+    if stroke is None:
+        stroke = 1 if paper == "inpaint" else 0
     l, t, r, b = face.getbbox(text, stroke_width=stroke)
     glyph = Image.new("RGBA", (r-l, b-t))
     pen = ImageDraw.Draw(glyph)

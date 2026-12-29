@@ -31,13 +31,14 @@ def render():
 
 
 def merge(name, original, redrawn):
-    """The redrawn RGB over the original alpha. Episode number cards use alpha as the lettering's mask."""
-    before = np.array(original.convert("RGBA"))
+    """The redrawn RGB over the original alpha. Episode number cards use alpha as the lettering's mask, so
+    inside the number's box gfx_cards draws the alpha too."""
     after = np.array(redrawn.convert("RGBA"))
-    same = (before[:, :, :3] == after[:, :, :3]).all(axis=2)
-    after[:, :, 3] = before[:, :, 3]
+    alpha = np.array(original.convert("RGBA"))[:, :, 3]
     if "sub_title" in name.lower():
-        after[:, :, 3] = np.where(same, before[:, :, 3], after[:, :, :3].max(axis=2))
+        x0, y0, x1, y1 = gfx_cards.NUMBER
+        alpha[y0:y1, x0:x1] = after[y0:y1, x0:x1, 3]
+    after[:, :, 3] = alpha
     return Image.fromarray(after)
 
 

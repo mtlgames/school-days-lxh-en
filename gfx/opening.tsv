@@ -1,23 +1,24 @@
-start	stop	x	y	w	h	accent	heading	copy
-26.10	26.90	258	231	105	55	fff288	Cheers to Sis!!	@poster
-33.00	34.00	135	40	380	210	305b7c	Save image?	Yes
-34.00	35.00	90	0	460	340	305b7c	Save image?	Yes|Set as wallpaper?|Yes!
-35.00	36.70	28	0	584	404	305b7c	Set as wallpaper?	Yes!|Have you heard about the love charm|everyone's talking about?|Do you believe in it?
-49.10	53.00	0	162	373	200	194e73	Kotonoha Katsura	Voiced by Tae Okajima
-53.00	54.55	146	0	494	448	164769	Pass it on	You're hiding something!|You're going out with Katsura-san, right?!|So you ARE dating! Woo-hoo!!|Itou, you like Katsura-san, don't you?|If you're not hiding it, you're together!
-54.55	56.00	146	0	494	448	164769	Pass it on	Don't make stuff up!|I'm not hiding anything!|How'd you get THAT idea?!
-56.00	57.30	146	0	494	448	164769	Pass it on	So it's a one-sided crush?|Then... what's this?
-57.30	59.10	360	0	280	448	164769	Pass it on	So you like her?|Then... what's this?
-64.00	68.45	249	60	391	317	194e73	Sekai Saionji	Voiced by Shiho Kawaragi
-68.45	72.15	0	46	420	320	387353	Setsuna Kiyoura	Voiced by Keiko Imoto|Sekai's childhood friend. She's so small|people take her for a kid. She rarely|shows emotion and has a will of her own.|She used to wear her hair short.|Now she wears it long.
-72.15	76.10	224	60	416	388	986422	Otome Katou	Voiced by Haruka Nagami|One of the girls who run Class 4.|She went to middle school with Makoto|and still hangs out with the old gang.|She's had feelings for him for years.|She's on the basketball team with Nanami.
-76.10	80.05	0	68	372	355	aa5862	Hikari Kuroda	Voiced by Ryoko Tanaka|She's in Makoto's class. Her family|runs a bakery famous for lemon|custard cake. She lives with them|in their new house. She likes Taisuke|but keeps it quiet. She's hard on|Makoto about getting close to Sekai.
-80.05	84.00	184	55	456	351	386b96	Nanami Kanroji	Voiced by Chiaki Takahashi|A popular leader in Makoto's class.|Her boyfriend's a senior and a geek.|No one gets her taste in guys,|but she's the one chasing him.|She knows Kotonoha from middle school.|Like the girls in Class 4,|she doesn't like her.|Otome's her basketball teammate.
-86.00	93.10	15	20	445	162	19547d	Opening theme	Still I Love You ~Better Than Watching from Afar~|Lyrics and vocals    KIRIKO|Music and arrangement    HIKO
-89.10	93.10	292	210	348	238	19547d	Direction and storyboards	Takafumi Hoshikawa|Character designer and|chief animation director|Junji Goto|Planning, script and supervision|Mathers Numakichi
-93.10	95.60	278	0	362	365	35373c	Oh, really?	Is that how you ask a favor|of someone who knows|your secret?|You'd better tell her.|You're in trouble!
-95.60	96.90	380	0	260	342	35373c	Maybe...	I could just go for it,|even if she turns|me down. Just kidding!
-96.90	98.90	0	0	305	397	35373c	Hey!	Don't keep a girl|waiting!|...It's none of|your business.
-98.90	100.25	348	56	292	147	35373c	Hello.	Nice to meet you.
-100.25	101.76	0	0	371	144	35373c	I'm Katsura.	Nice to meet you.
-95.60	101.76	302	398	338	50	35373c	Movie by Shizukanaru Nakajo	-
+w	h	style	accent	heading	copy	clip	hole	keys
+105	55	poster	fff288	Cheers to Sis!!	-	0	-	628:258,231,0.6 630:258,231 638:258,231 640:258,231,0.5
+240	72	box@27	-	-	Save image?	0	-	800:228,122 815:234,116 816:246,103 817:301,47 819:314,34 826:319,28 834:328,19 836:361,-15 838:391,-47 866:400,-55 868:402,-58
+250	72	box@27	-	-	Set as wallpaper?	0	-	818:217,156 821:219,157 826:222,154 833:227,149 834:231,145 835:244,131 836:267,108 837:291,83 839:295,79 850:297,77 867:303,71 868:296,65,1,25 870:251,37,1,18 872:193,21,1,9 874:25,24,1,-8 876:-55,54,1,-27
+505	86	box@28	-	-	Have you heard of the love charm|everyone's talking about? Do you believe it?	0	-	839:86,215 850:87,214 867:93,207 868:89,202,1,26 870:66,179,1,18 872:38,152,1,9 874:-37,142,1,-10 876:-112,147,1,-27 878:-212,127,1,-30
+373	175	plate	194e73	Kotonoha Katsura	Voiced by Tae Okajima	0	-	1178:0,158 1268:0,158 1270:0,158,0.6 1271:0,158,0.3
+490	448	plate	164769	Pass it on	No need to hide it!|Katsura-san's cute!!|So you're dating?|Woo-hoo!!|Itou, you like Katsura-san, don't you?|If you're not hiding it, you're dating!	150	-	1268:600,0 1270:490,0 1272:380,0 1274:320,0 1276:150,0 1299:150,0 1302:240,0 1303:330,0 1304:440,0 1305:520,0
+490	448	plate	164769	Pass it on	Don't make stuff up!|I'm not hiding anything!|How'd you get THAT idea?!	150	-	1303:-350,0 1304:-140,0 1305:10,0 1306:90,0 1307:150,0 1342:150,0
+490	448	plate	164769	Pass it on	You like her, don't you?|So it's a one-sided crush?|Then... what's this?	150	180,60 200,40 270,36 380,36 402,60 440,448 205,448@1366:900 1368:347 1370:275 1372:155 1374:106 1376:61 1380:33 1384:22 1388:11 1392:0 1400:-23 1408:-45 1416:-45	1340:560,0 1341:500,0 1342:400,0 1343:180,0 1345:150,0 1406:150,0 1411:150,0,0.8 1415:150,0,0.3
+372	314	plate	194e73	Sekai Saionji	Voiced by Shiho Kawaragi	0	-	1540:264,86 1628:264,86 1630:264,86,0.6 1631:264,86,0.3
+420	300	plate	387353	Setsuna Kiyoura	Voiced by Keiko Imoto|Sekai's childhood friend. She's so small|people take her for a kid. She rarely|shows emotion and has a will of her own.|She used to wear her hair short.|Now she wears it long.	0	-	1640:-360,60 1642:-280,60 1644:-230,60 1646:-190,60 1650:-140,60 1656:-120,60 1664:-100,60 1670:-70,60 1676:-45,60 1682:-20,60 1688:0,60 1724:0,60 1728:0,60,0.6 1731:0,60,0.2
+418	390	plate	986422	Otome Katou	Voiced by Haruka Nagami|One of the girls who run Class 4.|She went to middle school with Makoto|and still hangs out with the old gang.|She's had feelings for him for years.|She's on the basketball team with Nanami.	0	-	1734:222,330 1736:222,255 1738:222,195 1740:222,155 1742:222,125 1746:222,95 1750:222,60 1819:222,60 1820:222,60,0.5
+372	360	plate	aa5862	Hikari Kuroda	Voiced by Ryoko Tanaka|She's in Makoto's class. Her family|runs a bakery famous for lemon|custard cake. She lives with them|in their new house. She likes Taisuke|but keeps it quiet. She's hard on|Makoto about getting close to Sekai.	0	-	1828:-290,66 1830:-170,66 1832:-130,66 1834:-70,66 1838:-30,66 1842:0,66 1918:0,66 1920:-130,66 1922:-240,66 1924:-270,66
+444	396	plate	386b96	Nanami Kanroji	Voiced by Chiaki Takahashi|A popular leader in Makoto's class.|Her boyfriend's a senior and a geek.|No one gets her taste in guys,|but she's the one chasing him.|She knows Kotonoha from middle school.|Like the girls in Class 4,|she doesn't like her.|Otome's her basketball teammate.	0	-	1920:430,35 1922:210,35 1924:260,35 1927:196,35 2003:196,35
+398	140	plate	19547d	Opening theme	Still I Love You ~Better Than Watching from Afar~|Lyrics and vocals    KIRIKO|Music and arrangement    HIKO	0	-	2068:22,36,0.5 2070:22,36 2224:22,36
+318	208	plate	19547d	Direction and storyboards	Takafumi Hoshikawa|Character designer and|chief animation director|Junji Goto|Planning, script and supervision|Mathers Numakichi	0	-	2124:312,232,0.4 2126:312,232 2224:312,232 2225:312,232,0.5
+150	205	bubble	-	-	Oh?|Is that how you|ask a favor of|someone who|knows your|secret?	0	-	2238:256,38 2244:274,38 2248:290,37 2252:315,37 2256:351,40 2260:389,45 2264:415,38 2268:428,30 2272:436,25 2276:439,16 2280:439,-1 2284:435,-28 2288:423,-66 2292:406,-102 2300:385,-130 2304:375,-150 2312:365,-180
+125	145	bubble	-	-	You should|really break|up with him!|He's bad|news!	0	-	2266:50,71 2268:63,69 2272:94,62 2276:110,51 2280:118,33 2284:117,6 2288:105,-32 2292:87,-70 2296:75,-104 2300:66,-118 2304:58,-127 2308:50,-139
+145	195	bubble	-	-	Maybe...|I could just|go for it,|even if she|turns me down.|Just kidding!	0	-	2284:505,225 2286:489,206 2288:469,192 2292:445,162 2296:429,139 2300:419,125 2304:413,117 2310:404,104 2316:386,79 2320:370,52 2324:347,14 2328:318,-41 2330:305,-68 2332:275,-117 2336:225,-178
+160	72	bubble	-	-	Don't keep a girl|waiting!	0	-	2324:291,290 2326:276,266 2328:263,242 2330:251,217 2332:233,177 2334:223,153 2336:211,120 2338:205,102 2340:200,80 2344:196,53 2348:199,35 2352:207,25 2356:215,23 2360:233,23 2364:269,34 2368:332,65 2370:374,89 2372:461,146
+118	55	bubble	-	-	...None of|your business.	0	-	2343:275,280 2346:275,257 2348:279,244 2352:287,235 2356:295,233 2360:313,234 2364:349,244 2368:413,276 2371:470,315
+215	50	bubble	-	-	Nice to meet you.	0	-	2378:184,32 2380:282,98 2382:322,122 2384:363,143 2386:382,151 2388:403,157 2392:423,158 2396:440,151 2400:452,140 2404:465,115 2408:471,94 2412:475,63 2416:477,27 2420:477,-18 2422:478,-40
+300	105	bubble	-	-	I'm Katsura.|Nice to meet you.	0	-	2418:449,361 2421:444,327 2423:440,305 2425:435,279 2427:423,230 2429:406,166 2431:388,111 2433:356,43 2436:340,5 2438:330,-12,0.7 2440:320,-25,0.4
+312	44	bubble	-	-	Movie by Shizukanaru Nakajo	0	-	2286:325,394,0.4 2290:325,394 2434:325,394 2438:325,394,0.6 2440:325,394,0.3

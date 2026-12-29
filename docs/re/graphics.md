@@ -79,32 +79,32 @@ These are checks to do at insertion and QA, with no waiver of readable Japanese.
 ## Insertion (phase 7)
 `build.py` adds `gfx_insert.edits()` and `movie.edits()`; `writes.py` checks nothing else changed.
 - Stills: `gfx.patch` writes only changed texels, the original alpha kept. Episode number cards (`*Sub_title*`) use
-  alpha as the lettering mask, so it follows the new letters. BG/BG2 end up smaller. Cache: `work/cache/gfx`.
-- Movies (Sofdec: MPEG program stream, MPEG-1 video): only the video packet payloads are rewritten. A GOP with
-  lettering, and the one after it, is encoded again closed, no bigger than before, zero-filled, so sizes, packet
-  headers and timestamps stay. The movies' own quantiser matrices are too fine to shrink a group with: new groups
-  use the default matrices and end with the movie's sequence header. Cache: `work/cache/movie` (safe to delete).
+  alpha as the lettering mask: the textures are transparent around black-outlined white letters, which the PNG
+  export in `work/gfx` flattens to opaque, so `gfx_cards.NUMBER` is the box whose alpha comes from the redraw.
+  BG/BG2 end up smaller. Cache: `work/cache/gfx`.
+- Movies (Sofdec: MPEG program stream, MPEG-1 video): only the video packet payloads and their times are rewritten. A
+  GOP with lettering, and the one after it, is encoded again closed, no bigger than before, zero-filled. The movies'
+  own quantiser matrices are too fine to shrink a group with: new groups use the default matrices; the movie's
+  sequence header follows the last re-encoded group only if the next one has none. Cache: `work/cache/movie`.
+- Packet times: the originals give PTS by display index, and a reference picture's DTS is the PTS of the frame with
+  its decode number. `movie.restamp` follows that. A packet where no picture starts loses its stamp (0xFF stuffing,
+  same length), as does a PTS-only packet now starting with a picture whose DTS differs. `tools/stamps.py` checks.
 
 ### Movies
 
-Use `python -X utf8 tools/movie_frames.py` for reference sheets. All timings and coordinates need checking at
-the full decoded frame rate in phase 7. Keep existing audio and synchronize to the original movie duration.
+Use `python -X utf8 tools/movie_frames.py` for reference sheets. Keep existing audio and synchronize to the
+original movie duration.
 
 - `gfx_credits.render()` generates six black scrolling English strips. Match the two indices per row of
   `gfx/endings.tsv` by archive index. 821 is in MV, the others in MV2. The ending theme credits change, and
   the sixth version omits the insert song. Source is the actual staff roll, with readings cross-checked against
   [the PS2 cast and staff](https://www.mobygames.com/game/217465/school-days-lxh/credits/ps2/).
   Check the less certain staff readings Yoshiko Mori, Hitoshi Ebisu and Tamotsu Yokokawa.
-- `gfx_opening.render()` draws 22 English plates for both `sdop.sfd` copies and one moving heading for
-  `staffroll_01`. `gfx/opening.tsv` gives approximate seconds and positions. Check the phone prompts, transitions,
-  notebook profiles and romanized comic bubbles frame by frame at insertion. The cards condense small or partly
-  obscured notes. For the opening staff see [the original credits](https://www.mobygames.com/game/33889/school-days/).
-  Preserve the English logo and the existing niceboat joke.
-
-Both opening entries match `work/gfx/mv/sdop.sfd` byte for byte. Use the same layers for each, numbered
-from `op00.png` in TSV order. The first row uses `@poster` for the slanted yellow “Cheers to Sis!!”
-headline. The sign is visible from 26.110533 through 26.861033 seconds in the 640×448 video. Use decoded
-presentation times, since the reported frame rate is twice the rate of the actual pictures. The phase 6 gate
-checks the timing and opaque coverage of the lettering. The offline preview through both dissolves passed
-independent review (`work/review/phase6-ad.md`). Check how the overlay enters and leaves with the
-picture at insertion.
+- `gfx_opening` draws the cards of both `sdop.sfd` copies (identical) and the `staffroll_01` heading.
+  `gfx/opening.tsv` (columns: header of `tools/gfx_opening.py`) places each card by decoded frame number, with
+  position keys that follow the Japanese, opacity for dissolves, turned boxes for the phone prompts and a hole for
+  the phone over the notebook. Coordinates were measured on every segment by template matching. A new or moved key
+  needs a look at the composited frame. The cards condense small or partly obscured notes. For the opening staff
+  see [the original credits](https://www.mobygames.com/game/33889/school-days/). The English logo, the phone's
+  Yes/Yes!/Yes!!! and the niceboat joke stay.
+- Still for the emulator (phase 8): playback, sync, and how fast dissolves and page flips look.

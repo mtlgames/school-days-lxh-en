@@ -64,26 +64,22 @@ def check_reviews():
 
 
 def check_train_ad():
-    # Shared by both archives. Check the decoded headline area through both dissolves.
-    rows = batches.read_tsv(gfx.GFX / "opening.tsv")[1:]
-    for i, (start, stop, *_, heading, body) in enumerate(rows):
-        # Presentation times bracketing the first and last frames of the ad.
-        if body != "@poster" or not (26.068778 < float(start) <= 26.110533
-                                     and 26.861033 < float(stop) <= 26.902778):
-            continue
-        with gfx.Image.open(gfx.GFX / f"out/opening/op{i:02d}.png") as layer:
-            # Top and bottom of the sloped headline, measured in the 640x448 frame.
-            alpha = layer.getchannel("A")
-            for x in range(261, 360):
-                top = 259 - (x-261)//4
-                if alpha.crop((x, top, x+1, top+24)).getextrema()[0] != 255:
-                    sys.exit(f"train ad: uncovered lettering at x={x}")
-            ink = layer.crop((261, 234, 360, 283)).convert("RGB")
-            yellow = sum(n for n, (r, g, b) in ink.getcolors(ink.width * ink.height)
-                         if r > 220 and g > 200 and b < 170)
-            if heading == "Cheers to Sis!!" and yellow > 100:
-                return
-    sys.exit("missing English train ad at 00:26.50")
+    # Shared by both archives. The ad is solid on decoded frames 630..638 and dissolves on both sides.
+    table = gfx_opening.rows()
+    for f in (630, 638):
+        sheets = gfx_opening.layers(table, f)
+        if len(sheets) != 1:
+            sys.exit(f"train ad: no English on frame {f}")
+        layer = sheets[0][0]
+        # Top and bottom of the sloped headline, measured in the 640x448 frame.
+        alpha = layer.getchannel("A")
+        for x in range(261, 360):
+            top = 259 - (x-261)//4
+            if alpha.crop((x, top, x+1, top+24)).getextrema()[0] != 255:
+                sys.exit(f"train ad: uncovered lettering at x={x}")
+        ink = layer.crop((261, 234, 360, 283)).convert("RGB")
+        if sum(n for n, (r, g, b) in ink.getcolors(ink.width * ink.height) if r > 220 and g > 200 and b < 170) <= 100:
+            sys.exit("train ad: no yellow headline")
 
 
 def graphics():
@@ -102,7 +98,7 @@ def graphics():
                     sys.exit(f"{name}: resized or unchanged")
         seen.update(images)
     layers = gfx_opening.render()
-    if gfx_credits.render() != 6 or layers != 23:
+    if gfx_credits.render() != 6 or layers != 24:
         sys.exit("missing movie plates")
     check_train_ad()
     print(len(seen), "English textures, six credit rolls and", layers, "movie layers")

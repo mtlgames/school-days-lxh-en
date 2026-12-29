@@ -79,10 +79,10 @@ def pictures(es):
 
 
 def restamp(out, slots, old, new):
-    """Give each stamped packet of out the times of the picture that now starts in it first: players take a
-    packet's times for that picture. old, new: the video stream before and after."""
+    """Give each stamped packet of out whose video changed the times of the picture that now starts in it first:
+    players take a packet's times for that picture. A packet where none starts, or one with room for a PTS only
+    where the DTS differs, loses its stamp (stuffing, same length). old, new: the video stream before and after."""
     starts = list(np.cumsum([0] + [length for _, length, _ in slots]))
-    pts, dts = {}, {}
     before, after = pictures(old), pictures(new)
 
     def first(pics, offsets, k):
@@ -90,25 +90,46 @@ def restamp(out, slots, old, new):
         return n if n < len(pics) and offsets[n] < starts[k + 1] else None
 
     was, now = [p for p, *_ in before], [p for p, *_ in after]
+    times = {}  # display index -> the original's PTS
     for k, (_, _, stamp) in enumerate(slots):
         n = first(before, was, k)
         if stamp and n is not None:
-            at, size = stamp
-            pts[before[n][1]] = read_stamp(out[at:at + 5])
-            dts[n] = read_stamp(out[at + 5:at + 10]) if size == 10 else pts[before[n][1]]
-    # the times of pictures no packet stamped lie between their neighbours'
-    pts_x, dts_x = sorted(pts), sorted(dts)
+            times[before[n][1]] = read_stamp(out[stamp[0]:stamp[0] + 5])
+    known = sorted(times)
+
+    def time(i):  # between its stamped neighbours', or whole frames past the last
+        if i > known[-1]:
+            return round(times[known[-1]] + (i - known[-1]) * 90000 * 1001 / 24000)
+        return round(float(np.interp(i, known, [times[j] for j in known])))
+
     for k, (_, _, stamp) in enumerate(slots):
-        n = first(after, now, k)
-        if not stamp or n is None or n == first(before, was, k) and after[n][0] == before[n][0]:
+        if not stamp or old[starts[k]:starts[k + 1]] == new[starts[k]:starts[k + 1]]:
             continue
         at, size = stamp
-        _, display, kind = after[n]
-        shown = round(float(np.interp(display, pts_x, [pts[i] for i in pts_x])))
-        out[at:at + 5] = write_stamp(3 if size == 10 else 2, shown)
-        if size == 10:
-            decoded = shown if kind == 3 else round(float(np.interp(n, dts_x, [dts[i] for i in dts_x])))
-            out[at + 5:at + 10] = write_stamp(1, decoded)
+        n = first(after, now, k)
+        if n is not None:
+            _, display, kind = after[n]
+            shown = time(display)
+            # the movies' own rule: a reference picture decodes at the time of the frame with its decode number
+            decoded = shown if kind == 3 else time(n)
+            if size == 10:
+                out[at:at + 10] = write_stamp(3, shown) + write_stamp(1, decoded)
+                continue
+            if decoded == shown:
+                out[at:at + 5] = write_stamp(2, shown)
+                continue
+        unstamp(out, at, size)
+
+
+def unstamp(out, at, size):
+    """Replace the size stamp bytes at at with stuffing and the no-stamp marker. Stuffing comes before the STD
+    buffer field, so that field moves up to the marker."""
+    p = out.rfind(b"\0\0\1\xe0", 0, at) + 6
+    while out[p] == 0xFF:
+        p += 1
+    std = bytes(out[p:at])
+    assert not std or len(std) == 2 and std[0] >> 6 == 1, (at, std)
+    out[p:at + size] = b"\xff" * (size - 1) + std + b"\x0f"
 
 
 def codes(es):
@@ -144,11 +165,12 @@ def sequence_header(es):
     return es[start:es.index(b"\0\0\1", start + 4)]
 
 
-def encode(frames, w, h, rate, head, old):
+def encode(frames, w, h, rate, head, old, tail):
     """frames (yuv420p) as one group of pictures of exactly len(old) bytes, with the movie's frame size (head, its
     sequence header) and old's time code. It has its own sequence header with the default matrices (the movie's
-    are too fine to make a group smaller with); head follows the zero fill for the groups after it."""
-    room = len(old) - len(head)
+    are too fine to make a group smaller with); tail, head or nothing, follows the zero fill for a group after it
+    that is not encoded again and has no header of its own."""
+    room = len(old) - len(tail)
     for q in (2, 3, 4, 5, 6, 8, 10, 13, 16, 20, 25, 31):
         new = subprocess.run(
             ["ffmpeg", "-v", "error", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{w}x{h}", "-r", rate,
@@ -166,7 +188,7 @@ def encode(frames, w, h, rate, head, old):
     was = old.index(b"\0\0\1\xb8") + 4  # keep the time code: 25 bits
     new[gop:gop + 3] = old[was:was + 3]
     new[gop + 3] = new[gop + 3] & 0x7F | old[was + 3] & 0x80
-    return bytes(new).ljust(room, b"\0") + head, q
+    return bytes(new).ljust(room, b"\0") + tail, q
 
 
 def to_yuv(rgb):
@@ -250,7 +272,9 @@ def letter(data, layers):
                 over = layers(f, times[f], n)
                 if over:
                     frames[k] = blend(frames[k], over, w, h)
-            jobs.append((u, pool.submit(encode, frames, w, h, "24000/1001", head, es[u.start:u.end])))
+            plain = i + 1 < len(gops) and i + 1 not in hit and es[gops[i + 1].start:][:4] != b"\0\0\1\xb3"
+            jobs.append((u, pool.submit(encode, frames, w, h, "24000/1001", head, es[u.start:u.end],
+                                        head if plain else b"")))
             if len(jobs) > 2 * WORKERS:
                 collect()
         while jobs:
@@ -268,17 +292,15 @@ def letter(data, layers):
 
 
 def opening():
-    rows = (gfx.GFX / "opening.tsv").read_text(encoding="utf-8").splitlines()[1:]
-    spans = [(float(r.split("\t")[0]), float(r.split("\t")[1]),
-              Image.open(gfx.GFX / f"out/opening/op{i:02d}.png").convert("RGBA")) for i, r in enumerate(rows)]
-    return lambda f, t, n: [(im, 0, 0) for start, stop, im in spans if start <= t < stop]
+    table = gfx_opening.rows()
+    return lambda f, t, n: gfx_opening.layers(table, f)
 
 
 def staffroll():
     im = Image.open(gfx.GFX / "out/opening/staffroll_01.png").convert("RGBA")
 
     def layers(f, t, n):
-        y = round(436 - 43 * t)
+        y = round(427 - 42 * t)  # the Japanese line's own path, 8 px above its glyphs
         return [(im, 220, y)] if -im.height < y < 352 else []
     return layers
 
@@ -294,7 +316,7 @@ def credits(strip):
 
 def movies():
     """[(archive, entry index, layer maker, its input files)]"""
-    out_op = [gfx.GFX / "opening.tsv", *sorted((gfx.GFX / "out/opening").glob("op??.png"))]
+    out_op = [gfx.GFX / "opening.tsv", Path(gfx_opening.__file__), *sorted((gfx.GFX / "out/opening").glob("op??.png"))]
     boat = gfx.GFX / "out/opening/staffroll_01.png"
     jobs = [("MV.AFS", 0, opening, out_op), ("MV2.AFS", 0, opening, out_op),
             ("MV.AFS", 836, staffroll, [boat])]
